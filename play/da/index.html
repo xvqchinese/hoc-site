@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打一打 · 网页里真能打字｜汉字先生</title>
+<meta name="description" content="在网页上直接用汉字先生输入法打字：敲鼎氏拼音出候选，落字得星，不联想不凑候选。">
+<meta property="og:title" content="打一打 · 网页里真能打字｜汉字先生">
+<meta property="og:description" content="在网页上直接用汉字先生输入法打字：敲鼎氏拼音出候选，落字得星，不联想不凑候选。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/rank.js"></script>
+<script src="../assets/data.js"></script>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a class="brand" href="../index.html"><div class="seal">汉</div><div><div class="brand-t">汉字先生</div></div><div class="brand-en">Hand of Chinese</div></a>
+<nav class="nav-links">
+<a href="../chai/index.html" data-t="nav_chai">拆一拆</a>
+<a href="../cha/index.html" data-t="nav_cha">查一查</a>
+<a href="../da/index.html" class="on" class="keep" data-t="nav_da">打一打</a>
+<a href="../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
+<a href="../cidian/index.html" data-t="nav_dic">词典</a>
+<a href="../ji/index.html" data-t="nav_ji">往上走</a>
+<a href="../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
+<a href="../me/index.html" class="nav-me" data-t="nav_me">我</a>
+<div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
+</nav></div></header>
+<main id="app">
+<div class="wrap" style="padding-top:48px;padding-bottom:72px">
+<div class="eyebrow">打一打</div>
+<h2>打字，就是玩游戏</h2>
+<p class="sub">敲几个键，字自己跳出来。敲一个亮一颗星，连着敲就是<b>连击</b>。声调用三个字母收尾，它们会亮红：<b>x</b> 二声、<b>v</b> 三声、<b>q</b> 四声，不带就是一声。连敲成词也行，<b>renxminxzhengqfuv</b> 出「人民政府」，<b>rmzf</b> 也成。</p>
+<div class="imehead">
+<button class="sw on" id="sw" onclick="toggleIme()">汉字先生 · 开</button>
+<span class="modesw"><a class="on" id="m_py" onclick="setMode('py')">拼音</a><a id="m_bs" onclick="setMode('bs')">笔画</a></span>
+<span class="combo" id="combo">连击 ×0</span>
+<span class="star" id="starnum">0 颗星</span>
+</div>
+<p class="dim imehint" id="swhint">点下面的键最稳；用电脑键盘打字，先把电脑的中文输入法切成英文。逗号句号问号叹号照常敲，出来就是中文标点。候选多了按 <b>-</b> <b>=</b> 翻页</p>
+<div class="ed" id="ed" contenteditable="true" spellcheck="false" autocapitalize="off" data-ph="点一下这儿，随便写点什么…"></div>
+<div class="candbar" id="candbar"><div class="cands" id="cands"></div></div>
+<div class="keys" id="keysPy"><button class="key tnk" onclick="imeKey('q')">q</button><button class="key" onclick="imeKey('w')">w</button><button class="key" onclick="imeKey('e')">e</button><button class="key" onclick="imeKey('r')">r</button><button class="key" onclick="imeKey('t')">t</button><button class="key" onclick="imeKey('y')">y</button><button class="key" onclick="imeKey('u')">u</button><button class="key" onclick="imeKey('i')">i</button><button class="key" onclick="imeKey('o')">o</button><button class="key" onclick="imeKey('p')">p</button><button class="key" onclick="imeKey('a')">a</button><button class="key" onclick="imeKey('s')">s</button><button class="key" onclick="imeKey('d')">d</button><button class="key" onclick="imeKey('f')">f</button><button class="key" onclick="imeKey('g')">g</button><button class="key" onclick="imeKey('h')">h</button><button class="key" onclick="imeKey('j')">j</button><button class="key" onclick="imeKey('k')">k</button><button class="key" onclick="imeKey('l')">l</button><button class="key" onclick="imeKey('z')">z</button><button class="key tnk" onclick="imeKey('x')">x</button><button class="key" onclick="imeKey('c')">c</button><button class="key tnk" onclick="imeKey('v')">v</button><button class="key" onclick="imeKey('b')">b</button><button class="key" onclick="imeKey('n')">n</button><button class="key" onclick="imeKey('m')">m</button></div>
+<div class="keys bs" id="keysBs"><button class="key bmk" onclick="imeKey('H')"><b>一</b><i>横</i></button>
+<button class="key bmk" onclick="imeKey('S')"><b>丨</b><i>竖</i></button>
+<button class="key bmk" onclick="imeKey('P')"><b>丿</b><i>撇</i></button>
+<button class="key bmk" onclick="imeKey('D')"><b>丶</b><i>点</i></button>
+<button class="key bmk" onclick="imeKey('N')"><b>㇏</b><i>捺</i></button>
+<button class="key bmk" onclick="imeKey('Z')"><b>乙</b><i>折</i></button></div>
+<div class="keys2" id="keysPunc"><button class="key wide pk" onclick="imePunc('，')">，</button><button class="key wide pk" onclick="imePunc('。')">。</button><button class="key wide pk" onclick="imePunc('？')">？</button><button class="key wide pk" onclick="imePunc('！')">！</button></div>
+<div class="keys2"><button class="key wide" onclick="imeSpace()">取第一个</button>
+<button class="key wide" onclick="imeBack()">退格</button>
+<button class="key wide" onclick="imeClear()">清掉这串</button></div>
+<div class="starbar"><button class="btn" onclick="quizNew()">考我一个</button>
+<button class="btn" onclick="starReset()">清空星星</button>
+<a class="btn" href="../cai/index.html">去猜一猜</a></div>
+<div id="tout"></div>
+</div>
+</main>
+<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-t" data-t="f_brand">汉字先生 · 网上识字专家</div>
+<div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
+<div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
+<a href="../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../cha/index.html" data-t="f_l1">查一查</a><br><a href="../da/index.html" data-t="f_l4">打一打</a><br>
+<a href="../cai/index.html" data-t="f_l0">猜一猜</a></div></div>
+<div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
+<a href="../cidian/index.html" data-t="f_l3">鼎氏词典</a><br><a href="../ji/index.html" data-t="f_l5">往上走</a><br>
+Hand of Chinese</div></div>
+</div>
+<div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
+</div></footer><div class="toast" id="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

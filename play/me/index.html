@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的 · 星星、开通的级别｜汉字先生</title>
+<meta name="description" content="看我的星星、开通的级别，填开通码。不用注册也能用。">
+<meta property="og:title" content="我的 · 星星、开通的级别｜汉字先生">
+<meta property="og:description" content="看我的星星、开通的级别，填开通码。不用注册也能用。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/data.js"></script>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+<a class="brand" href="../index.html"><div class="seal">汉</div><div><div class="brand-t">汉字先生</div></div><div class="brand-en">Hand of Chinese</div></a>
+<nav class="nav-links">
+<a href="../chai/index.html" data-t="nav_chai">拆一拆</a>
+<a href="../cha/index.html" data-t="nav_cha">查一查</a>
+<a href="../da/index.html" class="keep" data-t="nav_da">打一打</a>
+<a href="../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
+<a href="../cidian/index.html" data-t="nav_dic">词典</a>
+<a href="../ji/index.html" data-t="nav_ji">往上走</a>
+<a href="../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
+<a href="../me/index.html" class="on" class="nav-me" data-t="nav_me">我</a>
+<div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
+</nav></div></header>
+<main id="app">
+<div class="wrap" style="padding-top:52px;padding-bottom:72px">
+<div class="eyebrow" data-t="me_e">我 · ME</div>
+<h2 data-t="me_h">我的</h2>
+<p class="sub" data-t="me_p">不用注册也能用。星星、开通到哪一级，先记在这台电脑上。</p>
+
+<div class="mecard">
+<div class="merow"><span data-t="me_lv">开通到哪</span><b id="melv">—</b></div>
+<div class="merow"><span data-t="me_star">我的星星</span><b id="mestar">0 颗</b></div>
+<div class="merow"><span data-t="me_zi">认下的字</span><b id="mezi">0 个</b></div>
+</div>
+
+<h3 class="meh" data-t="me_code_h">填一个开通码</h3>
+<div class="chabar">
+<input id="mecode" type="text" placeholder="HOC-B-XXXX-XX" autocomplete="off" spellcheck="false">
+<button class="btn solid" onclick="meRedeem()" data-t="me_code_btn">填进去</button></div>
+<div class="rescount" id="mecmsg"></div>
+<p class="dim" data-t="me_code_d">在「开通」里买好，码就发到这个邮箱和微信。一个码，一台机子，永久是你的。</p>
+
+<h3 class="meh" data-t="me_login_h">登录</h3>
+<p class="dim" data-t="me_login_d">登录还没开——网页版还没有服务器。等备案下来，手机号或邮箱一登，换电脑也认得你，买的级别不用再填码。</p>
+</div>
+</main>
+<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-t" data-t="f_brand">汉字先生 · 网上识字专家</div>
+<div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
+<div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
+<a href="../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../cha/index.html" data-t="f_l1">查一查</a><br><a href="../da/index.html" data-t="f_l4">打一打</a><br>
+<a href="../cai/index.html" data-t="f_l0">猜一猜</a></div></div>
+<div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
+<a href="../cidian/index.html" data-t="f_l3">鼎氏词典</a><br><a href="../ji/index.html" data-t="f_l5">往上走</a><br>
+Hand of Chinese</div></div>
+</div>
+<div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
+</div></footer><div class="toast" id="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -3,120 +3,159 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>汉字先生 Hand of Chinese · 网页版｜查字、拆笔母、打字</title>
-<meta name="description" content="汉字先生网页版：5532 个汉字，猜一猜、查一查、拆一拆、打一打，笔母一笔一笔看清楚，不用装任何东西。">
-<meta property="og:title" content="汉字先生 Hand of Chinese · 网页版｜查字、拆笔母、打字">
-<meta property="og:description" content="汉字先生网页版：5532 个汉字，猜一猜、查一查、拆一拆、打一打，笔母一笔一笔看清楚，不用装任何东西。">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<title>汉字先生 · Hand of Chinese</title>
+<meta name="description" content="汉字先生把每个汉字拆成笔母：横、竖、撇、点、捺、折，点捺分开、撇捺成对。网页版打开就能玩，App 已在 App Store。">
+<meta property="og:title" content="汉字先生 · Hand of Chinese">
+<meta property="og:description" content="认字不是背，是玩。打开浏览器就能玩。">
+<link rel="icon" href="play/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="play/assets/style.css">
+<style>
+.s-nav{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.s-navin{max-width:1080px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:28px}
+.s-brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.s-seal{width:30px;height:30px;background:var(--red);color:#fff;border-radius:3px;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:17px;line-height:1}
+.s-bt{font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:.08em}
+.s-be{font-size:11px;color:var(--muted);letter-spacing:.06em}
+.s-links{display:flex;gap:26px;margin-left:auto;align-items:center}
+.s-links a{font-size:14px;color:var(--ink2);letter-spacing:.04em}
+.s-links a:hover{color:var(--red)}
+.s-btn{font-size:13px;border:1px solid var(--ink);padding:6px 14px;border-radius:2px;letter-spacing:.06em}
+.s-btn:hover{background:var(--ink);color:var(--paper)}
+.s-hero{padding:76px 0 68px;border-bottom:1px solid var(--line)}
+.s-heroin{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.s-eyebrow{font-size:12px;letter-spacing:.24em;color:var(--red);margin-bottom:22px}
+.s-h1{font-family:var(--serif);font-size:52px;line-height:1.24;font-weight:900;letter-spacing:.02em}
+.s-h1 em{font-style:normal;color:var(--red)}
+.s-p{margin-top:24px;font-size:17px;line-height:2;color:var(--ink2);max-width:620px}
+.s-btns{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.s-big{font-size:16px;padding:13px 30px;border-radius:2px;border:1px solid var(--ink);letter-spacing:.06em}
+.s-big.solid{background:var(--ink);color:var(--paper)}
+.s-big.solid:hover{background:var(--red);border-color:var(--red)}
+.s-note{margin-top:20px;font-size:13px;color:var(--muted)}
+/* 拆字台 */
+.s-card{border:1px solid var(--line);background:#fff;padding:26px 26px 20px;border-radius:3px}
+.s-stage{height:196px;display:flex;align-items:center;justify-content:center;position:relative}
+.s-zi{font-family:var(--serif);font-size:132px;line-height:1;cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),color .5s;color:var(--ink);user-select:none}
+.s-card.open .s-zi{transform:translateY(-14px) scale(.66);color:var(--ink2)}
+.s-bars{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.s-bars i{display:flex;flex-direction:column;align-items:center;gap:1px;border:1px solid var(--line);background:#fcfbf8;padding:9px 4px;font-style:normal;opacity:.22;transition:opacity .3s,border-color .3s,background .3s;border-radius:2px}
+.s-bars i.on{opacity:1;border-color:var(--red);background:#fff}
+.s-bars i b{font-family:ui-monospace,SFMono-Regular,monospace;font-size:15px;color:var(--red);line-height:1.2}
+.s-bars i span{font-size:11px;color:var(--ink2)}
+.s-tip{margin-top:14px;font-size:12px;color:var(--muted);text-align:center;letter-spacing:.04em}
+.s-sec{padding:64px 0;border-bottom:1px solid var(--line)}
+.s-sec h2{font-family:var(--serif);font-size:28px;font-weight:700;letter-spacing:.04em}
+.s-sub{margin-top:10px;font-size:14px;color:var(--muted)}
+.s-three{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:38px}
+.s-three div{border:1px solid var(--line);background:#fff;padding:26px 24px;border-radius:3px}
+.s-three b{display:block;font-family:var(--serif);font-size:20px;margin-bottom:10px}
+.s-three span{font-size:14px;color:var(--ink2);line-height:1.9}
+.s-nine{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.s-nine a{font-size:14px;border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:2px;color:var(--ink2)}
+.s-nine a:hover{border-color:var(--red);color:var(--red)}
+.s-dl{display:flex;gap:34px;align-items:center;margin-top:34px;flex-wrap:wrap}
+.s-appcard{display:flex;gap:18px;align-items:center;border:1px solid var(--line);background:#fff;padding:20px 26px;border-radius:3px}
+.s-appicon{width:64px;height:64px;border-radius:14px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:30px;font-weight:700}
+.s-appcard b{display:block;font-family:var(--serif);font-size:19px}
+.s-appcard span{font-size:12px;color:var(--muted);letter-spacing:.06em}
+.s-appcard i{display:block;font-style:normal;font-size:13px;color:var(--ink2);margin-top:4px}
+.s-foot{padding:40px 0 56px;font-size:13px;color:var(--muted)}
+.s-foot a{color:var(--ink2)}
+.s-foot .row{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:10px}
+@media(max-width:720px){
+ .s-h1{font-size:32px}.s-three{grid-template-columns:1fr}.s-links{display:none}
+ .s-heroin{grid-template-columns:1fr;gap:32px}
+ .s-hero{padding:44px 0 40px}.s-sec{padding:44px 0}
+}
+</style>
 </head>
 <body>
-<header class="nav"><div class="nav-in">
-<a class="brand" href="index.html"><div class="seal">汉</div><div><div class="brand-t">汉字先生</div></div><div class="brand-en">Hand of Chinese</div></a>
-<nav class="nav-links">
-<a href="cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
-<a href="cha/index.html" data-t="nav_cha">查一查</a>
-<a href="chai/index.html" data-t="nav_chai">拆一拆</a>
-<a href="cidian/index.html" data-t="nav_dic">词典</a>
-<a href="da/index.html" class="keep" data-t="nav_da">打一打</a>
-<a href="ji/index.html" data-t="nav_ji">往上走</a>
-<a href="vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
-<a href="me/index.html" class="nav-me" data-t="nav_me">我</a>
-<div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
-</nav></div></header>
-<main id="app">
-<section class="hero"><div class="wrap hero-grid"><div>
-<div class="kicker" data-t="hero_kicker">HAND OF CHINESE · 网页版</div>
-<h1 data-t="hero_h1">同一个汉字先生，<br>打开网页就能<em>玩</em></h1>
-<p class="lede" data-t="hero_lede">汉字不用死记。猜一猜、查一查、拆一拆、打一打，
-玩玩就会，不用装任何东西。</p>
-<form class="searchbar" onsubmit="return doSearch(event)">
-<input id="q" type="text" data-tp="hero_ph" placeholder="输一个字、拼音、笔母码或词" autocomplete="off">
-<button type="submit" data-t="hero_btn">查</button></form>
-<div class="quick"><span data-t="hero_try">试试</span><a href="zi/爱/index.html">爱</a><a href="zi/鼎/index.html">鼎</a><a href="zi/你/index.html">你</a><a href="zi/学/index.html">学</a><a href="zi/中/index.html">中</a></div>
+
+<header class="s-nav"><div class="s-navin">
+<a class="s-brand" href="index.html"><i class="s-seal">汉</i><span class="s-bt">汉字先生</span><span class="s-be">Hand of Chinese</span></a>
+<nav class="s-links">
+<a href="play/index.html">网页版</a><a href="#dl">下载 App</a><a href="#nine">九条路</a><a href="#about">关于</a>
+</nav>
+<a class="s-btn" href="play/index.html">马上开玩</a>
+</div></header>
+
+<section class="s-hero"><div class="wrap"><div class="s-heroin">
+<div>
+<div class="s-eyebrow">笔画文字 · 一笔一码</div>
+<h1 class="s-h1">认字不是背，<br>是<em>拆</em>。</h1>
+<p class="s-p">每个汉字都能拆开。一层一层拆到底，只剩六种笔母——横、竖、撇、点、捺、折。<br>拆开看过一遍，字就不再是一张图了。</p>
+<div class="s-btns">
+<a class="s-big solid" href="play/index.html">马上开玩 →</a>
+<a class="s-big" href="https://apps.apple.com/app/id1123427989">下载 App</a>
 </div>
-<div class="cardzi"><div class="grid-bg"><span>爱</span></div>
-<div class="cardzi-foot"><div><div class="cardzi-label" data-t="cardzi_py">鼎氏拼音</div>
-<div class="cardzi-code" style="letter-spacing:.1em;font-family:var(--serif);font-size:17px">aiq</div></div>
-<div style="text-align:right"><div class="cardzi-label" data-t="cardzi_code">笔母码</div><div class="cardzi-code">PDDPDZHPZN</div></div>
-</div></div></div></section>
+<div class="s-note">不用注册，不用下载，打开浏览器就能玩。九条轨道，每条第一步全部免费。</div>
+</div>
+<div class="s-card" id="scard">
+<div class="s-stage"><span class="s-zi" id="szi">雨</span></div>
+<div class="s-bars"><i><b>H</b><span>横</span></i><i><b>S</b><span>竖</span></i><i><b>Z</b><span>折</span></i><i><b>S</b><span>竖</span></i><i><b>D</b><span>点</span></i><i><b>D</b><span>点</span></i><i><b>D</b><span>点</span></i><i><b>D</b><span>点</span></i></div>
+<div class="s-tip" id="stip">点这个字，看它怎么拆开</div>
+</div>
+</div></div></section>
 
-<section class="sec" id="tracks"><div class="wrap">
-<div class="eyebrow" data-t="sec_tr_e">一条路</div>
-<h2 data-t="sec_tr_h">九步，一步一台阶</h2>
-<p class="sub" data-t="sec_tr_p">每格后面是这一步有多少字，点开就是全部的字。</p>
-<div class="track" data-track="hsk">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_hsk">刚摸中文的人</div><span class="track-n"><b>3003</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_hsk">从最常用的字开头，一步一步往上走，不用从头背字典。</div>
-<div class="track-src">依据：HSK 3.0 九级词表</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/hsk/A/index.html"><b>1</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/B/index.html"><b>2</b><i>299 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/C/index.html"><b>3</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/D/index.html"><b>4</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/E/index.html"><b>5</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/F/index.html"><b>6</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/G/index.html"><b>7</b><i>604 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/H/index.html"><b>8</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hsk/I/index.html"><b>9</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track" data-track="cn">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_cn">中国人的路</div><span class="track-n"><b>3432</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_cn">跟着课本一册一册来，认得的和会写的分开算。</div>
-<div class="track-src">依据：统编语文课本，一上到九下</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/cn/1/index.html"><b>1</b><i>700 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/2/index.html"><b>2</b><i>894 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/3/index.html"><b>3</b><i>499 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/4/index.html"><b>4</b><i>499 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/5/index.html"><b>5</b><i>400 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/6/index.html"><b>6</b><i>2 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/7/index.html"><b>7</b><i>191 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/8/index.html"><b>8</b><i>135 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/cn/9/index.html"><b>9</b><i>112 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track" data-track="jp">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_jp">日本同学的路</div><span class="track-n"><b>2136</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_jp">日本孩子从小到大认的字，认和写分开算。</div>
-<div class="track-src">依据：日本学习指导要领，学年别汉字</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/jp/1/index.html"><b>1</b><i>80 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/2/index.html"><b>2</b><i>160 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/3/index.html"><b>3</b><i>200 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/4/index.html"><b>4</b><i>202 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/5/index.html"><b>5</b><i>193 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/6/index.html"><b>6</b><i>191 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/7/index.html"><b>7</b><i>370 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/8/index.html"><b>8</b><i>370 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/jp/9/index.html"><b>9</b><i>370 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_ko">韩国同学的路</div><span class="track-n"><b>1777</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_ko">初中三年、高中三年，一年三百个字，一千八百走完。</div>
-<div class="track-src">依据：韩国教育部基础汉字 1800（初中 900、高中 900）；每年 300 是按官方字表顺序均分的</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/ko/1/index.html"><b>1</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/ko/2/index.html"><b>2</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/ko/3/index.html"><b>3</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/ko/4/index.html"><b>4</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/ko/5/index.html"><b>5</b><i>300 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/ko/6/index.html"><b>6</b><i>277 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_tw">台湾同学的路</div><span class="track-n"><b>4601</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_tw">台湾的常用字，一级一级往上走。</div>
-<div class="track-src">依据：台湾 108 课纲识字量（二年级末 1000、四年级末 1800、六年级末 2700、国中末 4500）</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/tw/1/index.html"><b>1</b><i>500 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/2/index.html"><b>2</b><i>500 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/3/index.html"><b>3</b><i>400 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/4/index.html"><b>4</b><i>400 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/5/index.html"><b>5</b><i>450 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/6/index.html"><b>6</b><i>450 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/7/index.html"><b>7</b><i>600 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/8/index.html"><b>8</b><i>600 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/tw/9/index.html"><b>9</b><i>701 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_sg">新加坡同学的路</div><span class="track-n"><b>1650</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_sg">新加坡小学六年，认字量一步一步加上来。</div>
-<div class="track-src">依据：新加坡教育部 2024 年《欢乐伙伴 2.0》官方生字表（小一、小二原表），小三起补到课纲累计 1325 / 1650</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/sg/1/index.html"><b>1</b><i>364 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/sg/2/index.html"><b>2</b><i>382 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/sg/3/index.html"><b>3</b><i>290 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/sg/4/index.html"><b>4</b><i>289 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/sg/5/index.html"><b>5</b><i>163 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/sg/6/index.html"><b>6</b><i>162 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_hk">香港同学的路</div><span class="track-n"><b>2543</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_hk">香港小学一到六年级，一级一级往上，写的是繁体。</div>
-<div class="track-src">依据：Unicode Unihan 香港小学学习年级，源自香港教育局小学字词表</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/hk/1/index.html"><b>1</b><i>456 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hk/2/index.html"><b>2</b><i>502 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hk/3/index.html"><b>3</b><i>523 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hk/4/index.html"><b>4</b><i>568 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hk/5/index.html"><b>5</b><i>243 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/hk/6/index.html"><b>6</b><i>251 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_mo">澳门同学的路</div><span class="track-n"><b>3000</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_mo">澳门小学六年，认得三千个常用字，写的是繁体。</div>
-<div class="track-src">依据：澳门小学中文基本学力要求（小学末累计认得 3000 字）</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/mo/1/index.html"><b>1</b><i>600 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/mo/2/index.html"><b>2</b><i>650 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/mo/3/index.html"><b>3</b><i>550 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/mo/4/index.html"><b>4</b><i>400 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/mo/5/index.html"><b>5</b><i>400 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/mo/6/index.html"><b>6</b><i>400 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div><div class="track">
-<div class="track-h"><div class="track-ht"><div class="track-t" data-t="trn_my">马来西亚同学的路</div><span class="track-n"><b>2565</b> <span data-l="zh">个字</span><span data-l="en">characters</span><span data-l="jp">字</span></span></div>
-<div class="track-d" data-t="trd_my">马来西亚华小一到六年级，跟着课本来。</div>
-<div class="track-src">依据：马来西亚 KSSR 华文课程各年级识字量（558 / 537 / 431 / 387 / 347 / 305）</div></div>
-<div class="lvrow"><a class="lvcell" href="ji/my/1/index.html"><b>1</b><i>558 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/my/2/index.html"><b>2</b><i>537 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/my/3/index.html"><b>3</b><i>431 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/my/4/index.html"><b>4</b><i>387 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/my/5/index.html"><b>5</b><i>347 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a><a class="lvcell" href="ji/my/6/index.html"><b>6</b><i>305 <span data-l="zh">个字</span><span data-l="en">chars</span><span data-l="jp">字</span></i></a></div></div>
-</div></section>
-
-<section class="sec" id="bimu"><div class="wrap">
-<div class="eyebrow" data-t="sec_bm_e">六个笔母</div>
-<h2 data-t="sec_bm_h">六个笔母，拼尽所有汉字</h2>
-<div class="bimu-row"><div class="bimu-cell"><div class="bimu-letter">H</div><div class="bimu-name">横</div><div class="bimu-hint">Horizontal</div></div><div class="bimu-cell"><div class="bimu-letter">S</div><div class="bimu-name">竖</div><div class="bimu-hint">Vertical</div></div><div class="bimu-cell"><div class="bimu-letter">P</div><div class="bimu-name">撇</div><div class="bimu-hint">Left-falling</div></div><div class="bimu-cell"><div class="bimu-letter">D</div><div class="bimu-name">点</div><div class="bimu-hint">Dot</div></div><div class="bimu-cell"><div class="bimu-letter">N</div><div class="bimu-name">捺</div><div class="bimu-hint">Right-falling</div></div><div class="bimu-cell"><div class="bimu-letter">Z</div><div class="bimu-name">折</div><div class="bimu-hint">Turning</div></div></div>
-<p class="rhyme" data-t="sec_bm_r">口诀：点捺要分开 · 撇捺成对来 · 竖钩等于竖 · 提横等于横</p>
-</div></section>
-
-<section class="sec"><div class="wrap">
-<div class="eyebrow" data-t="sec_tool_e">五个玩法</div>
-<h2 data-t="sec_tool_h">猜、查、拆、打、阅</h2>
-<div class="tools">
-<a class="tool" href="cai/index.html"><b data-t="tool_cai">猜一猜</b><span data-t="tool_cai_d">看字猜音，猜对亮星</span></a>
-<a class="tool" href="cha/index.html"><b data-t="tool_cha">查一查</b><span data-t="tool_cha_d">按字、拼音、笔母码反查</span></a>
-<a class="tool" href="chai/index.html"><b data-t="tool_chai">拆一拆</b><span data-t="tool_chai_d">一个字拆成笔母，看笔序</span></a>
-<a class="tool" href="cidian/index.html"><b data-t="tool_dic">鼎氏词典</b><span data-t="tool_dic_d">词也有码，169000 条</span></a>
-<a class="tool" href="da/index.html"><b data-t="tool_da">打一打</b><span data-t="tool_da_d">敲拼音出字，得星星</span></a>
+<section class="s-sec"><div class="wrap">
+<h2>拆、查、打</h2>
+<div class="s-sub">三个动作，一套规矩：一笔一码。</div>
+<div class="s-three">
+<div><b>拆一拆</b><span>一个字拆成笔母，几笔、什么笔、哪一笔先来，一眼看到底。拆过一次，比描十次记得住。</span></div>
+<div><b>查一查</b><span>这个字排在第几步、念什么、跟哪些字同码。伸手就能查到。</span></div>
+<div><b>打一打</b><span>用笔母把字打出来。打对一个，亮一颗星。</span></div>
 </div>
 </div></section>
-</main>
-<footer><div class="wrap">
-<div class="f-grid">
-<div><div class="f-t" data-t="f_brand">汉字先生 · 网上识字专家</div>
-<div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
-<div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
-<a href="cai/index.html" data-t="f_l0">猜一猜</a><br><a href="cha/index.html" data-t="f_l1">查一查</a><br><a href="chai/index.html" data-t="f_l2">拆一拆</a><br>
-<a href="cidian/index.html" data-t="f_l3">鼎氏词典</a></div></div>
-<div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
-<a href="da/index.html" data-t="f_l4">打一打</a><br><a href="ji/index.html" data-t="f_l5">往上走</a><br>
-Hand of Chinese</div></div>
+
+<section class="s-sec" id="nine"><div class="wrap">
+<h2>同一个字，在九条路上是第几步</h2>
+<div class="s-sub">外国人、中国人、日本同学、韩国同学、台湾、香港、澳门、新加坡、马来西亚——九条路，一个字一个字排到底。</div>
+<div class="s-nine"><a href="play/index.html">外国朋友</a><a href="play/index.html">中国人</a><a href="play/index.html">日本同学</a><a href="play/index.html">韩国同学</a><a href="play/index.html">台湾同学</a><a href="play/index.html">新加坡同学</a><a href="play/index.html">香港同学</a><a href="play/index.html">澳门同学</a><a href="play/index.html">马来西亚同学</a></div>
+</div></section>
+
+<section class="s-sec" id="dl"><div class="wrap">
+<h2>带在身上</h2>
+<div class="s-dl">
+<a class="s-appcard" href="https://apps.apple.com/app/id1123427989">
+<span class="s-appicon">汉</span>
+<span><b>汉字先生</b><span>iPhone · iPad</span><i>App Store 下载</i></span>
+</a>
+<div style="font-size:14px;color:var(--ink2);max-width:420px;line-height:2">
+手机上有输入法，拆着笔母打字；电脑上打开网页版就能玩。两边同一个规矩：一笔一码，点捺分开。</div>
 </div>
-<div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
-</div></footer><div class="toast" id="toast"></div>
-<script src="assets/app.js"></script>
+</div></section>
+
+<section class="s-sec" id="about"><div class="wrap">
+<h2>关于</h2>
+<div class="s-sub">岳阳，一笔一笔做出来的。</div>
+<p class="s-p" style="font-size:15px">汉字先生是一套笔画文字体系：一个字由笔母搭成，笔母只有六种。九条轨道是同一套字码的不同走法，走哪条都通往同一个字。<br>九条轨道的第一步全部免费。第 2 步往上一张通行证，¥128，一次买断。</p>
+<div class="s-note" style="margin-top:18px">微信 13975068228　·　邮箱 dsxyys@188.com</div>
+</div></section>
+
+<footer class="s-foot"><div class="wrap">
+<div class="row"><a href="play/index.html">网页版</a><a href="https://apps.apple.com/app/id1123427989">App Store</a><a href="#about">关于</a></div>
+<div>岳阳市鼎创科技有限公司　·　湘ICP备（备案中）</div>
+</div></footer>
+<script>
+(function(){
+  var card=document.getElementById('scard');
+  if(!card)return;
+  var zi=document.getElementById('szi'),tip=document.getElementById('stip');
+  var bars=[].slice.call(card.querySelectorAll('.s-bars i'));
+  function open(){
+    card.classList.add('open');
+    tip.textContent='8 笔：横 竖 折 竖 点 点 点 点';
+    bars.forEach(function(b,i){setTimeout(function(){b.classList.add('on')},90*i)});
+  }
+  function close(){
+    card.classList.remove('open');
+    tip.textContent='点这个字，看它怎么拆开';
+    bars.forEach(function(b){b.classList.remove('on')});
+  }
+  zi.addEventListener('click',function(){
+    if(card.classList.contains('open')){close()}else{open()}
+  });
+})();
+</script>
 </body>
 </html>
