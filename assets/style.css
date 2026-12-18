@@ -216,7 +216,10 @@ footer a:hover{color:#fff}
 .track{border-top:1px solid var(--line);padding:28px 0}
 .track:last-child{border-bottom:1px solid var(--line)}
 .track-h{margin-bottom:18px}
+.track-ht{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .track-t{font-family:var(--serif);font-size:20px}
+.track-n{font-size:12px;color:var(--muted);letter-spacing:.02em}
+.track-n b{font-family:var(--serif);font-size:17px;color:var(--red);font-weight:400;margin-right:2px}
 .track-d{font-size:13px;color:var(--muted);margin-top:4px}
 .lvrow{display:grid;grid-template-columns:repeat(9,1fr);border:1px solid var(--line)}
 .lvcell{display:flex;flex-direction:column;gap:2px;align-items:center;padding:14px 4px;border-right:1px solid var(--line)}
