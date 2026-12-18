@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汉字先生 · 正在带你过去</title>
+<link rel="stylesheet" href="/hoc-site/play/assets/style.css">
+<style>
+body{display:flex;align-items:center;justify-content:center;min-height:100vh;background:var(--paper)}
+.box{text-align:center}
+.box b{font-family:var(--serif);font-size:22px;display:block;margin-bottom:10px}
+.box span{font-size:14px;color:var(--ink2)}
+.box a{color:var(--red);border-bottom:1px solid var(--red)}
+</style>
+<script>
+/* 网页版整体挪进 /play/ 了，老地址自动带过去，不让链接断掉。 */
+(function(){
+  var base = '/hoc-site/';
+  var p = location.pathname;
+  var i = p.indexOf(base);
+  var rest = (i >= 0) ? p.slice(i + base.length) : p.replace(/^\//, '');
+  if (rest.indexOf('play/') !== 0 && rest !== '') {
+    location.replace(base + 'play/' + rest + location.search + location.hash);
+  } else {
+    location.replace(base);
+  }
+})();
+</script>
+</head>
+<body><div class="box"><b>正在带你过去…</b>
+<span>没动静就点这里：<a href="/hoc-site/play/">汉字先生网页版</a></span></div></body>
+</html>
