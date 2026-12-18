@@ -4,14 +4,37 @@ var BIMU={H:"横",S:"竖",P:"撇",D:"点",N:"捺",Z:"折"};
 var SPK=(function(){var s=window.speechSynthesis;if(!s)return null;var vs=[];
   function load(){try{vs=s.getVoices()||[]}catch(e){vs=[]}}
   load();try{s.onvoiceschanged=load}catch(e){}
-  function pick(){var z=vs.filter(function(x){return /zh|cmn|Chinese/i.test(x.lang||"")});
-    var c=z.filter(function(x){return /Ting|Tingting|Meijia|Mei-Jia|Sinji|Yu|Li|Hui|Xiaoxiao/i.test(x.name||"")});
-    return c[0]||z[0]||null;}
-  return {say:function(t,rate){if(!t)return;try{s.cancel();var u=new SpeechSynthesisUtterance(String(t));
-    u.lang="zh-CN";u.rate=rate||0.9;u.pitch=1;var v=pick();if(v)u.voice=v;s.speak(u)}catch(e){}}};
+  function pick(lang){
+    var tag=(lang==="jp")?"^ja":(lang==="en"?"^en":"^zh|cmn|Chinese");
+    var re=new RegExp(tag,"i");
+    var z=vs.filter(function(x){return re.test(x.lang||"")||/Chinese|Japanese/i.test(x.name||"")});
+    if(lang==="jp")z=vs.filter(function(x){return /^ja|Japanese/i.test((x.lang||"")+x.name)});
+    if(lang==="en")z=vs.filter(function(x){return /^en|English/i.test((x.lang||"")+x.name)});
+    if(!z.length&&lang!=="zh")z=vs.filter(function(x){return re.test(x.lang||"")});
+    if(lang==="zh"){var c=z.filter(function(x){return /Ting|Tingting|Meijia|Mei-Jia|Sinji|Yu|Li|Hui|Xiaoxiao/i.test(x.name||"")});
+      return c[0]||z[0]||null;}
+    return z[0]||null;}
+  return {say:function(t,rate,lang){if(!t)return;try{s.cancel();var u=new SpeechSynthesisUtterance(String(t));
+    var L=(lang==="jp")?"ja-JP":(lang==="en"?"en-US":"zh-CN");
+    u.lang=L;u.rate=rate||0.9;u.pitch=1;var v=pick(lang);if(v)u.voice=v;s.speak(u)}catch(e){}}};
 })();
-function say(t,rate){if(SPK)SPK.say(t,rate);}
-function sayZi(ch){if(!ch)return;say(ch.charAt(0),0.85);}
+function say(t,rate,lang){if(SPK)SPK.say(t,rate,lang);}
+/* 字音：中文界面直接用 App 的鼎氏语音（assets/say），读的就是鼎氏拼音本身；
+   日文、英文界面走各自语言的语音，绝不拿中文音去念日文字 */
+function playUrl(u){
+  try{var a=new Audio(u);var p=a.play();if(p&&p.catch)p.catch(function(){});return true}catch(e){return false}
+}
+function sayZi(ch){
+  if(!ch)return;
+  var l=(typeof langGet==="function")?langGet():"zh";
+  var c=ch.charAt(0);
+  if(l==="zh"){
+    var hex=("0000"+c.charCodeAt(0).toString(16)).slice(-4);
+    if(window.SAYLIST&&window.SAYLIST[hex]){if(playUrl(BASE()+"assets/say/"+hex.slice(0,2)+"/"+hex+".wav"))return;}
+    say(c,0.85,"zh");return;
+  }
+  say(c,0.85,l);
+}
 function sayBi(b){say(BIMU[b]||b,0.8);}
 /* 笔母读音：直接用 App 里的录音（bimei_h/s/p/d/n/z.wav），不用机器音 */
 var BIWAV={H:"h",S:"s",P:"p",D:"d",N:"n",Z:"z"},_biw={};
@@ -19,7 +42,7 @@ function playBi(b){
   var k=BIWAV[b];if(!k){sayBi(b);return;}
   try{
     var a=_biw[k];
-    if(!a){a=_biw[k]=new Audio(BASE()+"assets/bimei_"+k+".wav");}
+    if(!a){a=_biw[k]=new Audio(BASE()+"assets/voice_"+k+".wav");}
     a.currentTime=0;
     var p=a.play();
     if(p&&p.catch)p.catch(function(){sayBi(b)});
@@ -31,7 +54,7 @@ function unlockAudio(){
   if(window._auOk)return;window._auOk=true;
   try{
     "hspdnz".split("").forEach(function(k){
-      var a=_biw[k]||(_biw[k]=new Audio(BASE()+"assets/bimei_"+k+".wav"));
+      var a=_biw[k]||(_biw[k]=new Audio(BASE()+"assets/voice_"+k+".wav"));
       a.volume=0;
       var p=a.play();
       if(p&&p.then)p.then(function(){a.pause();a.currentTime=0;a.volume=1;}).catch(function(){a.volume=1;});
@@ -76,11 +99,17 @@ function hwInit(ch){
   setTimeout(hwPlay,600);   /* 没人点就自己循环写，一进页面就动 */
 }
 function hwStroke(i){hwDone(i+1);}
+function hwBtnText(t){var b=document.getElementById("hwBtn");if(b)b.textContent=t;}
+function hwToggle(){
+  if(HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
+  else{hwPlay();}
+}
 function hwPlay(){
   var el=document.getElementById("hwBox");
   if(!el||!HW)return;
   var code=el.getAttribute("data-code")||"",tot=HW.sk.length,n=0;
   if(HWT){clearInterval(HWT);HWT=null;}
+  hwBtnText("停一下");
   hwDone(0);n=0;
   var step=function(){
     window._inPlay=true;
@@ -98,7 +127,7 @@ function BASE(){var p=location.pathname;var m=p.match(/\/(zi|cha|chai|cidian|da|
 function toast(m){var t=document.getElementById("toast");if(!t)return;t.textContent=m;
   t.classList.add("on");clearTimeout(window._tt);window._tt=setTimeout(function(){t.classList.remove("on")},2400);}
 function pickStroke(boxId,capId,i,b){
-  if(!window._inPlay&&HWT){clearInterval(HWT);HWT=null;}
+  if(!window._inPlay&&HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
   document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
   var el=document.querySelector("#"+boxId+' .stroke[data-i="'+i+'"]');
   if(el)el.classList.add("on");
