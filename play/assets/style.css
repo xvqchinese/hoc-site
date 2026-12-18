@@ -184,6 +184,13 @@ footer a:hover{color:#fff}
   .stroke{width:46px}
 }
 
+/* ---- 点字出声 ---- */
+.zchar,.demo-zi{cursor:pointer;position:relative}
+.zchar:active,.demo-zi:active{background:#f7f5ee}
+.spk{border:1px solid var(--line);background:#fff;border-radius:999px;margin-left:8px;
+  padding:2px 8px;font-size:13px;cursor:pointer;vertical-align:middle}
+.spk:hover{background:#f3f1e9}
+
 /* ==== 网页版补充 ==== */
 .langsw{display:flex;margin-left:14px;border:1px solid var(--line);align-self:center}
 .langsw a{font-size:11px;padding:5px 8px;color:var(--muted);cursor:pointer;letter-spacing:.06em}

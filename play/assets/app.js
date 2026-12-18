@@ -1,5 +1,18 @@
 /* 汉字先生 网页版（无依赖） */
 var BIMU={H:"横",S:"竖",P:"撇",D:"点",N:"捺",Z:"折"};
+/* ---- 声音：字出声，笔母也出声 ---- */
+var SPK=(function(){var s=window.speechSynthesis;if(!s)return null;var vs=[];
+  function load(){try{vs=s.getVoices()||[]}catch(e){vs=[]}}
+  load();try{s.onvoiceschanged=load}catch(e){}
+  function pick(){var z=vs.filter(function(x){return /zh|cmn|Chinese/i.test(x.lang||"")});
+    var c=z.filter(function(x){return /Ting|Tingting|Meijia|Mei-Jia|Sinji|Yu|Li|Hui|Xiaoxiao/i.test(x.name||"")});
+    return c[0]||z[0]||null;}
+  return {say:function(t,rate){if(!t)return;try{s.cancel();var u=new SpeechSynthesisUtterance(String(t));
+    u.lang="zh-CN";u.rate=rate||0.9;u.pitch=1;var v=pick();if(v)u.voice=v;s.speak(u)}catch(e){}}};
+})();
+function say(t,rate){if(SPK)SPK.say(t,rate);}
+function sayZi(ch){if(!ch)return;say(ch.charAt(0),0.85);}
+function sayBi(b){say(BIMU[b]||b,0.8);}
 function BASE(){var p=location.pathname;var m=p.match(/\/(zi|cha|chai|cidian|da|ji)\//);
   if(!m)return "";return m[1]==="zi"?"../../":(m[1]==="ji"?"../../":"../");}
 function toast(m){var t=document.getElementById("toast");if(!t)return;t.textContent=m;
@@ -9,7 +22,8 @@ function pickStroke(boxId,capId,i,b){
   var el=document.querySelector("#"+boxId+' .stroke[data-i="'+i+'"]');
   if(el)el.classList.add("on");
   var c=document.getElementById(capId);
-  if(c)c.innerHTML="第 <b>"+(i+1)+"</b> 笔：<b>"+(BIMU[b]||b)+"</b>";}
+  if(c)c.innerHTML="第 <b>"+(i+1)+"</b> 笔：<b>"+(BIMU[b]||b)+"</b>";
+  sayBi(b);}
 var _play=null;
 function playStrokes(boxId,capId,code){
   if(_play)clearInterval(_play);var arr=code.split(""),i=0;
@@ -40,7 +54,9 @@ var chaQ="",chaTr="ALL";
 function chaScore(r,q){if(!q)return 9;var qq=q.trim();if(!qq)return 9;
   var lo=qq.toLowerCase(),up=qq.toUpperCase();
   if(r[0]===qq)return 0; if(r[2]===up)return 1; if(r[2].indexOf(up)>=0)return 2;
-  if(r[3]===lo)return 3; if((r[4]||"").replace(/\s/g,"").indexOf(qq)>=0)return 4;
+  if(r[3]===lo)return 3;
+  if(r[3].split("/").indexOf(lo)>=0)return 3;
+  if((r[4]||"").replace(/\s/g,"").indexOf(qq)>=0)return 4;
   if((r[5]||"").indexOf(qq)>=0)return 5; if((r[7]||"").indexOf(qq)>=0)return 6; return 99;}
 function chaTrOf(r){return r[8]||"";}
 function chaRender(){var rl=document.getElementById("rl");if(!rl)return;
@@ -69,18 +85,22 @@ function chaInit(){var i=document.getElementById("cq");if(!i)return;
 function chaiTry(c){var i=document.getElementById("cz");if(i)i.value=c;chaiInput(c);}
 function chaiInput(v){var out=document.getElementById("chaiOut");if(!out)return;initMap();
   var ch=(v||"").trim()[0];if(!ch){out.innerHTML="";return;}
-  var r=DMAP[ch];
-  if(!r){out.innerHTML='<div class="empty">「'+ch+'」还没入库。</div>';return;}
-  var code=r[2];
+  var r=DMAP[ch], raw=null;
+  if(!r){raw=(window.ALLCODE||{})[ch]||"";}
+  var code=r?r[2]:raw;
+  if(!code){out.innerHTML='<div class="empty">「'+esc1(ch)+'」超出一字一码表的范围。</div>';return;}
   var cells=code.split("").map(function(b,i){return '<div class="stroke" data-i="'+i+
     '" onclick="pickStroke(\'cStrokes\',\'cCap\','+i+',\''+b+'\')"><div class="n">'+(i+1)+'</div><div class="b">'+b+
     '</div><div class="c">'+(BIMU[b]||"")+'</div></div>';}).join("");
-  out.innerHTML='<div class="demo-grid" style="margin-top:32px"><div class="demo-zi"><span>'+r[0]+'</span></div><div>'+
-    '<div class="demo-read">'+(r[4]||r[3])+' · '+r[1]+' 笔 · '+(r[8]||'')+'</div>'+
+  var head=r?((r[4]||r[3])+' · '+r[1]+' 笔 · '+(r[8]||'')):(code.length+' 笔');
+  var cap=r?(r[5]||""):"";
+  var link=r?('<a class="btn" href="'+BASE()+'zi/'+encodeURIComponent(r[0])+'/index.html">看这个字</a>'):'';
+  out.innerHTML='<div class="demo-grid" style="margin-top:32px"><div class="demo-zi" onclick="sayZi(\''+esc1(ch)+'\')" title="点一下，读这个字"><span>'+esc1(ch)+'</span></div><div>'+
+    '<div class="demo-read">'+head+'</div>'+
     '<div class="demo-head">笔母码 <b>'+code+'</b></div><div class="strokes" id="cStrokes">'+cells+'</div>'+
-    '<div class="stroke-caption" id="cCap">'+(r[5]||"")+'</div><div class="btns">'+
-    '<button class="btn solid" onclick="playStrokes(\'cStrokes\',\'cCap\',\''+code+'\')">一笔一笔放</button>'+
-    '<a class="btn" href="'+BASE()+'zi/'+encodeURIComponent(r[0])+'/index.html">看这个字</a></div></div></div>';}
+    '<div class="stroke-caption" id="cCap">'+cap+'</div><div class="btns">'+
+    '<button class="btn solid" onclick="playStrokes(\'cStrokes\',\'cCap\',\''+code+'\')">一笔一笔放</button>'+link+'</div></div></div>';}
+function esc1(s){return String(s).replace(/[&<>"\']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 /* ---- 词典 ---- */
 var _shard={};
 function W(k,a){_shard[k]=a;}
