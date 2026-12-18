@@ -41,6 +41,7 @@ var BIWAV={H:"h",S:"s",P:"p",D:"d",N:"n",Z:"z"},_biw={};
 function playBi(b){
   var k=BIWAV[b];if(!k){sayBi(b);return;}
   try{
+    for(var kk in _biw){try{_biw[kk].pause();_biw[kk].currentTime=0}catch(e){}}
     var a=_biw[k];
     if(!a){a=_biw[k]=new Audio(BASE()+"assets/voice_"+k+".wav");}
     a.currentTime=0;
@@ -127,7 +128,10 @@ function BASE(){var p=location.pathname;var m=p.match(/\/(zi|cha|chai|cidian|da|
 function toast(m){var t=document.getElementById("toast");if(!t)return;t.textContent=m;
   t.classList.add("on");clearTimeout(window._tt);window._tt=setTimeout(function(){t.classList.remove("on")},2400);}
 function pickStroke(boxId,capId,i,b){
-  if(!window._inPlay&&HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
+  if(!window._inPlay){
+    if(HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
+    if(_play){clearInterval(_play);_play=null;}
+  }
   document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
   var el=document.querySelector("#"+boxId+' .stroke[data-i="'+i+'"]');
   if(el)el.classList.add("on");
@@ -136,12 +140,15 @@ function pickStroke(boxId,capId,i,b){
   playBi(b);hwStroke(i);}
 var _play=null;
 function playStrokes(boxId,capId,code){
-  if(_play)clearInterval(_play);var arr=code.split(""),i=0;
+  if(_play)clearInterval(_play);
+  if(HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
+  var arr=code.split(""),i=0;
   var step=function(){
-    if(i>=arr.length){clearInterval(_play);_play=null;
+    window._inPlay=true;
+    if(i>=arr.length){clearInterval(_play);_play=null;window._inPlay=false;hwBtnText("接着写");
       document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
       var c=document.getElementById(capId);if(c)c.innerHTML="共 <b>"+arr.length+"</b> 笔";return;}
-    pickStroke(boxId,capId,i,arr[i]);i++;};
+    pickStroke(boxId,capId,i,arr[i]);i++;window._inPlay=false;};
   step();_play=setInterval(step,520);}
 window.addEventListener("DOMContentLoaded",function(){
   var el=document.getElementById("hwBox");
