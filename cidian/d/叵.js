@@ -1,0 +1,1 @@
+W("叵",[["叵测之心","hszhzddhszpnssdzndzdd+povceqzhixin","pczx",0],["叵测","hszhzddhszpnss+povceq","pc",0],["叵罗","hszhzszsshpzd+povluox","pl",0],["叵耐","hszhzhpszsshsd+povnaiq","pn",0]])

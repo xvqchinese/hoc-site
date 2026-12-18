@@ -1,0 +1,1 @@
+W("虾",[["虾兵蟹将","szhshdhsdpshshpnpzpzhhszpphhsszhshddhspzdhsd+xiabingxieqjiangq","xbxj",0],["虾仁","szhshdhsdpshh+xiarenx","xr",0],["虾子","szhshdhsdzsh+xiazii","xz",0],["虾皮","szhshdhsdzpszn+xiapix","xp",0],["虾米","szhshdhsddphspn+xiamiv","xm",0],["虾酱","szhshdhsddhspzdhszpzhh+xiajiangq","xj",0]])

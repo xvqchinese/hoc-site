@@ -1,0 +1,1 @@
+W("俘",[["俘虏","pspddpzshshzphzzp+fuxluv","fl",1137],["俘敌","pspddpzshphsszhphpn+fuxdix","fd",0],["俘获","pspddpzshhsspzphpnd+fuxhuoq","fh",0]])

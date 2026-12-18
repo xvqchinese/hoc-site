@@ -1,0 +1,1 @@
+W("嘈",[["嘈嘈切切","szhhszhsshszhhszhhszhsshszhhhzzphzzp+caoxcaoxqieqie","ccqq",0],["嘈嘈杂杂","szhhszhsshszhhszhhszhsshszhhpzhspnpzhspn+caoxcaoxzaxzax","cczz",0],["嘈杂声","szhhszhsshszhhpzhspnhshzshp+caoxzaxsheng","czs",0],["嘈嚷","szhhszhsshszhhszhdhszhszhhhsshpzpn+caoxrangv","cr",0],["嘈杂","szhhszhsshszhhpzhspn+caoxzax","cz",0]])

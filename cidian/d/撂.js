@@ -1,0 +1,1 @@
+W("撂",[["撂挑子","hshszhshpznszhhshpdhzpnzsh+liaoqtiaozii","ltz",0],["撂交","hshszhshpznszhdhpnpn+liaoqjiao","lj",0],["撂倒","hshszhshpznszhpshzdhshss+liaoqdaoq","ld",0],["撂地","hshszhshpznszhhshzsz+liaoqdiq","ld",0],["撂手","hshszhshpznszhphhs+liaoqshouv","ls",0],["撂荒","hshszhshpznszhhssdhzpsz+liaoqhuang","lh",0],["撂跤","hshszhshpznszhszhshshdhpnpn+liaoqjiao","lj",0]])

@@ -1,0 +1,1 @@
+W("嘲",[["嘲风咏月","szhhsszhhhspzhhpzpnszhdzzpnpzhh+chaoxfengyongvyueq","cfyy",0],["嘲风弄月","szhhsszhhhspzhhpzpnhhshhpspzhh+chaoxfengnongqyueq","cfny",0],["嘲弄","szhhsszhhhspzhhhhshhps+chaoxnongq","cn",0],["嘲笑","szhhsszhhhspzhhphdphdphpn+chaoxxiaoq","cx",0],["嘲讽","szhhsszhhhspzhhdzpzpn+chaoxfengv","cf",0],["嘲谑","szhhsszhhhspzhhdzshzphzhzh+chaoxxueq","cx",0]])

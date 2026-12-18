@@ -1,0 +1,1 @@
+W("槟",[["槟子","hspnddzpshshpnzsh+binzii","bz",0],["槟榔","hspnddzpshshpnhspndzhhzdzs+binglangx","bl",0]])

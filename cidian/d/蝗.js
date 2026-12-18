@@ -1,0 +1,1 @@
+W("蝗",[["蝗喃","szhshdpszhhhhshszhhsszdphhs+huangxnanx","hn",0],["蝗情","szhshdpszhhhhshddshhshszhh+huangxqingx","hq",0],["蝗灭","szhshdpszhhhhshhdppn+huangxmieq","hm",0],["蝗灾","szhshdpszhhhhshddzdppn+huangxzai","hz",0],["蝗莺","szhshdpszhhhhshhssdzpzdzh+huangxying","hy",0],["蝗虫","szhshdpszhhhhshszhshd+huangxchongx","hc",0],["蝗蝻","szhshdpszhhhhshszhshdhsszdphhs+huangxnanv","hn",0]])

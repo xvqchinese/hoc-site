@@ -1,0 +1,1 @@
+W("瞳",[["瞳子髎","szhhhdhdphszhhshhzshszzdzszhhzdhzdhpnppp+tongxziiliaox","tzl",0],["瞳人","szhhhdhdphszhhshhpn+tongxrenx","tr",0],["瞳仁","szhhhdhdphszhhshhpshh+tongxrenx","tr",0],["瞳子","szhhhdhdphszhhshhzsh+tongxzii","tz",0],["瞳孔","szhhhdhdphszhhshhzshz+tongxkongv","tk",0]])

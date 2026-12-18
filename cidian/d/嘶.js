@@ -1,0 +1,1 @@
+W("嘶",[["嘶叫","szhhsshhhpnpphsszhzs+sijiaoq","sj",0],["嘶吼","szhhsshhhpnpphsszhzshz+sihouv","sh",0],["嘶哑","szhhsshhhpnpphsszhhssdph+siyav","sy",0],["嘶喊","szhhsshhhpnpphsszhhphszhzpd+sihanv","sh",0],["嘶鸣","szhhsshhhpnpphsszhpzdzh+simingx","sm",0]])

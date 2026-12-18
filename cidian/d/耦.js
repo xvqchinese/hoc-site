@@ -1,0 +1,1 @@
+W("耦",[["耦耕乡","hhhspnszhhszshdhhhspnhhpszzp+ouvgengxiang","ogx",0],["耦合","hhhspnszhhszshdpnhszh+ouvhex","oh",0],["耦联","hhhspnszhhszshdhsshhhdphhpn+ouvlianx","ol",0]])

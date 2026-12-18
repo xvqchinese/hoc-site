@@ -1,0 +1,1 @@
+W("桅",[["桅帆","hspnpzhpzzszspzd+weixfan","wf",0],["桅座","hspnpzhpzzdhppnpnhsh+weixzuoq","wz",0],["桅杆","hspnpzhpzzhspnhhs+weixgan","wg",0],["桅樯","hspnpzhpzzhspnhsdphszszhh+weixqiangx","wq",0],["桅灯","hspnpzhpzzdppnhs+weixdeng","wd",0],["桅竿","hspnpzhpzzphdphdhhs+weixgan","wg",0],["桅顶","hspnpzhpzzhshpszpn+weixdingv","wd",0]])

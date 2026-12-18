@@ -1,0 +1,1 @@
+W("弩",[["弩下逃箭","zphznzhzhsdpnhzpndzdphdphddphszhhss+nuvxiaqtaoxjianq","nxtj",0],["弩张剑拔","zphznzhzzhzphznpnhddphsshshhpznd+nuvzhangjianqbax","nzjb",0],["弩弓","zphznzhzzhz+nuvgong","ng",0],["弩手","zphznzhzphhs+nuvshouv","ns",0],["弩机","zphznzhzhspnpz+nuvji","nj",0],["弩箭","zphznzhzphdphddphszhhss+nuvjianq","nj",0]])

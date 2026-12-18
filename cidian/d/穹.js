@@ -1,0 +1,1 @@
+W("穹",[["穹天","ddzpnzhzhhpn+qiongxtian","qt",0],["穹宇","ddzpnzhzddzhhs+qiongxyuv","qy",0],["穹庐","ddzpnzhzdhpdzhp+qiongxlux","ql",0],["穹窿","ddzpnzhzddzpnzspznhphhsh+qiongxlongx","ql",0],["穹苍","ddzpnzhzhsspnzz+qiongxcang","qc",0],["穹隆","ddzpnzhzzspznhphhsh+qiongxlongx","ql",0],["穹顶","ddzpnzhzhshpszpn+qiongxdingv","qd",0]])

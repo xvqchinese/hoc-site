@@ -1,0 +1,1 @@
+W("汴",[["汴京","ddhdhsddhszhspn+bianqjing","bj",0],["汴州","ddhdhsddpdsds+bianqzhou","bz",0],["汴梁","ddhdhsdddhzpddhspn+bianqliangx","bl",0],["汴河","ddhdhsdddhhszhs+bianqhex","bh",0]])

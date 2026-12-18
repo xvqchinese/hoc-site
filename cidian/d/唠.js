@@ -1,0 +1,1 @@
+W("唠",[["唠唠叨叨","szhhssdzzpszhhssdzzpszhzpszhzp+laoxlaoxdaodao","lldd",0],["唠叨","szhhssdzzpszhzp+laoxdao","ld",0],["唠嗑","szhhssdzzpszhhshzdszssh+laoqke","lk",0],["唠扯","szhhssdzzphshshsh+laoqchev","lc",0]])

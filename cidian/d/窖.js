@@ -1,0 +1,1 @@
+W("窖",[["窖变","ddzpnphshszhdhsspnzn+jiaoqbianq","jb",0],["窖子","ddzpnphshszhzsh+jiaoqzii","jz",0],["窖肥","ddzpnphshszhpzhhzshz+jiaoqfeix","jf",0],["窖菜","ddzpnphshszhhsspddphspn+jiaoqcaiq","jc",0],["窖藏","ddzpnphshszhhsshpzhphszhszzpd+jiaoqcangx","jc",0],["窖酒","ddzpnphshszhddhhszpzhh+jiaoqjiuv","jj",0]])

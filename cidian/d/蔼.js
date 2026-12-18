@@ -1,0 +1,1 @@
+W("蔼",[["蔼然仁者","hssdzszhhpzpnzpzddhpndddddpshhhshpszhh+aivranxrenxzhev","arrz",0],["蔼然可亲","hssdzszhhpzpnzpzddhpndddddhszhsdhdphhspn+aivranxkevqin","arkq",0],["蔼然可观","hssdzszhhpzpnzpzddhpndddddhszhsznszpz+aivranxkevguan","arkg",0],["蔼然","hssdzszhhpzpnzpzddhpnddddd+aivranx","ar",0],["蔼蔼","hssdzszhhpzpnzhssdzszhhpzpnz+aivaiv","aa",0]])

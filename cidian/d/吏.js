@@ -1,0 +1,1 @@
+W("吏",[["吏官","hszhpnddzszhzh+liqguan","lg",0],["吏治","hszhpnddhzdszh+liqzhiq","lz",0],["吏目","hszhpnszhhh+liqmuq","lm",0],["吏胥","hszhpnzshpnszhh+liqxu","lx",0]])

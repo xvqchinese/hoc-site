@@ -1,0 +1,1 @@
+W("坩",[["坩子土","hshhsshhzshhsh+ganziituv","gzt",0],["坩埚","hshhsshhhshszhszpn+ganguo","gg",0],["坩锅","hshhsshhphhhzszhszpn+ganguo","gg",0]])

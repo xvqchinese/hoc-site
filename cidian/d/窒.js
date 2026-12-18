@@ -1,0 +1,1 @@
+W("窒",[["窒息","ddzpnhzdhshpszhhhdzdd+zhiqxi","zx",0],["窒碍","ddzpnhzdhshhpszhszhhhhsd+zhiqaiq","za",0],["窒碍难行","ddzpnhzdhshhpszhszhhhhsdznpsdhhhshppshhs+zhiqaiqnanxxingx","zanx",0]])

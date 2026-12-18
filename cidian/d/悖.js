@@ -1,0 +1,1 @@
+W("悖",[["悖入悖出","ddshsdzzshpnddshsdzzshzsszs+beiqruqbeiqchu","brbc",0],["悖言乱辞","ddshsdzzshdhhhszhphsszhzphsszhdhdphhs+beiqyanxluanqcix","bylc",0],["悖时","ddshsdzzshszhhhsd+beiqshix","bs",0],["悖晦","ddshsdzzshszhhphzzdhd+beiqhuiq","bh",0],["悖理","ddshsdzzshhhshszhhshh+beiqliv","bl",0],["悖谬","ddshsdzzshdzzdhzdhpnppp+beiqmiuq","bm",0],["悖逆","ddshsdzzshdphzspdzn+beiqniq","bn",0]])

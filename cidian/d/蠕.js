@@ -1,0 +1,1 @@
+W("蠕",[["蠕变柔量","szhshdhdzsddddhpszssdhsspnznzdzsphspnszhhhszhhshh+ruxbianqrouxliangq","rbrl",0],["蠕形动物","szhshdhdzsddddhpszsshhpsppphhzdzpphshpzpp+ruxxingxdongqwuq","rxdw",0],["蠕动","szhshdhdzsddddhpszsshhzdzp+ruxdongq","rd",0],["蠕变","szhshdhdzsddddhpszssdhsspnzn+ruxbianq","rb",0],["蠕蠕","szhshdhdzsddddhpszssszhshdhdzsddddhpszss+ruxrux","rr",0]])

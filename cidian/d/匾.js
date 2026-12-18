@@ -1,0 +1,1 @@
+W("匾",[["匾额","hdzhpszhsszddzpzdszhhpszpn+bianvex","be",1798],["匾文","hdzhpszhsszdhpn+bianvwenx","bw",0],["匾牌","hdzhpszhsszpshzpszhhphs+bianvpaix","bp",0],["匾联","hdzhpszhsszhsshhhdphhpn+bianvlianx","bl",0]])

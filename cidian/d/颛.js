@@ -1,0 +1,1 @@
+W("颛",[["颛孙","szshpszsshpszpnzshspn+zhuansun","zs",0],["颛臾","szshpszsshpszpnpshzhhpn+zhuanyux","zy",0],["颛顼","szshpszsshpszpnhhshhpszpn+zhuanxu","zx",0]])

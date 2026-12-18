@@ -1,0 +1,1 @@
+W("竿",[["竿头一步","phdphdhhsddhpnhshshspp+gantouxyibuq","gtyb",0],["竿头日上","phdphdhhsddhpnszhhshh+gantouxriqshangq","gtrs",0],["竿头日进","phdphdhhsddhpnszhhhhpsdzn+gantouxriqjinq","gtrj",0],["竿头直上","phdphdhhsddhpnhsszhhhhshh+gantouxzhixshangq","gtzs",0],["竿头","phdphdhhsddhpn+gantoux","gt",0],["竿子","phdphdhhszsh+ganzii","gz",0]])

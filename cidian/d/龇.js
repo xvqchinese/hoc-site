@@ -1,0 +1,1 @@
+W("龇",[["龇牙咧嘴","shshpnzsshshpzhzspszhhpzdssszhshshpzpzpzhhs+ziyaxlievzuiv","zylz",0],["龇牙裂嘴","shshpnzsshshpzhzsphpzdssdhpzpnszhshshpzpzpzhhs+ziyaxlieqzuiv","zylz",0],["龇牙","shshpnzsshshpzhzsp+ziyax","zy",0]])

@@ -1,0 +1,1 @@
+W("趴",[["趴伏","szhshshpnpshpnd+pafux","pf",0],["趴倒","szhshshpnpshzdhshss+padaoq","pd",0],["趴卧","szhshshpnhszhszsd+pawoq","pw",0],["趴在","szhshshpnhpshsh+pazaiq","pz",0],["趴架","szhshshpnzpszhhspn+pajiaq","pj",0],["趴窝","szhshshpnddzpnszhszpn+pawo","pw",0],["趴铺","szhshshpnphhhzhszhhsd+papuq","pp",0]])

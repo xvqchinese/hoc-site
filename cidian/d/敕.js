@@ -1,0 +1,1 @@
+W("敕",[["敕始毖终","hszhspnphpnzphzdszhhzpzdzddpzzhpzndd+chiqshivbiqzhong","csbz",0],["敕书","hszhspnphpnzzsd+chiqshu","cs",0],["敕令","hszhspnphpnpndzd+chiqlingq","cl",0],["敕封","hszhspnphpnhshhshhsd+chiqfeng","cf",0],["敕建","hszhspnphpnzhhhhszn+chiqjianq","cj",0],["敕授","hszhspnphpnhshpddpdzzn+chiqshouq","cs",0],["敕造","hszhspnphpnphshszhdzn+chiqzaoq","cz",0]])

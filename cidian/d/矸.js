@@ -1,0 +1,1 @@
+W("矸",[["矸子","hpszhhhszsh+ganzii","gz",0],["矸石","hpszhhhshpszh+ganshix","gs",0]])

@@ -1,0 +1,1 @@
+W("烃",[["烃基","dppnzdhshhsshhhpnhsh+tingji","tj",0]])

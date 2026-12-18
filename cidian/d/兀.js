@@ -1,0 +1,1 @@
+W("兀",[["兀自","hpzpszhhh+wuqziq","wz",977],["兀傲","hpzpshhshzpphpn+wuqaoq","wa",0],["兀然","hpzpzddhpnddddd+wuqranx","wr",0],["兀突","hpzddzpnhpnd+wuqtu","wt",0],["兀立","hpzdhdph+wuqliq","wl",0],["兀臬","hpzpszhhhhspn+wuqnieq","wn",0],["兀鹫","hpzdhszhspnhpzdpzdzh+wuqjiuq","wj",0],["兀鹰","hpzdhppspsdhhhshpzdzh+wuqying","wy",0]])

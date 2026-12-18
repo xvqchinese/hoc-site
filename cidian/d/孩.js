@@ -1,0 +1,1 @@
+W("孩",[["孩子","zshdhzppdzsh+haixzii","hz",17465],["孩儿","zshdhzppdpz+haixerx","he",1346],["孩子头","zshdhzppdzshddhpn+haixziitoux","hzt",0],["孩子气","zshdhzppdzshphhz+haixziiqiq","hzq",0],["孩子王","zshdhzppdzshhhsh+haixziiwangx","hzw",0],["孩提","zshdhzppdhshszhhhshpn+haixtix","ht",0],["孩童","zshdhzppddhdphszhhshh+haixtongx","ht",0]])

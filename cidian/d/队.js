@@ -1,0 +1,1 @@
+W("队",[["队伍","zspnpshszh+duiqwuv","dw",7420],["队列","zspnhpzdss+duiqlieq","dl",0],["队日","zspnszhh+duiqriq","dr",0],["队礼","zspndzsdz+duiqliv","dl",0]])

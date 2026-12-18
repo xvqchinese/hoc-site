@@ -1,0 +1,1 @@
+W("祀",[["祀人忧天","dzsdzhzpnddshpzdhhpn+siqrenxyoutian","sryt",0],["祀物","dzsdzhzphshpzpp+siqwuq","sw",0],["祀神","dzsdzhzdzsdszhhs+siqshenx","ss",0]])

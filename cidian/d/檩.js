@@ -1,0 +1,1 @@
+W("檩",[["檩子","hspndhszszhhhhspnzsh+linvzii","lz",0],["檩木","hspndhszszhhhhspnhspn+linvmuq","lm",0],["檩条","hspndhszszhhhhspnpznhspn+linvtiaox","lt",0]])

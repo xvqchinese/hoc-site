@@ -1,0 +1,1 @@
+W("酩",[["酩酊大醉","hszpzhhpzdszhhszpzhhhshpnhszpzhhdhpnpnhs+mingvdingvdaqzuiq","mddz",0],["酩酊烂醉","hszpzhhpzdszhhszpzhhhsdppndphhhhszpzhhdhpnpnhs+mingvdingvlanqzuiq","mdlz",0],["酩酊","hszpzhhpzdszhhszpzhhhs+mingvdingv","md",0]])

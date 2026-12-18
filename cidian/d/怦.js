@@ -1,0 +1,1 @@
+W("怦",[["怦然动心","ddshdphspzddhpndddddhhzdzpdzdd+pengranxdongqxin","prdx",0],["怦然心动","ddshdphspzddhpnddddddzddhhzdzp+pengranxxindongq","prxd",0],["怦怦","ddshdphsddshdphs+pengpeng","pp",0],["怦然","ddshdphspzddhpnddddd+pengranx","pr",0]])

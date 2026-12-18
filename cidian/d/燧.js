@@ -1,0 +1,1 @@
+W("燧",[["燧人氏","dppndphpzpppndznpnpzhz+suiqrenxshiq","srs",0],["燧石","dppndphpzpppndznhpszh+suiqshix","ss",0],["燧道","dppndphpzpppndzndphpszhhhdzn+suiqdaoq","sd",0]])

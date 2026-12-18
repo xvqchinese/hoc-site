@@ -1,0 +1,1 @@
+W("皎",[["皎如日星","pszhhdhpnpnzphszhszhhszhhphhsh+jiaovruxriqxing","jrrx",0],["皎阳似火","pszhhdhpnpnzsszhhpszdpndppn+jiaovyangxshiqhuov","jysh",0],["皎洁","pszhhdhpnpnddhhshszh+jiaovjiex","jj",0],["皎然","pszhhdhpnpnpzddhpnddddd+jiaovranx","jr",0],["皎皎","pszhhdhpnpnpszhhdhpnpn+jiaovjiaov","jj",0]])

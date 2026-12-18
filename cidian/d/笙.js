@@ -1,0 +1,1 @@
+W("笙",[["笙歌鼎沸","phdphdphhshhszhshszhspzpnszhhhzhpshszddhzhzps+shenggedingvfeiq","sgdf",0],["笙磬同音","phdphdphhshhshzshppzznhpszhszhszhdhdphszhh+shengqingqtongxyin","sqty",0],["笙歌","phdphdphhshhszhshszhspzpn+shengge","sg",0],["笙箫","phdphdphhshphdphdzhhspspn+shengxiao","sx",0],["笙簧","phdphdphhshphdphdhsshszhshpn+shenghuangx","sh",0]])

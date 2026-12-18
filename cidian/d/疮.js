@@ -1,0 +1,1 @@
+W("疮",[["疮痍满目","dhpdhpnzzdhpdhhzhzpnddhhsshszpnpnszhhh+chuangyixmanvmuq","cymm",0],["疮口","dhpdhpnzzszh+chuangkouv","ck",0],["疮疡","dhpdhpnzzdhpdhzpp+chuangyangx","cy",0],["疮疤","dhpdhpnzzdhpdhzshz+chuangba","cb",0],["疮痂","dhpdhpnzzdhpdhzpszh+chuangjia","cj",0],["疮痍","dhpdhpnzzdhpdhhzhzpn+chuangyix","cy",0]])

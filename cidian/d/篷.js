@@ -1,0 +1,1 @@
+W("篷",[["篷子","phdphdpznhhhsdznzsh+pengxzii","pz",0],["篷布","phdphdpznhhhsdznhpszs+pengxbuq","pb",0],["篷帆","phdphdpznhhhsdznszspzd+pengxfan","pf",0],["篷帐","phdphdpznhhhsdznszsphzn+pengxzhangq","pz",0],["篷车","phdphdpznhhhsdznhzhs+pengxche","pc",0]])

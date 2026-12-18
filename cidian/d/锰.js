@@ -1,0 +1,1 @@
+W("锰",[["锰矿石","phhhzzshszsshhpszhdhphpszh+mengvkuangqshix","mks",0],["锰酸钾","phhhzzshszsshhszpzhhzdpnpznphhhzszhhs+mengvsuanjiav","msj",0],["锰矿","phhhzzshszsshhpszhdhp+mengvkuangq","mk",0],["锰钢","phhhzzshszsshphhhzszpn+mengvgang","mg",0],["锰铁","phhhzzshszsshphhhzphhpn+mengvtiev","mt",0]])

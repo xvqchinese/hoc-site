@@ -1,0 +1,1 @@
+W("撵",[["撵出来","hshhhpnhhpnhzhszsszshdphspn+nianvchulaix","ncl",0],["撵出","hshhhpnhhpnhzhszsszs+nianvchu","nc",0],["撵开","hshhhpnhhpnhzhshhps+nianvkai","nk",0],["撵走","hshhhpnhhpnhzhshshshpn+nianvzouv","nz",0],["撵跑","hshhhpnhhpnhzhsszhshshpzzhz+nianvpaov","np",0]])

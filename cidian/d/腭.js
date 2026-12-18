@@ -1,0 +1,1 @@
+W("腭",[["腭隆凸","pzhhszhszhhhzzspznhphhshshszh+eqlongxtu","elt",0],["腭杆","pzhhszhszhhhzhspnhhs+eqgan","eg",0],["腭皱","pzhhszhszhhhzpzzhhzpszn+eqzhouq","ez",0],["腭腺","pzhhszhszhhhzpzhhpszhhszpn+eqxianq","ex",0],["腭裂","pzhhszhszhhhzhpzdssdhpzpn+eqlieq","el",0],["腭面","pzhhszhszhhhzhpszsshhh+eqmianq","em",0]])

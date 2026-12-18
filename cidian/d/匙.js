@@ -1,0 +1,1 @@
+W("匙",[["匙子","szhhhshpnpzzsh+chixzii","cz",0]])

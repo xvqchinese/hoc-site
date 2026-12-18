@@ -1,0 +1,1 @@
+W("喹",[["喹吖因","szhhpnhshhshszhdpsszhpnh+kuixyayin","kyy",0],["喹诺酮","szhhpnhshhshdzhsshpszhhszpzhhszhszh+kuixnuoqtongx","knt",0],["喹啉","szhhpnhshhshszhhspnhspn+kuixlinx","kl",0],["喹嗪","szhhpnhshhshszhhhhpnphspn+kuixqinx","kq",0]])

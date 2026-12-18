@@ -1,0 +1,1 @@
+W("虹",[["虹吸现象","szhshdhshszhpznhhshszpzpzszhpzpppn+hongxxixianqxiangq","hxxx",0],["虹销雨霁","szhshdhshphhhzsdpszhhhszsddddhdzsdddddhpnps+hongxxiaoyuvjiq","hxyj",0],["虹吸管","szhshdhshszhpznphdphdddzszhzh+hongxxiguanv","hxg",0],["虹彩","szhshdhshpddphspnppp+hongxcaiv","hc",0],["虹膜","szhshdhshpzhhhssszhhhpn+hongxmox","hm",0]])

@@ -1,0 +1,1 @@
+W("噤",[["噤口卷舌","szhhspnhspnhhspnszhdphhpnzzphsszh+jinqkouvjuanvshex","jkjs",0],["噤若寒蝉","szhhspnhspnhhspnhsshpszhddzhhsshpnddszhshddpszhhhs+jinqruoqhanxchanx","jrhc",0],["噤口痢","szhhspnhspnhhspnszhdhpdhphspnss+jinqkouvliq","jkl",0],["噤口","szhhspnhspnhhspnszh+jinqkouv","jk",0],["噤声","szhhspnhspnhhspnhshzshp+jinqsheng","js",0]])

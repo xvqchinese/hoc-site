@@ -1,0 +1,1 @@
+W("疙",[["疙疙瘩瘩","dhpdhphzdhpdhphzdhpdhhsspnhszhdhpdhhsspnhszh+gegedadax","ggdd",0],["疙里疙瘩","dhpdhphzszhhshhdhpdhphzdhpdhhsspnhszh+gelivgedaa","glgd",0],["疙疤","dhpdhphzdhpdhzshz+geba","gb",0],["疙疸","dhpdhphzdhpdhszhhh+gedanv","gd",0],["疙瘩","dhpdhphzdhpdhhsspnhszh+gedaa","gd",0]])

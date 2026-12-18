@@ -1,0 +1,1 @@
+W("胖",[["胖子","pzhhdphhszsh+pangqzii","pz",5038],["胖乎乎","pzhhdphhspdphspdphs+pangqhuhu","phh",0],["胖墩儿","pzhhdphhshshdhszhzshphpnpz+pangqdunerx","pde",0],["胖墩墩","pzhhdphhshshdhszhzshphpnhshdhszhzshphpn+pangqdundun","pdd",0],["胖大海","pzhhdphhshpnddhphzzdhd+pangqdaqhaiv","pdh",0],["胖头鱼","pzhhdphhsddhpnpzszhshh+pangqtouxyux","pty",0]])

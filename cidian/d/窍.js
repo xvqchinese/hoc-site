@@ -1,0 +1,1 @@
+W("窍",[["窍傅会","ddzpnhshhzpshszhhsdhsdpnhhzd+qiaoqfuqhuiq","qfh",0],["窍附会","ddzpnhshhzzspshsdpnhhzd+qiaoqfuqhuiq","qfh",0],["窍取","ddzpnhshhzhsshhhzn+qiaoqquv","qq",0],["窍门","ddzpnhshhzdsz+qiaoqmenx","qm",0]])

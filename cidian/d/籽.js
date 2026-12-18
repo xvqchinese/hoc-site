@@ -1,0 +1,1 @@
+W("籽",[["籽实","dphspnzshddzddhpn+zivshix","zs",0],["籽晶","dphspnzshszhhszhhszhh+zivjing","zj",0],["籽棉","dphspnzshhspnpszhhszs+zivmianx","zm",0],["籽粒","dphspnzshdphspndhdph+zivliq","zl",0]])

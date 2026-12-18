@@ -1,0 +1,1 @@
+W("蛏",[["蛏子","szhshdznhshzsh+chengzii","cz",0],["蛏干","szhshdznhshhhs+chengganq","cg",0],["蛏田","szhshdznhshszhsh+chengtianx","ct",0]])

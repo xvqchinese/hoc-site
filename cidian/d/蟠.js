@@ -1,0 +1,1 @@
+W("蟠",[["蟠曲","szhshdpdphspnszhshszhssh+panxqu","pq",0],["蟠桃","szhshdpdphspnszhshhspnpdhzpn+panxtaox","pt",0]])

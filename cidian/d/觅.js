@@ -1,0 +1,1 @@
+W("觅",[["觅爱寻花","pddpszpzpddpdzhpznzhhhsdhsspspz+miqaiqxunxhua","maxh",0],["觅迹寻踪","pddpszpzdhpspndznzhhhsdszhshshddzhhspn+miqjiqxunxzong","mjxz",0],["觅保","pddpszpzpsszhhspn+miqbaov","mb",0],["觅取","pddpszpzhsshhhzn+miqquv","mq",0],["觅宝","pddpszpzddzhhshd+miqbaov","mb",0],["觅求","pddpszpzhsdhpnd+miqqiux","mq",0]])

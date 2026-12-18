@@ -1,0 +1,1 @@
+W("唉",[["唉声叹气","szhzdphhpnhshzshpszhznphhz+aishengtanqqiq","astq",0],["唉唉叫","szhzdphhpnszhzdphhpnszhzs+aiaijiaoq","aaj",0],["唉叹","szhzdphhpnszhzn+aitanq","at",0]])

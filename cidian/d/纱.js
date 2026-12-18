@@ -1,0 +1,1 @@
+W("纱",[["纱包线","zzhspnppzzhzzzhhhzpd+shabaoxianq","sbx",0],["纱布","zzhspnphpszs+shabuq","sb",0],["纱橱","zzhspnphspnhphszhdphhsd+shachux","sc",0],["纱灯","zzhspnpdppnhs+shadeng","sd",0],["纱窗","zzhspnpddzpnpszpzdh+shachuang","sc",0],["纱罩","zzhspnpszsshshszhhhs+shazhaoq","sz",0],["纱锭","zzhspnpphhhzddzhshpn+shadingq","sd",0]])

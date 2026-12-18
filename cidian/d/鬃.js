@@ -1,0 +1,1 @@
+W("鬃",[["鬃刷","hshhhzdpppddzhhspnzhpszsss+zongshua","zs",0],["鬃毛","hshhhzdpppddzhhspnphhz+zongmaox","zm",0],["鬃女痴儿","hshhhzdpppddzhhspnzphdhpdhphhpnszhpz+zongnvvchierx","znce",0],["鬃女痴男","hshhhzdpppddzhhspnzphdhpdhphhpnszhszhshzp+zongnvvchinanx","zncn",0],["鬃童钝夫","hshhhzdpppddzhhspndhdphszhhshhphhhzhzszhhpn+zongtongxdunqfu","ztdf",0]])

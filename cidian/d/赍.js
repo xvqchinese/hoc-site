@@ -1,0 +1,1 @@
+W("赍",[["赍志以殁","hspnpndzszpnhshdzddzdpnhpzdpzzn+jizhiqyivmoq","jzym",0],["赍志以没","hspnpndzszpnhshdzddzdpnddhpzzn+jizhiqyivmeix","jzym",0],["赍志而殁","hspnpndzszpnhshdzddhpszsshpzdpzzn+jizhiqerxmoq","jzem",0],["赍志而没","hspnpndzszpnhshdzddhpszssddhpzzn+jizhiqerxmoq","jzem",0],["赍粮藉寇","hspnpndzszpndphspndzhhzpnhsshhhspnhsshszhhddzhhpzshzn+jiliangxjieqkouq","jljk",0]])

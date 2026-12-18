@@ -1,0 +1,1 @@
+W("绒",[["绒头绳","zzhhhpzpdddhpnzzhszhszhhz+rongxtouxshengx","rts",0],["绒布","zzhhhpzpdhpszs+rongxbuq","rb",0],["绒毛","zzhhhpzpdphhz+rongxmaox","rm",0],["绒线","zzhhhpzpdzzhhhzpd+rongxxianq","rx",0],["绒花","zzhhhpzpdhsspspz+rongxhua","rh",0],["绒衣","zzhhhpzpddhpzpn+rongxyi","ry",0],["绒裤","zzhhhpzpddzspndhphzhs+rongxkuq","rk",0]])

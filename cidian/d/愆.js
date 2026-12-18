@@ -1,0 +1,1 @@
+W("愆",[["愆尤","ppsddhhhsdzddhpzd+qianyoux","qy",0],["愆期","ppsddhhhsdzddhsshhhpnpzhh+qianqi","qq",0],["愆罪","ppsddhhhsdzddszsshshhhshhh+qianzuiq","qz",0]])

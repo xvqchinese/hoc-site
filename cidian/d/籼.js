@@ -1,0 +1,1 @@
+W("籼",[["籼稻","dphspnszsphspnpddppshzhh+xiandaoq","xd",0],["籼米","dphspnszsdphspn+xianmiv","xm",0]])

@@ -1,0 +1,1 @@
+W("臂",[["臂有四肘","zhpszhdhdphhsszhhhpszhhszpzhpzhhhsd+biqyouvsiqzhouv","bysz",0],["臂力","zhpszhdhdphhsszhhzp+biqliq","bl",0],["臂助","zhpszhdhdphhsszhhszhhhzp+biqzhuq","bz",0],["臂章","zhpszhdhdphhsszhhdhdphszhhhs+biqzhang","bz",0],["臂膀","zhpszhdhdphhsszhhpzhhdhdpdzdhzp+biqbangv","bb",0],["臂膊","zhpszhdhdphhsszhhpzhhhszhhsdhsd+biqbox","bb",0]])

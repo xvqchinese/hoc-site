@@ -1,0 +1,1 @@
+W("洼",[["洼地","ddhhshhshhshzsz+wadiq","wd",0],["洼陷","ddhhshhshzspzpshzhh+waxianq","wx",0]])

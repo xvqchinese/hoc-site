@@ -1,0 +1,1 @@
+W("魁",[["魁梧奇伟","pszhhpzzdddhshspnhszhszhhpnhszhspshhzs+kuixwuxqixweiv","kwqw",0],["魁伟","pszhhpzzdddhspshhzs+kuixweiv","kw",0],["魁元","pszhhpzzdddhshhpz+kuixyuanx","ky",0],["魁岸","pszhhpzzdddhsszshphhs+kuixanq","ka",0],["魁星","pszhhpzzdddhsszhhphhsh+kuixxing","kx",0],["魁梧","pszhhpzzdddhshspnhszhszh+kuixwux","kw",0],["魁首","pszhhpzzdddhsdphpszhhh+kuixshouv","ks",0]])

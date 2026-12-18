@@ -1,0 +1,1 @@
+W("翕",[["翕动","pnhszhzdhzdhhhzdzp+xidongq","xd",0],["翕如","pnhszhzdhzdhzphszh+xirux","xr",0],["翕张","pnhszhzdhzdhzhzphzn+xizhang","xz",0],["翕然","pnhszhzdhzdhpzddhpnddddd+xiranx","xr",0]])

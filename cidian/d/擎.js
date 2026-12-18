@@ -1,0 +1,1 @@
+W("擎",[["擎天之柱","hsspzszhphpnphhshhpndznhspndhhsh+qingxtianzhizhuq","qtzz",0],["擎天架海","hsspzszhphpnphhshhpnzpszhhspnddhphzzdhd+qingxtianjiaqhaiv","qtjh",0],["擎开玉柱","hsspzszhphpnphhshhpshhshdhspndhhsh+qingxkaiyuqzhuq","qkyz",0],["擎天柱","hsspzszhphpnphhshhpnhspndhhsh+qingxtianzhuq","qtz",0],["擎天","hsspzszhphpnphhshhpn+qingxtian","qt",0]])

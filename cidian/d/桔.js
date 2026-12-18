@@ -1,0 +1,1 @@
+W("桔",[["桔梗","hspnhshszhhspnhszhhpn+jiexgengv","jg",0],["桔槔","hspnhshszhhspnpszhhhpnhs+jiexgao","jg",0]])

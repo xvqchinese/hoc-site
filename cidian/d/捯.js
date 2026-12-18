@@ -1,0 +1,1 @@
+W("捯",[["捯根儿","hshhzdhshsshspnzhhzpnpz+daoxgenerx","dge",0],["捯气儿","hshhzdhshssphhzpz+daoxqiqerx","dqe",0],["捯线","hshhzdhshsszzhhhzpd+daoxxianq","dx",0],["捯饬","hshhzdhshsspzzphzp+daoxchiq","dc",0]])

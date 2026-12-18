@@ -1,0 +1,1 @@
+W("俏",[["俏成俏败","pssdpszhhhpzzpdpssdpszhhszpnphpn+qiaoqchengxqiaoqbaiq","qcqb",0],["俏皮话","pssdpszhhzpszndzphsszh+qiaoqpixhuaq","qph",0],["俏丽","pssdpszhhhszdszd+qiaoqliq","ql",0],["俏头","pssdpszhhddhpn+qiaoqtouu","qt",0],["俏式","pssdpszhhhhshzd+qiaoqshiq","qs",0],["俏皮","pssdpszhhzpszn+qiaoqpix","qp",0],["俏货","pssdpszhhpspzszpn+qiaoqhuoq","qh",0]])

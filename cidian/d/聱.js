@@ -1,0 +1,1 @@
+W("聱",[["聱牙佶屈","hhshzpphpnhsshhhhzsppshshszhzhpzsszs+aoxyaxjixqu","ayjq",0],["聱牙戟口","hhshzpphpnhsshhhhzsphsszhhhshzpdszh+aoxyaxjivkouv","ayjk",0],["聱牙诘屈","hhshzpphpnhsshhhhzspdzhshszhzhpzsszs+aoxyaxjiexqu","ayjq",0],["聱牙诘曲","hhshzpphpnhsshhhhzspdzhshszhszhssh+aoxyaxjiexqu","ayjq",0]])

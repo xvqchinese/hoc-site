@@ -1,0 +1,1 @@
+W("则",[["则声明","szpnsshshzshpszhhpzhh+zexshengmingx","zsm",0],["则安之","szpnssddzzphdzn+zexanzhi","zaz",0],["则例","szpnsspshpzdss+zexliq","zl",0],["则声","szpnsshshzshp+zexsheng","zs",0],["则徐","szpnssppspnhhspn+zexxux","zx",0],["则甚","szpnsshsshhhpnz+zexshenq","zs",0]])

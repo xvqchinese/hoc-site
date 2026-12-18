@@ -1,0 +1,1 @@
+W("袜",[["袜套","dzspnhhspnhpnhshhhzd+waqtaoq","wt",0],["袜子","dzspnhhspnzsh+waqzii","wz",0],["袜筒","dzspnhhspnphdphdszhszh+waqtongv","wt",0],["袜船","dzspnhhspnppzdhdpzszh+waqchuanx","wc",0]])

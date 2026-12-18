@@ -1,0 +1,1 @@
+W("臀",[["臀围","zhphsshpnpzznszhhszhhzsh+tunxweix","tw",0],["臀尖","zhphsshpnpzznszhhspnhpn+tunxjian","tj",0],["臀疣","zhphsshpnpzznszhhdhpdhhpzd+tunxyoux","ty",0],["臀鳍","zhphsshpnpzznszhhpzszhshhhshppzszhh+tunxqix","tq",0]])

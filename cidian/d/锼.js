@@ -1,0 +1,1 @@
+W("锼",[["锼弓子","phhhzpshzhhsznzhzzsh+sougongzii","sgz",0]])

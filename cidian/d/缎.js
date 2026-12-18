@@ -1,0 +1,1 @@
+W("缎",[["缎带花","zzhpshhhpzznhsssdzszshsspspz+duanqdaiqhua","ddh",0],["缎子","zzhpshhhpzznzsh+duanqzii","dz",0],["缎带","zzhpshhhpzznhsssdzszs+duanqdaiq","dd",0],["缎木","zzhpshhhpzznhspn+duanqmuq","dm",0],["缎纹","zzhpshhhpzznzzhdhpn+duanqwenx","dw",0],["缎面","zzhpshhhpzznhpszsshhh+duanqmianq","dm",0]])

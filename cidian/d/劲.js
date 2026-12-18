@@ -1,0 +1,1 @@
+W("劲",[["劲头","zdhshzpddhpn+jinqtoux","jt",0],["劲拔","zdhshzphshhpznd+jinqbax","jb",0],["劲敌","zdhshzpphsszhphpn+jingqdix","jd",0],["劲旅","zdhshzpdhzpphpzpd+jingqlvv","jl",0]])

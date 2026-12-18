@@ -1,0 +1,1 @@
+W("箍",[["箍匠","phdphdhshhszszhpphsz+gujiangq","gj",0],["箍嘴","phdphdhshhszszszhshshpzpzpzhhs+guzuiv","gz",0],["箍头","phdphdhshhszszddhpn+gutoux","gt",0],["箍眼","phdphdhshhszszszhhhzhhzpn+guyanv","gy",0],["箍紧","phdphdhshhszszssznzzdspn+gujinv","gj",0]])

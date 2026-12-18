@@ -1,0 +1,1 @@
+W("聋",[["聋者之歌","hpzpdhsshhhhshpszhhdznhszhshszhspzpn+longxzhevzhige","lzzg",0],["聋哑症","hpzpdhsshhhszhhssdphdhpdhhshsh+longxyavzhengq","lyz",0],["聋人","hpzpdhsshhhpn+longxrenx","lr",0],["聋子","hpzpdhsshhhzsh+longxzii","lz",0]])

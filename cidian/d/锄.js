@@ -1,0 +1,1 @@
+W("锄",[["锄强扶弱","phhhzszhhhzpzhzszhszhshdhshhhpnzhzdhzhzdh+chuxqiangxfuxruoq","cqfr",0],["锄头雨","phhhzszhhhzpddhpnhszsdddd+chuxtouuyuv","cty",0],["锄头","phhhzszhhhzpddhpn+chuxtouu","ct",0],["锄奸","phhhzszhhhzpzphhhs+chuxjian","cj",0],["锄犁","phhhzszhhhzpphspnssphhs+chuxlix","cl",0],["锄田","phhhzszhhhzpszhsh+chuxtianx","ct",0],["锄禾","phhhzszhhhzpphspn+chuxhex","ch",0]])

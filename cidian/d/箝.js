@@ -1,0 +1,1 @@
+W("箝",[["箝形攻势","phdphdhshhsshhhhpsppphshphpnhshpzdzp+qianxxingxgongshiq","qxgs",0],["箝制","phdphdhshhsshhphhszsss+qianxzhiq","qz",0],["箝口","phdphdhshhsshhszh+qianxkouv","qk",0],["箝子","phdphdhshhsshhzsh+qianxzii","qz",0]])

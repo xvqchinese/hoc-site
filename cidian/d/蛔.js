@@ -1,0 +1,1 @@
+W("蛔",[["蛔厥","szhshdszszhhhpdphzsppzpn+huixjuex","hj",0],["蛔虫","szhshdszszhhszhshd+huixchongx","hc",0]])

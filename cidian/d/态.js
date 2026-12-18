@@ -1,0 +1,1 @@
+W("态",[["态度","hpnddzdddhphsshzn+taiqduq","td",5033],["态变量","hpnddzdddhsspnznszhhhszhhshh+taiqbianqliangq","tbl",0],["态势","hpnddzddhshpzdzp+taiqshiq","ts",0]])

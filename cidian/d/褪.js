@@ -1,0 +1,1 @@
+W("褪",[["褪后趋前","dzspnzhhzpndznpphszhhshshpnpzzhhdphszhhss+tuiqhouqquqianx","thqq",0],["褪套儿","dzspnzhhzpndznhpnhshhhzdpz+tuiqtaoqerx","tte",0],["褪去","dzspnzhhzpndznhshzd+tunqquq","tq",0],["褪色","dzspnzhhzpndznpzzshz+tuiqshaiv","ts",0]])

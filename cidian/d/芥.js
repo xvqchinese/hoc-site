@@ -1,0 +1,1 @@
+W("芥",[["芥子气","hsspnpszshphhz+jieqzivqiq","jzq",0],["芥蓝菜","hsspnpshssssphdszsshhsspddphspn+gaiqlanxcaiq","glc",0],["芥子","hsspnpszsh+jieqziv","jz",0],["芥末","hsspnpshhspn+jieqmoq","jm",0],["芥菜","hsspnpshsspddphspn+jieqcaiq","jc",0],["芥蒂","hsspnpshssdhdpdzszs+jieqdiq","jd",0]])

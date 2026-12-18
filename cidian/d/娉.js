@@ -1,0 +1,1 @@
+W("娉",[["娉婷婀娜","zphszhshhzzphdhszhdzhszphzshszhszphzhhpzs+pingtingxenuox","pten",0],["娉婷袅娜","zphszhshhzzphdhszhdzhspzdzdhpzpnzphzhhpzs+pingtingxniaovnuox","ptnn",0]])

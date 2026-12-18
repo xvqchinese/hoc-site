@@ -1,0 +1,1 @@
+W("铬",[["铬铁矿","phhhzpznszhphhhzphhpnhpszhdhp+geqtievkuangq","gtk",0],["铬镍钢","phhhzpznszhphhhzpszhhhhspnphhhzszpn+geqnieqgang","gng",0],["铬钢","phhhzpznszhphhhzszpn+geqgang","gg",0]])

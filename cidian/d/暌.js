@@ -1,0 +1,1 @@
+W("暌",[["暌别","szhhzdppnhhpnszhzpss+kuixbiex","kb",0],["暌离","szhhzdppnhhpndhpnzsszzd+kuixlix","kl",0],["暌违","szhhzdppnhhpnhhzsdzd+kuixweix","kw",0],["暌隔","szhhzdppnhhpnzshszhszdphs+kuixgex","kg",0]])

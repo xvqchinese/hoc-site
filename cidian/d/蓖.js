@@ -1,0 +1,1 @@
+W("蓖",[["蓖麻子","hsspszpnhhzpzdhphspnhspnzsh+biqmaxzii","bmz",0],["蓖麻油","hsspszpnhhzpzdhphspnhspnddhszhsh+biqmaxyoux","bmy",0],["蓖麻蚕","hsspszpnhhzpzdhphspnhspnhhpnszhshd+biqmaxcanx","bmc",0],["蓖麻","hsspszpnhhzpzdhphspnhspn+biqmax","bm",0]])

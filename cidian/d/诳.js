@@ -1,0 +1,1 @@
+W("诳",[["诳时惑众","dzpzphhshszhhhsdhszhhzpddzddpnpnpn+kuangxshixhuoqzhongq","kshz",0],["诳妄","dzpzphhshdhzzph+kuangxwangq","kw",0],["诳话","dzpzphhshdzphsszh+kuangxhuaq","kh",0],["诳诞","dzpzphhshdzpshzzd+kuangxdanq","kd",0],["诳语","dzpzphhshdzhszhszh+kuangxyuv","ky",0],["诳骗","dzpzphhshzzhdzhpszhss+kuangxpianq","kp",0]])

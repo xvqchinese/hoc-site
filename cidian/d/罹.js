@@ -1,0 +1,1 @@
+W("罹",[["罹厄","szsshddspsdhhhshhpzz+lixeq","le",0],["罹患","szsshddspsdhhhshszhszhsdzdd+lixhuanq","lh",0],["罹灾","szsshddspsdhhhshddzdppn+lixzai","lz",0],["罹祸","szsshddspsdhhhshdzsdszhszpn+lixhuoq","lh",0],["罹难","szsshddspsdhhhshznpsdhhhsh+lixnanq","ln",0]])

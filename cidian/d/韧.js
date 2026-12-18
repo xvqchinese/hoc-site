@@ -1,0 +1,1 @@
+W("韧",[["韧皮纤维","hhzszpdzpsznzzhphszzhpsdhhhsh+renqpixxianweix","rpxw",0],["韧皮部","hhzszpdzpszndhdphszhzs+renqpixbuq","rpb",0],["韧劲","hhzszpdzdhshzp+renqjinq","rj",0],["韧带","hhzszpdhsssdzszs+renqdaiq","rd",0],["韧性","hhzszpdddsphhsh+renqxingq","rx",0],["韧挺","hhzszpdhshphshzn+renqtingv","rt",0],["韧皮","hhzszpdzpszn+renqpix","rp",0]])

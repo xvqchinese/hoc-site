@@ -1,0 +1,1 @@
+W("拭",[["拭目以俟","hshhhshzdszhhhzdpnpszdphhpn+shiqmuqyivsiq","smys",0],["拭目以待","hshhhshzdszhhhzdpnppshshhsd+shiqmuqyivdaiq","smyd",0],["拭目而待","hshhhshzdszhhhhpszssppshshhsd+shiqmuqerxdaiq","smed",0],["拭面容言","hshhhshzdhpszsshhhddzpnpnszhdhhhszh+shiqmianqrongxyanx","smry",0],["拭净","hshhhshzddhpzzhhs+shiqjingq","sj",0],["拭目","hshhhshzdszhhh+shiqmuq","sm",0]])

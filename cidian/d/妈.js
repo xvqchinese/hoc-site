@@ -1,0 +1,1 @@
+W("妈",[["妈妈","zphzzhzphzzh+mama","mm",4525],["妈拉巴子","zphzzhhshdhdphzshzzsh+malabazii","mlbz",0],["妈富隆","zphzzhddzhszhszhshzspznhphhsh+mafuqlongx","mfl",0],["妈阁庙","zphzzhdszpznszhdhpszhsh+magexmiaoq","mgm",0],["妈咪","zphzzhszhdphspn+mami","mm",0],["妈祖","zphzzhdzsdszhhh+mazuv","mz",0]])

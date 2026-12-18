@@ -1,0 +1,1 @@
+W("缶",[["缶掌","phhszssdpdzszhphhs+fouvzhangv","fz",0]])

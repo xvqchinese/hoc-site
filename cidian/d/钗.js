@@ -1,0 +1,1 @@
+W("钗",[["钗横鬓乱","phhhzzndhspnhsshszhshpnhshhhzdpppddzpshshpnphsszhz+chaihengxbinqluanq","chbl",0],["钗荆裙布","phhhzzndhsshhpsssdzspnzhhpszhhpszs+chaijingqunxbuq","cjqb",0],["钗头凤","phhhzzndddhpnpzzn+chaitouxfengq","ctf",0],["钗镮","phhhzzndphhhzszsshhszhpzpn+chaihuanx","ch",0]])

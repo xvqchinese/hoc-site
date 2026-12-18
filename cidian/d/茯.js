@@ -1,0 +1,1 @@
+W("茯",[["茯神","hsspshpnddzsdszhhs+fuxshenx","fs",0],["茯苓","hsspshpndhsspndzd+fuxlingx","fl",0]])

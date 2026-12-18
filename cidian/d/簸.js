@@ -1,0 +1,1 @@
+W("簸",[["簸土扬沙","phdphdhsshhhpnzpsznhshhshzppddhspnp+bovtuvyangxsha","btys",0],["簸动","phdphdhsshhhpnzpsznhhzdzp+bovdongq","bd",0],["簸弄","phdphdhsshhhpnzpsznhhshhps+bovnongq","bn",0],["簸箕","phdphdhsshhhpnzpsznphdphdhsshhhpn+boqji","bj",0],["簸箩","phdphdhsshhhpnzpsznphdphdszsshpzd+bovluox","bl",0],["簸荡","phdphdhsshhhpnzpsznhssddhzpp+bovdangq","bd",0]])

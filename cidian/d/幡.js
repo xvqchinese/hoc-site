@@ -1,0 +1,1 @@
+W("幡",[["幡然悔悟","szspdphspnszhshpzddhpndddddddsphzzdhdddshszhszh+fanranxhuivwuq","frhw",0],["幡然改途","szspdphspnszhshpzddhpndddddzhzphpnpnhhspndzn+fanranxgaivtux","frgt",0],["幡然醒悟","szspdphspnszhshpzddhpndddddhszpzhhszhhphhshddshszhszh+fanranxxingvwuq","frxw",0],["幡子","szspdphspnszhshzsh+fanzii","fz",0],["幡然","szspdphspnszhshpzddhpnddddd+fanranx","fr",0]])

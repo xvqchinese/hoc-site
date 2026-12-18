@@ -1,0 +1,1 @@
+W("撺",[["撺拳拢袖","hshddzpnszhszhsdphhpnphhshshhpzpddzspnszhsh+cuanquanxlongvxiuq","cqlx",0],["撺弄","hshddzpnszhszhshhshhps+cuannongq","cn",0],["撺掇","hshddzpnszhszhshshznznznzn+cuanduo-shouvp","cd",0],["撺改","hshddzpnszhszhszhzphpn+cuangaiv","cg",0],["撺高","hshddzpnszhszhsdhszhszszh+cuangao","cg",0]])

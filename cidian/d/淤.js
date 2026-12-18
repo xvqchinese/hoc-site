@@ -1,0 +1,1 @@
+W("淤",[["淤塞","ddhdhzppnddddzhhsshpnhsh+yuseq","ys",0],["淤斑","ddhdhzppnddhhshdhpnhhsh+yuban","yb",0],["淤泥","ddhdhzppnddddhzhppz+yunix","yn",0],["淤滞","ddhdhzppnddddhhsssdzszs+yuzhiq","yz",0],["淤灌","ddhdhzppnddddhhssszhszhpsdhhhsh+yuguanq","yg",0],["淤积","ddhdhzppnddphspnszhpn+yuji","yj",0],["淤血","ddhdhzppnddpszssh+yuxueq","yx",0]])

@@ -1,0 +1,1 @@
+W("铰",[["铰链运动","phhhzdhpnpnphhhzhzhsdznhhzddznhhzdzp+jiaovlianqyunqdongq","jlyd",0],["铰链轴","phhhzdhpnpnphhhzhzhsdznhzshszhsh+jiaovlianqzhoux","jlz",0],["铰刀","phhhzdhpnpnzp+jiaovdao","jd",0],["铰接","phhhzdhpnpnhshdhdphzph+jiaovjie","jj",0],["铰链","phhhzdhpnpnphhhzhzhsdzn+jiaovlianq","jl",0]])

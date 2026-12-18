@@ -1,0 +1,1 @@
+W("佞",[["佞人","pshhzphpn+ningqrenx","nr",0],["佞口","pshhzphszh+ningqkouv","nk",0],["佞幸","pshhzphhshdphhs+ningqxingq","nx",0],["佞笑","pshhzphphdphdphpn+ningqxiaoq","nx",0],["佞臣","pshhzphhszhsz+ningqchenx","nc",0]])

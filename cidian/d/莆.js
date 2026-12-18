@@ -1,0 +1,1 @@
+W("莆",[["莆仙戏","hsshszhhsdpsszsznhzpd+puxxianxiq","pxx",0],["莆田人","hsshszhhsdszhshpn+puxtianxrenx","ptr",0],["莆田市","hsshszhhsdszhshdhszs+puxtianxshiq","pts",0],["莆田","hsshszhhsdszhsh+puxtianx","pt",0]])

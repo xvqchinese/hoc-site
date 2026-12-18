@@ -1,0 +1,1 @@
+W("栓",[["栓塞物","hspnpnhhshddzhhsshpnhshphshpzpp+shuanseqwuq","ssw",0],["栓皮栎","hspnpnhhshzpsznhspnpzspn+shuanpixliq","spl",0],["栓剂","hspnpnhhshdhpnpsss+shuanjiq","sj",0],["栓塞","hspnpnhhshddzhhsshpnhsh+shuanseq","ss",0],["栓子","hspnpnhhshzsh+shuanzii","sz",0],["栓皮","hspnpnhhshzpszn+shuanpix","sp",0]])

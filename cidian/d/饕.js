@@ -1,0 +1,1 @@
+W("饕",[["饕口馋舌","szhhzshzphzpzpndzhhzpnszhpzzpzszhpzddphsszh+taokouvchanxshex","tkcs",0],["饕风虐雪","szhhzshzphzpzpndzhhzpnpzpnshzphzhzhhdzsddddzhh+taofengnveqxuev","tfnx",0],["饕餮之徒","szhhzshzphzpzpndzhhzpnhpzdpnppppndzhhzpndznppshshshpn+taotieqzhitux","ttzt",0],["饕餮","szhhzshzphzpzpndzhhzpnhpzdpnppppndzhhzpn+taotieq","tt",0]])

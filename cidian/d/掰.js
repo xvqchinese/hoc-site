@@ -1,0 +1,1 @@
+W("掰",[["掰腕子","phhppnzpphhspzhhddzpzdzzzsh+baiwanqzii","bwz",0],["掰开","phhppnzpphhshhps+baikai","bk",0],["掰掰","phhppnzpphhsphhppnzpphhs+baibai","bb",0],["掰断","phhppnzpphhsdphspnzpphs+baiduanq","bd",0]])

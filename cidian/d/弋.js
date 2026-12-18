@@ -1,0 +1,1 @@
+W("弋",[["弋阳腔","hzdzsszhhpzhhddzpnhsh+yiqyangxqiang","yyq",0],["弋腔","hzdpzhhddzpnhsh+yiqqiang","yq",0],["弋获","hzdhsspzphpnd+yiqhuoq","yh",0],["弋阳","hzdzsszhh+yiqyangx","yy",0],["弋人何篡","hzdpnpshszhsphdphdszhhhhpnzd+yiqrenxhexcuanq","yrhc",0]])

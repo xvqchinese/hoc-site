@@ -1,0 +1,1 @@
+W("恤",[["恤孤","ddspszsshzshppzdn+xuqgu","xg",0],["恤衫","ddspszsshdzspnppp+xuqshan","xs",0],["恤贫","ddspszsshpnzpszpn+xuqpinx","xp",0],["恤金","ddspszsshpnhhsdph+xuqjin","xj",0],["恤老怜贫","ddspszsshhshppzddspndzdpnzpszpn+xuqlaovlianxpinx","xllp",0]])

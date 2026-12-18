@@ -1,0 +1,1 @@
+W("悯",[["悯时病俗","ddsdszdhpnszhhhsddhpdhhszpnpspnpnszh+minvshixbingqsux","msbs",0],["悯恤","ddsdszdhpnddspszssh+minvxuq","mx",0],["悯惜","ddsdszdhpnddshsshszhh+minvxi","mx",0]])

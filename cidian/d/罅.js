@@ -1,0 +1,1 @@
+W("罅",[["罅口","phhszsshzphzpdphsszh+xiaqkouv","xk",0],["罅漏","phhszsshzphzpdphsddhzhphszsdddd+xiaqlouq","xl",0],["罅隙","phhszsshzphzpdphszsspnszhhspn+xiaqxiq","xx",0]])

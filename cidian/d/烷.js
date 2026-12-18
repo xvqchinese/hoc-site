@@ -1,0 +1,1 @@
+W("烷",[["烷基苯","dppnddzhhpzhsshhhpnhshhsshspnh+wanxjibenv","wjb",0],["烷基酚","dppnddzhhpzhsshhhpnhshhszpzhhpnzp+wanxjifen","wjf",0],["烷氧基","dppnddzhhpzphhzdphhhshsshhhpnhsh+wanxyangvji","wyj",0],["烷基","dppnddzhhpzhsshhhpnhsh+wanxji","wj",0],["烷烃","dppnddzhhpzdppnzdhsh+wanxting","wt",0]])

@@ -1,0 +1,1 @@
+W("栅",[["栅子","hspnpzpzhzsh+zhaqzii","zz",0],["栅极","hspnpzpzhhspnpzn+shanjix","sj",0],["栅栏","hspnpzpzhhspndphhh+zhaqlanx","zl",0]])

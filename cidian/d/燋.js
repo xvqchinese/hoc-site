@@ -1,0 +1,1 @@
+W("燋",[["燋头烂额","dppnpsdhhhshddddddhpndppndphhhddzpzdszhhpszpn+jiaotouxlanqex","jtle",0],["燋金烁石","dppnpsdhhhshddddpnhhsdphdppnpzspnhpszh+jiaojinshuoqshix","jjss",0]])

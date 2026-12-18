@@ -1,0 +1,1 @@
+W("役",[["役使","ppspzznpshszhpn+yiqshiv","ys",0],["役所","ppspzznppzhpphs+yiqsuov","ys",0],["役毕","ppspzznhzpzhs+yiqbiq","yb",0],["役男","ppspzznszhshzp+yiqnanx","yn",0],["役畜","ppspzzndhzzdszhsh+yiqchuq","yc",0],["役龄","ppspzznshshpnzspndzd+yiqlingx","yl",0]])

@@ -1,0 +1,1 @@
+W("羧",[["羧基","dphhhpzdpnpznhsshhhpnhsh+suoji","sj",0],["羧酸","dphhhpzdpnpznhszpzhhzdpnpzn+suosuan","ss",0]])

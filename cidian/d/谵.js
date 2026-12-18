@@ -1,0 +1,1 @@
+W("谵",[["谵妄","dzpzhppndhhhszhdhzzph+zhanwangq","zw",0],["谵语","dzpzhppndhhhszhdzhszhszh+zhanyuv","zy",0]])

@@ -1,0 +1,1 @@
+W("岭",[["岭上","szspndzdshh+lingvshangq","ls",0],["岭东","szspndzdhzspn+lingvdong","ld",0],["岭北","szspndzdshhpz+lingvbeiv","lb",0],["岭南","szspndzdhsszdphhs+lingvnanx","ln",0],["岭头","szspndzdddhpn+lingvtoux","lt",0],["岭子","szspndzdzsh+lingvzii","lz",0]])

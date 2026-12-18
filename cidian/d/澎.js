@@ -1,0 +1,1 @@
+W("澎",[["澎湖群岛","ddhhshszhdphpppddhhsszhpzhhzhhpszhdphhhspzdzszs+penghuxqunxdaov","phqd",0],["澎湖人","ddhhshszhdphpppddhhsszhpzhhpn+penghuxrenx","phr",0],["澎湖湾","ddhhshszhdphpppddhhsszhpzhhddhdhsspnzhz+penghuxwan","phw",0],["澎湃","ddhhshszhdphpppddhphhphhhhs+pengpaiq","pp",0],["澎湖","ddhhshszhdphpppddhhsszhpzhh+penghux","ph",0]])

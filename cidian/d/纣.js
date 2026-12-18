@@ -1,0 +1,1 @@
+W("纣",[["纣棍","zzhhsdhspnszhhhzpz+zhouqgunq","zg",0],["纣王","zzhhsdhhsh+zhouqwangx","zw",0]])

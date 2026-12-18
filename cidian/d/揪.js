@@ -1,0 +1,1 @@
+W("揪",[["揪辫子","hshphspndppndhdphhpzzhdhdphhszsh+jiubianqzii","jbz",0],["揪心","hshphspndppndzdd+jiuxin","jx",0],["揪揪","hshphspndppnhshphspndppn+jiujiu","jj",0],["揪痧","hshphspndppndhpdhddhspnp+jiusha","js",0]])

@@ -1,0 +1,1 @@
+W("岬",[["岬角","szsszhhspzpzhhs+jiavjiaov","jj",0]])

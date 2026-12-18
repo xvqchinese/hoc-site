@@ -1,0 +1,1 @@
+W("蠲",[["蠲免","dphpnszsshszsshpzszhshdpzszhpz+juanmianv","jm",0],["蠲除","dphpnszsshszsshpzszhshdzspnhhspn+juanchux","jc",0]])

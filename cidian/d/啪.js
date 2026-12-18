@@ -1,0 +1,1 @@
+W("啪",[["啪哒啪哒","szhhshpszhhszhhpndznszhhshpszhhszhhpndzn+padaxpadax","pdpd",0],["啪唧","szhhshpszhhszhzhhzdzs+paji","pj",0],["啪啦","szhhshpszhhszhhshdhdph+palaa","pl",0],["啪啪","szhhshpszhhszhhshpszhh+papa","pp",0],["啪嗒","szhhshpszhhszhhsspnhszh+pada","pd",0],["啪嚓","szhhshpszhhszhddzpzddznhhspn+paca","pc",0]])

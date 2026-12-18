@@ -1,0 +1,1 @@
+W("铩",[["铩羽暴鳞","phhhzpnhspnzdhzdhszhhhsshpnsdhpnpzszhshhdphspnpzdhzs+shayuvbaoqlinx","sybl",0],["铩羽涸鳞","phhhzpnhspnzdhzdhddhszhsszhhpzszhshhdphspnpzdhzs+shayuvhexlinx","syhl",0],["铩羽而归","phhhzpnhspnzdhzdhhpszssspzhh+shayuverxgui","syeg",0],["铩羽","phhhzpnhspnzdhzdh+shayuv","sy",0]])

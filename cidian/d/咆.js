@@ -1,0 +1,1 @@
+W("咆",[["咆哮如雷","szhpzzhzszhhshpzshzphszhhdzsddddszhsh+paoxxiaoruxleix","pxrl",0],["咆哮山庄","szhpzzhzszhhshpzshszsdhphsh+paoxxiaoshanzhuang","pxsz",0],["咆哮起来","szhpzzhzszhhshpzshhshshpnzhzhdphspn+paoxxiaoqivlaix","pxql",0],["咆哮声","szhpzzhzszhhshpzshhshzshp+paoxxiaosheng","pxs",0],["咆哮","szhpzzhzszhhshpzsh+paoxxiao","px",0]])

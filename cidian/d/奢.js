@@ -1,0 +1,1 @@
+W("奢",[["奢侈","hpnhshpszhhpspzdpzd+shechiv","sc",0],["奢华","hpnhshpszhhpspzhs+shehuax","sh",0],["奢念","hpnhshpszhhpndzdzdd+shenianq","sn",0],["奢想","hpnhshpszhhhspnszhhhdzdd+shexiangv","sx",0],["奢望","hpnhshpszhhdhzpzhhhhsh+shewangq","sw",0],["奢求","hpnhshpszhhhsdhpnd+sheqiux","sq",0],["奢靡","hpnhshpszhhdhphspnhspnshhhshhh+shemix","sm",0]])

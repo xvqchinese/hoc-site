@@ -1,0 +1,1 @@
+W("诤",[["诤友","dzpzzhhshpzn+zhengqyouv","zy",0],["诤臣","dzpzzhhshszhsz+zhengqchenx","zc",0],["诤言","dzpzzhhsdhhhszh+zhengqyanx","zy",0],["诤诤","dzpzzhhsdzpzzhhs+zhengqzhengq","zz",0],["诤谏","dzpzzhhsdzhszdphspn+zhengqjianq","zj",0]])

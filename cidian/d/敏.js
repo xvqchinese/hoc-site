@@ -1,0 +1,1 @@
+W("敏",[["敏感","phzzdhdphpnhphszhzpddzdd+minvganv","mg",1693],["敏而好学","phzzdhdphpnhpszsszphzshddpdzzsh+minverxhaoqxuex","mehx",0],["敏快","phzzdhdphpnddszhpn+minvkuaiq","mk",0],["敏惠","phzzdhdphpnhszhhshddzdd+minvhuiq","mh",0],["敏慧","phzzdhdphpnhhhshhhszhhdzdd+minvhuiq","mh",0],["敏捷","phzzdhdphpnhshhzhhshpn+minvjiex","mj",0],["敏锐","phzzdhdphpnphhhzdpszhpz+minvruiq","mr",0]])

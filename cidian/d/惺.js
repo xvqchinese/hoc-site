@@ -1,0 +1,1 @@
+W("惺",[["惺惺作态","ddsszhhphhshddsszhhphhshpsphshhhpnddzdd+xingxingzuoqtaiq","xxzt",0],["惺惺相惜","ddsszhhphhshddsszhhphhshhspnszhhhddshsshszhh+xingxingxiangxi","xxxx",0],["惺忪","ddsszhhphhshddspnzd+xingsong","xs",0]])

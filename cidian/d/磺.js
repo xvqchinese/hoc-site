@@ -1,0 +1,1 @@
+W("磺",[["磺胺噻唑","hpszhhsshszhshpnpzhhddzzphszhddzhhsshpnhshszhpnpnhsh+huangxanqsaizuoq","hasz",0],["磺胺脒","hpszhhsshszhshpnpzhhddzzphpzhhdphspn+huangxanqmiv","ham",0],["磺胺","hpszhhsshszhshpnpzhhddzzph+huangxanq","ha",0]])

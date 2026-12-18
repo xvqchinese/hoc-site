@@ -1,0 +1,1 @@
+W("挹",[["挹取","hshszhzshzhsshhhzn+yiqquv","yq",0],["挹注","hshszhzshzddhdhhsh+yiqzhuq","yz",0],["挹彼注此","hshszhzshzppszpsznddhdhhshshshpz+yiqbivzhuqciv","ybzc",0],["挹彼注兹","hshszhzshzppszpsznddhdhhshdphzzdzzd+yiqbivzhuqzi","ybzz",0],["挹斗扬箕","hshszhzshzddhshshzppphdphdhsshhhpn+yiqdouvyangxji","ydyj",0],["挹盈注虚","hshszhzshzzpznszsshddhdhhshshzphzssdph+yiqyingxzhuqxu","yyzx",0]])

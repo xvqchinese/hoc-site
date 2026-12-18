@@ -1,0 +1,1 @@
+W("咿",[["咿呀","szhpszhhpszhhzsp+yiya","yy",0],["咿唔","szhpszhhpszhhszhszh+yiwux","yw",0],["咿唷","szhpszhhpszhdhzdszhh+yiyo","yy",0]])

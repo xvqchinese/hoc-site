@@ -1,0 +1,1 @@
+W("仕",[["仕女","pshshzph+shiqnvv","sn",0],["仕宦","pshshddzhszhsz+shiqhuanq","sh",0],["仕进","pshshhhpsdzn+shiqjinq","sj",0],["仕途","pshshpnhhspndzn+shiqtux","st",0]])

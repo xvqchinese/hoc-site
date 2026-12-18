@@ -1,0 +1,1 @@
+W("闩",[["闩锁效应","dszhphhhzsdpszpndhpnpnphpndhpddph+shuansuovxiaoqyingq","ssxy",0],["闩门闭户","dszhdszdszhspdzhp+shuanmenxbiqhuq","smbh",0],["闩上来","dszhshhhdphspn+shuanshangqlaix","ssl",0]])

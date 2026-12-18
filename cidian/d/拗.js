@@ -1,0 +1,1 @@
+W("拗",[["拗不过","hshzzdzphpsnhsddzn+niuqbuqguoq","nbg",0],["拗口令","hshzzdzpszhpndzd+aoqkouvlingq","akl",0],["拗口","hshzzdzpszh+aoqkouv","ak",0]])

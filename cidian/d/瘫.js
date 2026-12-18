@@ -1,0 +1,1 @@
+W("瘫",[["瘫痪病人","dhpdhznpsdhhhshdhpdhpzszhpndhpdhhszpnpn+tanhuanqbingqrenx","thbr",0],["瘫坐","dhpdhznpsdhhhshpnpnhsh+tanzuoq","tz",0],["瘫子","dhpdhznpsdhhhshzsh+tanzii","tz",0],["瘫废","dhpdhznpsdhhhshdhpzpznd+tanfeiq","tf",0],["瘫痪","dhpdhznpsdhhhshdhpdhpzszhpn+tanhuanq","th",0],["瘫软","dhpdhznpsdhhhshhzshpzpn+tanruanv","tr",0]])

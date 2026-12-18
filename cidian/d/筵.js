@@ -1,0 +1,1 @@
+W("筵",[["筵上","phdphdpshzzdshh+yanxshangq","ys",0],["筵几","phdphdpshzzdpz+yanxjiv","yj",0],["筵宴","phdphdpshzzdddzszhhzph+yanxyanq","yy",0],["筵席","phdphdpshzzddhphsshszs+yanxxix","yx",0]])

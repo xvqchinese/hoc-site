@@ -1,0 +1,1 @@
+W("您",[["您们好","pspzspndzddpsdszzphzsh+ninxmenhaov","nmh",0],["您们","pspzspndzddpsdsz+ninxmen","nm",0],["您好","pspzspndzddzphzsh+ninxhaov","nh",0],["您慢","pspzspndzddddsszhhszsshzn+ninxmanq","nm",0],["您瞧","pspzspndzddszhhhpsdhhhshdddd+ninxqiaox","nq",0],["您老","pspzspndzddhshppz+ninxlaov","nl",0]])

@@ -1,0 +1,1 @@
+W("逖",[["逖听远闻","pzpdppndznszhpphshhpzdzndszhsshhh+tiqtingyuanvwenx","ttyw",0],["逖听遐视","pzpdppndznszhpphszhshhzhzndzndzsdszpz+tiqtingxiaxshiq","ttxs",0]])

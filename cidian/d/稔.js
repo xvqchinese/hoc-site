@@ -1,0 +1,1 @@
+W("稔",[["稔恶不悛","phspnpndzdzddhssdphdzddhpsnddszdpnpzn+renveqbuqquan","rebq",0],["稔恶盈贯","phspnpndzdzddhssdphdzddzpznszsshzzshszpn+renveqyingxguanq","reyg",0],["稔恶藏奸","phspnpndzdzddhssdphdzddhsshpzhphszhszzpdzphhhs+renveqcangxjian","recj",0],["稔知","phspnpndzdzddphhpnszh+renvzhi","rz",0]])

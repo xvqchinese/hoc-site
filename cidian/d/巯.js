@@ -1,0 +1,1 @@
+W("巯",[["巯基乙胺","zdhshdhzdpszhsshhhpnhshzpzhhddzzph+qiuxjiyivanq","qjya",0],["巯基乙醇","zdhshdhzdpszhsshhhpnhshzhszpzhhdhszhzsh+qiuxjiyivchunx","qjyc",0],["巯基喹啉","zdhshdhzdpszhsshhhpnhshszhhpnhshhshszhhspnhspn+qiuxjikuixlinx","qjkl",0],["巯基嘌呤","zdhshdhzdpszhsshhhpnhshszhhszsshhhspnszhpndzd+qiuxjipiaoqlingx","qjpl",0],["巯基","zdhshdhzdpszhsshhhpnhsh+qiuxji","qj",0]])

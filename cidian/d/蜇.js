@@ -1,0 +1,1 @@
+W("蜇",[["蜇伤","hshpphsszhshdpsphzp+zheshang","zs",0]])

@@ -1,0 +1,1 @@
+W("纺",[["纺织","zzhdhzpzzhszhpn+fangvzhi","fz",4914],["纺织品","zzhdhzpzzhszhpnszhszhszh+fangvzhipinv","fzp",0],["纺织娘","zzhdhzpzzhszhpnzphdzhhzpn+fangvzhiniangx","fzn",0],["纺绸","zzhdhzpzzhpzhshszh+fangvchoux","fc",0],["纺车","zzhdhzphzhs+fangvche","fc",0],["纺锤","zzhdhzpphhhzphshsshh+fangvchuix","fc",0],["纺锭","zzhdhzpphhhzddzhshpn+fangvdingq","fd",0]])

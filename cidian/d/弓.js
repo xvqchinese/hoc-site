@@ -1,0 +1,1 @@
+W("弓",[["弓影杯蛇","zhzszhhdhszhspnppphspnhpsnszhshdddzpz+gongyingvbeishex","gybs",0],["弓影浮杯","zhzszhhdhszhspnpppddhpddpzshhspnhpsn+gongyingvfuxbei","gyfb",0],["弓折刀尽","zhzhshpphszpzhpndd+gongzhexdaojinq","gzdj",0],["弓调马服","zhzdzpzhshszhzzhpzhhzszn+gongdiaoqmavfux","gdmf",0],["弓子","zhzzsh+gongzii","gz",0]])

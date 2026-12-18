@@ -1,0 +1,1 @@
+W("蹄",[["蹄闲三寻","szhshshdhdpdzszsdszhspnhhhzhhhsd+tixxianxsanxunx","txsx",0],["蹄间三寻","szhshshdhdpdzszsdszszhhhhhzhhhsd+tixjiansanxunx","tjsx",0],["蹄子","szhshshdhdpdzszszsh+tixzii","tz",0],["蹄筋","szhshshdhdpdzszsphdphdpzhhzp+tixjin","tj",0],["蹄膀","szhshshdhdpdzszspzhhdhdpdzdhzp+tixbangv","tb",0]])

@@ -1,0 +1,1 @@
+W("鳖",[["鳖状","dpszspnphpnpzszhshhdhshpnd+biezhuangq","bz",0],["鳖甲","dpszspnphpnpzszhshhszhhs+biejiav","bj",0],["鳖精","dpszspnphpnpzszhshhdphspnhhshszhh+biejing","bj",0],["鳖肉","dpszspnphpnpzszhshhszpnpn+bierouq","br",0],["鳖裙","dpszspnphpnpzszhshhdzspnzhhpszh+biequnx","bq",0],["鳖边","dpszspnphpnpzszhshhzpdzn+biebian","bb",0],["鳖鱼","dpszspnphpnpzszhshhpzszhshh+bieyux","by",0]])

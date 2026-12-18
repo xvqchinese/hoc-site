@@ -1,0 +1,1 @@
+W("缚",[["缚鸡之力","zzhhszhhsdhsdznpzdzhdznzp+fuqjizhiliq","fjzl",0],["缚起来","zzhhszhhsdhsdhshshpnzhzhdphspn+fuqqivlaix","fql",0],["缚住","zzhhszhhsdhsdpsdhhsh+fuqzhuq","fz",0],["缚成","zzhhszhhsdhsdhpzzpd+fuqchengx","fc",0],["缚紧","zzhhszhhsdhsdssznzzdspn+fuqjinv","fj",0]])

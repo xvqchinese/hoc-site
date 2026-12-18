@@ -1,0 +1,1 @@
+W("蒐",[["蒐录","hsspszhhpzzdzhhsdhpn+souluq","sl",0],["蒐求","hsspszhhpzzdhsdhpnd+souqiux","sq",0],["蒐罗","hsspszhhpzzdszsshpzd+souluox","sl",0],["蒐证","hsspszhhpzzddzhshsh+souzhengq","sz",0],["蒐购","hsspszhhpzzdszpnpzzd+sougouq","sg",0],["蒐集","hsspszhhpzzdpsdhhhshhspn+soujix","sj",0]])

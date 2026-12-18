@@ -1,0 +1,1 @@
+W("笛",[["笛子曲","phdphdszhshzshszhssh+dixziiqu","dzq",0],["笛声","phdphdszhshhshzshp+dixsheng","ds",0],["笛子","phdphdszhshzsh+dixzii","dz",0],["笛手","phdphdszhshphhs+dixshouv","ds",0],["笛管","phdphdszhshphdphdddzszhzh+dixguanv","dg",0],["笛膜","phdphdszhshpzhhhssszhhhpn+dixmox","dm",0],["笛音","phdphdszhshdhdphszhh+dixyin","dy",0]])

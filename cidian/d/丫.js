@@ -1,0 +1,1 @@
+W("丫",[["丫头","dpsddhpn+yatouu","yt",1652],["丫丫币","dpsdpspszs+yayabiq","yyb",0],["丫头帮","dpsddhpnhhhpzsszs+yatouubang","ytb",0],["丫巴儿","dpszshzpz+yabaerx","ybe",0],["丫丫","dpsdps+yaya","yy",0],["丫子","dpszsh+yazii","yz",0],["丫杈","dpshspnznd+yachaq","yc",0],["丫环","dpshhshhpsn+yahuanx","yh",0],["丫鬟","dpshshhhzdpppszsshhszhpzpn+yahuanx","yh",0]])

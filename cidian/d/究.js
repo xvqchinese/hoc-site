@@ -1,0 +1,1 @@
+W("究",[["究竟","ddzpnpzdhdphszhhpz+jiujingq","jj",3981],["究根儿","ddzpnpzhspnzhhzpnpz+jiugenerx","jge",0],["究办","ddzpnpzzpdd+jiubanq","jb",0],["究根","ddzpnpzhspnzhhzpn+jiugen","jg",0],["究洁","ddzpnpzddhhshszh+jiujiex","jj",0],["究诘","ddzpnpzdzhshszh+jiujiex","jj",0],["究问","ddzpnpzdszszh+jiuwenq","jw",0]])

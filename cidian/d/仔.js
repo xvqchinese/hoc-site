@@ -1,0 +1,1 @@
+W("仔",[["仔细","pszshzzhszhsh+zivxiq","zx",2997],["仔兽","pszshdpszhshhszh+zaivshouq","zs",0],["仔密","pszshddzdzdpdszs+zivmiq","zm",0],["仔猪","pszshpzphshpszhh+zivzhu","zz",0],["仔畜","pszshdhzzdszhsh+zivchuq","zc",0],["仔肩","pszshdzhpszhh+zijian","zj",0],["仔鱼","pszshpzszhshh+zivyux","zy",0],["仔鸡","pszshznpzdzh+zivji","zj",0]])

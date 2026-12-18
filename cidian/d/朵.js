@@ -1,0 +1,1 @@
+W("朵",[["朵颐大嚼","pzhspnhsszhszhpszpnhpnszhpddpszsshzhhzdhsd+duovyixdaqjiaox","dydj",0],["朵朵开","pzhspnpzhspnhhps+duovduovkai","ddk",0],["朵玫瑰","pzhspnhhshphpnhhshpszhhpzzd+duovmeixgui","dmg",0],["朵儿","pzhspnpz+duoverx","de",0],["朵朵","pzhspnpzhspn+duovduov","dd",0],["朵花","pzhspnhsspspz+duovhua","dh",0],["朵颐","pzhspnhsszhszhpszpn+duovyix","dy",0]])

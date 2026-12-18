@@ -1,0 +1,1 @@
+W("孺",[["孺子可教","zshhdzsddddhpszsszshhszhshshpzshphpn+ruxzivkevjiaoq","rzkj",0],["孺子婴","zshhdzsddddhpszsszshszpnszpnzph+ruxziiying","rzy",0],["孺子牛","zshhdzsddddhpszsszshphhs+ruxziiniux","rzn",0],["孺人","zshhdzsddddhpszsspn+ruxrenx","rr",0],["孺子","zshhdzsddddhpszsszsh+ruxzii","rz",0]])

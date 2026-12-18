@@ -1,0 +1,1 @@
+W("咧",[["咧嘴一笑","szhhpzdssszhshshpzpzpzhhshphdphdphpn+lievzuivyixiaoq","lzyx",0],["咧开嘴笑","szhhpzdsshhpsszhshshpzpzpzhhsphdphdphpn+lievkaizuivxiaoq","lkzx",0],["咧咧嘴","szhhpzdssszhhpzdssszhshshpzpzpzhhs+lieliezuiv","llz",0],["咧咧","szhhpzdssszhhpzdss+lielie","ll",0],["咧嘴","szhhpzdssszhshshpzpzpzhhs+lievzuiv","lz",0],["咧开","szhhpzdsshhps+lievkai","lk",0]])

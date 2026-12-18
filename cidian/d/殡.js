@@ -1,0 +1,1 @@
+W("殡",[["殡仪馆","hpzdddzpshshpnpsdpnpzzddzszhzh+binqyixguanv","byg",0],["殡仪","hpzdddzpshshpnpsdpn+binqyix","by",0],["殡殓","hpzdddzpshshpnhpzdpnhddph+binqlianq","bl",0],["殡葬","hpzdddzpshshpnhsshpzdpzhps+binqzangq","bz",0],["殡车","hpzdddzpshshpnhzhs+binqche","bc",0]])

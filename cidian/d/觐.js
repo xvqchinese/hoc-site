@@ -1,0 +1,1 @@
+W("觐",[["觐礼","hsshszhhhshszpzdzsdz+jinqliv","jl",0],["觐见","hsshszhhhshszpzszpz+jinqjianq","jj",0],["觐谒","hsshszhhhshszpzdzszhhpzpnz+jinqyeq","jy",0]])

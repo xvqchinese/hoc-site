@@ -1,0 +1,1 @@
+W("喀",[["喀期特","szhddzpznszhhsshhhpnpzhhphshhshhsd+kaqiteq","kqt",0],["喀秋莎","szhddzpznszhphspndppnhssddhspnp+kaqiusha","kqs",0],["喀吧","szhddzpznszhszhzshz+kaba","kb",0],["喀哒","szhddzpznszhszhhpndzn+kadax","kd",0],["喀嚓","szhddzpznszhszhddzpzddznhhspn+kacha","kc",0]])

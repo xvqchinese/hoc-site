@@ -1,0 +1,1 @@
+W("傣",[["傣乡","pshhhpnsdhpnzzp+daivxiang","dx",0],["傣剧","pshhhpnsdhpnzhphsszhss+daivjuq","dj",0],["傣历","pshhhpnsdhpnhpzp+daivliq","dl",0],["傣族","pshhhpnsdhpndhzpphphhpn+daivzux","dz",0]])

@@ -1,0 +1,1 @@
+W("怔",[["怔住","ddshshshpsdhhsh+zhengqzhuq","zz",0],["怔忡","ddshshshddsszhs+zhengchong","zc",0],["怔忪","ddshshshddspnzd+zhengzhong","zz",0],["怔怔","ddshshshddshshsh+zhengzheng","zz",0],["怔营","ddshshshhssdzszhszh+zhengyingx","zy",0]])

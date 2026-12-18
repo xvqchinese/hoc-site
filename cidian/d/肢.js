@@ -1,0 +1,1 @@
+W("肢",[["肢体冲突","pzhhhsznpshspnhdhszhsddzpnhpnd+zhitivchongtu","ztct",0],["肢残人","pzhhhsznhpzdhhzpdpn+zhicanxrenx","zcr",0],["肢体","pzhhhsznpshspnh+zhitiv","zt",0],["肢势","pzhhhsznhshpzdzp+zhishiq","zs",0],["肢残","pzhhhsznhpzdhhzpd+zhicanx","zc",0],["肢窝","pzhhhsznddzpnszhszpn+zhiwo","zw",0],["肢解","pzhhhsznpzpzhhszpphhs+zhijiev","zj",0],["肢骨","pzhhhsznszzdzszhh+zhiguv","zg",0]])

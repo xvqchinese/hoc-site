@@ -1,0 +1,1 @@
+W("酯",[["酯交换","hszpzhhpzszhhdhpnpnhshpzszhpn+zhivjiaohuanq","zjh",0],["酯类","hszpzhhpzszhhdphspnhpn+zhivleiq","zl",0],["酯酶","hszpzhhpzszhhhszpzhhphzzdhd+zhivmeix","zm",0]])

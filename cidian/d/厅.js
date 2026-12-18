@@ -1,0 +1,1 @@
+W("厅",[["厅事","hphshszhzhhs+tingshiq","ts",0],["厅堂","hphssdpdzszhhsh+tingtangx","tt",0],["厅子","hphszsh+tingzii","tz",0],["厅局","hphszhpzszh+tingjux","tj",0],["厅房","hphsdzhpdhzp+tingfangx","tf",0],["厅里","hphsszhhshh+tingliv","tl",0]])

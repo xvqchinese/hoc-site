@@ -1,0 +1,1 @@
+W("杖",[["杖刑","hspnhpnhhpsss+zhangqxingx","zx",0],["杖子","hspnhpnzsh+zhangqzii","zz",0],["杖履相从","hspnhpnzhpppsphszhhpznhspnszhhhpnpn+zhangqlvvxiangcongx","zlxc",0],["杖履纵横","hspnhpnzhpppsphszhhpznzzhpnpnhspnhsshszhshpn+zhangqlvvzongqhengx","zlzh",0]])

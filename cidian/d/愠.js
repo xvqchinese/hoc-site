@@ -1,0 +1,1 @@
+W("愠",[["愠怒","ddsszhhszsshzphzndzdd+yunqnuq","yn",0],["愠色","ddsszhhszsshpzzshz+yunqseq","ys",0]])

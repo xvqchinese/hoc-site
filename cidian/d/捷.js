@@ -1,0 +1,1 @@
+W("捷",[["捷报频传","hshhzhhshpnhshzsznshshspphpszpnpshhzd+jiexbaoqpinxchuanx","jbpc",0],["捷足先得","hshhzhhshpnszhshpnphshpzppsszhhhhsd+jiexzuxxiandex","jzxd",0],["捷足先登","hshhzhhshpnszhshpnphshpzzdppnhszhdph+jiexzuxxiandeng","jzxd",0],["捷径","hshhzhhshpnppszdhsh+jiexjingq","jj",0],["捷报","hshhzhhshpnhshzszn+jiexbaoq","jb",0]])

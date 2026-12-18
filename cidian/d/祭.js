@@ -1,0 +1,1 @@
+W("祭",[["祭祀","pzddznhhspndzsdzhz+jiqsiq","js",2014],["祭坛","pzddznhhspnhshhhzd+jiqtanx","jt",0],["祭奠","pzddznhhspndphszpzhhhpn+jiqdianq","jd",0],["祭文","pzddznhhspndhpn+jiqwenx","jw",0],["祭灶","pzddznhhspndppnhsh+jiqzaoq","jz",0],["祭礼","pzddznhhspndzsdz+jiqliv","jl",0]])

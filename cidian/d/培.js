@@ -1,0 +1,1 @@
+W("培",[["培养","hshdhdphszhdphhhpnps+peixyangv","py",5850],["培训","hshdhdphszhdzpss+peixxunq","px",4676],["培育","hshdhdphszhdhzdszhh+peixyuq","py",1177],["培养基","hshdhdphszhdphhhpnpshsshhhpnhsh+peixyangvji","pyj",0],["培修","hshdhdphszhpsspznppp+peixxiu","px",0],["培土","hshdhdphszhhsh+peixtuv","pt",0],["培植","hshdhdphszhhspnhsszhhhh+peixzhix","pz",0]])

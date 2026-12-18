@@ -1,0 +1,1 @@
+W("韭",[["韭菜子","shhhshhhhhsspddphspnzsh+jiuvcaiqzii","jcz",0],["韭菜花","shhhshhhhhsspddphspnhsspspz+jiuvcaiqhua","jch",0],["韭菜苗","shhhshhhhhsspddphspnhssszhsh+jiuvcaiqmiaox","jcm",0],["韭子","shhhshhhhzsh+jiuvzii","jz",0],["韭芽","shhhshhhhhsshzsp+jiuvyax","jy",0],["韭菜","shhhshhhhhsspddphspn+jiuvcaiq","jc",0],["韭黄","shhhshhhhhsshszhshpn+jiuvhuangx","jh",0]])

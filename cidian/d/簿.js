@@ -1,0 +1,1 @@
+W("簿",[["簿册","phdphdddhhszhhsdhsdpzpzh+buqceq","bc",0],["簿子","phdphdddhhszhhsdhsdzsh+buqzii","bz",0],["簿籍","phdphdddhhszhhsdhsdphdphdhhhspnhsshszhh+buqjix","bj",0],["簿记","phdphdddhhszhhsdhsddzzhz+buqjiq","bj",0]])

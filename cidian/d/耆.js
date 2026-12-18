@@ -1,0 +1,1 @@
+W("耆",[["耆年硕德","hshppzszhhphhshshpszhhpszpnppshsszsshhdzdd+qixnianxshuoqdex","qnsd",0],["耆德硕老","hshppzszhhppshsszsshhdzddhpszhhpszpnhshppz+qixdexshuoqlaov","qdsl",0],["耆宿","hshppzszhhddzpshpszhh+qixsuq","qs",0],["耆绅","hshppzszhhzzhszhhs+qixshen","qs",0],["耆老","hshppzszhhhshppz+qixlaov","ql",0]])

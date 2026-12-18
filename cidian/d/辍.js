@@ -1,0 +1,1 @@
+W("辍",[["辍毫栖牍","hzshznznznzndhszhdzphhzhspnhszpzhpshzhszddhpn+chuoqhaoxqidux","chqd",0],["辍学","hzshznznznznddpdzzsh+chuoqxuex","cx",0],["辍演","hzshznznznznddhddzhszhshpn+chuoqyanv","cy",0],["辍笔","hzshznznznznphdphdphhz+chuoqbiv","cb",0],["辍耕","hzshznznznznhhhspnhhps+chuoqgeng","cg",0]])

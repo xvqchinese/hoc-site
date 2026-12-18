@@ -1,0 +1,1 @@
+W("些",[["些个","shshpzhhpns+xiegeq","xg",0],["些子","shshpzhhzsh+xiezii","xz",0],["些小","shshpzhhspn+xiexiaov","xx",0],["些微","shshpzhhppsszshpzphpn+xiewei","xw",0],["些许","shshpzhhdzphhs+xiexuv","xx",0],["些须","shshpzhhppphpszpn+xiexu","xx",0]])

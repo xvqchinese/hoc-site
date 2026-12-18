@@ -1,0 +1,1 @@
+W("痈",[["痈疮","dhpdhpzhhsdhpdhpnzz+yongchuang","yc",0],["痈疽","dhpdhpzhhsdhpdhszhhh+yongju","yj",0],["痈肿","dhpdhpzhhspzhhszhs+yongzhongv","yz",0]])

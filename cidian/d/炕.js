@@ -1,0 +1,1 @@
+W("炕",[["炕桌儿","dppndhpzshszhhhspnpz+kangqzhuoerx","kze",0],["炕头","dppndhpzddhpn+kangqtoux","kt",0],["炕席","dppndhpzdhphsshszs+kangqxix","kx",0],["炕梢","dppndhpzhspnsdpszhh+kangqshao","ks",0]])

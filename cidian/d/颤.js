@@ -1,0 +1,1 @@
+W("颤",[["颤抖","dhszszhhszhhhhpszpnhshddhs+chanqdouv","cd",873],["颤巍巍","dhszszhhszhhhhpszpnszsphspnzphpszhhpzzdszsphspnzphpszhhpzzd+chanqweiwei","cww",0],["颤动","dhszszhhszhhhhpszpnhhzdzp+chanqdongq","cd",0],["颤悠","dhszszhhszhhhhpszpnpssphpndzdd+chanqyou","cy",0],["颤栗","dhszszhhszhhhhpszpnhszsshhspn+zhanqliq","zl",0],["颤音","dhszszhhszhhhhpszpndhdphszhh+chanqyin","cy",0]])

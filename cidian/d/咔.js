@@ -1,0 +1,1 @@
+W("咔",[["咔叽","szhshhsdszhpz+kaji","kj",0],["咔吧","szhshhsdszhzshz+kabaa","kb",0],["咔哒","szhshhsdszhhpndzn+kadax","kd",0],["咔唑","szhshhsdszhpnpnhsh+kazuoq","kz",0],["咔啉","szhshhsdszhhspnhspn+kalinx","kl",0],["咔嚓","szhshhsdszhddzpzddznhhspn+kacha","kc",0]])

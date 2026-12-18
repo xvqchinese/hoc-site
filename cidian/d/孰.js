@@ -1,0 +1,1 @@
+W("孰",[["孰与","dhszhzshpzdhzh+shuxyuv","sy",0],["孰料","dhszhzshpzddphspnddhs+shuxliaoq","sl",0],["孰知","dhszhzshpzdphhpnszh+shuxzhi","sz",0],["孰谓","dhszhzshpzddzszhshszhh+shuxweiq","sw",0]])

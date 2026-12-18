@@ -1,0 +1,1 @@
+W("俱",[["俱乐部","psszhhhhpnpzspndhdphszhzs+juqleqbuq","jlb",1958],["俱收并蓄","psszhhhhpnzsphpndphhpshssdhzzdszhsh+juqshoubingqxuq","jsbx",0],["俱佳","psszhhhhpnpshshhsh+juqjia","jj",0],["俱全","psszhhhhpnpnhhsh+juqquanx","jq",0],["俱备","psszhhhhpnpznszhsh+juqbeiq","jb",0],["俱往","psszhhhhpnppsdhhsh+juqwangv","jw",0]])

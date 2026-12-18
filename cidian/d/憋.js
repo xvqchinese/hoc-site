@@ -1,0 +1,1 @@
+W("憋",[["憋住","dpszspnphpndzddpsdhhsh+biezhuq","bz",0],["憋死","dpszspnphpndzddhpzdpz+biesiv","bs",0],["憋气","dpszspnphpndzddphhz+bieqiq","bq",0],["憋足","dpszspnphpndzddszhshpn+biezux","bz",0],["憋闷","dpszspnphpndzdddszdzdd+biemenq","bm",0]])

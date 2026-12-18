@@ -1,0 +1,1 @@
+W("绽",[["绽出","zzhddzhshpnzsszs+zhanqchu","zc",0],["绽开","zzhddzhshpnhhps+zhanqkai","zk",0],["绽放","zzhddzhshpndhzpphpn+zhanqfangq","zf",0],["绽破","zzhddzhshpnhpszhzpszn+zhanqpoq","zp",0],["绽裂","zzhddzhshpnhpzdssdhpzpn+zhanqlieq","zl",0]])

@@ -1,0 +1,1 @@
+W("牲",[["牲口棚","phshphhshszhhspnpzhhpzhh+shengkouvpengx","skp",0],["牲口","phshphhshszh+shengkouv","sk",0],["牲犊","phshphhshphshhszddhpn+shengdux","sd",0],["牲畜","phshphhshdhzzdszhsh+shengchuq","sc",0],["牲礼","phshphhshdzsdz+shengliv","sl",0],["牲粉","phshphhshdphspnpnzp+shengfenv","sf",0]])

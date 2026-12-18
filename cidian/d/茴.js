@@ -1,0 +1,1 @@
+W("茴",[["茴香霉素","hssszszhhphspnszhhhdzsddddphzzdhdhhshzzdspn+huixxiangmeixsuq","hxms",0],["茴香油","hssszszhhphspnszhhddhszhsh+huixxiangyoux","hxy",0],["茴香豆","hssszszhhphspnszhhhszhdph+huixxiangdouq","hxd",0],["茴香","hssszszhhphspnszhh+huixxiang","hx",0]])

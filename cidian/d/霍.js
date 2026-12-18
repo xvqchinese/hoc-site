@@ -1,0 +1,1 @@
+W("霍",[["霍然而愈","hdzsddddpsdhhhshpzddhpndddddhpszsspnhszhhssdzdd+huoqranxerxyuq","hrey",0],["霍乱","hdzsddddpsdhhhshphsszhz+huoqluanq","hl",0],["霍地","hdzsddddpsdhhhshhshzsz+huoqdiq","hd",0],["霍然","hdzsddddpsdhhhshpzddhpnddddd+huoqranx","hr",0],["霍闪","hdzsddddpsdhhhshdszpn+huoqshanv","hs",0],["霍霍","hdzsddddpsdhhhshhdzsddddpsdhhhsh+huoqhuoq","hh",0]])

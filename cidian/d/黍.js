@@ -1,0 +1,1 @@
+W("黍",[["黍油麦秀","phspnpnsdhpnddhszhshhhshpznphspnzp+shuvyouxmaiqxiuq","symx",0],["黍离麦秀","phspnpnsdhpndhpnzsszzdhhshpznphspnzp+shuvlixmaiqxiuq","slmx",0],["黍秀宫庭","phspnpnsdhpnphspnzpddzszhszhdhpphshzn+shuvxiuqgongtingx","sxgt",0],["黍子","phspnpnsdhpnzsh+shuvzii","sz",0],["黍米","phspnpnsdhpndphspn+shuvmiv","sm",0]])

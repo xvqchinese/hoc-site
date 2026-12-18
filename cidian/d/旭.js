@@ -1,0 +1,1 @@
+W("旭",[["旭日东升","pzszhhszhhhzspnphps+xuqriqdongsheng","xrds",0],["旭日初升","pzszhhszhhdzspnzpphps+xuqriqchusheng","xrcs",0],["旭日小学","pzszhhszhhspnddpdzzsh+xuqriqxiaovxuex","xrxx",0],["旭日升","pzszhhszhhphps+xuqriqsheng","xrs",0],["旭东","pzszhhhzspn+xuqdong","xd",0],["旭光","pzszhhsdphpz+xuqguang","xg",0],["旭川","pzszhhpss+xuqchuan","xc",0],["旭日","pzszhhszhh+xuqriq","xr",0]])

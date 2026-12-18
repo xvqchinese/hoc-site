@@ -1,0 +1,1 @@
+W("庶",[["庶乎","dhphsshddddpdphs+shuqhu","sh",0],["庶人","dhphsshddddpn+shuqrenx","sr",0],["庶几","dhphsshddddpz+shuqjiv","sj",0],["庶出","dhphsshddddzsszs+shuqchu","sc",0],["庶务","dhphsshddddpznzp+shuqwuq","sw",0],["庶母","dhphsshddddzzdhd+shuqmuv","sm",0],["庶民","dhphsshddddzhzhz+shuqminx","sm",0]])

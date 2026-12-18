@@ -1,0 +1,1 @@
+W("厘",[["厘米","hpszhhshhdphspn+lixmiv","lm",3894],["厘米波","hpszhhshhdphspnddhzpszn+lixmivbo","lmb",0],["厘定","hpszhhshhddzhshpn+lixdingq","ld",0],["厘正","hpszhhshhhshsh+lixzhengq","lz",0],["厘金","hpszhhshhpnhhsdph+lixjin","lj",0]])

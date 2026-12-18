@@ -1,0 +1,1 @@
+W("犒",[["犒赏三军","phshdhszhszszhsdpdzszhszpnhhhdzhzhs+kaoqshangvsanjun","kssj",0],["犒赏法","phshdhszhszszhsdpdzszhszpnddhhshzd+kaoqshangvfav","ksf",0],["犒军","phshdhszhszszhdzhzhs+kaoqjun","kj",0],["犒劳","phshdhszhszszhhssdzzp+kaoqlaox","kl",0],["犒赏","phshdhszhszszhsdpdzszhszpn+kaoqshangv","ks",0]])

@@ -1,0 +1,1 @@
+W("卟",[["卟啉原","szhsdszhhspnhspnhppszhhspn+buvlinxyuanx","bly",0],["卟吩","szhsdszhpnzp+buvfen","bf",0]])

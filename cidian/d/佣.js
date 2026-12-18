@@ -1,0 +1,1 @@
+W("佣",[["佣工","pspzhhshsh+yonggong","yg",0],["佣金","pspzhhspnhhsdph+yongqjin","yj",0],["佣钱","pspzhhsphhhzhhzpd+yongqqianx","yq",0],["佣中佼佼","pspzhhsszhspsdhpnpnpsdhpnpn+yongqzhongjiaovjiaov","yzjj",0]])

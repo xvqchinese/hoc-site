@@ -1,0 +1,1 @@
+W("壤",[["壤中流","hshdhszhszhhhsshpzpnszhsddhdhzdpsz+rangvzhongliux","rzl",0],["壤土","hshdhszhszhhhsshpzpnhsh+rangvtuv","rt",0],["壤塘","hshdhszhszhhhsshpzpnhshdhpzhhsszh+rangvtangx","rt",0]])

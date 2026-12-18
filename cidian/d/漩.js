@@ -1,0 +1,1 @@
+W("漩",[["漩涡星云","ddhdhzpphzshpnddhszhszpnszhhphhshhhzd+xuanxwoxingyunx","xwxy",0],["漩流","ddhdhzpphzshpnddhdhzdpsz+xuanxliux","xl",0],["漩涡","ddhdhzpphzshpnddhszhszpn+xuanxwo","xw",0],["漩起","ddhdhzpphzshpnhshshpnzhz+xuanxqiv","xq",0],["漩风","ddhdhzpphzshpnpzpn+xuanxfeng","xf",0]])

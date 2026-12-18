@@ -1,0 +1,1 @@
+W("湄",[["湄公河","ddhzshpszhhhpnzdddhhszhs+meixgonghex","mgh",0],["湄洲岛","ddhzshpszhhhddhdpdsdspzdzszs+meixzhoudaov","mzd",0],["湄洲湾","ddhzshpszhhhddhdpdsdsddhdhsspnzhz+meixzhouwan","mzw",0],["湄州","ddhzshpszhhhdpdsds+meixzhou","mz",0]])

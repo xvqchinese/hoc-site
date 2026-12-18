@@ -1,0 +1,1 @@
+W("术",[["术士","hspndhsh+shuqshiq","ss",0],["术科","hspndphspnddhs+shuqke","sk",0],["术语","hspnddzhszhszh+shuqyuv","sy",0]])

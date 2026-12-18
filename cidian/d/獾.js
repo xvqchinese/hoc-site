@@ -1,0 +1,1 @@
+W("獾",[["獾油","pzphssszhszhpsdhhhshddhszhsh+huanyoux","hy",0],["獾猪","pzphssszhszhpsdhhhshpzphshpszhh+huanzhu","hz",0]])

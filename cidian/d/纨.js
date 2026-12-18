@@ -1,0 +1,1 @@
+W("纨",[["纨绔子弟","zzhpzdzzhhpnhhzzshdpzhzsp+wanxkuqzivdiq","wkzd",0],["纨袴膏粱","zzhpzddzspnhpnhhzdhszhdzszhszhhddhzpdddphspn+wanxkuqgaoliangx","wkgl",0],["纨扇","zzhpzddzhpzdhzdh+wanxshanq","ws",0],["纨绔","zzhpzdzzhhpnhhz+wanxkuq","wk",0],["纨袴","zzhpzddzspnhpnhhz+wanxkuq","wk",0],["纨裤","zzhpzddzspndhphzhs+wanxkuq","wk",0]])

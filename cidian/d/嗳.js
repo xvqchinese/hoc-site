@@ -1,0 +1,1 @@
+W("嗳",[["嗳声叹气","szhpddpdzhpznhshzshpszhznphhz+aiqshengtanqqiq","astq",0],["嗳气","szhpddpdzhpznphhz+aiqqiq","aq",0],["嗳酸","szhpddpdzhpznhszpzhhzdpnpzn+aivsuan","as",0]])

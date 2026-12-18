@@ -1,0 +1,1 @@
+W("懂",[["懂得","ddshssphszhhshhppsszhhhhsd+dongvdee","dd",2185],["懂人意","ddshssphszhhshhpndhdphszhhdzdd+dongvrenxyiq","dry",0],["懂事","ddshssphszhhshhhszhzhhs+dongvshiq","ds",0],["懂吗","ddshssphszhhshhszhzzh+dongvmaa","dm",0],["懂法","ddshssphszhhshhddhhshzd+dongvfav","df",0],["懂行","ddshssphszhhshhppshhs+dongvhangx","dh",0]])

@@ -1,0 +1,1 @@
+W("族",[["族人","dhzpphphhpnpn+zuxrenx","zr",0],["族权","dhzpphphhpnhspnzn+zuxquanx","zq",0],["族谱","dhzpphphhpndzdphssdphszhh+zuxpuv","zp",0],["族长","dhzpphphhpnphzn+zuxzhangv","zz",0]])

@@ -1,0 +1,1 @@
+W("宛",[["宛如","ddzpzdzzzphszh+wanvrux","wr",1025],["宛转悠扬","ddzpzdzzhzshhhzdpssphpndzddhshzpp+wanvzhuanvyouyangx","wzyy",0],["宛转蛾眉","ddzpzdzzhzshhhzdszhshdphshzpdzshpszhhh+wanvzhuanvexmeix","wzem",0],["宛似","ddzpzdzzpszdpn+wanvsiq","ws",0],["宛然","ddzpzdzzpzddhpnddddd+wanvranx","wr",0],["宛若","ddzpzdzzhsshpszh+wanvruoq","wr",0],["宛转","ddzpzdzzhzshhhzd+wanvzhuanv","wz",0]])

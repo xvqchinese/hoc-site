@@ -1,0 +1,1 @@
+W("诫",[["诫勉","dzhhpszpdpzszhpzzp+jieqmianv","jm",0],["诫律","dzhhpszpdppszhhhhs+jieqlvq","jl",0],["诫斥","dzhhpszpdpphsd+jieqchiq","jc",0]])

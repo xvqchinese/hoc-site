@@ -1,0 +1,1 @@
+W("薯",[["薯莨绸","hssszsshhshpszhhhssdzhhzpnzzhpzhshszh+shuvliangxchoux","slc",0],["薯片","hssszsshhshpszhhpshz+shuvpianq","sp",0],["薯类","hssszsshhshpszhhdphspnhpn+shuvleiq","sl",0],["薯莨","hssszsshhshpszhhhssdzhhzpn+shuvliangx","sl",0],["薯蓣","hssszsshhshpszhhhsszdzshpszpn+shuvyuq","sy",0],["薯藤","hssszsshhshpszhhhsspzhhdphhpnsdhpn+shuvtengx","st",0]])

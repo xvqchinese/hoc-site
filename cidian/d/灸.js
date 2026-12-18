@@ -1,0 +1,1 @@
+W("灸",[["灸艾分痛","pzndppnhsspnpnzpdhpdhzdszhhs+jiuvaiqfentongq","jaft",0],["灸法","pzndppnddhhshzd+jiuvfav","jf",0]])

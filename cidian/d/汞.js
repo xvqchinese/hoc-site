@@ -1,0 +1,1 @@
+W("汞",[["汞量法","hshszpnszhhhszhhshhddhhshzd+gongvliangqfav","glf",0],["汞柱","hshszpnhspndhhsh+gongvzhuq","gz",0],["汞液","hshszpnddhdhpspzdn+gongvyeq","gy",0],["汞灯","hshszpndppnhs+gongvdeng","gd",0]])

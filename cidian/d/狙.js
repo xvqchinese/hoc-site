@@ -1,0 +1,1 @@
+W("狙",[["狙公","pzpszhhhpnzd+jugong","jg",0],["狙击","pzpszhhhhhszs+juji","jj",0],["狙诈","pzpszhhhdzphshh+juzhaq","jz",0]])

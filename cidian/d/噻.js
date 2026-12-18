@@ -1,0 +1,1 @@
+W("噻",[["噻烯霉素","szhddzhhsshpnhshdppnpnhpszshdzsddddphzzdhdhhshzzdspn+saiximeixsuq","sxms",0],["噻吩","szhddzhhsshpnhshszhpnzp+saifen","sf",0],["噻唑","szhddzhhsshpnhshszhpnpnhsh+saizuoq","sz",0],["噻嗪","szhddzhhsshpnhshszhhhhpnphspn+saiqinx","sq",0]])

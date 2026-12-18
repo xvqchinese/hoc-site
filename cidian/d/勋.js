@@ -1,0 +1,1 @@
+W("勋",[["勋章","szhszpnzpdhdphszhhhs+xunzhang","xz",1004],["勋业","szhszpnzpssdph+xunyeq","xy",0],["勋劳","szhszpnzphssdzzp+xunlaox","xl",0],["勋爵","szhszpnzppddpszsshzhhzdhsd+xunjuex","xj",0],["勋绩","szhszpnzpzzhhhshszpn+xunjiq","xj",0],["勋衔","szhszpnzpppsphhhzhhs+xunxianx","xx",0]])

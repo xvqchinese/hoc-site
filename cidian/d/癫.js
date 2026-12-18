@@ -1,0 +1,1 @@
+W("癫",[["癫痫病","dhpdhhsszhhhhpnhpszpndhpdhdszhspndhpdhhszpn+dianxianxbingq","dxb",0],["癫子","dhpdhhsszhhhhpnhpszpnzsh+dianzii","dz",0],["癫狂","dhpdhhsszhhhhpnhpszpnpzphhsh+diankuangx","dk",0],["癫痫","dhpdhhsszhhhhpnhpszpndhpdhdszhspn+dianxianx","dx",0]])

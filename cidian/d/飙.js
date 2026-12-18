@@ -1,0 +1,1 @@
+W("飙",[["飙举电至","hpndhpndhpndpzpnddphpnhhsszhhzhzdhsh+biaojuvdianqzhiq","bjdz",0],["飙发电举","hpndhpndhpndpzpnzpzndszhhzddphpnhhs+biaofadianqjuv","bfdj",0],["飙升","hpndhpndhpndpzpnphps+biaosheng","bs",0],["飙车","hpndhpndhpndpzpnhzhs+biaoche","bc",0],["飙风","hpndhpndhpndpzpnpzpn+biaofeng","bf",0]])

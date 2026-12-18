@@ -1,0 +1,1 @@
+W("睛",[["睛天霹雳","szhhhhhshszhhhhpnhdzsddddzhpszhdhdphhshdzsddddhpzp+jingtianpiliq","jtpl",0],["睛天","szhhhhhshszhhhhpn+jingtian","jt",0],["睛明","szhhhhhshszhhszhhpzhh+jingmingx","jm",0],["睛隆","szhhhhhshszhhzspznhphhsh+jinglongx","jl",0]])

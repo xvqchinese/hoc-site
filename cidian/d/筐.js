@@ -1,0 +1,1 @@
+W("筐",[["筐箧中物","phdphdhhhshzphdphdhhdphpnzszhsphshpzpp+kuangqieqzhongwuq","kqzw",0],["筐头子","phdphdhhhshzddhpnzsh+kuangtouxzii","ktz",0],["筐子","phdphdhhhshzzsh+kuangzii","kz",0],["筐笼","phdphdhhhshzphdphdhpzpd+kuanglongx","kl",0]])

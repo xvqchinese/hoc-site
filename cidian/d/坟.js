@@ -1,0 +1,1 @@
+W("坟",[["坟丘","hshdhpnpshsh+fenxqiu","fq",0],["坟冢","hshdhpndzhpzppdpn+fenxzhongv","fz",0],["坟地","hshdhpnhshzsz+fenxdiq","fd",0],["坟墓","hshdhpnhssszhhhpnhsh+fenxmuq","fm",0],["坟头","hshdhpnddhpn+fenxtoux","ft",0],["坟山","hshdhpnszs+fenxshan","fs",0],["坟岗","hshdhpnszsszpn+fenxgangv","fg",0],["坟茔","hshdhpnhssdzhsh+fenxyingx","fy",0]])

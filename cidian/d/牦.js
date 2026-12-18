@@ -1,0 +1,1 @@
+W("牦",[["牦牛肉","phshphhzphhsszpnpn+maoxniuxrouq","mnr",0],["牦牛","phshphhzphhs+maoxniux","mn",0]])

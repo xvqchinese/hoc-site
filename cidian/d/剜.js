@@ -1,0 +1,1 @@
+W("剜",[["剜肉做疮","ddzpzdzzssszpnpnpshsszhphpndhpdhpnzz+wanrouqzuoqchuang","wrzc",0],["剜肉医疮","ddzpzdzzssszpnpnhphhpnzdhpdhpnzz+wanrouqyichuang","wryc",0],["剜肉成疮","ddzpzdzzssszpnpnhpzzpddhpdhpnzz+wanrouqchengxchuang","wrcc",0],["剜肉生疮","ddzpzdzzssszpnpnphhshdhpdhpnzz+wanrouqshengchuang","wrsc",0],["剜肉补疮","ddzpzdzzssszpnpndzspnsddhpdhpnzz+wanrouqbuvchuang","wrbc",0]])

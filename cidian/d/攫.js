@@ -1,0 +1,1 @@
+W("攫",[["攫为己有","hshszhhhszhhhpsdhhhshzndpzdzhzhpszhh+juexweixjivyouv","jwjy",0],["攫取财富","hshszhhhszhhhpsdhhhshznhsshhhznszpnhspddzhszhszhsh+juexquvcaixfuq","jqcf",0],["攫戾执猛","hshszhhhszhhhpsdhhhshzndzhphpndhshpzdpzpzshszssh+juexliqzhixmengv","jlzm",0],["攫住","hshszhhhszhhhpsdhhhshznpsdhhsh+juexzhuq","jz",0],["攫取","hshszhhhszhhhpsdhhhshznhsshhhzn+juexquv","jq",0]])

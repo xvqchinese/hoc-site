@@ -1,0 +1,1 @@
+W("迄",[["迄今为止","phzdzdpndzdpzdshsh+qiqjinweixzhiv","qjwz",0],["迄今已有","phzdzdpndzzhzhpszhh+qiqjinyivyouv","qjyy",0],["迄未成功","phzdzdhhspnhpzzpdhshzp+qiqweiqchengxgong","qwcg",0],["迄今已","phzdzdpndzzhz+qiqjinyiv","qjy",0],["迄今","phzdzdpndz+qiqjin","qj",0],["迄未","phzdzdhhspn+qiqweiq","qw",0],["迄止","phzdzdshsh+qiqzhiv","qz",0]])

@@ -1,0 +1,1 @@
+W("掳",[["掳掠","hshshzphzzphshdhszhspn+luvlveq","ll",0],["掳走","hshshzphzzphshshpn+luvzouv","lz",0]])

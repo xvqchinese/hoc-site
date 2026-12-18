@@ -1,0 +1,1 @@
+W("忆",[["忆秦娥","ddszhhhpnphspnzphphshzpd+yiqqinxex","yqe",0],["忆及","ddszpzn+yiqjix","yj",0],["忆想","ddszhspnszhhhdzdd+yiqxiangv","yx",0],["忆旧","ddszsszhh+yiqjiuq","yj",0],["忆测","ddszddhszpnss+yiqceq","yc",0],["忆起","ddszhshshpnzhz+yiqqiv","yq",0],["忆苦思甜","ddszhsshsszhszhshdzddphsszhhsshh+yiqkuvsitianx","ykst",0]])

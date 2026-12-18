@@ -1,0 +1,1 @@
+W("恃",[["恃势欺人","ddshshhsdhshpzdzphsshhhpnpzpnpn+shiqshiqqirenx","ssqr",0],["恃勇轻敌","ddshshhsdzdszhhszphzshzdhshphsszhphpn+shiqyongvqingdix","syqd",0],["恃强凌弱","ddshshhsdzhzszhszhshddhhshpnpznzhzdhzhzdh+shiqqiangxlingxruoq","sqlr",0],["恃才傲物","ddshshhsdhsppshhshzpphpnphshpzpp+shiqcaixaoqwuq","scaw",0]])

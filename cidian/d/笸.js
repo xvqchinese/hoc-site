@@ -1,0 +1,1 @@
+W("笸",[["笸箩","phdphdhszhzphdphdszsshpzd+povluox","pl",0],["笸篮","phdphdhszhzphdphdssphdszssh+povlanx","pl",0]])

@@ -1,0 +1,1 @@
+W("罂",[["罂粟壳","szpnszpnphhszshszsshdphspnhshdzpz+yingsuqkex","ysk",0],["罂粟碱","szpnszpnphhszshszsshdphspnhpszhhphszhzpd+yingsuqjianv","ysj",0],["罂粟科","szpnszpnphhszshszsshdphspnphspnddhs+yingsuqke","ysk",0],["罂粟花","szpnszpnphhszshszsshdphspnhsspspz+yingsuqhua","ysh",0],["罂粟","szpnszpnphhszshszsshdphspn+yingsuq","ys",0]])

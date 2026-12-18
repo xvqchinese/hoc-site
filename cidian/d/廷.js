@@ -1,0 +1,1 @@
+W("廷",[["廷杖","phshznhspnhpn+tingxzhangq","tz",1129],["廷争面折","phshznpzzhhshpszsshhhhshpphs+tingxzhengmianqzhex","tzmz",0],["廷德尔","phshznppshsszsshhdzddpzspn+tingxdexerv","tde",0],["廷布","phshznhpszs+tingxbuq","tb",0],["廷根","phshznhspnzhhzpn+tingxgen","tg",0],["廷试","phshzndzhhshzd+tingxshiq","ts",0]])

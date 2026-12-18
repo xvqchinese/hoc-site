@@ -1,0 +1,1 @@
+W("蝎",[["蝎子草","szhshdszhhpzpnzzshhssszhhhs+xieziicaov","xzc",0],["蝎子","szhshdszhhpzpnzzsh+xiezii","xz",0],["蝎虎","szhshdszhhpzpnzshzphzpz+xiehuv","xh",0],["蝎蝎螫螫","szhshdszhhpzpnzszhshdszhhpzpnzhshpspnphpnszhshdhshpspnphpnszhshd+xiexiezhezhe","xxzz",0]])

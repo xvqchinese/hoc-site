@@ -1,0 +1,1 @@
+W("鬣",[["鬣狗","hshhhzdpppzzzszpnhzddzddzpzppzszh+lieqgouv","lg",0],["鬣羚","hshhhzdpppzzzszpnhzddzddzdphhhppndzd+lieqlingx","ll",0],["鬣蜥","hshhhzdpppzzzszpnhzddzddzszhshdhspnpphs+lieqxi","lx",0],["鬣鬃","hshhhzdpppzzzszpnhzddzddzhshhhzdpppddzhhspn+lieqzong","lz",0]])

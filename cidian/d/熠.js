@@ -1,0 +1,1 @@
+W("熠",[["熠熠升起","dppnzdhzdhpszhhdppnzdhzdhpszhhphpshshshpnzhz+yiqyiqshengqiv","yysq",0],["熠熠生辉","dppnzdhzdhpszhhdppnzdhzdhpszhhphhshsdphpzdzhzhs+yiqyiqshenghui","yysh",0],["熠熠闪闪","dppnzdhzdhpszhhdppnzdhzdhpszhhdszpndszpn+yiqyiqshanvshanv","yyss",0],["熠熠","dppnzdhzdhpszhhdppnzdhzdhpszhh+yiqyiq","yy",0],["熠耀","dppnzdhzdhpszhhsdphpzzdhzdhpsdhhhsh+yiqyaoq","yy",0]])

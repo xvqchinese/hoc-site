@@ -1,0 +1,1 @@
+W("蠖",[["蠖屈不伸","szhshdhsspsdhhhshznzhpzsszshpsnpsszhhs+huoqqubuqshen","hqbs",0],["蠖屈求伸","szhshdhsspsdhhhshznzhpzsszshsdhpndpsszhhs+huoqquqiuxshen","hqqs",0]])

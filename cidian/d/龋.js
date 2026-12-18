@@ -1,0 +1,1 @@
+W("龋",[["龋齿","shshpnzspszhszshdshshpnzs+quvchiv","qc",0]])

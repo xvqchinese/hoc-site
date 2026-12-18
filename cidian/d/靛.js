@@ -1,0 +1,1 @@
+W("靛",[["靛颏儿","hhshszhhddzhshpndhzppdhpszpnpz+dianqkeerx","dke",0],["靛紫","hhshszhhddzhshpnshshpzzzdspn+dianqziv","dz",0],["靛蓝","hhshszhhddzhshpnhssssphdszssh+dianqlanx","dl",0],["靛青","hhshszhhddzhshpnhhshszhh+dianqqing","dq",0]])

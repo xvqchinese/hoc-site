@@ -1,0 +1,1 @@
+W("豌",[["豌豆粉","hszhdphddzpzdzzhszhdphdphspnpnzp+wandouqfenv","wdf",0],["豌豆苗","hszhdphddzpzdzzhszhdphhssszhsh+wandouqmiaox","wdm",0],["豌豆荚","hszhdphddzpzdzzhszhdphhsshdphpn+wandouqjiax","wdj",0],["豌豆象","hszhdphddzpzdzzhszhdphpzszhpzpppn+wandouqxiangq","wdx",0],["豌豆黄","hszhdphddzpzdzzhszhdphhsshszhshpn+wandouqhuangx","wdh",0],["豌豆","hszhdphddzpzdzzhszhdph+wandouq","wd",0]])

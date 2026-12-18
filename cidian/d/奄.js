@@ -1,0 +1,1 @@
+W("奄",[["奄奄一息","hpnszhhzhpnszhhzhpszhhhdzdd+yanvyanvyixi","yyyx",0],["奄奄待毙","hpnszhhzhpnszhhzppshshhsdhzpzhpzdpz+yanvyanvdaiqbiq","yydb",0],["奄奄","hpnszhhzhpnszhhz+yanvyanv","yy",0],["奄忽","hpnszhhzpzppdzdd+yanvhu","yh",0],["奄然","hpnszhhzpzddhpnddddd+yanvranx","yr",0]])

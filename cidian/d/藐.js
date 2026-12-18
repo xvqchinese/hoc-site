@@ -1,0 +1,1 @@
+W("藐",[["藐视一切","hsspddpzpppszhhpzdzsdszpzhhzzp+miaovshiqyiqieq","msyq",0],["藐小","hsspddpzpppszhhpzspn+miaovxiaov","mx",0],["藐视","hsspddpzpppszhhpzdzsdszpz+miaovshiq","ms",0]])

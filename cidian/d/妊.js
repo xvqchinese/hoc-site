@@ -1,0 +1,1 @@
+W("妊",[["妊妇","zphphshzphzhh+renqfuq","rf",0],["妊娠","zphphshzphhphhzpn+renqshen","rs",0],["妊孕","zphphshzpzsh+renqyunq","ry",0]])

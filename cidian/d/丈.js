@@ -1,0 +1,1 @@
+W("丈",[["丈夫","hpnhhpn+zhangqfu","zf",4283],["丈人","hpnpn+zhangqrenx","zr",0],["丈母","hpnzzdhd+zhangqmuv","zm",0],["丈量","hpnszhhhszhhshh+zhangqliangx","zl",0],["丈二和尚","hpnhhphspnszhsdpszszh+zhangqerqhexshangq","zehs",0]])

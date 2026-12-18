@@ -1,0 +1,1 @@
+W("褡",[["褡包","dzspnhsspnhszhpzzhz+dabao","db",0],["褡扣","dzspnhsspnhszhhshszh+dakouq","dk",0],["褡背","dzspnhsspnhszhshhpzszhh+dabeiq","db",0],["褡裢","dzspnhsspnhszhdzspnhzhsdzn+dalianx","dl",0]])

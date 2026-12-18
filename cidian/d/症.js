@@ -1,0 +1,1 @@
+W("症",[["症状","dhpdhhshshdhshpnd+zhengqzhuangq","zz",2547],["症候群","dhpdhhshshpsszhphhpnzhhpszhdphhhs+zhengqhouqqunx","zhq",0],["症假群","dhpdhhshshpszhshhzhznzhhpszhdphhhs+zhengqjiavqunx","zjq",0],["症侯","dhpdhhshshpszhphhpn+zhengqhoux","zh",0],["症候","dhpdhhshshpsszhphhpn+zhengqhouq","zh",0],["症变","dhpdhhshshdhsspnzn+zhengqbianq","zb",0],["症结","dhpdhhshshzzhhshszh+zhengjiex","zj",0]])

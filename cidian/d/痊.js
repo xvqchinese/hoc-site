@@ -1,0 +1,1 @@
+W("痊",[["痊愈","dhpdhpnhhshpnhszhhssdzdd+quanxyuq","qy",0]])

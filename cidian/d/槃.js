@@ -1,0 +1,1 @@
+W("槃",[["槃木朽株","ppzdhdpzznhspnhspnhspnhzhspnphhspn+panxmuqxiuvzhu","pmxz",0],["槃根错节","ppzdhdpzznhspnhspnzhhzpnphhhzhsshszhhhsszs+panxgencuoqjiex","pgcj",0]])

@@ -1,0 +1,1 @@
+W("矛",[["矛盾","zdzsppphsszhhh+maoxdunq","md",5456],["矛盾律","zdzsppphsszhhhppszhhhhs+maoxdunqlvq","mdl",0],["矛头","zdzspddhpn+maoxtoux","mt",0],["矛尖","zdzspspnhpn+maoxjian","mj",0],["矛柄","zdzsphspnhszpn+maoxbingv","mb",0]])

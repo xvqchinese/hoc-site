@@ -1,0 +1,1 @@
+W("柜",[["柜上","hspnhzhzshh+guiqshangq","gs",0],["柜台","hspnhzhzzdszh+guiqtaix","gt",0],["柜子","hspnhzhzzsh+guiqzii","gz",0],["柜房","hspnhzhzdzhpdhzp+guiqfangx","gf",0],["柜柳","hspnhzhzhspnpzpzs+guiqliuv","gl",0],["柜橱","hspnhzhzhspnhphszhdphhsd+guiqchux","gc",0]])

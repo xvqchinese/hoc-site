@@ -1,0 +1,1 @@
+W("氖",[["氖气","phhzzpphhz+naivqiq","nq",0],["氖灯","phhzzpdppnhs+naivdeng","nd",0],["氖管","phhzzpphdphdddzszhzh+naivguanv","ng",0]])

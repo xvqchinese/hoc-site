@@ -1,0 +1,1 @@
+W("盥",[["盥洗","pshhszpnzhhszsshddhphshpz+guanqxiv","gx",0],["盥漱","pshhszpnzhhszsshddhhszhspnpzpn+guanqshuq","gs",0]])

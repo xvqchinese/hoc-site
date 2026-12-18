@@ -1,0 +1,1 @@
+W("垮",[["垮台","hshhpnhhzzdszh+kuavtaix","kt",0],["垮向","hshhpnhhzpszszh+kuavxiangq","kx",0],["垮成","hshhpnhhzhpzzpd+kuavchengx","kc",0]])

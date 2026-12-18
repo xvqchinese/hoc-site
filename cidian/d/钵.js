@@ -1,0 +1,1 @@
+W("钵",[["钵头","phhhzhspnhddhpn+botoux","bt",0],["钵子","phhhzhspnhzsh+bozii","bz",0],["钵盂","phhhzhspnhhhsszssh+boyux","by",0],["钵衣","phhhzhspnhdhpzpn+boyi","by",0]])

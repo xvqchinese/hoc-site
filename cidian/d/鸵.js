@@ -1,0 +1,1 @@
+W("鸵",[["鸵鸟政策","pzdzhddzpzpzdzhhshshphpnphdphdhszspn+tuoxniaovzhengqceq","tnzc",0],["鸵鸟","pzdzhddzpzpzdzh+tuoxniaov","tn",0]])

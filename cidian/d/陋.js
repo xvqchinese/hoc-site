@@ -1,0 +1,1 @@
+W("陋",[["陋巷箪瓢","zshszpnzhsshpnzhzphdphddpszhhhshszsshhhspnppzdn+louqxiangqdanpiaox","lxdp",0],["陋室铭","zshszpnzddzhzdhshphhhzpzdszh+louqshiqmingx","lsm",0],["陋习","zshszpnzzdh+louqxix","lx",0],["陋俗","zshszpnzpspnpnszh+louqsux","ls",0],["陋室","zshszpnzddzhzdhsh+louqshiq","ls",0],["陋规","zshszpnzhhpnszpz+louqgui","lg",0]])

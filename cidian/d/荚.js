@@ -1,0 +1,1 @@
+W("荚",[["荚膜多糖","hsshdphpnpzhhhssszhhhpnpzdpzddphspndhpzhhsszh+jiaxmoxduotangx","jmdt",0],["荚果","hsshdphpnszhhhspn+jiaxguov","jg",0],["荚膜","hsshdphpnpzhhhssszhhhpn+jiaxmox","jm",0]])

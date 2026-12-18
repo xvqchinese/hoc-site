@@ -1,0 +1,1 @@
+W("摈",[["摈弃","hshddzpshshpndhzdhps+binqqiq","bq",0],["摈斥","hshddzpshshpnpphsd+binqchiq","bc",0],["摈除","hshddzpshshpnzspnhhspn+binqchux","bc",0]])

@@ -1,0 +1,1 @@
+W("瑙",[["瑙曼","hhshzzzpszpnhszhhszsshzn+naovmanq","nm",0],["瑙鲁","hhshzzzpszpnhpzszhshhszhh+naovluv","nl",0]])

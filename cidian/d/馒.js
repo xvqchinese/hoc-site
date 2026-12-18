@@ -1,0 +1,1 @@
+W("馒",[["馒头","pzzszhhszsshznddhpn+manxtouu","mt",810],["馒头山","pzzszhhszsshznddhpnszs+manxtouushan","mts",0],["馒首","pzzszhhszsshzndphpszhhh+manxshouv","ms",0]])

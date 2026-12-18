@@ -1,0 +1,1 @@
+W("懊",[["懊悔无及","ddspszdphspnhpnddsphzzdhdhhpzpzn+aoqhuivwuxjix","ahwj",0],["懊丧","ddspszdphspnhpnhsdphzpn+aoqsangq","as",0],["懊恨","ddspszdphspnhpnddszhhzpn+aoqhenq","ah",0],["懊恼","ddspszdphspnhpnddsdhpnzs+aoqnaov","an",0],["懊悔","ddspszdphspnhpnddsphzzdhd+aoqhuiv","ah",0],["懊糟","ddspszdphspnhpndphspnhszhsshszhh+aoqzao","az",0]])

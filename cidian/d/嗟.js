@@ -1,0 +1,1 @@
+W("嗟",[["嗟悔无及","szhdphhhphshddsphzzdhdhhpzpzn+jiehuivwuxjix","jhwj",0],["嗟来之食","szhdphhhphshhdphspndznpndzhhzpn+jielaixzhishix","jlzs",0],["嗟叹","szhdphhhphshszhzn+jietanq","jt",0],["嗟悔","szhdphhhphshddsphzzdhd+jiehuiv","jh",0]])

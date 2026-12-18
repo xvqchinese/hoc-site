@@ -1,0 +1,1 @@
+W("诠",[["诠才末学","dzpnhhshhsphhspnddpdzzsh+quanxcaixmoqxuex","qcmx",0],["诠次","dzpnhhshdhpzpn+quanxciq","qc",0],["诠注","dzpnhhshddhdhhsh+quanxzhuq","qz",0],["诠释","dzpnhhshpdphspnznhhs+quanxshiq","qs",0]])

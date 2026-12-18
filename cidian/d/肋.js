@@ -1,0 +1,1 @@
+W("肋",[["肋膜炎","pzhhzppzhhhssszhhhpndppndppn+lemoxyanx","lmy",0],["肋间肌","pzhhzpdszszhhpzhhpz+lejianji","ljj",0],["肋条","pzhhzppznhspn+leiqtiaox","lt",0],["肋脦","pzhhzppzhhhdzddzd+ledee","ld",0],["肋膜","pzhhzppzhhhssszhhhpn+lemox","lm",0],["肋骨","pzhhzpszzdzszhh+leiqguv","lg",0]])

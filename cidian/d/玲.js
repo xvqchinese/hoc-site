@@ -1,0 +1,1 @@
+W("玲",[["玲珑剔透","hhshpndzdhhshhpzpdszhhpzppssphspnzpdzn+lingxlongxtitouq","lltt",0],["玲珑透漏","hhshpndzdhhshhpzpdphspnzpdznddhzhphszsdddd+lingxlongxtouqlouq","lltl",0],["玲日","hhshpndzdszhh+lingxriq","lr",0],["玲星","hhshpndzdszhhphhsh+lingxxing","lx",0],["玲玲","hhshpndzdhhshpndzd+lingxlingx","ll",0],["玲珑","hhshpndzdhhshhpzpd+lingxlongx","ll",0]])

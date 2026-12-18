@@ -1,0 +1,1 @@
+W("沼",[["沼泽","ddhzpszhddhznhhs+zhaovzex","zz",1077],["沼气","ddhzpszhphhz+zhaovqiq","zq",0],["沼液","ddhzpszhddhdhpspzdn+zhaovyeq","zy",0],["沼田","ddhzpszhszhsh+zhaovtianx","zt",0]])

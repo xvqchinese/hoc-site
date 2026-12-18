@@ -1,0 +1,1 @@
+W("匣",[["匣剑帷灯","hszhhszpnhddphssszspsdhhhshdppnhs+xiaxjianqweixdeng","xjwd",0],["匣里龙吟","hszhhszszhhshhhpzpdszhpndz+xiaxlivlongxyinx","xlly",0],["匣子枪","hszhhszzshhspnpnzz+xiaxziiqiang","xzq",0],["匣子","hszhhszzsh+xiaxzii","xz",0]])

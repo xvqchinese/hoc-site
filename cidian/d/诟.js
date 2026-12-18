@@ -1,0 +1,1 @@
+W("诟",[["诟如不闻","dzpphszhzphszhhpsndszhsshhh+gouqruxbuqwenx","grbw",0],["诟龟呼天","dzpphszhpzszhhzszhpdphshhpn+gouqguihutian","gght",0],["诟病","dzpphszhdhpdhhszpn+gouqbingq","gb",0],["诟骂","dzpphszhszhszhzzh+gouqmaq","gm",0]])

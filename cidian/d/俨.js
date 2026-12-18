@@ -1,0 +1,1 @@
+W("俨",[["俨如","pshssdphpzphszh+yanvrux","yr",0],["俨然","pshssdphppzddhpnddddd+yanvranx","yr",0],["俨乎其然","pshssdphppdphshsshhhpnpzddhpnddddd+yanvhuqixranx","yhqr",0]])

@@ -1,0 +1,1 @@
+W("谣",[["谣传","dzpddpphhszspshhzd+yaoxchuanx","yc",0],["谣俗","dzpddpphhszspspnpnszh+yaoxsux","ys",0],["谣言","dzpddpphhszsdhhhszh+yaoxyanx","yy",0],["谣诼","dzpddpphhszsdzhpzppdpn+yaoxzhuox","yz",0],["谣谚","dzpddpphhszsdzdhdphpppp+yaoxyanq","yy",0],["谣风","dzpddpphhszspzpn+yaoxfeng","yf",0]])

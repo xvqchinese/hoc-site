@@ -1,0 +1,1 @@
+W("壕",[["壕堑","hshdhszhdzhpzpppnhzshpphshsh+haoxqianq","hq",0],["壕沟","hshdhszhdzhpzpppnddhpzzd+haoxgou","hg",0]])

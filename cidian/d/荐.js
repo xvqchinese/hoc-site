@@ -1,0 +1,1 @@
+W("荐",[["荐举","hsshpszshddphpnhhs+jianqjuv","jj",0],["荐任","hsshpszshpsphsh+jianqrenq","jr",0],["荐头","hsshpszshddhpn+jianqtoux","jt",0],["荐引","hsshpszshzhzs+jianqyinv","jy",0],["荐椎","hsshpszshhspnpsdhhhsh+jianqchuix","jc",0],["荐贤","hsshpszshssznszpn+jianqxianx","jx",0],["荐骨","hsshpszshszzdzszhh+jianqguv","jg",0]])

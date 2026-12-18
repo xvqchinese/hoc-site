@@ -1,0 +1,1 @@
+W("藩",[["藩国","hssddhpdphspnszhshszhhshdh+fanguox","fg",0],["藩属","hssddhpdphspnszhshzhppszhszshd+fanshuv","fs",0],["藩王","hssddhpdphspnszhshhhsh+fanwangx","fw",0],["藩篱","hssddhpdphspnszhshphdphddhpnzsszzd+fanlix","fl",0],["藩镇","hssddhpdphspnszhshphhhzhsszhhhhpn+fanzhenq","fz",0]])

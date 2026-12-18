@@ -1,0 +1,1 @@
+W("卦",[["卦千纸","hshhshsdphszzhpzhz+guaqqianzhiv","gqz",0],["卦书","hshhshsdzzsd+guaqshu","gs",0],["卦师","hshhshsdsphszs+guaqshi","gs",0],["卦意","hshhshsddhdphszhhdzdd+guaqyiq","gy",0],["卦爻","hshhshsdpnpn+guaqyaox","gy",0],["卦象","hshhshsdpzszhpzpppn+guaqxiangq","gx",0],["卦辞","hshhshsdphsszhdhdphhs+guaqcix","gc",0]])

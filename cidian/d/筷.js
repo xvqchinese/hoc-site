@@ -1,0 +1,1 @@
+W("筷",[["筷子","phdphdddszhpnzsh+kuaiqzii","kz",814],["筷盒","phdphdddszhpnpnhszhszssh+kuaiqhex","kh",0]])

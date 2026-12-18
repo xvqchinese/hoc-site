@@ -1,0 +1,1 @@
+W("跼",[["跼促一隅","szhshshzhpzszhpsszhshpnhzsszhhszshd+juxcuqyiyux","jcyy",0],["跼高蹐厚","szhshshzhpzszhdhszhszszhszhshshdhpnpnszhhhpszhhzsh+juxgaojixhouq","jgjh",0],["跼促","szhshshzhpzszhpsszhshpn+juxcuq","jc",0],["跼蹐","szhshshzhpzszhszhshshdhpnpnszhh+juxjix","jj",0]])

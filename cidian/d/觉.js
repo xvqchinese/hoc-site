@@ -1,0 +1,1 @@
+W("觉",[["觉得","ddpdzszpzppsszhhhhsd+juexdee","jd",15995],["觉人觉世","ddpdzszpzpnddpdzszpzhsshz+juexrenxjuexshiq","jrjs",0],["觉察","ddpdzszpzddzpzddznhhspn+juexchax","jc",0],["觉悟","ddpdzszpzddshszhszh+juexwuq","jw",0],["觉醒","ddpdzszpzhszpzhhszhhphhsh+juexxingv","jx",0]])

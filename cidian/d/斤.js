@@ -1,0 +1,1 @@
+W("斤",[["斤斤自守","pphspphspszhhhddzhsd+jinjinziqshouv","jjzs",0],["斤斤计较","pphspphsdzhshzshdhpnpn+jinjinjiqjiaoq","jjjj",0],["斤斤较量","pphspphshzshdhpnpnszhhhszhhshh+jinjinjiaoqliangq","jjjl",0],["斤两","pphshszpnpn+jinliangv","jl",0],["斤头","pphsddhpn+jintoux","jt",0],["斤斗","pphsddhs+jindouv","jd",0],["斤斤","pphspphs+jinjin","jj",0]])

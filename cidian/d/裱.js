@@ -1,0 +1,1 @@
+W("裱",[["裱糊工人","dzspnhhshpzpndphspnhsszhpzhhhshpn+biaovhuxgongrenx","bhgr",0],["裱工","dzspnhhshpzpnhsh+biaovgong","bg",0],["裱画","dzspnhhshpzpnhszhshzs+biaovhuaq","bh",0],["裱糊","dzspnhhshpzpndphspnhsszhpzhh+biaovhux","bh",0],["裱褙","dzspnhhshpzpndzspdshhpzszhh+biaovbeiq","bb",0],["裱贴","dzspnhhshpzpnszpnshszh+biaovtie","bt",0]])

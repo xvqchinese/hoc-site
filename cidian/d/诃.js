@@ -1,0 +1,1 @@
+W("诃",[["诃佛诋巫","dzhszhspszhzpsdzpzhzdhspnpnh+hefoxdivwu","hfdw",0],["诃佛骂祖","dzhszhspszhzpsszhszhzzhdzsdszhhh+hefuxmaqzuv","hfmz",0],["诃子","dzhszhszsh+heziv","hz",0],["诃德","dzhszhsppshsszsshhdzdd+hedex","hd",0]])

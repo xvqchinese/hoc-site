@@ -1,0 +1,1 @@
+W("雉",[["雉堞","phhpnpsdhhhshhshhsshzhspn+zhiqdiex","zd",0],["雉伏鼠窜","phhpnpsdhhhshpshpndpshzhhzddzddzddzpnszhszhs+zhiqfuxshuvcuanq","zfsc",0],["雉头狐腋","phhpnpsdhhhshddhpnpzpppzdnpzhhdhpspzdn+zhiqtouxhuxyeq","zthy",0]])

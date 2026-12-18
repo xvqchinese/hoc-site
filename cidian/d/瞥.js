@@ -1,0 +1,1 @@
+W("瞥",[["瞥然","dpszspnphpnszhhhpzddhpnddddd+pieranx","pr",0],["瞥见","dpszspnphpnszhhhszpz+piejianq","pj",0],["瞥视","dpszspnphpnszhhhdzsdszpz+pieshiq","ps",0],["瞥闪","dpszspnphpnszhhhdszpn+pieshanv","ps",0]])

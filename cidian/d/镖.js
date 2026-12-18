@@ -1,0 +1,1 @@
+W("镖",[["镖局子","phhhzhszsshhhspnzhpzszhzsh+biaojuxzii","bjz",0],["镖客","phhhzhszsshhhspnddzpznszh+biaokeq","bk",0],["镖局","phhhzhszsshhhspnzhpzszh+biaojux","bj",0],["镖师","phhhzhszsshhhspnsphszs+biaoshi","bs",0]])

@@ -1,0 +1,1 @@
+W("猩",[["猩猩草","pzpszhhphhshpzpszhhphhshhssszhhhs+xingxingcaov","xxc",0],["猩红热","pzpszhhphhshzzhhshhshpzddddd+xinghongxreq","xhr",0],["猩猩","pzpszhhphhshpzpszhhphhsh+xingxing","xx",0],["猩红","pzpszhhphhshzzhhsh+xinghongx","xh",0]])

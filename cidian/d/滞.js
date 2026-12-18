@@ -1,0 +1,1 @@
+W("滞",[["滞纳金","ddhhsssdzszszzhszpnpnhhsdph+zhiqnaqjin","znj",0],["滞后","ddhhsssdzszspphszh+zhiqhouq","zh",0],["滞洪","ddhhsssdzszsddhhsshpn+zhiqhongx","zh",0],["滞留","ddhhsssdzszspzdzpszhsh+zhiqliux","zl",0],["滞胀","ddhhsssdzszspzhhphzn+zhiqzhangq","zz",0],["滞销","ddhhsssdzszsphhhzsdpszhh+zhiqxiao","zx",0]])

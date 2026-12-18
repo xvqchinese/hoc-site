@@ -1,0 +1,1 @@
+W("梆",[["梆子腔","hspnhhhpzszshpzhhddzpnhsh+bangziiqiang","bzq",0],["梆梆响","hspnhhhpzshspnhhhpzsszhpszszh+bangbangxiangv","bbx",0],["梆子","hspnhhhpzszsh+bangzii","bz",0],["梆敌","hspnhhhpzsphsszhphpn+bangdix","bd",0],["梆梆","hspnhhhpzshspnhhhpzs+bangbang","bb",0],["梆硬","hspnhhhpzshpszhhszhhpn+bangyingq","by",0],["梆铃","hspnhhhpzsphhhzpndzd+banglingx","bl",0]])

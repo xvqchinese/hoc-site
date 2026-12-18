@@ -1,0 +1,1 @@
+W("焉",[["焉知非福","hshshhzddddphhpnszhshhhshhhdzsdhszhszhsh+yanzhifeifux","yzff",0],["焉博","hshshhzddddhshszhhsdhsd+yanbox","yb",0],["焉敢","hshshhzddddzhsshhhphpn+yanganv","yg",0],["焉用","hshshhzddddpzhhs+yanyongq","yy",0],["焉知","hshshhzddddphhpnszh+yanzhi","yz",0]])

@@ -1,0 +1,1 @@
+W("焰",[["焰口","dppnpzpshzhhszh+yanqkouv","yk",0],["焰彩","dppnpzpshzhhpddphspnppp+yanqcaiv","yc",0],["焰心","dppnpzpshzhhdzdd+yanqxin","yx",0],["焰火","dppnpzpshzhhdppn+yanqhuov","yh",0]])

@@ -1,0 +1,1 @@
+W("殴",[["殴打","hpnzpzznhshhs+oudav","od",0]])

@@ -1,0 +1,1 @@
+W("绚",[["绚丽多姿","zzhpzszhhhszdszdpzdpzddhpzpnzph+xuanqliqduozi","xldz",0],["绚丽多彩","zzhpzszhhhszdszdpzdpzdpddphspnppp+xuanqliqduocaiv","xldc",0],["绚丽","zzhpzszhhhszdszd+xuanqliq","xl",0],["绚烂","zzhpzszhhdppndphhh+xuanqlanq","xl",0]])

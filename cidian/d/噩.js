@@ -1,0 +1,1 @@
+W("噩",[["噩噩浑浑","hsszhszhhszhszhhhsszhszhhszhszhhddhdzhzhsddhdzhzhs+eqeqhunxhunx","eehh",0],["噩兆","hsszhszhhszhszhhpdhzpn+eqzhaoq","ez",0],["噩梦","hsszhszhhszhszhhhspnhspnpzd+eqmengq","em",0],["噩耗","hsszhszhhszhszhhhhhspnphhz+eqhaoq","eh",0],["噩运","hsszhszhhszhszhhhhzddzn+eqyunq","ey",0],["噩鱼","hsszhszhhszhszhhpzszhshh+eqyux","ey",0]])

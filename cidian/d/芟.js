@@ -1,0 +1,1 @@
+W("芟",[["芟繁就简","hsspzznphzzdhdphpnzzdspndhszhspnhpzdphdphddszszhh+shanfanxjiuqjianv","sfjj",0],["芟夷","hsspzznhzhzpn+shanyix","sy",0],["芟秋","hsspzznphspndppn+shanqiu","sq",0],["芟除","hsspzznzspnhhspn+shanchux","sc",0]])

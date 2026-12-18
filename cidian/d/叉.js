@@ -1,0 +1,1 @@
+W("叉",[["叉子","zndzsh+chazii","cz",0],["叉烧","znddppnhzphpz+chashao","cs",0],["叉腰","zndpzhhhszsshzph+chayao","cy",0],["叉车","zndhzhs+chache","cc",0]])

@@ -1,0 +1,1 @@
+W("弛",[["弛声走誉","zhzzszhshzshphshshpnddphpndhhhszh+chixshengzouvyuq","cszy",0],["弛高骛远","zhzzszdhszhszszhzdzspphpnzzhhhpzdzn+chixgaowuqyuanv","cgwy",0],["弛魂宕魄","zhzzszhhzdpszhhpzzdddzhpszhpszhhpszhhpzzd+chixhunxdangqpoq","chdp",0],["弛懈","zhzzszddspzpzhhszpphhs+chixxieq","cx",0],["弛禁","zhzzszhspnhspnhhspn+chixjinq","cj",0],["弛缓","zhzzszzzhpddphhpzn+chixhuanv","ch",0]])

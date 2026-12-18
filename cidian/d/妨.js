@@ -1,0 +1,1 @@
+W("妨",[["妨功害能","zphdhzphshzpddzhhhsszhzdszhhpzpz+fangxgonghaiqnengx","fghn",0],["妨碍交通","zphdhzphpszhszhhhhsddhpnpnzdszhhsdzn+fangxaiqjiaotong","fajt",0],["妨主","zphdhzpdhhsh+fangxzhuv","fz",0],["妨害","zphdhzpddzhhhsszh+fangxhaiq","fh",0],["妨碍","zphdhzphpszhszhhhhsd+fangxaiq","fa",0],["妨阻","zphdhzpzsszhhh+fangxzuv","fz",0]])

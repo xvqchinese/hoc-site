@@ -1,0 +1,1 @@
+W("式",[["式子","hhshzdzsh+shiqzii","sz",0],["式微","hhshzdppsszshpzphpn+shiqwei","sw",0],["式样","hhshzdhspndphhhs+shiqyangq","sy",0]])

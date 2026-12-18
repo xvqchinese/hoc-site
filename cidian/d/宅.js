@@ -1,0 +1,1 @@
+W("宅",[["宅基","ddzphzhsshhhpnhsh+zhaixji","zj",0],["宅子","ddzphzzsh+zhaixzii","zz",0],["宅第","ddzphzphdphdzhzsp+zhaixdiq","zd",0],["宅门","ddzphzdsz+zhaixmenx","zm",0],["宅院","ddzphzzsddzhhpz+zhaixyuanq","zy",0],["宅心忠厚","ddzphzdzddszhsdzddhpszhhzsh+zhaixxinzhonghouq","zxzh",0],["宅中图大","ddzphzszhsszpznddhhpn+zhaixzhongtuxdaq","zztd",0]])

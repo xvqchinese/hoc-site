@@ -1,0 +1,1 @@
+W("汰",[["汰劣留良","ddhhpndspnpzppzdzpszhshdzhhzpn+taiqlieqliuxliangx","tlll",0],["汰旧换新","ddhhpndsszhhhshpzszhpndhdphhspnpphs+taiqjiuqhuanqxin","tjhx",0],["汰衣裳","ddhhpnddhpzpnsdpdzszhdhpzpn+taiqyishang","tys",0],["汰劣","ddhhpndspnpzp+taiqlieq","tl",0],["汰菜","ddhhpndhsspddphspn+taiqcaiq","tc",0]])

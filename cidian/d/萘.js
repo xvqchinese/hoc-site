@@ -1,0 +1,1 @@
+W("萘",[["萘啶酮酸","hsshpnhhspnszhddzhshpnhszpzhhszhszhhszpzhhzdpnpzn+naiqdingqtongxsuan","ndts",0],["萘乙酸","hsshpnhhspnzhszpzhhzdpnpzn+naiqyivsuan","nys",0],["萘胺","hsshpnhhspnpzhhddzzph+naiqanq","na",0],["萘酚","hsshpnhhspnhszpzhhpnzp+naiqfen","nf",0],["萘醌","hsshpnhhspnhszpzhhszhhhzpz+naiqkun","nk",0]])

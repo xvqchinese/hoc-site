@@ -1,0 +1,1 @@
+W("彗",[["彗汜画涂","hhhshhhszhhddhzhzhszhshzsddhpnhhspn+huiqsiqhuaqtux","hsht",0],["彗泛画涂","hhhshhhszhhddhpdznhszhshzsddhpnhhspn+huiqfanqhuaqtux","hfht",0],["彗星","hhhshhhszhhszhhphhsh+huiqxing","hx",0]])

@@ -1,0 +1,1 @@
+W("窳",[["窳劣","ddzpnppzdnppzdnspnpzp+yuvlieq","yl",0],["窳惰","ddzpnppzdnppzdnddshphshszhh+yuvduoq","yd",0],["窳败","ddzpnppzdnppzdnszpnphpn+yuvbaiq","yb",0]])

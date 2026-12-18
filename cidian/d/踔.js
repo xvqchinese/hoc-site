@@ -1,0 +1,1 @@
+W("踔",[["踔厉奋发","szhshshshszhhhshphzphpnszhshzpznd+chuoliqfenqfa","clff",0],["踔厉风发","szhshshshszhhhshphzppzpnzpznd+chuoliqfengfa","clff",0],["踔厉骏发","szhshshshszhhhshphzpzzhzdpnpznzpznd+chuoliqjunqfa","cljf",0],["踔绝之能","szhshshshszhhhszzhpzzshzdznzdszhhpzpz+chuojuexzhinengx","cjzn",0],["踔厉","szhshshshszhhhshphzp+chuoliq","cl",0]])

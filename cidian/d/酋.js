@@ -1,0 +1,1 @@
+W("酋",[["酋长国","dphszpzhhphznszhhshdh+qiuxzhangvguox","qzg",0],["酋长","dphszpzhhphzn+qiuxzhangv","qz",0]])

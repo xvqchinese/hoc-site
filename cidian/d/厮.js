@@ -1,0 +1,1 @@
+W("厮",[["厮守","hphsshhhpnpphsddzhsd+sishouv","ss",0],["厮打","hphsshhhpnpphshshhs+sidav","sd",0],["厮杀","hphsshhhpnpphspnhspn+sisha","ss",0],["厮混","hphsshhhpnpphsddhszhhhzpz+sihunq","sh",0],["厮缠","hphsshhhpnpphszzhdhpszhhshh+sichanx","sc",0]])

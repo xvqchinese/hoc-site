@@ -1,0 +1,1 @@
+W("捺",[["捺印","hshhpnhhspnpzhzs+naqyinq","ny",0]])

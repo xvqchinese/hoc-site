@@ -1,0 +1,1 @@
+W("岱",[["岱宗","pshzdszsddzhhspn+daiqzong","dz",0],["岱山","pshzdszsszs+daiqshan","ds",0],["岱岳","pshzdszspshshszs+daiqyueq","dy",0],["岱庙","pshzdszsdhpszhsh+daiqmiaoq","dm",0],["岱海","pshzdszsddhphzzdhd+daiqhaiv","dh",0],["岱顶","pshzdszshshpszpn+daiqdingv","dd",0]])

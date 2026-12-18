@@ -1,0 +1,1 @@
+W("噶",[["噶伦","szhhssszhhpzpnzpspnpz+gaxlunx","gl",0],["噶厦","szhhssszhhpzpnzhphpszhhhpzn+gaxxiaq","gx",0]])

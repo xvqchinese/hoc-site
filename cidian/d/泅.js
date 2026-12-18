@@ -1,0 +1,1 @@
+W("泅",[["泅水","ddhszpnhszpn+qiuxshuiv","qs",0],["泅泳","ddhszpnhddhdzzpn+qiuxyongv","qy",0],["泅渡","ddhszpnhddhdhphsshzn+qiuxduq","qd",0]])

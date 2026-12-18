@@ -1,0 +1,1 @@
+W("霹",[["霹雳娇娃","hdzsddddzhpszhdhdphhshdzsddddhpzpzphphpnpszphhshhsh+piliqjiaowax","pljw",0],["霹雳火","hdzsddddzhpszhdhdphhshdzsddddhpzpdppn+piliqhuov","plh",0],["霹雳舞","hdzsddddzhpszhdhdphhshdzsddddhpzpphhsssshpzdhzs+piliqwuv","plw",0],["霹雳","hdzsddddzhpszhdhdphhshdzsddddhpzp+piliq","pl",0],["霹雷","hdzsddddzhpszhdhdphhshdzsddddszhsh+pileix","pl",0]])

@@ -1,0 +1,1 @@
+W("臊",[["臊子","pzhhszhszhszhhspnzsh+saoqzii","sz",0],["臊气","pzhhszhszhszhhspnphhz+saoqiq","sq",0]])

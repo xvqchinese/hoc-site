@@ -1,0 +1,1 @@
+W("咯",[["咯吱","szhpznszhszhhszn+gezhi","gz",0],["咯咯","szhpznszhszhpznszh+gege","gg",0],["咯噔","szhpznszhszhzdppnhszhdph+gedeng","gd",0],["咯血","szhpznszhpszssh+kavxiev","kx",0]])

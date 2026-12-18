@@ -1,0 +1,1 @@
+W("蹲",[["蹲点","szhshshdphszpzhhhsdshszhdddd+dundianv","dd",0],["蹲班","szhshshdphszpzhhhsdhhshdphhsh+dunban","db",0],["蹲膘","szhshshdphszpzhhhsdpzhhhszsshhhspn+dunbiao","db",0],["蹲苗","szhshshdphszpzhhhsdhssszhsh+dunmiaox","dm",0]])

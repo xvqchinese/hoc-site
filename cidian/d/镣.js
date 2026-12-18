@@ -1,0 +1,1 @@
+W("镣",[["镣铐","phhhzhpndpszhhspnphhhzhshphz+liaoqkaoq","lk",0]])

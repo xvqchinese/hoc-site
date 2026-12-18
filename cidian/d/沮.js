@@ -1,0 +1,1 @@
+W("沮",[["沮丧","ddhszhhhhsdphzpn+juvsangq","js",0],["沮洳","ddhszhhhddhzphszh+juqruq","jr",0],["沮索","ddhszhhhhsdzzzdspn+juvsuov","js",0],["沮遏","ddhszhhhszhhpzpnzdzn+juveq","je",0]])

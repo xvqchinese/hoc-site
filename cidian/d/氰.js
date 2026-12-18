@@ -1,0 +1,1 @@
+W("氰",[["氰戊菊酯","phhzhhshszhhhpzpdhsspzdphspnhszpzhhpzszhh+qingxwuqjuxzhiv","qwjz",0],["氰酸盐","phhzhhshszhhhszpzhhzdpnpznhshsdszssh+qingxsuanyanx","qsy",0],["氰酸酯","phhzhhshszhhhszpzhhzdpnpznhszpzhhpzszhh+qingxsuanzhiv","qsz",0],["氰酸","phhzhhshszhhhszpzhhzdpnpzn+qingxsuan","qs",0]])

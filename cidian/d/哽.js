@@ -1,0 +1,1 @@
+W("哽",[["哽咽","szhhszhhpnszhszhpnh+gengvyeq","gy",0],["哽噎","szhhszhhpnszhhshdzhszhdph+gengvye","gy",0],["哽塞","szhhszhhpnddzhhsshpnhsh+gengvseq","gs",0]])

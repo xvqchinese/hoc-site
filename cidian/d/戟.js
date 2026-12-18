@@ -1,0 +1,1 @@
+W("戟",[["戟指嚼舌","hsszhhhshzpdhshpzszhhszhpddpszsshzhhzdhsdphsszh+jivzhivjiaoxshex","jzjs",0],["戟指怒目","hsszhhhshzpdhshpzszhhzphzndzddszhhh+jivzhivnuqmuq","jznm",0]])

@@ -1,0 +1,1 @@
+W("梵",[["梵册贝叶","hspnhspnpzdpzpzhszpnszhhs+fanqceqbeiqyeq","fcby",0],["梵哑铃","hspnhspnpzdszhhssdphphhhzpndzd+fanqyavlingx","fyl",0],["梵刹","hspnhspnpzdpnhspnss+fanqchaq","fc",0],["梵呗","hspnhspnpzdszhszpn+fanqbaiq","fb",0],["梵宫","hspnhspnpzdddzszhszh+fanqgong","fg",0],["梵文","hspnhspnpzddhpn+fanqwenx","fw",0]])

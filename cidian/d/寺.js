@@ -1,0 +1,1 @@
+W("寺",[["寺庙","hshhsddhpszhsh+siqmiaoq","sm",0],["寺观","hshhsdznszpz+siqguanq","sg",0],["寺院","hshhsdzsddzhhpz+siqyuanq","sy",0]])

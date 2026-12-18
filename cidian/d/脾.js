@@ -1,0 +1,1 @@
+W("脾",[["脾气","pzhhpszhhphsphhz+pixqiq","pq",1559],["脾寒","pzhhpszhhphsddzhhsshpndd+pixhanx","ph",0],["脾性","pzhhpszhhphsddsphhsh+pixxingq","px",0],["脾胃","pzhhpszhhphsszhshszhh+pixweiq","pw",0],["脾脏","pzhhpszhhphspzhhdhphsh+pixzangq","pz",0]])

@@ -1,0 +1,1 @@
+W("拢",[["拢共","hshhpzpdhsshpn+longvgongq","lg",0],["拢子","hshhpzpdzsh+longvzii","lz",0],["拢岸","hshhpzpdszshphhs+longvanq","la",0],["拢总","hshhpzpddpszhdzdd+longvzongv","lz",0],["拢音","hshhpzpddhdphszhh+longvyin","ly",0]])

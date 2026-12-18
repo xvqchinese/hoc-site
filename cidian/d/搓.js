@@ -1,0 +1,1 @@
+W("搓",[["搓手顿脚","hshdphhhphshphhshzszhpszpnpzhhhshzdzs+cuoshouvdunqjiaov","csdj",0],["搓手顿足","hshdphhhphshphhshzszhpszpnszhshpn+cuoshouvdunqzux","csdz",0],["搓弄","hshdphhhphshhhshhps+cuonongq","cn",0],["搓板","hshdphhhphshhspnppzn+cuobanv","cb",0],["搓洗","hshdphhhphshddhphshpz+cuoxiv","cx",0],["搓澡","hshdphhhphshddhszhszhszhhspn+cuozaov","cz",0]])

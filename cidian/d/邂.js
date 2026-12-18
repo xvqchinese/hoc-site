@@ -1,0 +1,1 @@
+W("邂",[["邂逅","pzpzhhszpphhsdznpphszhdzn+xieqhouq","xh",0],["邂逅不偶","pzpzhhszpphhsdznpphszhdznhpsnpsszhhszshd+xieqhouqbuqouv","xhbo",0],["邂逅相逢","pzpzhhszpphhsdznpphszhdznhspnszhhhpznhhhsdzn+xieqhouqxiangfengx","xhxf",0],["邂逅相遇","pzpzhhszpphhsdznpphszhdznhspnszhhhszhhszshddzn+xieqhouqxiangyuq","xhxy",0]])

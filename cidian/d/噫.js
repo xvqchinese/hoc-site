@@ -1,0 +1,1 @@
+W("噫",[["噫嘻","szhdhdphszhhdzddszhhshszhdphszh+yixi","yx",0]])

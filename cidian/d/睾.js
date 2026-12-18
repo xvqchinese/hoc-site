@@ -1,0 +1,1 @@
+W("睾",[["睾丸癌","pszsshhshdphhspzddhpdhszhszhszhszs+gaowanxaix","gwa",0],["睾丸素","pszsshhshdphhspzdhhshzzdspn+gaowanxsuq","gws",0],["睾丸酮","pszsshhshdphhspzdhszpzhhszhszh+gaowanxtongx","gwt",0],["睾丸","pszsshhshdphhspzd+gaowanx","gw",0],["睾囊","pszsshhshdphhshszhsdzszhszhhhsshpzpn+gaonangx","gn",0],["睾酮","pszsshhshdphhshszpzhhszhszh+gaotongx","gt",0]])

@@ -1,0 +1,1 @@
+W("鹘",[["鹘仑吞枣","szzdzszhhpzdzhpnpzhhpnszhhszspndd+guvlunxtunzaov","gltz",0],["鹘入鸦群","szzdzszhhpzdzhpnhzsppzdzhzhhpszhdphhhs+guvruqyaqunx","gryq",0],["鹘突","szzdzszhhpzdzhddzpnhpnd+guvtu","gt",0],["鹘鵃","szzdzszhhpzdzhppzdhdpzhhhzdddd+guvzhou","gz",0]])

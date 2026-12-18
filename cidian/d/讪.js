@@ -1,0 +1,1 @@
+W("讪",[["讪牙闲嗑","dzszshzspdszhspnszhhshzdszssh+shanqyaxxianxke","syxk",0],["讪皮讪脸","dzszszpszndzszspzhhpnhddph+shanqpixshanqlianv","spsl",0],["讪笑","dzszsphdphdphpn+shanqxiaoq","sx",0],["讪脸","dzszspzhhpnhddph+shanqlianv","sl",0],["讪讪","dzszsdzszs+shanqshanq","ss",0],["讪谤","dzszsdzdhdpdzdhzp+shanqbangq","sb",0]])

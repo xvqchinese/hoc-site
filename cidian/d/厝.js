@@ -1,0 +1,1 @@
+W("厝",[["厝火燎原","hphsshszhhdppndppnhpndpszhhspnhppszhhspn+cuoqhuovliaovyuanx","chly",0],["厝火积薪","hphsshszhhdppnphspnszhpnhssdhdphhspnpphs+cuoqhuovjixin","chjx",0]])

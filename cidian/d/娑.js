@@ -1,0 +1,1 @@
+W("娑",[["娑罗双树","ddhspnpzphszsshpzdznznhspnznhsd+suoluoxshuangshuq","slss",0],["娑罗子","ddhspnpzphszsshpzdzsh+suoluoxzii","slz",0],["娑罗树","ddhspnpzphszsshpzdhspnznhsd+suoluoxshuq","sls",0],["娑婆","ddhspnpzphddhzpsznzph+suopox","sp",0]])

@@ -1,0 +1,1 @@
+W("惋",[["惋伤","ddsddzpzdzzpsphzp+wanvshang","ws",0],["惋叹","ddsddzpzdzzszhzn+wanvtanq","wt",0],["惋惜","ddsddzpzdzzddshsshszhh+wanvxi","wx",0],["惋愕","ddsddzpzdzzddsszhszhhhz+wanveq","we",0]])

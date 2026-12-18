@@ -1,0 +1,1 @@
+W("胼",[["胼手胝足","pzhhdphhpsphhspzhhpzhzdszhshpn+pianxshouvzhizux","pszz",0],["胼胝手足","pzhhdphhpspzhhpzhzdphhsszhshpn+pianxzhishouvzux","pzsz",0],["胼胝体","pzhhdphhpspzhhpzhzdpshspnh+pianxzhitiv","pzt",0],["胼胝质","pzhhdphhpspzhhpzhzdpphsszpn+pianxzhizhiq","pzz",0],["胼胝","pzhhdphhpspzhhpzhzd+pianxzhi","pz",0]])

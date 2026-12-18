@@ -1,0 +1,1 @@
+W("铣",[["铣刀","phhhzphshpzzp+xivdao","xd",0],["铣削","phhhzphshpzsdpszhhss+xivxue","xx",0],["铣工","phhhzphshpzhsh+xivgong","xg",0],["铣床","phhhzphshpzdhphspn+xivchuangx","xc",0],["铣铁","phhhzphshpzphhhzphhpn+xivtiev","xt",0]])

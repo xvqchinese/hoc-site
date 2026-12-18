@@ -1,0 +1,1 @@
+W("诵",[["诵经声","dzzdszhhszzhzdhshhshzshp+songqjingsheng","sjs",0],["诵出","dzzdszhhszsszs+songqchu","sc",0],["诵咏","dzzdszhhsszhdzzpn+songqyongv","sy",0],["诵念","dzzdszhhspndzdzdd+songqnianq","sn",0],["诵经","dzzdszhhszzhzdhsh+songqjing","sj",0],["诵诗","dzzdszhhsdzhshhsd+songqshi","ss",0],["诵读","dzzdszhhsdzhszddhpn+songqdux","sd",0]])

@@ -1,0 +1,1 @@
+W("圪",[["圪囊","hshphzhszhsdzszhszhhhsshpzpn+genangx","gn",0],["圪垯","hshphzhshhpndzn+gedaa","gd",0],["圪塔","hshphzhshhsspnhszh+getav","gt",0],["圪节","hshphzhsszs+gejiex","gj",0],["圪蹴","hshphzszhshshdhszhspnhpzd+gecuq","gc",0],["圪针","hshphzphhhzhs+gezhen","gz",0]])

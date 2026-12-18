@@ -1,0 +1,1 @@
+W("怏",[["怏吓","ddsszhpnszhhsd+yangqxiaq","yx",0],["怏怏","ddsszhpnddsszhpn+yangqyangq","yy",0],["怏然","ddsszhpnpzddhpnddddd+yangqranx","yr",0],["怏怏不乐","ddsszhpnddsszhpnhpsnpzspn+yangqyangqbuqleq","yybl",0],["怏怏不悦","ddsszhpnddsszhpnhpsnddsdpszhpz+yangqyangqbuqyueq","yyby",0]])

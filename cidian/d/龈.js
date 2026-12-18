@@ -1,0 +1,1 @@
+W("龈",[["龈齿弹舌","shshpnzszhhzpnshshpnzszhzdpszhhhsphsszh+yinxchivdanqshex","ycds",0],["龈龈计较","shshpnzszhhzpnshshpnzszhhzpndzhshzshdhpnpn+yinxyinxjiqjiaoq","yyjj",0]])

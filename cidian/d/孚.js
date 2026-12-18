@@ -1,0 +1,1 @@
+W("孚",[["孚尹旁达","pddpzshzhhpdhdpdzdhzphpndzn+fuxyinvpangxdax","fypd",0],["孚尹明达","pddpzshzhhpszhhpzhhhpndzn+fuxyinvmingxdax","fymd",0],["孚众望","pddpzshpnpnpndhzpzhhhhsh+fuxzhongqwangq","fzw",0],["孚日山","pddpzshszhhszs+fuxriqshan","frs",0],["孚山","pddpzshszs+fuxshan","fs",0],["孚日","pddpzshszhh+fuxriq","fr",0]])

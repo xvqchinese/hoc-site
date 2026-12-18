@@ -1,0 +1,1 @@
+W("缴",[["缴裹儿","zzhpszhhdhzpphpndhszhhhspnpzpnpz+jiaovguoverx","jge",0],["缴械","zzhpszhhdhzpphpnhspnhhpszpd+jiaovxieq","jx",0],["缴纳","zzhpszhhdhzpphpnzzhszpn+jiaovnaq","jn",0],["缴获","zzhpszhhdhzpphpnhsspzphpnd+jiaovhuoq","jh",0],["缴销","zzhpszhhdhzpphpnphhhzsdpszhh+jiaovxiao","jx",0]])

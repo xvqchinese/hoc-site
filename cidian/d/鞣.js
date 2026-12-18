@@ -1,0 +1,1 @@
+W("鞣",[["鞣酸酶","hsshszhhszdzsphspnhszpzhhzdpnpznhszpzhhphzzdhd+rouxsuanmeix","rsm",0],["鞣制","hsshszhhszdzsphspnphhszsss+rouxzhiq","rz",0],["鞣剂","hsshszhhszdzsphspndhpnpsss+rouxjiq","rj",0],["鞣料","hsshszhhszdzsphspndphspnddhs+rouxliaoq","rl",0],["鞣质","hsshszhhszdzsphspnpphsszpn+rouxzhiq","rz",0],["鞣酸","hsshszhhszdzsphspnhszpzhhzdpnpzn+rouxsuan","rs",0]])

@@ -1,0 +1,1 @@
+W("芸",[["芸芸众生","hsshhzdhsshhzdpnpnpnphhsh+yunxyunxzhongqsheng","yyzs",0],["芸香苷","hsshhzdphspnszhhhsshsshh+yunxxianggan","yxg",0],["芸芸","hsshhzdhsshhzd+yunxyunx","yy",0],["芸薹","hsshhzdhsshshszhdzhzdhsh+yunxtaix","yt",0],["芸豆","hsshhzdhszhdph+yunxdouq","yd",0],["芸香","hsshhzdphspnszhh+yunxxiang","yx",0]])

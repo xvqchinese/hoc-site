@@ -1,0 +1,1 @@
+W("卜",[["卜夜卜昼","sddhpspzdnsdzhpnszhhh+buvyeqbuvzhouq","bybz",0],["卜昼卜夜","sdzhpnszhhhsddhpspzdn+buvzhouqbuvyeq","bzby",0],["卜居","sdzhphsszh+buvju","bj",0],["卜筮","sdphdphdhspnpnh+buvshiq","bs",0],["卜课","sddzszhhhspn+bookeq","bk",0],["卜辞","sdphsszhdhdphhs+buvcix","bc",0]])

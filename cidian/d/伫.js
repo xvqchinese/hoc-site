@@ -1,0 +1,1 @@
+W("伫",[["伫侯","psddzhpszhphhpn+zhuqhoux","zh",0],["伫候","psddzhpsszhphhpn+zhuqhouq","zh",0],["伫立","psddzhdhdph+zhuqliq","zl",0],["伫足","psddzhszhshpn+zhuqzux","zz",0]])

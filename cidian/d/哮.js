@@ -1,0 +1,1 @@
+W("哮",[["哮喘病","szhhshpzshszhszshpszssdhpdhhszpn+xiaochuanvbingq","xcb",0],["哮鸣音","szhhshpzshszhpzdzhdhdphszhh+xiaomingxyin","xmy",0],["哮喘","szhhshpzshszhszshpszss+xiaochuanv","xc",0],["哮证","szhhshpzshdzhshsh+xiaozhengq","xz",0]])

@@ -1,0 +1,1 @@
+W("皆",[["皆大欢喜","hzpzpszhhhpnznpzpnhshszhdphszh+jiedaqhuanxiv","jdhx",0],["皆佳","hzpzpszhhpshshhsh+jiejia","jj",0],["皆准","hzpzpszhhdhpsdhhhsh+jiezhunv","jz",0],["皆宜","hzpzpszhhddzszhhh+jieyix","jy",0],["皆惊","hzpzpszhhddsdhszhspn+jiejing","jj",0],["皆曰","hzpzpszhhszhh+jieyue","jy",0],["皆然","hzpzpszhhpzddhpnddddd+jieranx","jr",0],["皆空","hzpzpszhhddzpnhsh+jiekong","jk",0]])

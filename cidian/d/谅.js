@@ -1,0 +1,1 @@
+W("谅",[["谅察","dzdhszhspnddzpzddznhhspn+liangqchax","lc",0],["谅山","dzdhszhspnszs+liangqshan","ls",0],["谅必","dzdhszhspndzddp+liangqbiq","lb",0],["谅解","dzdhszhspnpzpzhhszpphhs+liangqjiev","lj",0]])

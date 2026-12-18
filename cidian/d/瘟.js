@@ -1,0 +1,1 @@
+W("瘟",[["瘟到死","dhpdhszhhszsshhzdhshsshpzdpz+wendaoqsiv","wds",0],["瘟疫论","dhpdhszhhszsshdhpdhpzzndzpnpz+wenyiqlunq","wyl",0],["瘟酒巴","dhpdhszhhszsshddhhszpzhhzshz+wenjiuvba","wjb",0],["瘟疫","dhpdhszhhszsshdhpdhpzzn+wenyiq","wy",0],["瘟病","dhpdhszhhszsshdhpdhhszpn+wenbingq","wb",0],["瘟神","dhpdhszhhszsshdzsdszhhs+wenshenx","ws",0],["瘟鸡","dhpdhszhhszsshznpzdzh+wenji","wj",0]])

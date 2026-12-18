@@ -1,0 +1,1 @@
+W("茸",[["茸毛","hsshsshhhphhz+rongxmaox","rm",0],["茸茸","hsshsshhhhsshsshhh+rongxrongx","rr",0]])

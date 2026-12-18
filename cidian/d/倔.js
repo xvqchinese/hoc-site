@@ -1,0 +1,1 @@
+W("倔",[["倔头倔脑","pszhpzsszsddhpnpszhpzsszspzhhdhpnzs+jueqtouxjueqnaov","jtjn",0],["倔头强脑","pszhpzsszsddhpnzhzszhszhshdpzhhdhpnzs+jueqtouxjiangqnaov","jtjn",0],["倔强倨傲","pszhpzsszszhzszhszhshdpszhphsszhpshhshzpphpn+juexjiangqjuqaoq","jjja",0],["倔巴","pszhpzsszszshz+juexba","jb",0],["倔强","pszhpzsszszhzszhszhshd+juexjiangq","jj",0]])

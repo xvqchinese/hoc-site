@@ -1,0 +1,1 @@
+W("蘑",[["蘑菇云","hssdhphspnhspnhpszhhsszphhsszhhhzd+moxguyunx","mgy",0],["蘑菇状","hssdhphspnhspnhpszhhsszphhsszhdhshpnd+moxguzhuangq","mgz",0],["蘑菇石","hssdhphspnhspnhpszhhsszphhsszhhpszh+moxgushix","mgs",0],["蘑菇","hssdhphspnhspnhpszhhsszphhsszh+moxgu","mg",0]])

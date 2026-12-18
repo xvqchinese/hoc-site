@@ -1,0 +1,1 @@
+W("镐",[["镐头","phhhzdhszhszszhddhpn+gaovtoux","gt",0],["镐子","phhhzdhszhszszhzsh+gaovzii","gz",0]])

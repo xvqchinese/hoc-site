@@ -1,0 +1,1 @@
+W("吮",[["吮疽舐痔","szhzdpzdhpdhszhhhphsszhpzhzdhpdhhshhsd+shunvjushiqzhiq","sjsz",0],["吮痈舐痔","szhzdpzdhpdhpzhhsphsszhpzhzdhpdhhshhsd+shunvyongshiqzhiq","sysz",0],["吮吸","szhzdpzszhpzn+shunvxi","sx",0]])

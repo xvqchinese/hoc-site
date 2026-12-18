@@ -1,0 +1,1 @@
+W("己",[["己溺己饥","zhzddhzhzdhzhzdhzhzpzzpz+jivniqjivji","jnjj",0],["己饥己溺","zhzpzzpzzhzddhzhzdhzhzdh+jivjijivniq","jjjn",0],["己任","zhzpsphsh+jivrenq","jr",0],["己方","zhzdhzp+jivfang","jf",0],["己见","zhzszpz+jivjianq","jj",0]])

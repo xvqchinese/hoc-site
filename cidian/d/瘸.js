@@ -1,0 +1,1 @@
+W("瘸",[["瘸子","dhpdhzpszhszpnpnzsh+quexzii","qz",0],["瘸腿","dhpdhzpszhszpnpnpzhhzhhzpndzn+quextuiv","qt",0]])

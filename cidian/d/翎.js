@@ -1,0 +1,1 @@
+W("翎",[["翎子","pndzdzdhzdhzsh+lingxzii","lz",0],["翎毛","pndzdzdhzdhphhz+lingxmaox","lm",0],["翎翅","pndzdzdhzdhhsznzdhzdh+lingxchiq","lc",0]])

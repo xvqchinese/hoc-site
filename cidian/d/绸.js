@@ -1,0 +1,1 @@
+W("绸",[["绸缪帷幄","zzhpzhshszhzzhzdhzdhpnpppszspsdhhhshszszhphzdhsh+chouxmouxweixwoq","cmww",0],["绸缪束薪","zzhpzhshszhzzhzdhzdhpnppphszhspnhssdhdphhspnpphs+chouxmouxshuqxin","cmsx",0],["绸纹纸","zzhpzhshszhzzhdhpnzzhpzhz+chouxwenxzhiv","cwz",0],["绸子","zzhpzhshszhzsh+chouxzii","cz",0],["绸缎","zzhpzhshszhzzhpshhhpzzn+chouxduanq","cd",0],["绸缪","zzhpzhshszhzzhzdhzdhpnppp+chouxmoux","cm",0]])

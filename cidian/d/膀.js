@@ -1,0 +1,1 @@
+W("膀",[["膀大腰圆","pzhhdhdpdzdhzphpnpzhhhszsshzphszszhszpnh+bangvdaqyaoyuanx","bdyy",0],["膀子","pzhhdhdpdzdhzpzsh+bangvzii","bz",0],["膀胱","pzhhdhdpdzdhzppzhhsdphpz+pangxguang","pg",0],["膀臂","pzhhdhdpdzdhzpzhpszhdhdphhsszhh+bangvbiq","bb",0]])

@@ -1,0 +1,1 @@
+W("酰",[["酰叠氮","hszpzhhphshpzznznzndzszhhhphhzdppndppn+xiandiexdanq","xdd",0],["酰胺键","hszpzhhphshpzpzhhddzzphphhhzzhhhhszn+xiananqjianq","xaj",0],["酰基","hszpzhhphshpzhsshhhpnhsh+xianji","xj",0],["酰氟","hszpzhhphshpzphhzzhzps+xianfux","xf",0],["酰氯","hszpzhhphshpzphhzzhhsdhpn+xianlvq","xl",0],["酰胺","hszpzhhphshpzpzhhddzzph+xiananq","xa",0]])

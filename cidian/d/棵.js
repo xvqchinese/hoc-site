@@ -1,0 +1,1 @@
+W("棵",[["棵儿","hspnszhhhspnpz+keerx","ke",0],["棵子","hspnszhhhspnzsh+kezii","kz",0]])

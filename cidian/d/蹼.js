@@ -1,0 +1,1 @@
+W("蹼",[["蹼泳","szhshshssdphdphhhpnddhdzzpn+puvyongv","py",0],["蹼足","szhshshssdphdphhhpnszhshpn+puvzux","pz",0],["蹼趾","szhshshssdphdphhhpnszhshshshsh+puvzhiv","pz",0]])

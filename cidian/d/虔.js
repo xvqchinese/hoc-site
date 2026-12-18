@@ -1,0 +1,1 @@
+W("虔",[["虔婆","shzphzdhpnddhzpsznzph+qianxpox","qp",0],["虔心","shzphzdhpndzdd+qianxxin","qx",0],["虔敬","shzphzdhpnhsspzszhphpn+qianxjingq","qj",0],["虔诚","shzphzdhpndzhpzzpd+qianxchengx","qc",0]])

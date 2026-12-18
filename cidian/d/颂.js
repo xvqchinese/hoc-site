@@ -1,0 +1,1 @@
+W("颂",[["颂古非今","pnzdhpszpnhsszhshhhshhhpndz+songqguvfeijin","sgfj",0],["颂声载道","pnzdhpszpnhshzshphshhzshzpddphpszhhhdzn+songqshengzaivdaoq","sszd",0],["颂德歌功","pnzdhpszpnppshsszsshhdzddhszhshszhspzpnhshzp+songqdexgegong","sdgg",0],["颂扬","pnzdhpszpnhshzpp+songqyangx","sy",0],["颂歌","pnzdhpszpnhszhshszhspzpn+songqge","sg",0],["颂词","pnzdhpszpndzzhszh+songqcix","sc",0]])

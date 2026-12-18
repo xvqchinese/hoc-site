@@ -1,0 +1,1 @@
+W("祠",[["祠堂","dzsdzhszhsdpdzszhhsh+cixtangx","ct",0],["祠墓","dzsdzhszhhssszhhhpnhsh+cixmuq","cm",0],["祠庙","dzsdzhszhdhpszhsh+cixmiaoq","cm",0]])

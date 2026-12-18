@@ -1,0 +1,1 @@
+W("戍",[["戍守边疆","hpdzpdddzhsdzpdznzhzhshhszhshhszhshh+shuqshouvbianjiang","ssbj",0],["戍边人","hpdzpdzpdznpn+shuqbianrenx","sbr",0],["戍卫","hpdzpdzsh+shuqweiq","sw",0],["戍守","hpdzpdddzhsd+shuqshouv","ss",0],["戍边","hpdzpdzpdzn+shuqbian","sb",0]])

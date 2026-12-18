@@ -1,0 +1,1 @@
+W("脲",[["脲醛树脂","pzhhzhpszpnhszpzhhhsspnhhshhspnznhsdpzhhpzszhh+niaoqquanxshuqzhi","nqsz",0],["脲受体","pzhhzhpszpnpddpdzznpshspnh+niaoqshouqtiv","nst",0],["脲酶","pzhhzhpszpnhszpzhhphzzdhd+niaoqmeix","nm",0],["脲醛","pzhhzhpszpnhszpzhhhsspnhhsh+niaoqquanx","nq",0]])

@@ -1,0 +1,1 @@
+W("蚱",[["蚱蜢","szhshdphshhszhshdzshszssh+zhaqmengv","zm",0],["蚱蝉","szhshdphshhszhshddpszhhhs+zhaqchanx","zc",0]])

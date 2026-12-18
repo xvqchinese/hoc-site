@@ -1,0 +1,1 @@
+W("攸",[["攸攸之口","pssphpnpssphpndznszh+youyouzhikouv","yyzk",0],["攸县","pssphpnszhhhzd+youxianq","yx",0],["攸然","pssphpnpzddhpnddddd+youranx","yr",0]])

@@ -1,0 +1,1 @@
+W("暹",[["暹罗人","szhhpsdhhhshdznszsshpzdpn+xianluoxrenx","xlr",0],["暹罗湾","szhhpsdhhhshdznszsshpzdddhdhsspnzhz+xianluoxwan","xlw",0],["暹粒","szhhpsdhhhshdzndphspndhdph+xianliq","xl",0],["暹罗","szhhpsdhhhshdznszsshpzd+xianluox","xl",0]])

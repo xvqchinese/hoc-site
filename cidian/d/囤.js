@@ -1,0 +1,1 @@
+W("囤",[["囤积居奇","szhzszhphspnszhpnzhphsszhhpnhszhs+tunxjijuqix","tjjq",0],["囤积","szhzszhphspnszhpn+tunxji","tj",0],["囤聚","szhzszhhsshhhznpspppn+tunxjuq","tj",0]])

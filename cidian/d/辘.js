@@ -1,0 +1,1 @@
+W("辘",[["辘轳","hzshdhpzsshhzpzhzshshzhp+luqlux","ll",0],["辘辘","hzshdhpzsshhzpzhzshdhpzsshhzpz+luqluq","ll",0]])

@@ -1,0 +1,1 @@
+W("坤",[["坤角儿","hshszhhspzpzhhspz+kunjuexerx","kje",0],["坤伶","hshszhhspspndzd+kunlingx","kl",0],["坤包","hshszhhspzzhz+kunbao","kb",0],["坤宅","hshszhhsddzphz+kunzhaix","kz",0],["坤舆","hshszhhspshhhzhszhhhpn+kunyux","ky",0],["坤表","hshszhhshhshpzpn+kunbiaov","kb",0],["坤造","hshszhhsphshszhdzn+kunzaoq","kz",0],["坤鞋","hshszhhshsshszhhshshhsh+kunxiex","kx",0]])

@@ -1,0 +1,1 @@
+W("而",[["而且","hpszssszhhh+erxqiev","eq",22638],["而已","hpszsszhz+erxyiv","ey",3085],["而今而后","hpszsspndzhpszsspphszh+erxjinerxhouq","ejeh",0],["而立之年","hpszssdhdphdznphhshs+erxliqzhinianx","elzn",0],["而今","hpszsspndz+erxjin","ej",0],["而况","hpszssdhszhpz+erxkuangq","ek",0],["而后","hpszsspphszh+erxhouq","eh",0],["而立","hpszssdhdph+erxliq","el",0]])

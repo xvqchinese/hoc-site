@@ -1,0 +1,1 @@
+W("讣",[["讣告","dzsdphshszh+fuqgaoq","fg",0],["讣闻","dzsddszhsshhh+fuqwenx","fw",0]])

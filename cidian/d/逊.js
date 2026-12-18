@@ -1,0 +1,1 @@
+W("逊",[["逊志时敏","zshspndznhshdzddszhhhsdphzzdhdphpn+xunqzhiqshixminv","xzsm",0],["逊克","zshspndznhsszhpz+xunqkeq","xk",0],["逊尼","zshspndznzhppz+xunqnix","xn",0],["逊色","zshspndznpzzshz+xunqseq","xs",0],["逊谢","zshspndzndzpszhhhphsd+xunqxieq","xx",0]])

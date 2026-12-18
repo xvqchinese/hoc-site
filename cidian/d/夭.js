@@ -1,0 +1,1 @@
+W("夭",[["夭亡","phpndhz+yaowangx","yw",0],["夭折","phpnhshpphs+yaozhex","yz",0],["夭矫","phpnphhpnphpnps+yaojiaov","yj",0],["夭桃秾李","phpnhspnpdhzpnphspndzpzpnhspnzsh+yaotaoxnongxliv","ytnl",0]])

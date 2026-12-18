@@ -1,0 +1,1 @@
+W("娶",[["娶妻生子","hsshhhznzphhzhhszphphhshzsh+quvqishengzii","qqsz",0],["娶媳妇","hsshhhznzphzphpszhhhdzddzphzhh+quvxixfuq","qxf",0],["娶亲","hsshhhznzphdhdphhspn+quvqin","qq",0],["娶妻","hsshhhznzphhzhhszph+quvqi","qq",0]])

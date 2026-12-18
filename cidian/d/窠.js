@@ -1,0 +1,1 @@
+W("窠",[["窠巢","ddzpnszhhhspnzzzszhhhspn+kechaox","kc",0],["窠臼","ddzpnszhhhspnpshzhh+kejiuq","kj",0]])

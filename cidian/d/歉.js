@@ -1,0 +1,1 @@
+W("歉",[["歉仄","dphzhhsspnpzpnhppn+qianqzeq","qz",0],["歉岁","dphzhhsspnpzpnszspzd+qianqsuiq","qs",0],["歉意","dphzhhsspnpzpndhdphszhhdzdd+qianqyiq","qy",0],["歉收","dphzhhsspnpzpnzsphpn+qianqshou","qs",0],["歉然","dphzhhsspnpzpnpzddhpnddddd+qianqranx","qr",0],["歉疚","dphzhhsspnpzpndhpdhpzn+qianqjiuq","qj",0],["歉虚","dphzhhsspnpzpnshzphzssdph+qianqxu","qx",0]])

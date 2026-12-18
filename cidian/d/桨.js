@@ -1,0 +1,1 @@
+W("桨",[["桨声","dhspzdhspnhshzshp+jiangvsheng","js",0],["桨手","dhspzdhspnphhs+jiangvshouv","js",0],["桨板","dhspzdhspnhspnppzn+jiangvbanv","jb",0],["桨架","dhspzdhspnzpszhhspn+jiangvjiaq","jj",0],["桨橹","dhspzdhspnhspnpzszhshhszhh+jiangvluv","jl",0],["桨片","dhspzdhspnpshz+jiangvpianq","jp",0]])

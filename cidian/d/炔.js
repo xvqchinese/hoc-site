@@ -1,0 +1,1 @@
+W("炔",[["炔烃","dppnzhpndppnzdhsh+guiqting","gt",0]])

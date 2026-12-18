@@ -1,0 +1,1 @@
+W("佤",[["佤族","pshzzddhzpphphhpn+wavzux","wz",0]])

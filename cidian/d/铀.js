@@ -1,0 +1,1 @@
+W("铀",[["铀工","phhhzszhshhsh+youxgong","yg",0],["铀矿","phhhzszhshhpszhdhp+youxkuangq","yk",0],["铀酰","phhhzszhshhszpzhhphshpz+youxxian","yx",0]])

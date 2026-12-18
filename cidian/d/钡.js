@@ -1,0 +1,1 @@
+W("钡",[["钡剂","phhhzszpndhpnpsss+beiqjiq","bj",0],["钡盐","phhhzszpnhshsdszssh+beiqyanx","by",0],["钡餐","phhhzszpnshpzdznpndzhhzpn+beiqcan","bc",0]])

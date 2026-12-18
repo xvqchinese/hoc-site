@@ -1,0 +1,1 @@
+W("胳",[["胳膊","pzhhpznszhpzhhhszhhsdhsd+gebox","gb",1249],["胳膊肘子","pzhhpznszhpzhhhszhhsdhsdpzhhhsdzsh+geboxzhouvziv","gbzz",0],["胳膊腕子","pzhhpznszhpzhhhszhhsdhsdpzhhddzpzdzzzsh+geboxwanqziv","gbwz",0],["胳肢窝","pzhhpznszhpzhhhsznddzpnszhszpn+gezhiwo","gzw",0],["胳臂","pzhhpznszhzhpszhdhdphhsszhh+gebeii","gb",0]])

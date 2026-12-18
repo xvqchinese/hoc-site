@@ -1,0 +1,1 @@
+W("蛀",[["蛀木水虱","szhshddhhshhspnszpnzpszhshd+zhuqmuqshuivshi","zmss",0],["蛀心虫","szhshddhhshdzddszhshd+zhuqxinchongx","zxc",0],["蛀牙","szhshddhhshhzsp+zhuqyax","zy",0],["蛀虫","szhshddhhshszhshd+zhuqchongx","zc",0],["蛀蚀","szhshddhhshpzzszhshd+zhuqshix","zs",0],["蛀齿","szhshddhhshshshpnzs+zhuqchiv","zc",0]])

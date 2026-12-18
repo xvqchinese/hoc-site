@@ -1,0 +1,1 @@
+W("哨",[["哨位","szhsdpszhhpsdhdph+shaoqweiq","sw",0],["哨兵","szhsdpszhhpshshpn+shaoqbing","sb",0],["哨卡","szhsdpszhhshhsd+shaoqqiav","sq",0],["哨子","szhsdpszhhzsh+shaoqzii","sz",0],["哨所","szhsdpszhhppzhpphs+shaoqsuov","ss",0]])

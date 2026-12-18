@@ -1,0 +1,1 @@
+W("菠",[["菠萝树","hssddhzpsznhssszsshpzdhspnznhsd+boluoxshuq","bls",0],["菠萝油","hssddhzpsznhssszsshpzdddhszhsh+boluoxyoux","bly",0],["菠萝蜜","hssddhzpsznhssszsshpzdddzdzdpdszhshd+boluoxmiq","blm",0],["菠菜","hssddhzpsznhsspddphspn+bocaiq","bc",0],["菠萝","hssddhzpsznhssszsshpzd+boluox","bl",0]])

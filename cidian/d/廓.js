@@ -1,0 +1,1 @@
+W("廓",[["廓达大度","dhpnhszhzshzshpndznhpndhphsshzn+kuoqdaxdaqduq","kddd",0],["廓张","dhpnhszhzshzszhzphzn+kuoqzhang","kz",0],["廓清","dhpnhszhzshzsddhhhshszhh+kuoqqing","kq",0],["廓落","dhpnhszhzshzshssddhpznszh+kuoqluoq","kl",0]])

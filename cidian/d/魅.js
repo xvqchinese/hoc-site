@@ -1,0 +1,1 @@
+W("魅",[["魅力","pszhhpzzdhhspnzp+meiqliq","ml",997],["魅力十足","pszhhpzzdhhspnzphsszhshpn+meiqliqshixzux","mlsz",0],["魅力值","pszhhpzzdhhspnzppshsszhhhh+meiqliqzhix","mlz",0],["魅人","pszhhpzzdhhspnpn+meiqrenx","mr",0],["魅影","pszhhpzzdhhspnszhhdhszhspnppp+meiqyingv","my",0],["魅惑","pszhhpzzdhhspnhszhhzpddzdd+meiqhuoq","mh",0]])

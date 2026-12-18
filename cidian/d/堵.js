@@ -1,0 +1,1 @@
+W("堵",[["堵嘴","hshhshpszhhszhshshpzpzpzhhs+duvzuiv","dz",0],["堵塞","hshhshpszhhddzhhsshpnhsh+duvseq","ds",0],["堵心","hshhshpszhhdzdd+duvxin","dx",0],["堵截","hshhshpszhhhshpsdhhhshzpd+duvjiex","dj",0],["堵车","hshhshpszhhhzhs+duvche","dc",0]])

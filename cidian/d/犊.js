@@ -1,0 +1,1 @@
+W("犊",[["犊牧采薪","phshhszddhpnphshphpnpddphspnhssdhdphhspnpphs+duxmuqcaivxin","dmcx",0],["犊鼻裈","phshhszddhpnpszhhhszhshhpsdzspndzhzhs+duxbixkun","dbk",0],["犊子","phshhszddhpnzsh+duxzii","dz",0],["犊牛","phshhszddhpnphhs+duxniux","dn",0],["犊鼻","phshhszddhpnpszhhhszhshhps+duxbix","db",0]])

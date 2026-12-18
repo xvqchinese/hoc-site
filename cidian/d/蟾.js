@@ -1,0 +1,1 @@
+W("蟾",[["蟾宫折桂","szhshdpzhppndhhhszhddzszhszhhshpphshspnhshhsh+chanxgongzhexguiq","cgzg",0],["蟾光","szhshdpzhppndhhhszhsdphpz+chanxguang","cg",0],["蟾宫","szhshdpzhppndhhhszhddzszhszh+chanxgong","cg",0],["蟾桂","szhshdpzhppndhhhszhhspnhshhsh+chanxguiq","cg",0],["蟾蜍","szhshdpzhppndhhhszhszhshdpnhhspn+chanxchux","cc",0],["蟾酥","szhshdpzhppndhhhszhhszpzhhphspn+chanxsu","cs",0]])

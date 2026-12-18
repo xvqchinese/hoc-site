@@ -1,0 +1,1 @@
+W("讷",[["讷口少言","dzszpnszhspnpdhhhszh+neqkouvshaovyanx","nksy",0],["讷言敏行","dzszpndhhhszhphzzdhdphpnppshhs+neqyanxminvxingx","nymx",0],["讷河市","dzszpnddhhszhsdhszs+neqhexshiq","nhs",0],["讷谟尔","dzszpndzhssszhhhpnpzspn+neqmoxerv","nme",0],["讷韦尔","dzszpnhhzspzspn+neqweixerv","nwe",0],["讷河","dzszpnddhhszhs+neqhex","nh",0],["讷讷","dzszpndzszpn+neqneq","nn",0]])

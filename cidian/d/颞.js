@@ -1,0 +1,1 @@
+W("颞",[["颞间隙","hsshhhznznhpszpndszszhhzsspnszhhspn+nieqjianqxiq","njx",0],["颞颥","hsshhhznznhpszpnhdzsddddhpszsshpszpn+nieqrux","nr",0],["颞骨","hsshhhznznhpszpnszzdzszhh+nieqguv","ng",0]])

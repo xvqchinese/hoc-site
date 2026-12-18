@@ -1,0 +1,1 @@
+W("镗",[["镗孔","phhhzsdpdzszhhshzshz+tangkongv","tk",0],["镗床","phhhzsdpdzszhhshdhphspn+tangchuangx","tc",0]])

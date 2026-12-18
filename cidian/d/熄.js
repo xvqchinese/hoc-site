@@ -1,0 +1,1 @@
+W("熄",[["熄火装置","dppnpszhhhdzdddppndhshshdhpzpnszsshhsszhhhh+xihuovzhuangzhiq","xhzz",0],["熄灯号","dppnpszhhhdzdddppnhsszhhz+xidenghaoq","xdh",0],["熄减","dppnpszhhhdzdddhhphszhzpd+xijianv","xj",0],["熄火","dppnpszhhhdzdddppn+xihuov","xh",0],["熄灭","dppnpszhhhdzddhdppn+ximieq","xm",0],["熄灯","dppnpszhhhdzdddppnhs+xideng","xd",0],["熄风","dppnpszhhhdzddpzpn+xifeng","xf",0]])

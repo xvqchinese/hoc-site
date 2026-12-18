@@ -1,0 +1,1 @@
+W("聆",[["聆音察理","hsshhhpndzddhdphszhhddzpzddznhhspnhhshszhhshh+lingxyinchaxliv","lycl",0],["聆取","hsshhhpndzdhsshhhzn+lingxquv","lq",0],["聆听","hsshhhpndzdszhpphs+lingxting","lt",0],["聆教","hsshhhpndzdhshpzshphpn+lingxjiaoq","lj",0],["聆讯","hsshhhpndzddzzhs+lingxxunq","lx",0],["聆赏","hsshhhpndzdsdpdzszhszpn+lingxshangv","ls",0]])

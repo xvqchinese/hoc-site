@@ -1,0 +1,1 @@
+W("鼬",[["鼬鼠皮","pshzhhzddzddzszhshpshzhhzddzddzzpszn+youqshuvpix","ysp",0],["鼬獾","pshzhhzddzddzszhshpzphssszhszhpsdhhhsh+youqhuan","yh",0],["鼬鼠","pshzhhzddzddzszhshpshzhhzddzddz+youqshuv","ys",0]])

@@ -1,0 +1,1 @@
+W("舛",[["舛讹百出","pzdhzsdzpspzhpszhhzsszs+chuanvexbaivchu","cebc",0],["舛杂","pzdhzspzhspn+chuanvzax","cz",0],["舛讹","pzdhzsdzpspz+chuanvex","ce",0],["舛误","pzdhzsdzszhhhpn+chuanvwuq","cw",0],["舛谬","pzdhzsdzzdhzdhpnppp+chuanvmiuq","cm",0],["舛错","pzdhzsphhhzhsshszhh+chuanvcuoq","cc",0],["舛驳","pzdhzszzhpnpn+chuanvbox","cb",0]])

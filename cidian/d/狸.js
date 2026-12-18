@@ -1,0 +1,1 @@
+W("狸",[["狸子","pzpszhhshhzsh+lixzii","lz",0],["狸猫","pzpszhhshhpzphssszhsh+lixmao","lm",0],["狸藻","pzpszhhshhhssddhszhszhszhhspn+lixzaov","lz",0]])

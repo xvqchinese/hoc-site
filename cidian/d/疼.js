@@ -1,0 +1,1 @@
+W("疼",[["疼痛","dhpdhpzndddhpdhzdszhhs+tengxtongq","tt",1834],["疼人","dhpdhpznddpn+tengxrenx","tr",0],["疼惜","dhpdhpznddddshsshszhh+tengxxi","tx",0],["疼爱","dhpdhpznddpddpdzhpzn+tengxaiq","ta",0],["疼疼","dhpdhpzndddhpdhpzndd+tengxtengx","tt",0]])

@@ -1,0 +1,1 @@
+W("殒",[["殒命","hpzdszhszpnpnhszhzs+yunvmingq","ym",0],["殒星","hpzdszhszpnszhhphhsh+yunvxing","yx",0],["殒灭","hpzdszhszpnhdppn+yunvmieq","ym",0],["殒石","hpzdszhszpnhpszh+yunvshix","ys",0],["殒身","hpzdszhszpnpszhhhp+yunvshen","ys",0],["殒身不恤","hpzdszhszpnpszhhhphpsnddspszssh+yunvshenbuqxuq","ysbx",0],["殒身碎首","hpzdszhszpnpszhhhphpszhdhpnpnhsdphpszhhh+yunvshensuiqshouv","ysss",0]])

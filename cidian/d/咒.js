@@ -1,0 +1,1 @@
+W("咒",[["咒心","szhszhpzdzdd+zhouqxin","zx",0],["咒符","szhszhpzphdphdpshsd+zhouqfux","zf",0],["咒诅","szhszhpzdzszhhh+zhouqzuv","zz",0],["咒词","szhszhpzdzzhszh+zhouqcix","zc",0],["咒语","szhszhpzdzhszhszh+zhouqyuv","zy",0],["咒骂","szhszhpzszhszhzzh+zhouqmaq","zm",0],["咒天骂地","szhszhpzhhpnszhszhzzhhshzsz+zhouqtianmaqdiq","ztmd",0]])

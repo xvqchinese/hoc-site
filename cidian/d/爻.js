@@ -1,0 +1,1 @@
+W("爻",[["爻象","pnpnpzszhpzpppn+yaoxxiangq","yx",0],["爻辞","pnpnphsszhdhdphhs+yaoxcix","yc",0]])

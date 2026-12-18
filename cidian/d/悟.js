@@ -1,0 +1,1 @@
+W("悟",[["悟出来","ddshszhszhzsszshdphspn+wuqchulaix","wcl",0],["悟入","ddshszhszhpn+wuqruq","wr",0],["悟出","ddshszhszhzsszs+wuqchu","wc",0],["悟力","ddshszhszhzp+wuqliq","wl",0],["悟彻","ddshszhszhppshzzp+wuqcheq","wc",0],["悟性","ddshszhszhddsphhsh+wuqxingq","wx",0],["悟空","ddshszhszhddzpnhsh+wuqkong","wk",0],["悟道","ddshszhszhdphpszhhhdzn+wuqdaoq","wd",0]])

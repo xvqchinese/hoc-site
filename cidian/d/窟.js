@@ -1,0 +1,1 @@
+W("窟",[["窟窿眼儿","ddzpnzhpzsszsddzpnzspznhphhshszhhhzhhzpnpz+kulongxyanverx","klye",0],["窟宅","ddzpnzhpzsszsddzphz+kuzhaix","kz",0],["窟室","ddzpnzhpzsszsddzhzdhsh+kushiq","ks",0],["窟穴","ddzpnzhpzsszsddzpn+kuxuex","kx",0],["窟窖","ddzpnzhpzsszsddzpnphshszh+kujiaoq","kj",0],["窟窿","ddzpnzhpzsszsddzpnzspznhphhsh+kulongx","kl",0],["窟臀","ddzpnzhpzsszszhphsshpnpzznszhh+kutunx","kt",0]])

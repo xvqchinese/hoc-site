@@ -1,0 +1,1 @@
+W("仡",[["仡佬族","psphzpshshppzdhzpphphhpn+gelaovzux","glz",0],["仡佬","psphzpshshppz+gelaov","gl",0]])

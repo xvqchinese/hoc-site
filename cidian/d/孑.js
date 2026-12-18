@@ -1,0 +1,1 @@
+W("孑",[["孑然一身","zshpzddhpndddddhpszhhhp+jiexranxyishen","jrys",0],["孑遗生物","zshszhshszpndznphhshphshpzpp+jiexyixshengwuq","jysw",0],["孑口","zshszh+jiexkouv","jk",0],["孑孓","zshzsn+jiexjuex","jj",0],["孑然","zshpzddhpnddddd+jiexranx","jr",0]])

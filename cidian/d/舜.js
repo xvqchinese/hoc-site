@@ -1,0 +1,1 @@
+W("舜",[["舜日尧天","pddpdzpzdhzsszhhhzphpzhhpn+shunqriqyaoxtian","sryt",0],["舜日尧年","pddpdzpzdhzsszhhhzphpzphhshs+shunqriqyaoxnianx","sryn",0],["舜天","pddpdzpzdhzshhpn+shunqtian","st",0],["舜尧","pddpdzpzdhzshzphpz+shunqyaox","sy",0],["舜帝","pddpdzpzdhzsdhdpdzszs+shunqdiq","sd",0]])

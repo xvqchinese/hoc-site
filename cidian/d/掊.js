@@ -1,0 +1,1 @@
+W("掊",[["掊斗折衡","hshdhdphszhddhshshpphsppspzszhshhpnhhs+pouvdouvzhexhengx","pdzh",0],["掊击","hshdhdphszhhhszs+pouxji","pj",0]])

@@ -1,0 +1,1 @@
+W("咋",[["咋呼","szhphshhszhpdphs+zhahu","zh",0],["咋舌","szhphshhphsszh+zexshex","zs",0]])

@@ -1,0 +1,1 @@
+W("辈",[["辈数儿","shhhshhhhzhsdphspnzphphpnpz+beiqshuqerx","bse",0],["辈出","shhhshhhhzhszsszs+beiqchu","bc",0],["辈分","shhhshhhhzhspnzp+beiqfen","bf",0],["辈子","shhhshhhhzhszsh+beiqzii","bz",0],["辈行","shhhshhhhzhsppshhs+beiqxingx","bx",0]])

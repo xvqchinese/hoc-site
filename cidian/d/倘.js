@@ -1,0 +1,1 @@
+W("倘",[["倘若","pssdpszszhhsshpszh+tangvruoq","tr",4919],["倘来之物","pssdpszszhhdphspndznphshpzpp+tangvlaixzhiwuq","tlzw",0],["倘使","pssdpszszhpshszhpn+tangvshiv","ts",0],["倘或","pssdpszszhhszhhzpd+tangvhuoq","th",0],["倘然","pssdpszszhpzddhpnddddd+tangvranx","tr",0]])

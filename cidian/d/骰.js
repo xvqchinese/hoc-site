@@ -1,0 +1,1 @@
+W("骰",[["骰子","szzdzszhhpzznzsh+touxzii","tz",0]])

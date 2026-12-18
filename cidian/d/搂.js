@@ -1,0 +1,1 @@
+W("搂",[["搂头盖脸","hshdphspnzphddhpndphhshszsshpzhhpnhddph+louvtouxgaiqlianv","ltgl",0],["搂住","hshdphspnzphpsdhhsh+louvzhuq","lz",0],["搂入","hshdphspnzphpn+louvruq","lr",0],["搂头","hshdphspnzphddhpn+louvtoux","lt",0],["搂抱","hshdphspnzphhshpzzhz+louvbaoq","lb",0],["搂搂","hshdphspnzphhshdphspnzph+louvlouv","ll",0],["搂梯","hshdphspnzphhspndpzhzsp+louvti","lt",0]])

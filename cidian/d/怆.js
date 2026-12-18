@@ -1,0 +1,1 @@
+W("怆",[["怆地呼天","ddspnzzhshzszszhpdphshhpn+chuangqdiqhutian","cdht",0],["怆天呼地","ddspnzzhhpnszhpdphshshzsz+chuangqtianhudiq","cthd",0],["怆然涕下","ddspnzzpzddhpndddddddhdpzhzsphsd+chuangqranxtiqxiaq","crtx",0],["怆然","ddspnzzpzddhpnddddd+chuangqranx","cr",0],["怆痛","ddspnzzdhpdhzdszhhs+chuangqtongq","ct",0]])

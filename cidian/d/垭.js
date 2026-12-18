@@ -1,0 +1,1 @@
+W("垭",[["垭子口","hshhssdphzshszh+yaziikouv","yzk",0],["垭口","hshhssdphszh+yakouv","yk",0]])

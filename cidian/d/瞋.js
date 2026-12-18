@@ -1,0 +1,1 @@
+W("瞋",[["瞋目切齿","szhhhhsszhhhhpnszhhhhzzpshshpnzs+chenmuqqieqchiv","cmqc",0],["瞋目扼腕","szhhhhsszhhhhpnszhhhhshhpzzpzhhddzpzdzz+chenmuqeqwanq","cmew",0],["瞋怒","szhhhhsszhhhhpnzphzndzdd+chennuq","cn",0],["瞋怪","szhhhhsszhhhhpnddsznhsh+chenguaiq","cg",0],["瞋目","szhhhhsszhhhhpnszhhh+chenmuq","cm",0],["瞋视","szhhhhsszhhhhpndzsdszpz+chenshiq","cs",0]])

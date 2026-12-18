@@ -1,0 +1,1 @@
+W("倏",[["倏忽之间","psspznhpndpzppdzdddzndszszhh+shuhuzhijian","shzj",0],["倏地","psspznhpndhshzsz+shudiq","sd",0],["倏尔","psspznhpndpzspn+shuerv","se",0],["倏忽","psspznhpndpzppdzdd+shuhu","sh",0],["倏然","psspznhpndpzddhpnddddd+shuranx","sr",0]])

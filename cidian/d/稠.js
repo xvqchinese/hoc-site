@@ -1,0 +1,1 @@
+W("稠",[["稠人广众","phspnpzhshszhpndhppnpnpn+chouxrenxguangvzhongq","crgz",0],["稠人广坐","phspnpzhshszhpndhppnpnhsh+chouxrenxguangvzuoq","crgz",0],["稠人广座","phspnpzhshszhpndhpdhppnpnhsh+chouxrenxguangvzuoq","crgz",0],["稠密","phspnpzhshszhddzdzdpdszs+chouxmiq","cm",0],["稠糊","phspnpzhshszhdphspnhsszhpzhh+chouxhu","ch",0]])

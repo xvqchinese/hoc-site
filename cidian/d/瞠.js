@@ -1,0 +1,1 @@
+W("瞠",[["瞠乎其后","szhhhsdpdzszhhshpdphshsshhhpnpphszh+chenghuqixhouq","chqh",0],["瞠呼其后","szhhhsdpdzszhhshszhpdphshsshhhpnpphszh+chenghuqixhouq","chqh",0],["瞠目结舌","szhhhsdpdzszhhshszhhhzzhhshszhphsszh+chengmuqjiexshex","cmjs",0],["瞠目而视","szhhhsdpdzszhhshszhhhhpszssdzsdszpz+chengmuqerxshiq","cmes",0],["瞠目","szhhhsdpdzszhhshszhhh+chengmuq","cm",0]])

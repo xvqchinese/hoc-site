@@ -1,0 +1,1 @@
+W("虱",[["虱处裈中","zpszhshdpznsddzspndzhzhsszhs+shichuvkunzhong","sckz",0],["虱多不痒","zpszhshdpzdpzdhpsndhpdhdphhhs+shiduobuqyangv","sdby",0],["虱胫虮肝","zpszhshdpzhhzdhshszhshdpzpzhhhhs+shijingqjivgan","sjjg",0],["虱目鱼","zpszhshdszhhhpzszhshh+shimuqyux","smy",0],["虱子","zpszhshdzsh+shizii","sz",0],["虱目","zpszhshdszhhh+shimuq","sm",0]])

@@ -1,0 +1,1 @@
+W("嗓",[["嗓子疼","szhznznznhspnzshdhpdhpzndd+sangvziitengx","szt",0],["嗓门儿","szhznznznhspndszpz+sangvmenxerx","sme",0],["嗓声","szhznznznhspnhshzshp+sangvsheng","ss",0],["嗓子","szhznznznhspnzsh+sangvzii","sz",0],["嗓门","szhznznznhspndsz+sangvmenx","sm",0],["嗓音","szhznznznhspndhdphszhh+sangvyin","sy",0]])

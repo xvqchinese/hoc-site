@@ -1,0 +1,1 @@
+W("钾",[["钾血症","phhhzszhhspszsshdhpdhhshsh+jiavxueqzhengq","jxz",0],["钾盐","phhhzszhhshshsdszssh+jiavyanx","jy",0],["钾矿","phhhzszhhshpszhdhp+jiavkuangq","jk",0],["钾肥","phhhzszhhspzhhzshz+jiavfeix","jf",0],["钾钠","phhhzszhhsphhhzszpn+jiavnaq","jn",0]])

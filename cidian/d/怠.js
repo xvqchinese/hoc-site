@@ -1,0 +1,1 @@
+W("怠",[["怠惰因循","zdszhdzddddshphshszhhszhpnhppspphsszhhh+daiqduoqyinxunx","ddyx",0],["怠工","zdszhdzddhsh+daiqgong","dg",0],["怠惰","zdszhdzddddshphshszhh+daiqduoq","dd",0],["怠慢","zdszhdzddddsszhhszsshzn+daiqmanq","dm",0]])

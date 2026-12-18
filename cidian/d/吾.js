@@ -1,0 +1,1 @@
+W("吾",[["吾膝如铁","hszhszhpzhhhspnpnsdhpnzphszhphhhzphhpn+wuxxiruxtiev","wxrt",0],["吾自有处","hszhszhpszhhhhpszhhpznsd+wuxziqyouvchuv","wzyc",0],["吾谁与归","hszhszhdzpsdhhhshhzhspzhh+wuxshuixyuvgui","wsyg",0],["吾人","hszhszhpn+wuxrenx","wr",0],["吾侪","hszhszhpsdhpnps+wuxchaix","wc",0],["吾辈","hszhszhshhhshhhhzhs+wuxbeiq","wb",0]])

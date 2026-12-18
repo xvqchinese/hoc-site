@@ -1,0 +1,1 @@
+W("苫",[["苫眼铺眉","hssshszhszhhhzhhzpnphhhzhszhhsdzshpszhhh+shanyanvpumeix","sypm",0],["苫块","hssshszhhshzhpn+shankuaiq","sk",0],["苫子","hssshszhzsh+shanzii","sz",0],["苫布","hssshszhhpszs+shanqbuq","sb",0],["苫背","hssshszhshhpzszhh+shanbeiq","sb",0]])

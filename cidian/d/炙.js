@@ -1,0 +1,1 @@
+W("炙",[["炙手可热","pzdddppnphhshszhshshpzddddd+zhiqshouvkevreq","zskr",0],["炙肤皲足","pzdddppnpzhhhhpndzhzshzpsznszhshpn+zhiqfujunzux","zfjz",0],["炙烤","pzdddppndppnhshphz+zhiqkaov","zk",0],["炙热","pzdddppnhshpzddddd+zhiqreq","zr",0],["炙冰使燥","pzdddppndhszpnpshszhpndppnszhszhszhhspn+zhiqbingshivzaoq","zbsz",0],["炙鸡渍酒","pzdddppnznpzdzhddhhhshszpnddhhszpzhh+zhiqjiziqjiuv","zjzj",0]])

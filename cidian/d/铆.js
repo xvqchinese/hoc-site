@@ -1,0 +1,1 @@
+W("铆",[["铆劲儿","phhhzpzpzszdhshzppz+maovjinqerx","mje",0],["铆钉机","phhhzpzpzsphhhzhshspnpz+maovdingji","mdj",0],["铆钉枪","phhhzpzpzsphhhzhshspnpnzz+maovdingqiang","mdq",0],["铆工","phhhzpzpzshsh+maovgong","mg",0],["铆接","phhhzpzpzshshdhdphzph+maovjie","mj",0],["铆机","phhhzpzpzshspnpz+maovji","mj",0],["铆钉","phhhzpzpzsphhhzhs+maovding","md",0]])

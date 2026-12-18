@@ -1,0 +1,1 @@
+W("撇",[["撇呆打堕","hshdpszspnphpnszhhspnhshhszshpszhhhsh+pievdaidavduoq","pddd",0],["撇嘴","hshdpszspnphpnszhshshpzpzpzhhs+pievzuiv","pz",0],["撇开","hshdpszspnphpnhhps+piekai","pk",0],["撇弃","hshdpszspnphpndhzdhps+pieqiq","pq",0],["撇脱","hshdpszspnphpnpzhhdpszhpz+pietuo","pt",0]])

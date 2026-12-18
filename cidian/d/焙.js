@@ -1,0 +1,1 @@
+W("焙",[["焙烧炉","dppndhdphszhdppnhzphpzdppndzhp+beiqshaolux","bsl",0],["焙制","dppndhdphszhphhszsss+beiqzhiq","bz",0],["焙烤","dppndhdphszhdppnhshphz+beiqkaov","bk",0],["焙烧","dppndhdphszhdppnhzphpz+beiqshao","bs",0],["焙粉","dppndhdphszhdphspnpnzp+beiqfenv","bf",0],["焙茶","dppndhdphszhhsspnhspn+beiqchax","bc",0]])

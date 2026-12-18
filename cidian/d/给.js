@@ -1,0 +1,1 @@
+W("给",[["给予","zzhpnhszhzdzs+jivyuv","jy",3433],["给面子","zzhpnhszhhpszsshhhzsh+geivmianqzii","gmz",0],["给付","zzhpnhszhpshsd+jivfuq","jf",0],["给以","zzhpnhszhzdpn+geivyiv","gy",0],["给养","zzhpnhszhdphhhpnps+jivyangv","jy",0],["给水","zzhpnhszhszpn+jivshuiv","js",0]])

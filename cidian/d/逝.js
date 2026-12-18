@@ -1,0 +1,1 @@
+W("逝",[["逝世","hshpphsdznhsshz+shiqshiq","ss",1383],["逝将去汝","hshpphsdzndhspzdhsdhshzdddhzph+shiqjiangquqruv","sjqr",0],["逝者如斯","hshpphsdznhshpszhhzphszhhsshhhpnpphs+shiqzhevruxsi","szrs",0],["逝世者","hshpphsdznhsshzhshpszhh+shiqshiqzhev","ssz",0],["逝水","hshpphsdznszpn+shiqshuiv","ss",0],["逝者","hshpphsdznhshpszhh+shiqzhev","sz",0]])

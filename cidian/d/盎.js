@@ -1,0 +1,1 @@
+W("盎",[["盎盂相击","szhpnszsshhhsszsshhspnszhhhhhszs+angqyuxxiangji","ayxj",0],["盎盂相敲","szhpnszsshhhsszsshhspnszhhhdhszhszszhshzn+angqyuxxiangqiao","ayxq",0],["盎司","szhpnszsshzhszh+angqsi","as",0],["盎斯","szhpnszsshhsshhhpnpphs+angqsi","as",0],["盎然","szhpnszsshpzddhpnddddd+angqranx","ar",0]])

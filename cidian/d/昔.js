@@ -1,0 +1,1 @@
+W("昔",[["昔日","hsshszhhszhh+xiriq","xr",1373],["昔年","hsshszhhphhshs+xinianx","xn",0]])

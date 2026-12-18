@@ -1,0 +1,1 @@
+W("孀",[["孀妻弱子","zphhdzsddddhspnszhhhhzhhszphzhzdhzhzdhzsh+shuangqiruoqziv","sqrz",0],["孀妇","zphhdzsddddhspnszhhhzphzhh+shuangfuq","sf",0],["孀居","zphhdzsddddhspnszhhhzhphsszh+shuangju","sj",0]])

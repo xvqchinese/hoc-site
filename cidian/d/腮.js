@@ -1,0 +1,1 @@
+W("腮",[["腮帮子","pzhhszhshdzddhhhpzsszszsh+saibangzii","sbz",0],["腮壳","pzhhszhshdzddhshdzpz+saikex","sk",0],["腮帮","pzhhszhshdzddhhhpzsszs+saibang","sb",0],["腮腺","pzhhszhshdzddpzhhpszhhszpn+saixianq","sx",0],["腮须","pzhhszhshdzddppphpszpn+saixu","sx",0],["腮颊","pzhhszhshdzddhdphpnhpszpn+saijiax","sj",0]])

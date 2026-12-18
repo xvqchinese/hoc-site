@@ -1,0 +1,1 @@
+W("醣",[["醣水","hszpzhhdhpzhhsszhszpn+tangxshuiv","ts",0],["醣浆","hszpzhhdhpzhhsszhdhspzdszpn+tangxjiang","tj",0],["醣类","hszpzhhdhpzhhsszhdphspnhpn+tangxleiq","tl",0],["醣精","hszpzhhdhpzhhsszhdphspnhhshszhh+tangxjing","tj",0],["醣蜜","hszpzhhdhpzhhsszhddzdzdpdszhshd+tangxmiq","tm",0],["醣衣","hszpzhhdhpzhhsszhdhpzpn+tangxyi","ty",0]])

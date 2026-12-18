@@ -1,0 +1,1 @@
+W("跖",[["跖犬吠尧","szhshshhpszhhpndszhhpndhzphpz+zhixquanvfeiqyaox","zqfy",0],["跖犬噬尧","szhshshhpszhhpndszhphdphdhspnpnhhzphpz+zhixquanvshiqyaox","zqsy",0],["跖狗吠尧","szhshshhpszhpzppzszhszhhpndhzphpz+zhixgouvfeiqyaox","zgfy",0],["跖骨","szhshshhpszhszzdzszhh+zhixguv","zg",0]])

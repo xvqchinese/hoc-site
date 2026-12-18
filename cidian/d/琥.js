@@ -1,0 +1,1 @@
+W("琥",[["琥珀抑制","hhshshzphzpzhhshpszhhhshpzzsphhszsss+huvpoqyiqzhiq","hpyz",0],["琥珀突变","hhshshzphzpzhhshpszhhddzpnhpnddhsspnzn+huvpoqtubianq","hptb",0],["琥珀酸","hhshshzphzpzhhshpszhhhszpzhhzdpnpzn+huvpoqsuan","hps",0],["琥珀","hhshshzphzpzhhshpszhh+huvpoq","hp",0]])

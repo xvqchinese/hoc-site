@@ -1,0 +1,1 @@
+W("惦",[["惦心","ddsdhpshszhdzdd+dianqxin","dx",0],["惦念","ddsdhpshszhpndzdzdd+dianqnianq","dn",0],["惦怀","ddsdhpshszhddshpsn+dianqhuaix","dh",0],["惦挂","ddsdhpshszhhshhshhsh+dianqguaq","dg",0],["惦记","ddsdhpshszhdzzhz+dianqjiq","dj",0]])

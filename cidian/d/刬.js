@@ -1,0 +1,1 @@
+W("刬",[["刬恶锄奸","hhzpdsshssdphdzddphhhzszhhhzpzphhhs+chanveqchuxjian","cecj",0],["刬旧谋新","hhzpdsssszhhdzhsshhhspndhdphhspnpphs+chanvjiuqmouxxin","cjmx",0],["刬草除根","hhzpdsshssszhhhszspnhhspnhspnzhhzpn+chanvcaovchuxgen","cccg",0]])

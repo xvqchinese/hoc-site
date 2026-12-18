@@ -1,0 +1,1 @@
+W("遽",[["遽尔","shzphzhpzpppndznpzspn+juqerv","je",0],["遽然","shzphzhpzpppndznpzddhpnddddd+juqranx","jr",0]])

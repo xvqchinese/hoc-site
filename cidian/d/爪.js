@@ -1,0 +1,1 @@
+W("爪",[["爪尖儿","ppsnspnhpnpz+zhuavjianerx","zje",0],["爪蟾肽","ppsnszhshdpzhppndhhhszhpzhhhpnd+zhaovchanxtaiq","zct",0],["爪儿","ppsnpz+zhuaverx","ze",0],["爪印","ppsnpzhzs+zhaovyinq","zy",0],["爪子","ppsnzsh+zhuavzii","zz",0],["爪尖","ppsnspnhpn+zhaovjian","zj",0],["爪牙","ppsnhzsp+zhaovyax","zy",0],["爪甲","ppsnszhhs+zhaovjiav","zj",0],["爪痕","ppsndhpdhzhhzpn+zhaovhenx","zh",0]])

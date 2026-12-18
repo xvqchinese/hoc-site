@@ -1,0 +1,1 @@
+W("伎",[["伎俩","pshsznpshszpnpn+jiqliangv","jl",0]])

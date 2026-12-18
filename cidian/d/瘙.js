@@ -1,0 +1,1 @@
+W("瘙",[["瘙痒症","dhpdhzndszhshddhpdhdphhhsdhpdhhshsh+saoqyangvzhengq","syz",0],["瘙痒","dhpdhzndszhshddhpdhdphhhs+saoqyangv","sy",0]])

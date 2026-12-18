@@ -1,0 +1,1 @@
+W("襁",[["襁褓之中","dzspnzhzszhszhshddzspdpsszhhspndznszhs+qiangvbaovzhizhong","qbzz",0],["襁褓","dzspnzhzszhszhshddzspdpsszhhspn+qiangvbaov","qb",0]])

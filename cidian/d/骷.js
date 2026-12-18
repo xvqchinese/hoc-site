@@ -1,0 +1,1 @@
+W("骷",[["骷髅兵","szzdzszhhhsszhszzdzszhhdphspnzphpshshpn+kulouxbing","klb",0],["骷髅头","szzdzszhhhsszhszzdzszhhdphspnzphddhpn+kulouxtoux","klt",0],["骷髅旗","szzdzszhhhsszhszzdzszhhdphspnzphdhzpphhsshhhpn+kulouxqix","klq",0],["骷髅","szzdzszhhhsszhszzdzszhhdphspnzph+kuloux","kl",0]])

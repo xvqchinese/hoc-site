@@ -1,0 +1,1 @@
+W("啰",[["啰啰嗦嗦","szhszsshpzdszhszsshpzdszhhsdzzzdspnszhhsdzzzdspn+luoluosuoosuoo","llss",0],["啰唆","szhszsshpzdszhzdpnpzn+luosuo","ls",0],["啰嗦","szhszsshpzdszhhsdzzzdspn+luosuoo","ls",0]])

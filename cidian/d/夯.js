@@ -1,0 +1,1 @@
+W("夯",[["夯歌","hpnzphszhshszhspzpn+hangge","hg",0],["夯砣","hpnzphpszhddzpz+hangtuox","ht",0]])

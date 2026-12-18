@@ -1,0 +1,1 @@
+W("疥",[["疥癣之疾","dhpdhpnpsdhpdhpzszhshhdphhhsdzndhpdhphhpn+jieqxuanvzhijix","jxzj",0],["疥蛤蟆","dhpdhpnpsszhshdpnhszhszhshdhssszhhhpn+jieqhaxmaa","jhm",0],["疥螨病","dhpdhpnpsszhshdhsshszpnpndhpdhhszpn+jieqmanvbingq","jmb",0],["疥疮","dhpdhpnpsdhpdhpnzz+jieqchuang","jc",0],["疥癣","dhpdhpnpsdhpdhpzszhshhdphhhs+jieqxuanv","jx",0],["疥虫","dhpdhpnpsszhshd+jieqchongx","jc",0]])

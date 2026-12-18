@@ -1,0 +1,1 @@
+W("轧",[["轧花机","hzshzhsspspzhspnpz+yaqhuaji","yhj",0],["轧道机","hzshzdphpszhhhdznhspnpz+yaqdaoqji","ydj",0],["轧道车","hzshzdphpszhhhdznhzhs+yaqdaoqche","ydc",0],["轧场","hzshzhshzpp+yaqchangx","yc",0],["轧机","hzshzhspnpz+zhaxji","zj",0],["轧辊","hzshzhzshszhhhzpz+zhaxgunv","zg",0],["轧钢","hzshzphhhzszpn+zhaxgang","zg",0]])

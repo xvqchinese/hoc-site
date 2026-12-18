@@ -1,0 +1,1 @@
+W("岿",[["岿然不动","szsspzhhpzddhpndddddhpsnhhzdzp+kuiranxbuqdongq","krbd",0],["岿然独存","szsspzhhpzddhpndddddpzpszhshdhpszsh+kuiranxduxcunx","krdc",0],["岿巍","szsspzhhszsphspnzphpszhhpzzd+kuiwei","kw",0],["岿然","szsspzhhpzddhpnddddd+kuiranx","kr",0]])

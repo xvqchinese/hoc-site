@@ -1,0 +1,1 @@
+W("砷",[["砷黄铁矿","hpszhszhhshsshszhshpnphhhzphhpnhpszhdhp+shenhuangxtievkuangq","shtk",0],["砷酸盐","hpszhszhhshszpzhhzdpnpznhshsdszssh+shensuanyanx","ssy",0]])

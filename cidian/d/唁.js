@@ -1,0 +1,1 @@
+W("唁",[["唁函","szhdhhhszhzsdhpnzs+yanqhanx","yh",0],["唁电","szhdhhhszhszhhz+yanqdianq","yd",0]])

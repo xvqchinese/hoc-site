@@ -1,0 +1,1 @@
+W("莨",[["莨绸","hssdzhhzpnzzhpzhshszh+liangxchoux","lc",0],["莨菪","hssdzhhzpnhssddzhpszh+langqdangq","ld",0]])

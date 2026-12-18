@@ -1,0 +1,1 @@
+W("屎",[["屎屁直流","zhpdphspnzhphzpzhsszhhhhddhdhzdpsz+shivpiqzhixliux","spzl",0],["屎流屁滚","zhpdphspnddhdhzdpszzhphzpzddhdhpnzdpzpn+shivliuxpiqgunv","slpg",0],["屎滚尿流","zhpdphspnddhdhpnzdpzpnzhpszpnddhdhzdpsz+shivgunvniaoqliux","sgnl",0],["屎壳郎","zhpdphspnhshdzpzdzhhzdzs+shivkexlangq","skl",0]])

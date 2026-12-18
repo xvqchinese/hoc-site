@@ -1,0 +1,1 @@
+W("缆",[["缆柱","zzhssphdszpzhspndhhsh+lanvzhuq","lz",0],["缆索","zzhssphdszpzhsdzzzdspn+lanvsuov","ls",0],["缆线","zzhssphdszpzzzhhhzpd+lanvxianq","lx",0],["缆绳","zzhssphdszpzzzhszhszhhz+lanvshengx","ls",0],["缆舟","zzhssphdszpzppzdhd+lanvzhou","lz",0],["缆船","zzhssphdszpzppzdhdpzszh+lanvchuanx","lc",0],["缆车","zzhssphdszpzhzhs+lanvche","lc",0]])

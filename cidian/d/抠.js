@@ -1,0 +1,1 @@
+W("抠",[["抠字眼儿","hshhpnzddzzshszhhhzhhzpnpz+kouziqyanverx","kzye",0],["抠心挖肚","hshhpnzdzddhshddzpnzpzhhhsh+kouxinwaduq","kxwd",0],["抠心挖血","hshhpnzdzddhshddzpnzpszssh+kouxinwaxueq","kxwx",0],["抠门儿","hshhpnzdszpz+koumenxerx","kme",0],["抠唆","hshhpnzszhzdpnpzn+kousuo","ks",0],["抠搜","hshhpnzhshpshzhhszn+kousou","ks",0]])

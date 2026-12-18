@@ -1,0 +1,1 @@
+W("讴",[["讴功颂德","dzhpnzhshzppnzdhpszpnppshsszsshhdzdd+ougongsongqdex","ogsd",0],["讴吟","dzhpnzszhpndz+ouyinx","oy",0],["讴歌","dzhpnzhszhshszhspzpn+ouge","og",0]])

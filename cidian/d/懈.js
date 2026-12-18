@@ -1,0 +1,1 @@
+W("懈",[["懈怠","ddspzpzhhszpphhszdszhdzdd+xieqdaiq","xd",0],["懈惰","ddspzpzhhszpphhsddshphshszhh+xieqduoq","xd",0],["懈慢","ddspzpzhhszpphhsddsszhhszsshzn+xieqmanq","xm",0],["懈气","ddspzpzhhszpphhsphhz+xieqqiq","xq",0]])

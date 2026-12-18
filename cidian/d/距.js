@@ -1,0 +1,1 @@
+W("距",[["距离","szhshshhzhzdhpnzsszzd+juqlix","jl",4556],["距人千里","szhshshhzhzpnphsszhhshh+juqrenxqianliv","jrql",0],["距今已有","szhshshhzhzpndzzhzhpszhh+juqjinyivyouv","jjyy",0],["距跃三百","szhshshhzhzszhshshphpnhhhhpszhh+juqyueqsanbaiv","jysb",0],["距今","szhshshhzhzpndz+juqjin","jj",0],["距阵","szhshshhzhzzshzhs+juqzhenq","jz",0]])

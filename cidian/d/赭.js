@@ -1,0 +1,1 @@
+W("赭",[["赭霉素","hshpspnhshpszhhhdzsddddphzzdhdhhshzzdspn+zhevmeixsuq","zms",0],["赭石","hshpspnhshpszhhhpszh+zhevshix","zs",0],["赭黄","hshpspnhshpszhhhsshszhshpn+zhevhuangx","zh",0],["赭衣塞路","hshpspnhshpszhhdhpzpnddzhhsshpnhshszhshshpznszh+zhevyiseqluq","zysl",0]])

@@ -1,0 +1,1 @@
+W("卯",[["卯起来","pzpzshshshpnzhzhdphspn+maovqivlaix","mql",0],["卯上","pzpzsshh+maovshangq","ms",0],["卯时","pzpzsszhhhsd+maovshix","ms",0],["卯榫","pzpzshspnpsdhhhshhs+maovsunv","ms",0],["卯眼","pzpzsszhhhzhhzpn+maovyanv","my",0],["卯起","pzpzshshshpnzhz+maovqiv","mq",0],["卯足","pzpzsszhshpn+maovzux","mz",0]])

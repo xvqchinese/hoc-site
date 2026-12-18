@@ -1,0 +1,1 @@
+W("茧",[["茧丝牛毛","hssszhshdzzzzhphhsphhz+jianvsiniuxmaox","jsnm",0],["茧丝","hssszhshdzzzzh+jianvsi","js",0],["茧子","hssszhshdzsh+jianvzii","jz",0],["茧层","hssszhshdzhphhzd+jianvcengx","jc",0],["茧绸","hssszhshdzzhpzhshszh+jianvchoux","jc",0]])

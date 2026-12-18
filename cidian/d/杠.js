@@ -1,0 +1,1 @@
+W("杠",[["杠夫","hspnhshhhpn+gangqfu","gf",0],["杠头","hspnhshddhpn+gangqtoux","gt",0],["杠子","hspnhshzsh+gangqzii","gz",0],["杠房","hspnhshdzhpdhzp+gangfangx","gf",0],["杠杆","hspnhshhspnhhs+gangqganv","gg",0],["杠杠","hspnhshhspnhsh+gangqgangq","gg",0],["杠铃","hspnhshphhhzpndzd+gangqlingx","gl",0]])

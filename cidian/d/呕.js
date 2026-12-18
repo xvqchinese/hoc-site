@@ -1,0 +1,1 @@
+W("呕",[["呕心抽肠","szhhpnzdzddhshszhshpzhhzpp+ouvxinchouchangx","oxcc",0],["呕心沥血","szhhpnzdzddddhhpzppszssh+ouvxinliqxueq","oxlx",0],["呕心滴血","szhhpnzdzddddhdhdpszhsszhpszssh+ouvxindixueq","oxdx",0],["呕心镂骨","szhhpnzdzddphhhzdphspnzphszzdzszhh+ouvxinlouqguv","oxlg",0],["呕吐","szhhpnzszhhsh+ouvtuq","ot",0],["呕心","szhhpnzdzdd+ouvxin","ox",0],["呕血","szhhpnzpszssh+ouvxueq","ox",0]])

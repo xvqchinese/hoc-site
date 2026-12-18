@@ -1,0 +1,1 @@
+W("祷",[["祷告","dzsdhhhphsdphshszh+daovgaoq","dg",0],["祷念","dzsdhhhphsdpndzdzdd+daovnianq","dn",0],["祷祝","dzsdhhhphsddzsdszhpz+daovzhuq","dz",0],["祷词","dzsdhhhphsddzzhszh+daovcix","dc",0]])

@@ -1,0 +1,1 @@
+W("伺",[["伺瑕导隙","pszhszhhhshzhshhzhznzhzhsdzsspnszhhspn+siqxiaxdaovxiq","sxdx",0],["伺瑕抵隙","pszhszhhhshzhshhzhznhshpzhzdzsspnszhhspn+siqxiaxdivxiq","sxdx",0],["伺候","pszhszhpsszhphhpn+ciqhouq","ch",0],["伺机","pszhszhhspnpz+siqji","sj",0],["伺隙","pszhszhzsspnszhhspn+siqxiq","sx",0]])

@@ -1,0 +1,1 @@
+W("娓",[["娓娓不倦","zphzhpphhzzphzhpphhzhpsnpsdphhpnzz+weivweivbuqjuanq","wwbj",0],["娓娓动听","zphzhpphhzzphzhpphhzhhzdzpszhpphs+weivweivdongqting","wwdt",0],["娓娓而谈","zphzhpphhzzphzhpphhzhpszssdzdppndppn+weivweiverxtanx","wwet",0],["娓娓道来","zphzhpphhzzphzhpphhzdphpszhhhdznhdphspn+weivweivdaoqlaix","wwdl",0],["娓娓","zphzhpphhzzphzhpphhz+weivweiv","ww",0]])

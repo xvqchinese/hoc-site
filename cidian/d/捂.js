@@ -1,0 +1,1 @@
+W("捂",[["捂捂盖盖","hshhszhszhhshhszhszhdphhshszsshdphhshszssh+wuvwuvgaiqgaiq","wwgg",0],["捂盖子","hshhszhszhdphhshszsshzsh+wuvgaiqzii","wgz",0],["捂住","hshhszhszhpsdhhsh+wuvzhuq","wz",0]])

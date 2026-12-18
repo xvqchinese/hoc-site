@@ -1,0 +1,1 @@
+W("弟",[["弟子","dpzhzspzsh+diqziv","dz",6071],["弟兄","dpzhzspszhpz+diqxiong","dx",1748],["弟弟","dpzhzspdpzhzsp+diqdii","dd",1625],["弟男子侄","dpzhzspszhshzpzshpshzdhsh+diqnanxzivzhix","dnzz",0],["弟妇","dpzhzspzphzhh+diqfuq","df",0],["弟妹","dpzhzspzphhhspn+diqmeiq","dm",0]])

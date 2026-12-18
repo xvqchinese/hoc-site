@@ -1,0 +1,1 @@
+W("郊",[["郊寒岛瘦","dhpnpnzsddzhhsshpnddpzdzszsdhpdhpshzhhszn+jiaohanxdaovshouq","jhds",0],["郊区","dhpnpnzshpnz+jiaoqu","jq",0],["郊原","dhpnpnzshppszhhspn+jiaoyuanx","jy",0],["郊外","dhpnpnzspzdsd+jiaowaiq","jw",0],["郊游","dhpnpnzsddhdhzpphzsh+jiaoyoux","jy",0],["郊祀","dhpnpnzsdzsdzhz+jiaosiq","js",0],["郊野","dhpnpnzsszhhshhzdzs+jiaoyev","jy",0]])

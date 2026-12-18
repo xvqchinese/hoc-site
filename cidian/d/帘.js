@@ -1,0 +1,1 @@
+W("帘",[["帘窥壁听","ddzpnszsddzpnhhpnszpzzhpszhdhdphhshshszhpphs+lianxkuibiqting","lkbt",0],["帘子布","ddzpnszszshhpszs+lianxziibuq","lzb",0],["帘子线","ddzpnszszshzzhhhzpd+lianxziixianq","lzx",0],["帘子","ddzpnszszsh+lianxzii","lz",0],["帘布","ddzpnszshpszs+lianxbuq","lb",0],["帘帐","ddzpnszsszsphzn+lianxzhangq","lz",0]])

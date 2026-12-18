@@ -1,0 +1,1 @@
+W("咖",[["咖啡","szhzpszhszhshhhshhh+kafei","kf",1400],["咖啡厅","szhzpszhszhshhhshhhhphs+kafeiting","kft",0],["咖啡碱","szhzpszhszhshhhshhhhpszhhphszhzpd+kafeijianv","kfj",0],["咖啡色","szhzpszhszhshhhshhhpzzshz+kafeiseq","kfs",0],["咖喱","szhzpszhszhhpszhhshh+galix","gl",0]])

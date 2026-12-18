@@ -1,0 +1,1 @@
+W("颔",[["颔首微笑","pndzszhhpszpndphpszhhhppsszshpzphpnphdphdphpn+hanqshouvweixiaoq","hswx",0],["颔版","pndzszhhpszpnpshzppzn+hanqbanv","hb",0],["颔联","pndzszhhpszpnhsshhhdphhpn+hanqlianx","hl",0],["颔首","pndzszhhpszpndphpszhhh+hanqshouv","hs",0]])

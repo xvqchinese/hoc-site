@@ -1,0 +1,1 @@
+W("夷",[["夷则","hzhzpnszpnss+yixzex","yz",0],["夷情","hzhzpnddshhshszhh+yixqingx","yq",0],["夷洲","hzhzpnddhdpdsds+yixzhou","yz",0],["夷灭","hzhzpnhdppn+yixmieq","ym",0],["夷门","hzhzpndsz+yixmenx","ym",0],["夷陵","hzhzpnzshshpnpzn+yixlingx","yl",0],["夷然自若","hzhzpnpzddhpndddddpszhhhhsshpszh+yixranxziqruoq","yrzr",0]])

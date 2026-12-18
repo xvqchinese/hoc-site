@@ -1,0 +1,1 @@
+W("帛",[["帛书","pszhhszszzsd+boxshu","bs",0],["帛画","pszhhszshszhshzs+boxhuaq","bh",0]])

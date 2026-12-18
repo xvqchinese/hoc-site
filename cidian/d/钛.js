@@ -1,0 +1,1 @@
+W("钛",[["钛酸钡","phhhzhpndhszpzhhzdpnpznphhhzszpn+taiqsuanbeiq","tsb",0],["钛酸锶","phhhzhpndhszpzhhzdpnpznphhhzszhshdzdd+taiqsuansi","tss",0],["钛铁矿","phhhzhpndphhhzphhpnhpszhdhp+taiqtievkuangq","ttk",0],["钛镍丝","phhhzhpndphhhzpszhhhhspnzzzzh+taiqnieqsi","tns",0],["钛酸","phhhzhpndhszpzhhzdpnpzn+taiqsuan","ts",0],["钛铁","phhhzhpndphhhzphhpn+taiqtiev","tt",0]])

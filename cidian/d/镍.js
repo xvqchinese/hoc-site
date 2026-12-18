@@ -1,0 +1,1 @@
+W("镍",[["镍币","phhhzpszhhhhspnpszs+nieqbiq","nb",0],["镍材","phhhzpszhhhhspnhspnhsp+nieqcaix","nc",0],["镍氢","phhhzpszhhhhspnphhzzdhsh+nieqqing","nq",0],["镍粉","phhhzpszhhhhspndphspnpnzp+nieqfenv","nf",0],["镍钢","phhhzpszhhhhspnphhhzszpn+nieqgang","ng",0],["镍铁","phhhzpszhhhhspnphhhzphhpn+nieqtiev","nt",0]])

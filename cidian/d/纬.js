@@ -1,0 +1,1 @@
+W("纬",[["纬武经文","zzhhhzshhshshzdzzhzdhshdhpn+weivwuvjingwenx","wwjw",0],["纬书","zzhhhzszzsd+weivshu","ws",0],["纬密","zzhhhzsddzdzdpdszs+weivmiq","wm",0],["纬度","zzhhhzsdhphsshzn+weivduq","wd",0],["纬纱","zzhhhzszzhspnp+weivsha","ws",0],["纬线","zzhhhzszzhhhzpd+weivxianq","wx",0]])

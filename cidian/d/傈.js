@@ -1,0 +1,1 @@
+W("傈",[["傈傈族","pshszsshhspnpshszsshhspndhzpphphhpn+liqliqzux","llz",0],["傈僳","pshszsshhspnpshszsshdphspn+liqsuq","ls",0]])

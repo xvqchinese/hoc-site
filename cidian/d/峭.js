@@ -1,0 +1,1 @@
+W("峭",[["峭论鲠议","szssdpszhhdzpnpzpzszhshhhszhhpndzdpn+qiaoqlunqgengvyiq","qlgy",0],["峭壁","szssdpszhhzhpszhdhdphhshsh+qiaoqbiq","qb",0],["峭寒","szssdpszhhddzhhsshpndd+qiaoqhanx","qh",0],["峭急","szssdpszhhpzzhhdzdd+qiaoqjix","qj",0],["峭拔","szssdpszhhhshhpznd+qiaoqbax","qb",0],["峭直","szssdpszhhhsszhhhh+qiaoqzhix","qz",0],["峭立","szssdpszhhdhdph+qiaoqliq","ql",0]])

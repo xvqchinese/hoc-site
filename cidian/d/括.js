@@ -1,0 +1,1 @@
+W("括",[["括目相待","hshphsszhszhhhhspnszhhhppshshhsd+kuoqmuqxiangdaiq","kmxd",0],["括约肌","hshphsszhzzhpzdpzhhpz+kuoqyueji","kyj",0],["括号","hshphsszhszhhz+kuoqhaoq","kh",0],["括弧","hshphsszhzhzppzdn+kuoqhux","kh",0]])

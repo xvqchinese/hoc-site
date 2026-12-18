@@ -1,0 +1,1 @@
+W("睁",[["睁眼瞎子","szhhhpzzhhsszhhhzhhzpnszhhhddzhhhsszhzsh+zhengyanvxiazii","zyxz",0],["睁开","szhhhpzzhhshhps+zhengkai","zk",0],["睁目","szhhhpzzhhsszhhh+zhengmuq","zm",0],["睁起","szhhhpzzhhshshshpnzhz+zhengqiv","zq",0]])

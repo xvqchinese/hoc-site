@@ -1,0 +1,1 @@
+W("咎",[["咎有应得","pznsdszhhpszhhdhpddphppsszhhhhsd+jiuqyouvyingdex","jyyd",0],["咎由自取","pznsdszhszhshpszhhhhsshhhzn+jiuqyouxziqquv","jyzq",0]])

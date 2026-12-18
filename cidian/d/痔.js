@@ -1,0 +1,1 @@
+W("痔",[["痔疮膏","dhpdhhshhsddhpdhpnzzdhszhdzszhszhh+zhiqchuanggao","zcg",0],["痔漏","dhpdhhshhsdddhzhphszsdddd+zhiqlouq","zl",0],["痔疮","dhpdhhshhsddhpdhpnzz+zhiqchuang","zc",0],["痔瘘","dhpdhhshhsddhpdhdphspnzph+zhiqlouq","zl",0]])

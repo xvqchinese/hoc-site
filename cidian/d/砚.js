@@ -1,0 +1,1 @@
+W("砚",[["砚友","hpszhszpzhpzn+yanqyouv","yy",0],["砚台","hpszhszpzzdszh+yanqtai","yt",0],["砚堂","hpszhszpzsdpdzszhhsh+yanqtangx","yt",0],["砚山","hpszhszpzszs+yanqshan","ys",0],["砚席","hpszhszpzdhphsshszs+yanqxix","yx",0],["砚池","hpszhszpzddhzsz+yanqchix","yc",0],["砚滴","hpszhszpzddhdhdpszhsszh+yanqdi","yd",0],["砚田","hpszhszpzszhsh+yanqtianx","yt",0]])

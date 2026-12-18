@@ -1,0 +1,1 @@
+W("俛",[["俛拾仰取","pspzszhpzhshpnhszhpspzzshsshhhzn+fuvshixyangvquv","fsyq",0],["俛拾地芥","pspzszhpzhshpnhszhhshzszhsspnps+fuvshixdiqjieq","fsdj",0],["俛首帖耳","pspzszhpzdphpszhhhszsshszhhsshhh+fuvshouvtieerv","fste",0]])

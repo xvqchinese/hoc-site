@@ -1,0 +1,1 @@
+W("都",[["都督","hshpszhhzsshhspnznszhhh+dudu","dd",942],["都城","hshpszhhzshshhpzzpd+duchengx","dc",886],["都中纸贵","hshpszhhzsszhszzhpzhzszhshszpn+duzhongzhivguiq","dzzg",0],["都头异姓","hshpszhhzsddhpnzhzhpszphphhsh+dutouxyiqxingq","dtyx",0],["都会","hshpszhhzspnhhzd+duhuiq","dh",0],["都市","hshpszhhzsdhszs+dushiq","ds",0]])

@@ -1,0 +1,1 @@
+W("吟",[["吟风弄月","szhpndzpzpnhhshhpspzhh+yinxfengnongqyueq","yfny",0],["吟味","szhpndzszhhhspn+yinxweiq","yw",0],["吟咏","szhpndzszhdzzpn+yinxyongv","yy",0],["吟哦","szhpndzszhphshzpd+yinxex","ye",0],["吟风咏月","szhpndzpzpnszhdzzpnpzhh+yinxfengyongvyueq","yfyy",0],["吟花咏柳","szhpndzhsspspzszhdzzpnhspnpzpzs+yinxhuayongvliuv","yhyl",0]])

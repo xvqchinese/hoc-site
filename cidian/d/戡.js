@@ -1,0 +1,1 @@
+W("戡",[["戡乱","hsshhhpnzhzpdphsszhz+kanluanq","kl",0],["戡定","hsshhhpnzhzpdddzhshpn+kandingq","kd",0]])

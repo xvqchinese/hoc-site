@@ -1,0 +1,1 @@
+W("赦",[["赦过宥罪","hshpspnphpnhsddznddzhpszhhszsshshhhshhh+sheqguoqyouqzuiq","sgyz",0],["赦免","hshpspnphpnpzszhpz+sheqmianv","sm",0],["赦宥","hshpspnphpnddzhpszhh+sheqyouq","sy",0],["赦罪","hshpspnphpnszsshshhhshhh+sheqzuiq","sz",0]])

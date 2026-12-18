@@ -1,0 +1,1 @@
+W("眨",[["眨动","szhhhpdznhhzdzp+zhavdongq","zd",0],["眨巴","szhhhpdznzshz+zhavba","zb",0],["眨眼","szhhhpdznszhhhzhhzpn+zhavyanv","zy",0]])

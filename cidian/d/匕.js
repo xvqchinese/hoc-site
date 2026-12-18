@@ -1,0 +1,1 @@
+W("匕",[["匕首","pzdphpszhhh+bivshouv","bs",1041],["匕鬯不惊","pzpnddddzspzhpsnddsdhszhspn+bivchangqbuqjing","bcbj",0],["匕鬯无惊","pzpnddddzspzhhpzddsdhszhspn+bivchangqwuxjing","bcwj",0]])

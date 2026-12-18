@@ -1,0 +1,1 @@
+W("猝",[["猝不及防","pzpdhpnpnhshpsnpznzsdhzp+cuqbuqjixfangx","cbjf",0],["猝倒病","pzpdhpnpnhspshzdhshssdhpdhhszpn+cuqdaoqbingq","cdb",0],["猝倒","pzpdhpnpnhspshzdhshss+cuqdaoq","cd",0],["猝发","pzpdhpnpnhszpznd+cuqfa","cf",0],["猝尔","pzpdhpnpnhspzspn+cuqerv","ce",0],["猝死","pzpdhpnpnhshpzdpz+cuqsiv","cs",0],["猝然","pzpdhpnpnhspzddhpnddddd+cuqranx","cr",0]])

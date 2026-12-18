@@ -1,0 +1,1 @@
+W("况",[["况图敌","dhszhpzszpznddhphsszhphpn+kuangqtuxdix","ktd",0],["况普天","dhszhpzdphssdphszhhhhpn+kuangqpuvtian","kpt",0],["况臣莽","dhszhpzhszhszhsshpndhps+kuangqchenxmangv","kcm",0],["况且","dhszhpzszhhh+kuangqqiev","kq",0],["况味","dhszhpzszhhhspn+kuangqweiq","kw",0]])

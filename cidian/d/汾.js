@@ -1,0 +1,1 @@
+W("汾",[["汾河湾","ddhpnzpddhhszhsddhdhsspnzhz+fenxhexwan","fhw",0],["汾阳市","ddhpnzpzsszhhdhszs+fenxyangxshiq","fys",0],["汾水","ddhpnzpszpn+fenxshuiv","fs",0],["汾河","ddhpnzpddhhszhs+fenxhex","fh",0],["汾西","ddhpnzphszpzh+fenxxi","fx",0],["汾酒","ddhpnzpddhhszpzhh+fenxjiuv","fj",0],["汾阳","ddhpnzpzsszhh+fenxyangx","fy",0]])

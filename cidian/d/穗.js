@@ -1,0 +1,1 @@
+W("穗",[["穗状花序","phspnhszhhshddzdddhshpndhsspspzdhpzdzs+suiqzhuangqhuaxuq","szhx",0],["穗城","phspnhszhhshddzddhshhpzzpd+suiqchengx","sc",0],["穗子","phspnhszhhshddzddzsh+suiqzii","sz",0],["穗宝","phspnhszhhshddzddddzhhshd+suiqbaov","sb",0],["穗状","phspnhszhhshddzdddhshpnd+suiqzhuangq","sz",0],["穗轴","phspnhszhhshddzddhzshszhsh+suiqzhoux","sz",0]])

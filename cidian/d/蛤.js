@@ -1,0 +1,1 @@
+W("蛤",[["蛤巴狗","szhshdpnhszhzshzpzppzszh+haxbagouv","hbg",0],["蛤蟆镜","szhshdpnhszhszhshdhssszhhhpnphhhzdhdphszhhpz+haxmaajingq","hmj",0],["蛤蚧","szhshdpnhszhszhshdpnps+gexjieq","gj",0],["蛤蜊","szhshdpnhszhszhshdphspnss+gexlix","gl",0],["蛤蟆","szhshdpnhszhszhshdhssszhhhpn+haxmaa","hm",0]])

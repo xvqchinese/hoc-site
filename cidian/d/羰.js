@@ -1,0 +1,1 @@
+W("羰",[["羰基镍","dphhhpszshpdppnhsshhhpnhshphhhzpszhhhhspn+tangjinieq","tjn",0],["羰基","dphhhpszshpdppnhsshhhpnhsh+tangji","tj",0]])

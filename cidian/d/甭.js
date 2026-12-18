@@ -1,0 +1,1 @@
+W("甭",[["甭想","hpsnpzhhshspnszhhhdzdd+bengxxiangv","bx",0],["甭管","hpsnpzhhsphdphdddzszhzh+bengxguanv","bg",0]])

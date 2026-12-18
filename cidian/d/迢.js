@@ -1,0 +1,1 @@
+W("迢",[["迢迢万里","zpszhdznzpszhdznhzpszhhshh+tiaoxtiaoxwanqliv","ttwl",0],["迢迢千里","zpszhdznzpszhdznphsszhhshh+tiaoxtiaoxqianliv","ttql",0],["迢远","zpszhdznhhpzdzn+tiaoxyuanv","ty",0],["迢迢","zpszhdznzpszhdzn+tiaoxtiaox","tt",0],["迢遥","zpszhdznpddpphhszsdzn+tiaoxyaox","ty",0]])

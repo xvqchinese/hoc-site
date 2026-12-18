@@ -1,0 +1,1 @@
+W("隘",[["隘口","zsdphpnszsshszh+aiqkouv","ak",0],["隘路","zsdphpnszsshszhshshpznszh+aiqluq","al",0]])

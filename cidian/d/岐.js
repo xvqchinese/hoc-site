@@ -1,0 +1,1 @@
+W("岐",[["岐出岐入","szshsznzsszsszshsznpn+qixchuqixruq","qcqr",0],["岐义","szshszndpn+qixyiq","qy",0],["岐山","szshsznszs+qixshan","qs",0],["岐江","szshsznddhhsh+qixjiang","qj",0],["岐阜","szshsznpszhzhhs+qixfuq","qf",0],["岐黄","szshsznhsshszhshpn+qixhuangx","qh",0]])

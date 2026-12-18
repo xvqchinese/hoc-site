@@ -1,0 +1,1 @@
+W("缄",[["缄口不言","zzhhphszhzpdszhhpsndhhhszh+jiankouvbuqyanx","jkby",0],["缄口无言","zzhhphszhzpdszhhhpzdhhhszh+jiankouvwuxyanx","jkwy",0],["缄口结舌","zzhhphszhzpdszhzzhhshszhphsszh+jiankouvjiexshex","jkjs",0],["缄口","zzhhphszhzpdszh+jiankouv","jk",0],["缄密","zzhhphszhzpdddzdzdpdszs+jianmiq","jm",0],["缄默","zzhhphszhzpdszdphshhddddhpnd+jianmoq","jm",0]])

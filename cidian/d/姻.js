@@ -1,0 +1,1 @@
+W("姻",[["姻亚","zphszhpnhhssdph+yinyaq","yy",0],["姻亲","zphszhpnhdhdphhspn+yinqin","yq",0],["姻娅","zphszhpnhzphhssdph+yinyaq","yy",0],["姻缘","zphszhpnhzzhzzhpzpppn+yinyuanx","yy",0]])

@@ -1,0 +1,1 @@
+W("庵",[["庵堂","dhphpnszhhzsdpdzszhhsh+antangx","at",0],["庵子","dhphpnszhhzzsh+anzii","az",0]])

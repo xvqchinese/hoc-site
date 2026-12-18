@@ -1,0 +1,1 @@
+W("楷",[["楷书","hspnhzpzpszhhzzsd+kaivshu","ks",0],["楷体","hspnhzpzpszhhpshspnh+kaivtiv","kt",0],["楷模","hspnhzpzpszhhhspnhssszhhhpn+kaivmox","km",0]])

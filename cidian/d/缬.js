@@ -1,0 +1,1 @@
+W("缬",[["缬氨酸","zzhhshszhhpszpnphhzddzzphhszpzhhzdpnpzn+xiexansuan","xas",0],["缬草","zzhhshszhhpszpnhssszhhhs+xiexcaov","xc",0]])

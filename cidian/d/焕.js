@@ -1,0 +1,1 @@
+W("焕",[["焕然一新","dppnpzszhpnpzddhpndddddhdhdphhspnpphs+huanqranxyixin","hryx",0],["焕然如新","dppnpzszhpnpzddhpndddddzphszhdhdphhspnpphs+huanqranxruxxin","hrrx",0],["焕发","dppnpzszhpnzpznd+huanqfa","hf",0],["焕彩","dppnpzszhpnpddphspnppp+huanqcaiv","hc",0],["焕烂","dppnpzszhpndppndphhh+huanqlanq","hl",0],["焕然","dppnpzszhpnpzddhpnddddd+huanqranx","hr",0]])

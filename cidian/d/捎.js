@@ -1,0 +1,1 @@
+W("捎",[["捎关打节","hshsdpszhhdphhpnhshhshsszs+shaoguandavjiex","sgdj",0],["捎带脚儿","hshsdpszhhhsssdzszspzhhhshzdzspz+shaodaiqjiaoverx","sdje",0],["捎马子","hshsdpszhhzzhzsh+shaomavzii","smz",0],["捎带","hshsdpszhhhsssdzszs+shaodaiq","sd",0],["捎脚","hshsdpszhhpzhhhshzdzs+shaojiaov","sj",0],["捎色","hshsdpszhhpzzshz+shaoseq","ss",0]])

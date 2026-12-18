@@ -1,0 +1,1 @@
+W("枷",[["枷脰械手","hspnzpszhpzhhhszhdphhspnhhpszpdphhs+jiadouqxieqshouv","jdxs",0],["枷锁","hspnzpszhphhhzsdpszpn+jiasuov","js",0]])

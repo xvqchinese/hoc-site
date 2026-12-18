@@ -1,0 +1,1 @@
+W("砰",[["砰然","hpszhhdphspzddhpnddddd+pengranx","pr",0],["砰砰","hpszhhdphshpszhhdphs+pengpeng","pp",0]])

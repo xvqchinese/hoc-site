@@ -1,0 +1,1 @@
+W("锢",[["锢囚","phhhzszhsszhhszpnh+guqqiux","gq",0],["锢蔽","phhhzszhsszhhhssdpszspnphpn+guqbiq","gb",0],["锢露","phhhzszhsszhhhdzsddddszhshshpznszh+guqluq","gl",0]])

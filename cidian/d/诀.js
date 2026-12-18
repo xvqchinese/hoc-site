@@ -1,0 +1,1 @@
+W("诀",[["诀别书","dzzhpnszhzpsszzsd+juexbiexshu","jbs",0],["诀别","dzzhpnszhzpss+juexbiex","jb",0],["诀窍","dzzhpnddzpnhshhz+juexqiaoq","jq",0],["诀要","dzzhpnhszsshzph+juexyaoq","jy",0]])

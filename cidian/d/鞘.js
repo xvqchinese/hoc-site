@@ -1,0 +1,1 @@
+W("鞘",[["鞘里藏刀","hsshszhhssdpszhhszhhshhhsshpzhphszhszzpdzp+qiaoqlivcangxdao","qlcd",0],["鞘翅目","hsshszhhssdpszhhhsznzdhzdhszhhh+qiaoqchiqmuq","qcm",0],["鞘翅","hsshszhhssdpszhhhsznzdhzdh+qiaoqchiq","qc",0]])

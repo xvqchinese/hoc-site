@@ -1,0 +1,1 @@
+W("殆",[["殆无孑遗","hpzdzdszhhhpzzshszhshszpndzn+daiqwuxjiexyix","dwjy",0],["殆无虚日","hpzdzdszhhhpzshzphzssdphszhh+daiqwuxxuriq","dwxr",0],["殆及","hpzdzdszhpzn+daiqjix","dj",0],["殆尽","hpzdzdszhzhpndd+daiqjinq","dj",0]])

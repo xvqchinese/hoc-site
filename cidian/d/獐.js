@@ -1,0 +1,1 @@
+W("獐",[["獐头鼠目","pzpdhdphszhhhsddhpnpshzhhzddzddzszhhh+zhangtouxshuvmuq","ztsm",0],["獐子","pzpdhdphszhhhszsh+zhangzii","zz",0],["獐麇马鹿","pzpdhdphszhhhsdhpzsshhzpzphspnzzhdhpzsshhzpz+zhangjunmavluq","zjml",0]])

@@ -1,0 +1,1 @@
+W("吠",[["吠声吠影","szhhpndhshzshpszhhpndszhhdhszhspnppp+feiqshengfeiqyingv","fsfy",0],["吠形吠声","szhhpndhhpspppszhhpndhshzshp+feiqxingxfeiqsheng","fxfs",0],["吠影吠声","szhhpndszhhdhszhspnpppszhhpndhshzshp+feiqyingvfeiqsheng","fyfs",0],["吠非其主","szhhpndshhhshhhhsshhhpndhhsh+feiqfeiqixzhuv","ffqz",0],["吠叫","szhhpndszhzs+feiqjiaoq","fj",0],["吠声","szhhpndhshzshp+feiqsheng","fs",0]])

@@ -1,0 +1,1 @@
+W("讥",[["讥笑声","dzpzphdphdphpnhshzshp+jixiaoqsheng","jxs",0],["讥刺","dzpzhszspnss+jiciq","jc",0],["讥嘲","dzpzszhhsszhhhspzhh+jichaox","jc",0],["讥嫌","dzpzzphdphzhhsspn+jixianx","jx",0],["讥笑","dzpzphdphdphpn+jixiaoq","jx",0],["讥讪","dzpzdzszs+jishanq","js",0],["讥讽","dzpzdzpzpn+jifengv","jf",0],["讥评","dzpzdzhdphs+jipingx","jp",0],["讥诮","dzpzdzsdpszhh+jiqiaoq","jq",0]])

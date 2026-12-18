@@ -1,0 +1,1 @@
+W("靴",[["靴刀誓死","hsshszhhspspzzphshpphsdhhhszhhpzdpz+xuedaoshiqsiv","xdss",0],["靴子","hsshszhhspspzzsh+xuezii","xz",0],["靴尖","hsshszhhspspzspnhpn+xuejian","xj",0],["靴形","hsshszhhspspzhhpsppp+xuexingx","xx",0],["靴钉","hsshszhhspspzphhhzhs+xueding","xd",0],["靴鞋","hsshszhhspspzhsshszhhshshhsh+xuexiex","xx",0]])

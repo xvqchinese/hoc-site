@@ -1,0 +1,1 @@
+W("氛",[["氛云","phhzpnzphhzd+fenyunx","fy",0],["氛围","phhzpnzpszhhzsh+fenweix","fw",0],["氛霾","phhzpnzphdzsddddpndpzppszhhshh+fenmaix","fm",0]])

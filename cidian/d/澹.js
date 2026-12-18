@@ -1,0 +1,1 @@
+W("澹",[["澹泊寡欲","ddhpzhppndhhhszhddhpszhhddzhpszhhhpnzppnpnszhpzpn+danqboxguavyuq","dbgy",0],["澹台","ddhpzhppndhhhszhzdszh+tanxtaix","tt",0],["澹泊","ddhpzhppndhhhszhddhpszhh+danqpo","dp",0],["澹然","ddhpzhppndhhhszhpzddhpnddddd+danqranx","dr",0]])

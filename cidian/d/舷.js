@@ -1,0 +1,1 @@
+W("舷",[["舷外机","ppzdhddhzzdpzdsdhspnpz+xianxwaiqji","xwj",0],["舷墙","ppzdhddhzzdhshhsdphszszhh+xianxqiangx","xq",0],["舷外","ppzdhddhzzdpzdsd+xianxwaiq","xw",0],["舷梯","ppzdhddhzzdhspndpzhzsp+xianxti","xt",0],["舷窗","ppzdhddhzzdddzpnpszpzdh+xianxchuang","xc",0],["舷门","ppzdhddhzzddsz+xianxmenx","xm",0]])

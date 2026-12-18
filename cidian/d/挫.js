@@ -1,0 +1,1 @@
+W("挫",[["挫骨扬灰","hshpnpnhshszzdzszhhhshzpphpdppn+cuoqguvyangxhui","cgyh",0],["挫伤","hshpnpnhshpsphzp+cuoqshang","cs",0],["挫折","hshpnpnhshhshpphs+cuoqzhex","cz",0],["挫损","hshpnpnhshhshszhszpn+cuoqsunv","cs",0],["挫败","hshpnpnhshszpnphpn+cuoqbaiq","cb",0]])

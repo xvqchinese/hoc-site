@@ -1,0 +1,1 @@
+W("圭",[["圭璋特达","hshhshhhshdhdphszhhhsphshhshhsdhpndzn+guizhangteqdax","gztd",0],["圭角不露","hshhshpzpzhhshpsnhdzsddddszhshshpznszh+guijiaovbuqluq","gjbl",0],["圭角岸然","hshhshpzpzhhsszshphhspzddhpnddddd+guijiaovanqranx","gjar",0],["圭多","hshhshpzdpzd+guiduo","gd",0],["圭臬","hshhshpszhhhhspn+guinieq","gn",0],["圭表","hshhshhhshpzpn+guibiaov","gb",0],["圭角","hshhshpzpzhhs+guijiaov","gj",0]])

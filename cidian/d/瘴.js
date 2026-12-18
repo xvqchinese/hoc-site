@@ -1,0 +1,1 @@
+W("瘴",[["瘴气","dhpdhdhdphszhhhsphhz+zhangqqiq","zq",0],["瘴疠","dhpdhdhdphszhhhsdhpdhhzp+zhangqliq","zl",0],["瘴乡恶土","dhpdhdhdphszhhhszzphssdphdzddhsh+zhangqxiangeqtuv","zxet",0],["瘴雨蛮烟","dhpdhdhdphszhhhshszsdddddhsspnszhshddppnszhpnh+zhangqyuvmanxyan","zymy",0]])

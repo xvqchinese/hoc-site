@@ -1,0 +1,1 @@
+W("痘",[["痘疱试验","dhpdhhszhdphdhpdhpzzhzdzhhshzdzzhpnhddph+douqpaoqshiqyanq","dpsy",0],["痘子","dhpdhhszhdphzsh+douqzii","dz",0],["痘浆","dhpdhhszhdphdhspzdszpn+douqjiang","dj",0],["痘疮","dhpdhhszhdphdhpdhpnzz+douqchuang","dc",0],["痘疱","dhpdhhszhdphdhpdhpzzhz+douqpaoq","dp",0],["痘痘","dhpdhhszhdphdhpdhhszhdph+douqdouq","dd",0],["痘苗","dhpdhhszhdphhssszhsh+douqmiaox","dm",0]])

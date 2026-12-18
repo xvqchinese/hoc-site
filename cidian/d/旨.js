@@ -1,0 +1,1 @@
+W("旨",[["旨在","pzszhhhpshsh+zhivzaiq","zz",801],["旨酒佳肴","pzszhhddhhszpzhhpshshhshpnhpszhh+zhivjiuvjiayaox","zjjy",0],["旨酒嘉肴","pzszhhddhhszpzhhhshszhdphzpszhpnhpszhh+zhivjiuvjiayaox","zjjy",0],["旨意","pzszhhdhdphszhhdzdd+zhivyiq","zy",0],["旨趣","pzszhhhshshpnhsshhhzn+zhivquq","zq",0]])

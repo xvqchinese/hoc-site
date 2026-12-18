@@ -1,0 +1,1 @@
+W("椅",[["椅子","hspnhpnhszhszsh+yivzii","yz",1509],["椅凳","hspnhpnhszhszdppnhszhdphpz+yivdengq","yd",0],["椅套","hspnhpnhszhshpnhshhhzd+yivtaoq","yt",0],["椅披","hspnhpnhszhshshzpszn+yivpi","yp",0],["椅背","hspnhpnhszhsshhpzszhh+yivbeiq","yb",0]])

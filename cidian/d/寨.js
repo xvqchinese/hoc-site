@@ -1,0 +1,1 @@
+W("寨",[["寨主","ddzhhsshpnhspndhhsh+zhaiqzhuv","zz",0],["寨外","ddzhhsshpnhspnpzdsd+zhaiqwaiq","zw",0],["寨子","ddzhhsshpnhspnzsh+zhaiqzii","zz",0],["寨里","ddzhhsshpnhspnszhhshh+zhaiqliv","zl",0],["寨门","ddzhhsshpnhspndsz+zhaiqmenx","zm",0]])

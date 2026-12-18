@@ -1,0 +1,1 @@
+W("谙",[["谙然神山","dzdhdphszhhpzddhpnddddddzsdszhhsszs+anranxshenxshan","arss",0],["谙习","dzdhdphszhhzdh+anxix","ax",0],["谙晓","dzdhdphszhhszhhhzphpz+anxiaov","ax",0],["谙熟","dzdhdphszhhdhszhzshpzddddd+anshux","as",0],["谙练","dzdhdphszhhzzhhzzpn+anlianq","al",0],["谙达","dzdhdphszhhhpndzn+andax","ad",0]])

@@ -1,0 +1,1 @@
+W("迭",[["迭嶂层峦","phhpndznszsdhdphszhhhszhphhzddhsspnszs+diexzhangqcengxluanx","dzcl",0],["迭床架屋","phhpndzndhphspnzpszhhspnzhphzdhsh+diexchuangxjiaqwu","dcjw",0],["迭矩重规","phhpndznphhpnhzhzphszhhshhhhpnszpz+diexjuvchongxgui","djcg",0],["迭出","phhpndznzsszs+diexchu","dc",0],["迭次","phhpndzndhpzpn+diexciq","dc",0],["迭起","phhpndznhshshpnzhz+diexqiv","dq",0]])

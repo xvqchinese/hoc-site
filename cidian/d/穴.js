@@ -1,0 +1,1 @@
+W("穴",[["穴道","ddzpndphpszhhhdzn+xuexdaoq","xd",1500],["穴居野处","ddzpnzhphsszhszhhshhzdzspznsd+xuexjuyevchuv","xjyc",0],["穴位","ddzpnpsdhdph+xuexweiq","xw",0],["穴头","ddzpnddhpn+xuextoux","xt",0],["穴播","ddzpnhshpdphspnszhsh+xuexbo","xb",0],["穴施","ddzpndhzpphzsz+xuexshi","xs",0]])

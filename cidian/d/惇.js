@@ -1,0 +1,1 @@
+W("惇",[["惇厚","ddsdhszhzshhpszhhzsh+dunhouq","dh",0],["惇惇","ddsdhszhzshddsdhszhzsh+dundun","dd",0],["惇睦","ddsdhszhzshszhhhhshpnhsh+dunmuq","dm",0],["惇笃","ddsdhszhzshphdphdzzh+dunduv","dd",0],["惇诲","ddsdhszhzshdzphzzdhd+dunhuiq","dh",0]])

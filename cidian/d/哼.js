@@ -1,0 +1,1 @@
+W("哼",[["哼儿哈儿","szhdhszhzspzszhpnhszhpz+hengerxhaerx","hehe",0],["哼哈二将","szhdhszhzsszhpnhszhhhdhspzdhsd+henghaerqjiangq","hhej",0],["哼哼唧唧","szhdhszhzsszhdhszhzsszhzhhzdzsszhzhhzdzs+henghengjiji","hhjj",0],["哼哧","szhdhszhzsszhhshpspn+hengchi","hc",0],["哼唧","szhdhszhzsszhzhhzdzs+hengji","hj",0],["哼唷","szhdhszhzsszhdhzdszhh+hengyo","hy",0]])

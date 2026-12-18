@@ -1,0 +1,1 @@
+W("馋",[["馋涎欲滴","pzzpzszhpzddddhpshzzdpnpnszhpzpnddhdhdpszhsszh+chanxxianxyuqdi","cxyd",0],["馋嘴巴","pzzpzszhpzddszhshshpzpzpzhhszshz+chanxzuivba","czb",0],["馋嘴","pzzpzszhpzddszhshshpzpzpzhhs+chanxzuiv","cz",0],["馋涎","pzzpzszhpzddddhpshzzd+chanxxianx","cx",0],["馋猫","pzzpzszhpzddpzphssszhsh+chanxmao","cm",0],["馋鬼","pzzpzszhpzddpszhhpzzd+chanxguiv","cg",0]])

@@ -1,0 +1,1 @@
+W("的",[["的话","pszhhpzddzphsszh+deehuaq","dh",5054],["的确","pszhhpzdhpszhpzpzhhs+dixqueq","dq",2135],["的一确二","pszhhpzdhhpszhpzpzhhshh+dixyiqueqerq","dyqe",0],["的确良","pszhhpzdhpszhpzpzhhsdzhhzpn+dixqueqliangx","dql",0],["的士","pszhhpzdhsh+dishiq","ds",0],["的当","pszhhpzdsdpzhh+dixdangq","dd",0],["的款","pszhhpzdhshhhspnpzpn+deekuanv","dk",0],["的证","pszhhpzddzhshsh+deezhengq","dz",0]])

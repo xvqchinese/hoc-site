@@ -1,0 +1,1 @@
+W("惰",[["惰性元素","ddshphshszhhddsphhshhhpzhhshzzdspn+duoqxingqyuanxsuq","dxys",0],["惰性气体","ddshphshszhhddsphhshphhzpshspnh+duoqxingqqiqtiv","dxqt",0],["惰性电极","ddshphshszhhddsphhshszhhzhspnpzn+duoqxingqdianqjix","dxdj",0],["惰性","ddshphshszhhddsphhsh+duoqxingq","dx",0]])

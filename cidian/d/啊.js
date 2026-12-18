@@ -1,0 +1,1 @@
+W("啊",[["啊啊啊","szhzshszhsszhzshszhsszhzshszhs+aaaaaa","aaa",0],["啊呀","szhzshszhsszhhzsp+aayaa","ay",0],["啊哟","szhzshszhsszhzzhpzd+aayo","ay",0]])

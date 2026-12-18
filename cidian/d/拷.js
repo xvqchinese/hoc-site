@@ -1,0 +1,1 @@
+W("拷",[["拷贝到","hshhshphzszpnhzdhshss+kaovbeiqdaoq","kbd",0],["拷贝机","hshhshphzszpnhspnpz+kaovbeiqji","kbj",0],["拷打","hshhshphzhshhs+kaovdav","kd",0],["拷机","hshhshphzhspnpz+kaovji","kj",0],["拷纱","hshhshphzzzhspnp+kaovsha","ks",0],["拷绸","hshhshphzzzhpzhshszh+kaovchoux","kc",0],["拷贝","hshhshphzszpn+kaovbeiq","kb",0],["拷问","hshhshphzdszszh+kaovwenq","kw",0]])

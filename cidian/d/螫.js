@@ -1,0 +1,1 @@
+W("螫",[["螫手解腕","hshpspnphpnszhshdphhspzpzhhszpphhspzhhddzpzdzz+shiqshouvjievwanq","ssjw",0],["螫人","hshpspnphpnszhshdpn+shiqrenx","sr",0],["螫舌","hshpspnphpnszhshdphsszh+shiqshex","ss",0],["螫针","hshpspnphpnszhshdphhhzhs+shiqzhen","sz",0]])

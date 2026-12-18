@@ -1,0 +1,1 @@
+W("镁",[["镁光灯","phhhzdphhshhpnsdphpzdppnhs+meivguangdeng","mgd",0],["镁光","phhhzdphhshhpnsdphpz+meivguang","mg",0],["镁矿","phhhzdphhshhpnhpszhdhp+meivkuangq","mk",0],["镁砂","phhhzdphhshhpnhpszhspnp+meivsha","ms",0],["镁砖","phhhzdphhshhpnhpszhhhzd+meivzhuan","mz",0],["镁粉","phhhzdphhshhpndphspnpnzp+meivfenv","mf",0],["镁质","phhhzdphhshhpnpphsszpn+meivzhiq","mz",0]])

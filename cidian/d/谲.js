@@ -1,0 +1,1 @@
+W("谲",[["谲怪之谈","dzzdzspszpnszhddsznhshdzndzdppndppn+juexguaiqzhitanx","jgzt",0],["谲而不正","dzzdzspszpnszhhpszsshpsnhshsh+juexerxbuqzhengq","jebz",0],["谲诈","dzzdzspszpnszhdzphshh+juexzhaq","jz",0]])

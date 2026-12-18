@@ -1,0 +1,1 @@
+W("砧",[["砧墩","hpszhshszhhshdhszhzshphpn+zhendun","zd",0],["砧子","hpszhshszhzsh+zhenzii","zz",0],["砧木","hpszhshszhhspn+zhenmuq","zm",0],["砧杵","hpszhshszhhspnphhs+zhenchuv","zc",0],["砧板","hpszhshszhhspnppzn+zhenbanv","zb",0],["砧骨","hpszhshszhszzdzszhh+zhenguv","zg",0]])

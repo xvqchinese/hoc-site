@@ -1,0 +1,1 @@
+W("搴",[["搴旗取将","ddzhhsshpnphhsdhzpphhsshhhpnhsshhhzndhspzdhsd+qianqixquvjiangq","qqqj",0],["搴旗斩将","ddzhhsshpnphhsdhzpphhsshhhpnhzshpphsdhspzdhsd+qianqixzhanvjiangq","qqzj",0]])

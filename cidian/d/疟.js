@@ -1,0 +1,1 @@
+W("疟",[["疟原虫","dhpdhhzhhppszhhspnszhshd+nveqyuanxchongx","nyc",0],["疟涤平","dhpdhhzhddhpznhspnhdphs+nveqdixpingx","ndp",0],["疟子","dhpdhhzhzsh+yaoqziv","yz",0],["疟疾","dhpdhhzhdhpdhphhpn+nveqjix","nj",0],["疟蚊","dhpdhhzhszhshddhpn+nveqwenx","nw",0]])

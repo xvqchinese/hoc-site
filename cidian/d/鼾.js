@@ -1,0 +1,1 @@
+W("鼾",[["鼾声如雷","pszhhhszhshhpshhshshzshpzphszhhdzsddddszhsh+hanshengruxleix","hsrl",0],["鼾息声","pszhhhszhshhpshhspszhhhdzddhshzshp+hanxisheng","hxs",0],["鼾声","pszhhhszhshhpshhshshzshp+hansheng","hs",0],["鼾息","pszhhhszhshhpshhspszhhhdzdd+hanxi","hx",0],["鼾睡","pszhhhszhshhpshhsszhhhphshsshh+hanshuiq","hs",0],["鼾音","pszhhhszhshhpshhsdhdphszhh+hanyin","hy",0]])

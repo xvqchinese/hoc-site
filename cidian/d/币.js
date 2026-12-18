@@ -1,0 +1,1 @@
+W("币",[["币重言甘","pszsphszhhshhdhhhszhhsshh+biqzhongqyanxgan","bzyg",0],["币外挂","pszspzdsdhshhshhsh+biqwaiqguaq","bwg",0],["币值","pszspshsszhhhh+biqzhix","bz",0],["币制","pszsphhszsss+biqzhiq","bz",0],["币原","pszshppszhhspn+biqyuanx","by",0],["币帛","pszspszhhszs+biqbox","bb",0],["币望","pszsdhzpzhhhhsh+biqwangq","bw",0]])

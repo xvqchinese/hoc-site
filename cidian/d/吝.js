@@ -1,0 +1,1 @@
+W("吝",[["吝啬鬼","dhpnszhhsdphszszhhpszhhpzzd+linqseqguiv","lsg",0],["吝啬","dhpnszhhsdphszszhh+linqseq","ls",0],["吝惜","dhpnszhddshsshszhh+linqxi","lx",0],["吝色","dhpnszhpzzshz+linqseq","ls",0]])

@@ -1,0 +1,1 @@
+W("臼",[["臼头深目","pshzhhddhpnddhdzpnhspnszhhh+jiuqtouxshenmuq","jtsm",0],["臼杵之交","pshzhhhspnphhsdzndhpnpn+jiuqchuvzhijiao","jczj",0],["臼灶生蛙","pshzhhdppnhshphhshszhshdhshhsh+jiuqzaoqshengwa","jzsw",0],["臼杵","pshzhhhspnphhs+jiuqchuv","jc",0],["臼齿","pshzhhshshpnzs+jiuqchiv","jc",0]])

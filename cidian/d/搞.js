@@ -1,0 +1,1 @@
+W("搞",[["搞活","hshdhszhszszhddhphsszh+gaovhuox","gh",0],["搞鬼","hshdhszhszszhpszhhpzzd+gaovguiv","gg",0]])

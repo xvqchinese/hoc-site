@@ -1,0 +1,1 @@
+W("垦",[["垦荒者","zhhzpnhshhssdhzpszhshpszhh+kenvhuangzhev","khz",0],["垦利","zhhzpnhshphspnss+kenvliq","kl",0],["垦区","zhhzpnhshhpnz+kenvqu","kq",0],["垦复","zhhzpnhshphszhhpzn+kenvfuq","kf",0],["垦殖","zhhzpnhshhpzdhsszhhhh+kenvzhix","kz",0],["垦种","zhhzpnhshphspnszhs+kenvzhongq","kz",0],["垦荒","zhhzpnhshhssdhzpsz+kenvhuang","kh",0],["垦覆","zhhzpnhshhszsshppsphszhhpzn+kenvfuq","kf",0]])

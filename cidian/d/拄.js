@@ -1,0 +1,1 @@
+W("拄",[["拄杖","hshdhhshhspnhpn+zhuvzhangq","zz",0],["拄稳","hshdhhshphspnpzzhhdzdd+zhuvwenv","zw",0],["拄笏看山","hshdhhshphdphdpzppphhpszhhhszs+zhuvhuqkanqshan","zhks",0],["拄笏西山","hshdhhshphdphdpzpphszpzhszs+zhuvhuqxishan","zhxs",0],["拄颊看山","hshdhhshhdphpnhpszpnphhpszhhhszs+zhuvjiaxkanqshan","zjks",0]])

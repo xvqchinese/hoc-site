@@ -1,0 +1,1 @@
+W("恻",[["恻怛之心","ddsszpnssddsszhhhdzndzdd+ceqdaxzhixin","cdzx",0],["恻隐之心","ddsszpnsszspzzhhdzdddzndzdd+ceqyinvzhixin","cyzx",0],["恻然","ddsszpnsspzddhpnddddd+ceqranx","cr",0],["恻隐","ddsszpnsszspzzhhdzdd+ceqyinv","cy",0]])

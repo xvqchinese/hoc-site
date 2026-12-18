@@ -1,0 +1,1 @@
+W("惧",[["惧高症","ddsszhhhhpndhszhszszhdhpdhhshsh+juqgaozhengq","jgz",0],["惧内","ddsszhhhhpnszpn+juqneiq","jn",0],["惧怕","ddsszhhhhpnddspszhh+juqpaq","jp",0],["惧怯","ddsszhhhhpnddshshzd+juqqieq","jq",0],["惧惊","ddsszhhhhpnddsdhszhspn+juqjing","jj",0],["惧色","ddsszhhhhpnpzzshz+juqseq","js",0],["惧高","ddsszhhhhpndhszhszszh+juqgao","jg",0]])

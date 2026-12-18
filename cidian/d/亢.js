@@ -1,0 +1,1 @@
+W("亢",[["亢极之悔","dhpzhspnpzndznddsphzzdhd+kangqjixzhihuiv","kjzh",0],["亢音高唱","dhpzdhdphszhhdhszhszszhszhszhhszhh+kangqyingaochangq","kygc",0],["亢龙有悔","dhpzhpzpdhpszhhddsphzzdhd+kangqlongxyouvhuiv","klyh",0],["亢奋","dhpzhpnszhsh+kangqfenq","kf",0],["亢旱","dhpzszhhhhs+kangqhanq","kh",0],["亢进","dhpzhhpsdzn+kangqjinq","kj",0]])

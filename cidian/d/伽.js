@@ -1,0 +1,1 @@
+W("伽",[["伽马射线","pszpszhzzhpszhhhphsdzzhhhzpd+gamavsheqxianq","gmsx",0],["伽倻琴","pszpszhpshsshhhzshhshhhshpndz+gayeqinx","gyq",0],["伽南香","pszpszhhsszdphhsphspnszhh+gananxxiang","gnx",0],["伽蓝","pszpszhhssssphdszssh+qiexlanx","ql",0]])

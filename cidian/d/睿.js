@@ -1,0 +1,1 @@
+W("睿",[["睿智者","shdzhpnpnszhhhphhpnszhszhhhshpszhh+ruiqzhiqzhev","rzz",0],["睿哲","shdzhpnpnszhhhhshpphsszh+ruiqzhex","rz",0],["睿宗","shdzhpnpnszhhhddzhhspn+ruiqzong","rz",0],["睿明","shdzhpnpnszhhhszhhpzhh+ruiqmingx","rm",0],["睿智","shdzhpnpnszhhhphhpnszhszhh+ruiqzhiq","rz",0],["睿知","shdzhpnpnszhhhphhpnszh+ruiqzhi","rz",0]])

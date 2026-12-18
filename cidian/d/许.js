@@ -1,0 +1,1 @@
+W("许",[["许多","dzphhspzdpzd+xuvduo","xd",25601],["许久","dzphhspzn+xuvjiuv","xj",0],["许可","dzphhshszhs+xuvkev","xk",0],["许婚","dzphhszphpzhzszhh+xuvhun","xh",0],["许字","dzphhsddzzsh+xuvziq","xz",0],["许愿","dzphhshppszhhspndzdd+xuvyuanq","xy",0],["许诺","dzphhsdzhsshpszh+xuvnuoq","xn",0],["许配","dzphhshszpzhhzhz+xuvpeiq","xp",0]])

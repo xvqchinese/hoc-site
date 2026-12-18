@@ -1,0 +1,1 @@
+W("篝",[["篝火狐鸣","phdphdhhsshszshhdppnpzpppzdnszhpzdzh+gouhuovhuxmingx","ghhm",0],["篝火","phdphdhhsshszshhdppn+gouhuov","gh",0]])

@@ -1,0 +1,1 @@
+W("惭",[["惭凫企鹤","ddshzshpphspzdzpzpnshshdzpsdhhhshpzdzh+canxfuxqivheq","cfqh",0],["惭怍","ddshzshpphsddsphshh+canxzuoq","cz",0],["惭愧","ddshzshpphsddspszhhpzzd+canxkuiq","ck",0],["惭色","ddshzshpphspzzshz+canxseq","cs",0],["惭颜","ddshzshpphsdhdphpppphpszpn+canxyanx","cy",0]])

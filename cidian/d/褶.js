@@ -1,0 +1,1 @@
+W("褶",[["褶子","dzspnzdhzdhpszhhzsh+zhevzii","zz",0],["褶皱","dzspnzdhzdhpszhhpzzhhzpszn+zhevzhouq","zz",0]])

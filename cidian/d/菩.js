@@ -1,0 +1,1 @@
+W("菩",[["菩萨","hssdhdphszhhsszsdhdphp+puxsaq","ps",1546],["菩萨低眉","hssdhdphszhhsszsdhdphppspzhzdzshpszhhh+puxsaqdimeix","psdm",0],["菩提树","hssdhdphszhhshszhhhshpnhspnznhsd+puxtixshuq","pts",0],["菩提","hssdhdphszhhshszhhhshpn+puxtix","pt",0]])

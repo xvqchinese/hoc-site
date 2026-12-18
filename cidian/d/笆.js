@@ -1,0 +1,1 @@
+W("笆",[["笆斗","phdphdzshzddhs+badouv","bd",0],["笆篓","phdphdzshzphdphddphspnzph+balouv","bl",0],["笆篱","phdphdzshzphdphddhpnzsszzd+balix","bl",0]])

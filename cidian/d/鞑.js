@@ -1,0 +1,1 @@
+W("鞑",[["鞑靼斯坦","hsshszhhshpndznhsshszhhsszhhhhsshhhpnpphshshszhhh+daxdaxsitanv","ddst",0],["鞑靼人","hsshszhhshpndznhsshszhhsszhhhpn+daxdaxrenx","ddr",0],["鞑子","hsshszhhshpndznzsh+daxzii","dz",0],["鞑虏","hsshszhhshpndznshzphzzp+daxluv","dl",0],["鞑靼","hsshszhhshpndznhsshszhhsszhhh+daxdax","dd",0]])

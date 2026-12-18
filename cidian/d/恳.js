@@ -1,0 +1,1 @@
+W("恳",[["恳切","zhhzpndzddhzzp+kenvqieq","kq",0],["恳托","zhhzpndzddhshphz+kenvtuo","kt",0],["恳挚","zhhzpndzddhshpzdphhs+kenvzhiq","kz",0],["恳望","zhhzpndzdddhzpzhhhhsh+kenvwangq","kw",0],["恳求","zhhzpndzddhsdhpnd+kenvqiux","kq",0],["恳请","zhhzpndzdddzhhshszhh+kenvqingv","kq",0],["恳谈","zhhzpndzdddzdppndppn+kenvtanx","kt",0],["恳辞","zhhzpndzddphsszhdhdphhs+kenvcix","kc",0]])

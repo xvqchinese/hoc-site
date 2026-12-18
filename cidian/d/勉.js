@@ -1,0 +1,1 @@
+W("勉",[["勉强","pzszhpzzpzhzszhszhshd+mianvqiangv","mq",1486],["勉为其难","pzszhpzzpdpzdhsshhhpnznpsdhhhsh+mianvweixqixnanx","mwqn",0],["勉为","pzszhpzzpdpzd+mianvweiq","mw",0],["勉力","pzszhpzzpzp+mianvliq","ml",0],["勉励","pzszhpzzphphzpzp+mianvliq","ml",0]])

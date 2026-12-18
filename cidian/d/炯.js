@@ -1,0 +1,1 @@
+W("炯",[["炯炯有神","dppnszszhdppnszszhhpszhhdzsdszhhs+jiongvjiongvyouvshenx","jjys",0],["炯介","dppnszszhpnps+jiongvjieq","jj",0],["炯炯","dppnszszhdppnszszh+jiongvjiongv","jj",0],["炯然","dppnszszhpzddhpnddddd+jiongvranx","jr",0]])

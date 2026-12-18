@@ -1,0 +1,1 @@
+W("湮",[["湮没","ddhhszsshhshddhpzzn+yanmoq","ym",0],["湮灭","ddhhszsshhshhdppn+yanmieq","ym",0],["湮没无闻","ddhhszsshhshddhpzznhhpzdszhsshhh+yanmoqwuxwenx","ymww",0]])

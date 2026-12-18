@@ -1,0 +1,1 @@
+W("眯",[["眯盹儿","szhhhdphspnszhhhhzszpz+midunverx","mde",0],["眯起来","szhhhdphspnhshshpnzhzhdphspn+miqivlaix","mql",0],["眯上","szhhhdphspnshh+mishangq","ms",0],["眯住","szhhhdphspnpsdhhsh+mizhuq","mz",0],["眯瞪","szhhhdphspnszhhhzdppnhszhdph+midengq","md",0],["眯缝","szhhhdphspnzzhpznhhhsdzn+mifengq","mf",0],["眯起","szhhhdphspnhshshpnzhz+miqiv","mq",0]])

@@ -1,0 +1,1 @@
+W("扳",[["扳不倒儿","hshppznhpsnpshzdhshsspz+banbuqdaoqerx","bbde",0],["扳龙附凤","hshppznhpzpdzspshsdpzzn+banlongxfuqfengq","blff",0],["扳指儿","hshppznhshpzszhhpz+banzhiverx","bze",0],["扳子","hshppznzsh+banzii","bz",0],["扳手","hshppznphhs+banshouv","bs",0],["扳本","hshppznhspnh+banbenv","bb",0],["扳机","hshppznhspnpz+banji","bj",0],["扳道","hshppzndphpszhhhdzn+bandaoq","bd",0]])

@@ -1,0 +1,1 @@
+W("皲",[["皲手茧足","dzhzshzpsznphhshssszhshdszhshpn+junshouvjianvzux","jsjz",0],["皲裂","dzhzshzpsznhpzdssdhpzpn+junlieq","jl",0]])

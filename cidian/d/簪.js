@@ -1,0 +1,1 @@
+W("簪",[["簪缨世胄","phdphdhzpzhzpzszhhzzhszpnszpnzphhsshzszhshszhh+zanyingshiqzhouq","zysz",0],["簪子","phdphdhzpzhzpzszhhzsh+zanzii","zz",0],["簪缨","phdphdhzpzhzpzszhhzzhszpnszpnzph+zanying","zy",0],["簪花","phdphdhzpzhzpzszhhhsspspz+zanhua","zh",0],["簪缨世族","phdphdhzpzhzpzszhhzzhszpnszpnzphhsshzdhzpphphhpn+zanyingshiqzux","zysz",0]])

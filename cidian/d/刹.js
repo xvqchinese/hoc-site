@@ -1,0 +1,1 @@
+W("刹",[["刹车","pnhspnsshzhs+shache","sc",0],["刹那","pnhspnsszhhpzs+chaqnaq","cn",0]])

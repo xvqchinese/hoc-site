@@ -1,0 +1,1 @@
+W("酵",[["酵子","hszpzhhhshpzshzsh+jiaoqzii","jz",0],["酵母","hszpzhhhshpzshzzdhd+jiaoqmuv","jm",0],["酵粉","hszpzhhhshpzshdphspnpnzp+jiaoqfenv","jf",0],["酵素","hszpzhhhshpzshhhshzzdspn+jiaoqsuq","js",0]])

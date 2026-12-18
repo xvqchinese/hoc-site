@@ -1,0 +1,1 @@
+W("鉥",[["鉥心刿目","pnhhsdphhspnddzddszspzdssszhhh+shuqxinguiqmuq","sxgm",0],["鉥心刿肾","pnhhsdphhspnddzddszspzdssssznszhh+shuqxinguiqshenq","sxgs",0],["鉥肝刿肾","pnhhsdphhspndpzhhhhsszspzdssssznszhh+shuqganguiqshenq","sggs",0]])

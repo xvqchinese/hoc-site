@@ -1,0 +1,1 @@
+W("娴",[["娴淑","zphdszhspnddhshhspnzn+xianxshu","xs",0],["娴熟","zphdszhspndhszhzshpzddddd+xianxshux","xs",0],["娴雅","zphdszhspnhzsppsdhhhsh+xianxyav","xy",0],["娴静","zphdszhspnhhshszhhpzzhhs+xianxjingq","xj",0]])

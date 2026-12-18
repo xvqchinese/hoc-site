@@ -1,0 +1,1 @@
+W("耶",[["耶和华","hsshhhzsphspnszhpspzhs+yehexhuax","yhh",0],["耶稣教","hsshhhzspzszhshhphspnhshpzshphpn+yesujiaoq","ysj",0],["耶稣","hsshhhzspzszhshhphspn+yesu","ys",0]])

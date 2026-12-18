@@ -1,0 +1,1 @@
+W("乃",[["乃至","zphzdhsh+naivzhiq","nz",1309],["乃心王室","zpdzddhhshddzhzdhsh+naivxinwangxshiq","nxws",0],["乃我困汝","zpphshzpdszhspnhddhzph+naivwovkunqruv","nwkr",0],["乃文乃武","zpdhpnzphhshshzd+naivwenxnaivwuv","nwnw",0],["乃武乃文","zphhshshzdzpdhpn+naivwuvnaivwenx","nwnw",0],["乃尔","zppzspn+naiverv","ne",0]])

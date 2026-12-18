@@ -1,0 +1,1 @@
+W("蜷",[["蜷伏","szhshddphhpnzzpshpnd+quanxfux","qf",0],["蜷局","szhshddphhpnzzzhpzszh+quanxjux","qj",0],["蜷曲","szhshddphhpnzzszhssh+quanxqu","qq",0],["蜷缩","szhshddphhpnzzzzhddzpshpszhh+quanxsuo","qs",0]])

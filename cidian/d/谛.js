@@ -1,0 +1,1 @@
+W("谛",[["谛分审布","dzdhdpdzszspnzpddzszhhshpszs+diqfenshenvbuq","dfsb",0],["谛听","dzdhdpdzszsszhpphs+diqting","dt",0],["谛视","dzdhdpdzszsdzsdszpz+diqshiq","ds",0]])

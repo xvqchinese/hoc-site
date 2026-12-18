@@ -1,0 +1,1 @@
+W("堰",[["堰塞湖","hshhszhhzphzddzhhsshpnhshddhhsszhpzhh+yanqseqhux","ysh",0],["堰体","hshhszhhzphzpshspnh+yanqtiv","yt",0],["堰口","hshhszhhzphzszh+yanqkouv","yk",0],["堰围","hshhszhhzphzszhhzsh+yanqweix","yw",0]])

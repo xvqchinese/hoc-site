@@ -1,0 +1,1 @@
+W("斟",[["斟上","hsshhhpnzddhsshh+zhenshangq","zs",0],["斟情","hsshhhpnzddhsddshhshszhh+zhenqingx","zq",0],["斟正","hsshhhpnzddhshshsh+zhenzhengq","zz",0],["斟水","hsshhhpnzddhsszpn+zhenshuiv","zs",0],["斟茶","hsshhhpnzddhshsspnhspn+zhenchax","zc",0],["斟酌","hsshhhpnzddhshszpzhhpzd+zhenzhuox","zz",0],["斟酒","hsshhhpnzddhsddhhszpzhh+zhenjiuv","zj",0]])

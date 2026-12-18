@@ -1,0 +1,1 @@
+W("梭",[["梭天摸地","hspnzdpnpznhhpnhshhssszhhhpnhshzsz+suotianmodiq","stmd",0],["梭子蟹","hspnzdpnpznzshpzpzhhszpphhsszhshd+suoziixieq","szx",0],["梭子","hspnzdpnpznzsh+suozii","sz",0],["梭巡","hspnzdpnpznzzzdzn+suoxunx","sx",0],["梭梭","hspnzdpnpznhspnzdpnpzn+suosuo","ss",0],["梭镖","hspnzdpnpznphhhzhszsshhhspn+suobiao","sb",0],["梭鱼","hspnzdpnpznpzszhshh+suoyux","sy",0]])

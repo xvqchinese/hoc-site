@@ -1,0 +1,1 @@
+W("羔",[["羔羊皮","dphhshdddddphhhszpszn+gaoyangxpix","gyp",0],["羔子","dphhshddddzsh+gaozii","gz",0],["羔皮","dphhshddddzpszn+gaopix","gp",0],["羔羊","dphhshdddddphhhs+gaoyangx","gy",0],["羔裘","dphhshddddhsdhpnddhpzpn+gaoqiux","gq",0],["羔雁","dphhshddddhppspsdhhhsh+gaoyanq","gy",0]])

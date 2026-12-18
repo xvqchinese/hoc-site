@@ -1,0 +1,1 @@
+W("佃",[["佃东","psszhshhzspn+dianqdong","dd",0],["佃农","psszhshdzpzpn+dianqnongx","dn",0],["佃权","psszhshhspnzn+dianqquanx","dq",0],["佃租","psszhshphspnszhhh+dianqzu","dz",0]])

@@ -1,0 +1,1 @@
+W("悍",[["悍然不顾","ddsszhhhhspzddhpndddddhpsnhpzzhpszpn+hanqranxbuqguq","hrbg",0],["悍人","ddsszhhhhspn+hanqrenx","hr",0],["悍兵","ddsszhhhhspshshpn+hanqbing","hb",0],["悍勇","ddsszhhhhszdszhhszp+hanqyongv","hy",0],["悍妇","ddsszhhhhszphzhh+hanqfuq","hf",0],["悍妻","ddsszhhhhshzhhszph+hanqqi","hq",0],["悍然","ddsszhhhhspzddhpnddddd+hanqranx","hr",0]])

@@ -1,0 +1,1 @@
+W("凹",[["凹透镜","szszhphspnzpdznphhhzdhdphszhhpz+aotouqjingq","atj",0],["凹面镜","szszhhpszsshhhphhhzdhdphszhhpz+aomianqjingq","amj",0],["凹凸","szszhshszh+aotu","at",0],["凹版","szszhpshzppzn+aobanv","ab",0],["凹陷","szszhzspzpshzhh+aoxianq","ax",0]])

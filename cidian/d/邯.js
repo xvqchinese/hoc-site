@@ -1,0 +1,1 @@
+W("邯",[["邯郸匍匐","hsshhzsdpszhhhszspzhszhhsdpzhszhszhsh+hanxdanpuxfux","hdpf",0],["邯郸学步","hsshhzsdpszhhhszsddpdzzshshshspp+hanxdanxuexbuq","hdxb",0],["邯郸重步","hsshhzsdpszhhhszsphszhhshhshshspp+hanxdanzhongqbuq","hdzb",0],["邯钢","hsshhzsphhhzszpn+hanxgang","hg",0]])

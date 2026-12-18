@@ -1,0 +1,1 @@
+W("箔",[["箔材","phdphdddhpszhhhspnhsp+boxcaix","bc",0],["箔片","phdphdddhpszhhpshz+boxpianq","bp",0]])

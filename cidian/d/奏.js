@@ -1,0 +1,1 @@
+W("奏",[["奏鸣曲","hhhpnhhpnszhpzdzhszhssh+zouqmingxquv","zmq",0],["奏乐","hhhpnhhpnpzspn+zouqyueq","zy",0],["奏凯","hhhpnhhpnszszhzpz+zouqkaiv","zk",0],["奏折","hhhpnhhpnhshpphs+zouqzhex","zz",0],["奏捷","hhhpnhhpnhshhzhhshpn+zouqjiex","zj",0],["奏效","hhhpnhhpndhpnpnphpn+zouqxiaoq","zx",0],["奏疏","hhhpnhhpnzshshdhzdpsz+zouqshu","zs",0],["奏章","hhhpnhhpndhdphszhhhs+zouqzhang","zz",0]])

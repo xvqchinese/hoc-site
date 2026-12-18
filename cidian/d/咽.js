@@ -1,0 +1,1 @@
+W("咽",[["咽峡炎","szhszhpnhszshdphpndppndppn+yanxiaxyanx","yxy",0],["咽喉","szhszhpnhszhpszhphhpn+yanhoux","yh",0],["咽头","szhszhpnhddhpn+yantoux","yt",0],["咽气","szhszhpnhphhz+yanqqiq","yq",0],["咽苦吐甘","szhszhpnhhsshsszhszhhshhsshh+yanqkuvtuvgan","yktg",0],["咽苦吞甘","szhszhpnhhsshsszhhhpnszhhsshh+yanqkuvtungan","yktg",0]])

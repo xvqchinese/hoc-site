@@ -1,0 +1,1 @@
+W("铨",[["铨叙","phhhzpnhhshpnhhspnzn+quanxxuq","qx",0],["铨擢","phhhzpnhhshhshzdhzdhpsdhhhsh+quanxzhuox","qz",0],["铨考","phhhzpnhhshhshphz+quanxkaov","qk",0],["铨衡","phhhzpnhhshppspzszhshhpnhhs+quanxhengx","qh",0]])

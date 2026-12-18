@@ -1,0 +1,1 @@
+W("钼",[["钼酸铵","phhhzszhhhhszpzhhzdpnpznphhhzddzzph+muqsuananv","msa",0],["钼矿","phhhzszhhhhpszhdhp+muqkuangq","mk",0],["钼酸","phhhzszhhhhszpzhhzdpnpzn+muqsuan","ms",0],["钼钢","phhhzszhhhphhhzszpn+muqgang","mg",0]])

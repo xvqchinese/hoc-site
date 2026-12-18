@@ -1,0 +1,1 @@
+W("锣",[["锣鼓喧天","phhhzszsshpzdhshszhdphhsznszhddzhszhhhhhpn+luoxguvxuantian","lgxt",0],["锣鼓振天","phhhzszsshpzdhshszhdphhsznhshhphhzpnhhpn+luoxguvzhenqtian","lgzt",0],["锣鼓声","phhhzszsshpzdhshszhdphhsznhshzshp+luoxguvsheng","lgs",0],["锣声","phhhzszsshpzdhshzshp+luoxsheng","ls",0],["锣经","phhhzszsshpzdzzhzdhsh+luoxjing","lj",0],["锣鼓","phhhzszsshpzdhshszhdphhszn+luoxguv","lg",0]])

@@ -1,0 +1,1 @@
+W("厨",[["厨房","hphszhdphhsddzhpdhzp+chuxfangx","cf",1023],["厨具","hphszhdphhsdszhhhhpn+chuxjuq","cj",0],["厨司","hphszhdphhsdzhszh+chuxsi","cs",0],["厨子","hphszhdphhsdzsh+chuxzii","cz",0],["厨师","hphszhdphhsdsphszs+chuxshi","cs",0]])

@@ -1,0 +1,1 @@
+W("础",[["础泣而雨","hpszhzsszsddhdhdphhpszsshszsdddd+chuvqiqerxyuv","cqey",0],["础润知雨","hpszhzsszsddhdszhhshphhpnszhhszsdddd+chuvrunqzhiyuv","crzy",0],["础润而雨","hpszhzsszsddhdszhhshhpszsshszsdddd+chuvrunqerxyuv","crey",0],["础石","hpszhzsszshpszh+chuvshix","cs",0]])

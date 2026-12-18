@@ -1,0 +1,1 @@
+W("迸",[["迸发","dphhpsdznzpznd+bengqfa","bf",0],["迸溅","dphhpsdznddhszpnhhzpd+bengqjianq","bj",0],["迸裂","dphhpsdznhpzdssdhpzpn+bengqlieq","bl",0]])

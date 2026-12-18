@@ -1,0 +1,1 @@
+W("螟",[["螟害","szhshddzszhhdhpnddzhhhsszh+mingxhaiq","mh",0],["螟岭","szhshddzszhhdhpnszspndzd+mingxlingv","ml",0],["螟虫","szhshddzszhhdhpnszhshd+mingxchongx","mc",0],["螟蛉","szhshddzszhhdhpnszhshdpndzd+mingxlingx","ml",0]])

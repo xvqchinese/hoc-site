@@ -1,0 +1,1 @@
+W("喃",[["喃喃","szhhsszdphhsszhhsszdphhs+nanxnanx","nn",800],["喃喃细语","szhhsszdphhsszhhsszdphhszzhszhshdzhszhszh+nanxnanxxiqyuv","nnxy",0],["喃喃自语","szhhsszdphhsszhhsszdphhspszhhhdzhszhszh+nanxnanxziqyuv","nnzy",0],["喃语","szhhsszdphhsdzhszhszh+nanxyuv","ny",0]])

@@ -1,0 +1,1 @@
+W("谜",[["谜儿","dzdphspndznpz+mixerx","me",0],["谜团","dzdphspndznszhsph+mixtuanx","mt",0],["谜子","dzdphspndznzsh+mixzii","mz",0],["谜宫","dzdphspndznddzszhszh+mixgong","mg",0],["谜底","dzdphspndzndhppzhzd+mixdiv","md",0],["谜语","dzdphspndzndzhszhszh+mixyuv","my",0],["谜面","dzdphspndznhpszsshhh+mixmianq","mm",0]])
