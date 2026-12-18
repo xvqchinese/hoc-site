@@ -123,6 +123,52 @@ function hwPlay(){
   step();
   HWT=setInterval(step,1000);
 }
+/* ---- 日文轨笔顺：KanjiVG 官方中线，一套完全独立的函数和变量，不与中文那套共任何东西 ---- */
+var JPH=null,JPT=null;
+function jpDone(n){
+  if(!JPH)return;
+  for(var i=0;i<JPH.length;i++){
+    var el=JPH[i];
+    if(i<n){el.setAttribute("stroke","#141414");el.setAttribute("stroke-width","8");}
+    else{el.setAttribute("stroke","#cfc9bb");el.setAttribute("stroke-width","2.4");}
+  }
+}
+function jpInit(ch){
+  var el=document.getElementById("hwBox");
+  if(!el||!window.HZJP)return;
+  var d=window.HZJP,W=d.w,H=d.h,pad=Math.round(Math.max(W,H)*0.06)||7;
+  var s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+(-pad)+' '+(-pad)+' '+(W+pad*2)+' '+(H+pad*2)+'" preserveAspectRatio="xMidYMid meet" class="hwsvg jpsvg">';
+  for(var i=0;i<d.d.length;i++){
+    s+='<path class="jpp" data-i="'+i+'" d="'+d.d[i]+'" fill="none" stroke="#cfc9bb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>';
+  }
+  s+='</svg>';
+  el.innerHTML=s;
+  JPH=el.querySelectorAll(".jpp");
+  jpDone(0);
+  if(location.hash.indexOf("play")>=0){
+    try{el.scrollIntoView({block:"center"})}catch(e){}
+  }
+  setTimeout(jpPlay,600);
+}
+function jpBtnText(t){var b=document.getElementById("jpBtn");if(b)b.textContent=t;}
+function jpToggle(){
+  if(JPT){clearInterval(JPT);JPT=null;jpBtnText("接着写");}
+  else{jpPlay();}
+}
+function jpPlay(){
+  if(!JPH)return;
+  if(JPT){clearInterval(JPT);JPT=null;}
+  jpBtnText("停一下");
+  var n=0,tot=JPH.length;
+  jpDone(0);
+  var step=function(){
+    if(n>=tot){jpDone(0);n=0;return;}
+    jpDone(n+1);
+    n++;
+  };
+  step();
+  JPT=setInterval(step,1000);
+}
 function BASE(){var p=location.pathname;var m=p.match(/\/(zi|cha|chai|cidian|da|ji)\//);
   if(!m)return "";return m[1]==="zi"?"../../":(m[1]==="ji"?"../../":"../");}
 function toast(m){var t=document.getElementById("toast");if(!t)return;t.textContent=m;
@@ -152,7 +198,9 @@ function playStrokes(boxId,capId,code){
   step();_play=setInterval(step,520);}
 window.addEventListener("DOMContentLoaded",function(){
   var el=document.getElementById("hwBox");
-  if(el&&window.HZKAI)hwInit(el.getAttribute("data-ch")||"");
+  if(!el)return;
+  if(window.HZKAI)hwInit(el.getAttribute("data-ch")||"");
+  else if(window.HZJP)jpInit(el.getAttribute("data-ch")||"");
 });
 var DMAP=null;
 function initMap(){if(DMAP||!window.DATA)return;DMAP={};
