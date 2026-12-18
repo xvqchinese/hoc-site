@@ -13,17 +13,98 @@ var SPK=(function(){var s=window.speechSynthesis;if(!s)return null;var vs=[];
 function say(t,rate){if(SPK)SPK.say(t,rate);}
 function sayZi(ch){if(!ch)return;say(ch.charAt(0),0.85);}
 function sayBi(b){say(BIMU[b]||b,0.8);}
+/* 笔母读音：直接用 App 里的录音（bimei_h/s/p/d/n/z.wav），不用机器音 */
+var BIWAV={H:"h",S:"s",P:"p",D:"d",N:"n",Z:"z"},_biw={};
+function playBi(b){
+  var k=BIWAV[b];if(!k){sayBi(b);return;}
+  try{
+    var a=_biw[k];
+    if(!a){a=_biw[k]=new Audio(BASE()+"assets/bimei_"+k+".wav");}
+    a.currentTime=0;
+    var p=a.play();
+    if(p&&p.catch)p.catch(function(){sayBi(b)});
+  }catch(e){sayBi(b)}
+}
+/* ---- 笔顺动画：跟 App 同一套——楷体轮廓逐笔显影，实物录音念笔母 ---- */
+/* 网页的限制：没人点过页面，浏览器不许出声。第一次点页面就把音频解锁 */
+function unlockAudio(){
+  if(window._auOk)return;window._auOk=true;
+  try{
+    "hspdnz".split("").forEach(function(k){
+      var a=_biw[k]||(_biw[k]=new Audio(BASE()+"assets/bimei_"+k+".wav"));
+      a.volume=0;
+      var p=a.play();
+      if(p&&p.then)p.then(function(){a.pause();a.currentTime=0;a.volume=1;}).catch(function(){a.volume=1;});
+      else{a.volume=1;}
+    });
+  }catch(e){}
+}
+document.addEventListener("pointerdown",unlockAudio,true);
+document.addEventListener("keydown",unlockAudio,true);
+var HW=null,HWT=null;
+function hwDone(n){
+  if(!HW)return;
+  var done={},sk=HW.sk,i,j,parts,p;
+  for(i=0;i<n&&i<sk.length;i++){
+    parts=String(sk[i]).split("+");
+    for(j=0;j<parts.length;j++){
+      p=parts[j].replace(/[tblr]$/,"");
+      if(/^\d+$/.test(p))done[parseInt(p,10)]=1;
+    }
+  }
+  for(i=0;i<HW.paths.length;i++){
+    var el=HW.paths[i],idx=parseInt(el.getAttribute("data-i"),10);
+    if(done[idx]){el.setAttribute("fill","#141414");el.setAttribute("stroke","#141414");}
+    else{el.setAttribute("fill","none");el.setAttribute("stroke","#cfc9bb");}
+  }
+}
+function hwInit(ch){
+  var el=document.getElementById("hwBox");
+  if(!el||!window.HZKAI)return;
+  var d=window.HZKAI,P=d.d,W=d.w,H=d.h,pad=Math.round(Math.max(W,H)*0.06)||15;
+  var s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+(-pad)+' '+(-pad)+' '+(W+pad*2)+' '+(H+pad*2)+'" preserveAspectRatio="xMidYMid meet" class="hwsvg">';
+  for(var i=0;i<P.length;i++){
+    s+='<path class="hwp" data-i="'+(i+1)+'" d="'+P[i]+'" fill="none" stroke="#cfc9bb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>';
+  }
+  s+='</svg>';
+  el.innerHTML=s;
+  HW={paths:el.querySelectorAll(".hwp"),sk:d.sk};
+  hwDone(0);
+  if(location.hash.indexOf("play")>=0){
+    try{el.scrollIntoView({block:"center"})}catch(e){}
+  }
+  setTimeout(hwPlay,600);   /* 没人点就自己循环写，一进页面就动 */
+}
+function hwStroke(i){hwDone(i+1);}
+function hwPlay(){
+  var el=document.getElementById("hwBox");
+  if(!el||!HW)return;
+  var code=el.getAttribute("data-code")||"",tot=HW.sk.length,n=0;
+  if(HWT){clearInterval(HWT);HWT=null;}
+  hwDone(0);n=0;
+  var step=function(){
+    window._inPlay=true;
+    if(n>=tot){hwDone(0);n=0;window._inPlay=false;return;}   /* 写完停一拍，清空从头再来：一直循环 */
+    var b=code.charAt(n)||"";
+    if(b)pickStroke("zs","zcap",n,b);else hwDone(n+1);
+    n++;
+    window._inPlay=false;
+  };
+  step();
+  HWT=setInterval(step,1000);
+}
 function BASE(){var p=location.pathname;var m=p.match(/\/(zi|cha|chai|cidian|da|ji)\//);
   if(!m)return "";return m[1]==="zi"?"../../":(m[1]==="ji"?"../../":"../");}
 function toast(m){var t=document.getElementById("toast");if(!t)return;t.textContent=m;
   t.classList.add("on");clearTimeout(window._tt);window._tt=setTimeout(function(){t.classList.remove("on")},2400);}
 function pickStroke(boxId,capId,i,b){
+  if(!window._inPlay&&HWT){clearInterval(HWT);HWT=null;}
   document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
   var el=document.querySelector("#"+boxId+' .stroke[data-i="'+i+'"]');
   if(el)el.classList.add("on");
   var c=document.getElementById(capId);
   if(c)c.innerHTML="第 <b>"+(i+1)+"</b> 笔：<b>"+(BIMU[b]||b)+"</b>";
-  sayBi(b);}
+  playBi(b);hwStroke(i);}
 var _play=null;
 function playStrokes(boxId,capId,code){
   if(_play)clearInterval(_play);var arr=code.split(""),i=0;
@@ -33,6 +114,10 @@ function playStrokes(boxId,capId,code){
       var c=document.getElementById(capId);if(c)c.innerHTML="共 <b>"+arr.length+"</b> 笔";return;}
     pickStroke(boxId,capId,i,arr[i]);i++;};
   step();_play=setInterval(step,520);}
+window.addEventListener("DOMContentLoaded",function(){
+  var el=document.getElementById("hwBox");
+  if(el&&window.HZKAI)hwInit(el.getAttribute("data-ch")||"");
+});
 var DMAP=null;
 function initMap(){if(DMAP||!window.DATA)return;DMAP={};
   window.DATA.forEach(function(r){if(!DMAP[r[0]])DMAP[r[0]]=r;});}
