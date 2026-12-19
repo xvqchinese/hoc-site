@@ -148,7 +148,9 @@ function hwPlay(){
     window._inPlay=true;
     if(n>=tot){hwDone(0);n=0;window._inPlay=false;return;}   /* 写完停一拍，清空从头再来：一直循环 */
     var b=code.charAt(n)||"";
-    if(b)pickStroke("zs","zcap",n,b);else hwDone(n+1);
+    /* 字页用 zs/zcap，拆一拆页用 cStrokes/cCap，同一套循环两处都能用 */
+    var _bx=document.getElementById("zs")?"zs":"cStrokes",_cp=document.getElementById("zcap")?"zcap":"cCap";
+    if(b)pickStroke(_bx,_cp,n,b);else hwDone(n+1);
     n++;
     window._inPlay=false;
   };
@@ -324,11 +326,31 @@ function chaiInput(v){var out=document.getElementById("chaiOut");if(!out)return;
   var head=r?((r[4]||r[3]||'')+' · '+nb+' 笔 · '+(r[8]||'')):(code.length+' 笔');
   var cap=r?(r[5]||""):"";
   var link=(r&&r[2])?('<a class="btn" href="'+BASE()+'zi/'+encodeURIComponent(r[0])+'/index.html">看这个字</a>'):'';
-  out.innerHTML='<div class="demo-grid" style="margin-top:32px"><div class="demo-zi" onclick="sayZi(\''+esc1(ch)+'\')" title="点一下，读这个字"><span>'+esc1(ch)+'</span></div><div>'+
+  out.innerHTML='<div class="demo-grid" style="margin-top:32px"><div class="demo-zi" id="hwBox" data-ch="'+esc1(ch)+'" data-code="'+code+'" onclick="sayZi(\''+esc1(ch)+'\')" title="点一下，读这个字"><span>'+esc1(ch)+'</span></div><div>'+
     '<div class="demo-read">'+head+'</div>'+
     '<div class="demo-head">笔母码 <b>'+code+'</b></div><div class="strokes" id="cStrokes">'+cells+'</div>'+
     '<div class="stroke-caption" id="cCap">'+cap+'</div><div class="btns">'+
-    '<button class="btn solid" onclick="playStrokes(\'cStrokes\',\'cCap\',\''+code+'\',this)">一笔一笔放</button>'+link+'</div></div></div>';}
+    '<button class="btn solid" onclick="playStrokes(\'cStrokes\',\'cCap\',\''+code+'\',this)">一笔一笔放</button>'+link+'</div></div></div>';
+  chAnim(ch);}
+/* ---- 拆一拆页的笔顺动画：轮廓按需取片，只取用到的那一片 ---- */
+var KAISH_N=120,KAISHL={};
+function chAnim(ch){
+  var box=document.getElementById("hwBox");if(!box)return;
+  if(HWT){clearInterval(HWT);HWT=null;}
+  HW=null;
+  if(window.HZKAI&&window.HZKAI.ch===ch){hwInit(ch);return;}
+  var idx=ch.codePointAt(0)%KAISH_N;
+  var fire=function(){var d=window.KAISH&&window.KAISH[ch];if(!d||!document.getElementById("hwBox"))return;
+    d.ch=ch;window.HZKAI=d;hwInit(ch);};
+  if(window.KAISH&&window.KAISH[ch]){fire();return;}
+  if(window.HZKAI)delete window.HZKAI;
+  if(KAISHL[idx]){KAISHL[idx].push(fire);return;}
+  KAISHL[idx]=[fire];
+  var s=document.createElement("script");
+  s.src=BASE()+"assets/kai/s"+("00"+idx).slice(-3)+".js";
+  s.onload=function(){var q=KAISHL[idx]||[];KAISHL[idx]=null;for(var i=0;i<q.length;i++)q[i]();};
+  s.onerror=function(){KAISHL[idx]=null;};
+  document.head.appendChild(s);}
 function esc1(s){return String(s).replace(/[&<>"\']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 /* ---- 词典 ---- */
 var _shard={};
