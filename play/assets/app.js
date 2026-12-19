@@ -208,7 +208,9 @@ function initMap(){if(DMAP||!window.DATA)return;DMAP={};
 function doSearch(ev){ev.preventDefault();
   var v=document.getElementById("q").value.trim();if(!v)return false;
   initMap();
-  if(DMAP[v]){location.href=BASE()+"zi/"+encodeURIComponent(v)+"/index.html";return false;}
+  var A=window.ALLCODE||{};
+  if((DMAP&&DMAP[v])||(v.length===1&&A[v])){
+    location.href=BASE()+"zi/"+encodeURIComponent(v)+"/index.html";return false;}
   location.href=BASE()+"cha/index.html?q="+encodeURIComponent(v);return false;}
 /* ---- 星星 ---- */
 function LS(){try{return window.localStorage}catch(e){return null}}
