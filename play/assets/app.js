@@ -37,34 +37,66 @@ function sayZi(ch){
 }
 function sayBi(b){say(BIMU[b]||b,0.8);}
 /* 笔母读音：直接用 App 里的录音（bimei_h/s/p/d/n/z.wav），不用机器音 */
-var BIWAV={H:"h",S:"s",P:"p",D:"d",N:"n",Z:"z"},_biw={};
+var BIWAV={H:"h",S:"s",P:"p",D:"d",N:"n",Z:"z"};
+/* 用 WebAudio 播：不受 Safari 自动播放拦截，也不会被别的音掐断 */
+var _ac=null,_abi={},_biSrc=null,_biw={},_abTried={};
+function abCtx(){
+  if(_ac)return _ac;
+  var AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)return null;
+  try{_ac=new AC();}catch(e){_ac=null;}
+  return _ac;
+}
+function abLoad(){
+  var c=abCtx();if(!c)return;
+  "hspdnz".split("").forEach(function(k){
+    if(_abi[k]||_abTried[k])return;
+    _abTried[k]=1;
+    try{
+      var x=new XMLHttpRequest();
+      x.open("GET",BASE()+"assets/voice_"+k+".wav",true);
+      x.responseType="arraybuffer";
+      x.onload=function(){
+        if(x.status&&x.status!==200){_abTried[k]=0;return;}
+        c.decodeAudioData(x.response,function(buf){_abi[k]=buf;},function(){_abTried[k]=0;});
+      };
+      x.onerror=function(){_abTried[k]=0;};
+      x.send();
+    }catch(e){_abTried[k]=0;}
+  });
+}
 function playBi(b){
   var k=BIWAV[b];if(!k){sayBi(b);return;}
+  var c=abCtx();
+  if(c&&_abi[k]){
+    try{
+      if(c.state==="suspended")c.resume();
+      if(_biSrc){try{_biSrc.onended=null;_biSrc.stop(0);}catch(e){}_biSrc=null;}
+      var s=c.createBufferSource();s.buffer=_abi[k];s.connect(c.destination);s.start(0);_biSrc=s;
+      return;
+    }catch(e){}
+  }
+  /* 还没解码好：先用 <audio> 兜一下，等解码完就走上面那条 */
   try{
-    for(var kk in _biw){try{_biw[kk].pause();_biw[kk].currentTime=0}catch(e){}}
     var a=_biw[k];
-    if(!a){a=_biw[k]=new Audio(BASE()+"assets/voice_"+k+".wav");}
+    if(!a){a=_biw[k]=new Audio();a.src=BASE()+"assets/voice_"+k+".wav";a.preload="auto";}
+    for(var kk in _biw){if(kk!==k){try{_biw[kk].pause();_biw[kk].currentTime=0}catch(e){}}}
     a.currentTime=0;
-    var p=a.play();
-    if(p&&p.catch)p.catch(function(){sayBi(b)});
+    var p=a.play();if(p&&p.catch)p.catch(function(){});
   }catch(e){sayBi(b)}
 }
 /* ---- 笔顺动画：跟 App 同一套——楷体轮廓逐笔显影，实物录音念笔母 ---- */
-/* 网页的限制：没人点过页面，浏览器不许出声。第一次点页面就把音频解锁 */
+/* 网页的限制：没人点过页面，浏览器不许出声。第一次点页面就把音频上下文解冻 */
 function unlockAudio(){
   if(window._auOk)return;window._auOk=true;
-  try{
-    "hspdnz".split("").forEach(function(k){
-      var a=_biw[k]||(_biw[k]=new Audio(BASE()+"assets/voice_"+k+".wav"));
-      a.volume=0;
-      var p=a.play();
-      if(p&&p.then)p.then(function(){a.pause();a.currentTime=0;a.volume=1;}).catch(function(){a.volume=1;});
-      else{a.volume=1;}
-    });
-  }catch(e){}
+  var c=abCtx();
+  if(c){try{if(c.state==="suspended")c.resume();}catch(e){}}
+  abLoad();
 }
 document.addEventListener("pointerdown",unlockAudio,true);
 document.addEventListener("keydown",unlockAudio,true);
+/* 页面一打开就把六个笔母音抓好，别等点击 */
+window.addEventListener("DOMContentLoaded",function(){setTimeout(abLoad,0);});
 var HW=null,HWT=null;
 function hwDone(n){
   if(!HW)return;
@@ -176,7 +208,7 @@ function toast(m){var t=document.getElementById("toast");if(!t)return;t.textCont
 function pickStroke(boxId,capId,i,b){
   if(!window._inPlay){
     if(HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
-    if(_play){clearInterval(_play);_play=null;}
+    if(_play){stopStrokes();}
   }
   document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
   var el=document.querySelector("#"+boxId+' .stroke[data-i="'+i+'"]');
@@ -184,17 +216,34 @@ function pickStroke(boxId,capId,i,b){
   var c=document.getElementById(capId);
   if(c)c.innerHTML="第 <b>"+(i+1)+"</b> 笔：<b>"+(BIMU[b]||b)+"</b>";
   playBi(b);hwStroke(i);}
-var _play=null;
-function playStrokes(boxId,capId,code){
-  if(_play)clearInterval(_play);
+var _play=null,_playBtn=null;
+function _playBtnTxt(t){if(!_playBtn)return;var sp=_playBtn.querySelector("span");(sp||_playBtn).textContent=t;}
+function stopStrokes(){
+  if(_play){clearInterval(_play);_play=null;}
+  window._inPlay=false;
+  _playBtnTxt("一笔一笔放");
+  _playBtn=null;
+}
+/* 一直循环念、一直循环写，直到再点一次按钮才停 */
+function playStrokes(boxId,capId,code,btn){
+  if(_play){stopStrokes();return;}
   if(HWT){clearInterval(HWT);HWT=null;hwBtnText("接着写");}
-  var arr=code.split(""),i=0;
+  _playBtn=btn||null;
+  _playBtnTxt("停一下");
+  var arr=code.split(""),n=0,tot=arr.length,rest=0;
   var step=function(){
-    window._inPlay=true;
-    if(i>=arr.length){clearInterval(_play);_play=null;window._inPlay=false;hwBtnText("接着写");
-      document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
-      var c=document.getElementById(capId);if(c)c.innerHTML="共 <b>"+arr.length+"</b> 笔";return;}
-    pickStroke(boxId,capId,i,arr[i]);i++;window._inPlay=false;};
+    if(n<tot){
+      window._inPlay=true;
+      pickStroke(boxId,capId,n,arr[n]);n++;window._inPlay=false;return;
+    }
+    /* 写完整字，清空，歇三拍，再从头来 */
+    document.querySelectorAll("#"+boxId+" .stroke").forEach(function(e){e.classList.remove("on")});
+    if(window.HW)hwDone(0);
+    var c=document.getElementById(capId);
+    if(c)c.innerHTML="共 <b>"+tot+"</b> 笔";
+    rest++;
+    if(rest>3){rest=0;n=0;}
+  };
   step();_play=setInterval(step,520);}
 window.addEventListener("DOMContentLoaded",function(){
   var el=document.getElementById("hwBox");
@@ -209,7 +258,7 @@ function doSearch(ev){ev.preventDefault();
   var v=document.getElementById("q").value.trim();if(!v)return false;
   initMap();
   var A=window.ALLCODE||{};
-  if((DMAP&&DMAP[v])||(v.length===1&&A[v])){
+  if((DMAP&&DMAP[v])||(Array.from(v).length===1&&A[v])){
     location.href=BASE()+"zi/"+encodeURIComponent(v)+"/index.html";return false;}
   location.href=BASE()+"cha/index.html?q="+encodeURIComponent(v);return false;}
 /* ---- 星星 ---- */
@@ -255,22 +304,31 @@ function chaInit(){var i=document.getElementById("cq");if(!i)return;
 /* ---- 拆一拆 ---- */
 function chaiTry(c){var i=document.getElementById("cz");if(i)i.value=c;chaiInput(c);}
 function chaiInput(v){var out=document.getElementById("chaiOut");if(!out)return;initMap();
-  var ch=(v||"").trim()[0];if(!ch){out.innerHTML="";return;}
-  var r=DMAP[ch], raw=null;
-  if(!r){raw=(window.ALLCODE||{})[ch]||"";}
-  var code=r?r[2]:raw;
-  if(!code){out.innerHTML='<div class="empty">「'+esc1(ch)+'」超出一字一码表的范围。</div>';return;}
+  /* 扩展B区的字在 JS 里占两个码元，取 [0] 会切出半个字，必须按码点取 */
+  var _ca=Array.from((v||"").trim()),ch=_ca.length?_ca[0]:"";if(!ch){out.innerHTML="";return;}
+  /* 字页表里有的字，码可能是空的（没笔顺数据），必须回落到一字一码表 */
+  var r=(DMAP&&DMAP[ch])||null, raw=(window.ALLCODE||{})[ch]||"";
+  var code=(r&&r[2])?r[2]:raw;
+  if(!code){
+    var _v=(v||"").trim();
+    if(/^[A-Za-z]+$/.test(_v)){
+      out.innerHTML='<div class="empty">这里是<b>按字拆码</b>：请在框里输一个汉字。要按笔母码反查字，走 <a href="'+BASE()+'cha/index.html?q='+encodeURIComponent(_v)+'">查一查</a>。</div>';
+    }else{
+      out.innerHTML='<div class="empty">「'+esc1(ch)+'」不在一字一码表（9191 字）里。</div>';
+    }
+    return;}
   var cells=code.split("").map(function(b,i){return '<div class="stroke" data-i="'+i+
     '" onclick="pickStroke(\'cStrokes\',\'cCap\','+i+',\''+b+'\')"><div class="n">'+(i+1)+'</div><div class="b">'+b+
     '</div><div class="c">'+(BIMU[b]||"")+'</div></div>';}).join("");
-  var head=r?((r[4]||r[3])+' · '+r[1]+' 笔 · '+(r[8]||'')):(code.length+' 笔');
+  var nb=(r&&r[1])?r[1]:code.length;
+  var head=r?((r[4]||r[3]||'')+' · '+nb+' 笔 · '+(r[8]||'')):(code.length+' 笔');
   var cap=r?(r[5]||""):"";
-  var link=r?('<a class="btn" href="'+BASE()+'zi/'+encodeURIComponent(r[0])+'/index.html">看这个字</a>'):'';
+  var link=(r&&r[2])?('<a class="btn" href="'+BASE()+'zi/'+encodeURIComponent(r[0])+'/index.html">看这个字</a>'):'';
   out.innerHTML='<div class="demo-grid" style="margin-top:32px"><div class="demo-zi" onclick="sayZi(\''+esc1(ch)+'\')" title="点一下，读这个字"><span>'+esc1(ch)+'</span></div><div>'+
     '<div class="demo-read">'+head+'</div>'+
     '<div class="demo-head">笔母码 <b>'+code+'</b></div><div class="strokes" id="cStrokes">'+cells+'</div>'+
     '<div class="stroke-caption" id="cCap">'+cap+'</div><div class="btns">'+
-    '<button class="btn solid" onclick="playStrokes(\'cStrokes\',\'cCap\',\''+code+'\')">一笔一笔放</button>'+link+'</div></div></div>';}
+    '<button class="btn solid" onclick="playStrokes(\'cStrokes\',\'cCap\',\''+code+'\',this)">一笔一笔放</button>'+link+'</div></div></div>';}
 function esc1(s){return String(s).replace(/[&<>"\']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 /* ---- 词典 ---- */
 var _shard={};
