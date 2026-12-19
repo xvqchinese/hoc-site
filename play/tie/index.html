@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>字帖 · 田字格米字格打印｜汉字先生</title>
+<meta name="description" content="输入要练的字，选田字格或米字格，一键打印成 A4 字帖。">
+<meta property="og:title" content="字帖 · 田字格米字格打印｜汉字先生">
+<meta property="og:description" content="输入要练的字，选田字格或米字格，一键打印成 A4 字帖。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.tie-wrap{padding-top:52px;padding-bottom:72px}
+.tie-form{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:14px 18px;margin:18px 0 22px}
+.tf-row{display:flex;align-items:center;gap:14px;padding:7px 0;flex-wrap:wrap}
+.tf-l{width:84px;flex:0 0 84px;color:#666;font-size:14px}
+.tf-in{flex:1;min-width:220px;border:1px solid #ddd;border-radius:9px;padding:9px 12px;font-size:16px;outline:none}
+.tf-in:focus{border-color:#b3261e}
+.tf-opts{display:flex;gap:8px;flex-wrap:wrap}
+.tf-o{border:1px solid #ddd;background:#fff;border-radius:9px;padding:7px 14px;font-size:14px;color:#444;cursor:pointer}
+.tf-o.on{background:#b3261e;border-color:#b3261e;color:#fff}
+.tf-btns{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.btn-print{background:#b3261e;color:#fff;border:0;border-radius:10px;padding:11px 22px;font-size:15px;cursor:pointer}
+.tf-hint{color:#999;font-size:12px}
+.tie-sheet{background:#fff}
+.tie-block{margin:0 0 20px;page-break-inside:avoid}
+.tie-bh{display:flex;align-items:baseline;gap:12px;padding:6px 2px 8px}
+.tie-bh .zi{font-size:22px;font-weight:700}
+.tie-bh .py{font-size:14px;color:#b3261e;font-family:Georgia,serif}
+.tie-bh .cd{font-size:12px;color:#999;letter-spacing:1px}
+.trow{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));justify-content:center}
+.cell{width:var(--cell);height:var(--cell);box-sizing:border-box;border:1px solid #333;
+  position:relative;background:#fff;margin:-1px 0 0 -1px;display:flex;align-items:center;justify-content:center}
+.cell.tian{background-image:
+  linear-gradient(to right,transparent calc(50% - .5px),#bbb calc(50% - .5px),#bbb calc(50% + .5px),transparent calc(50% + .5px)),
+  linear-gradient(to bottom,transparent calc(50% - .5px),#bbb calc(50% - .5px),#bbb calc(50% + .5px),transparent calc(50% + .5px))}
+.cell.mi:before,.cell.mi:after{content:"";position:absolute;left:-2%;right:-2%;top:50%;border-top:1px dashed #ccc;transform-origin:center}
+.cell.mi:before{transform:rotate(45deg)}
+.cell.mi:after{transform:rotate(-45deg)}
+.cell.mi{background-image:
+  linear-gradient(to right,transparent calc(50% - .5px),#bbb calc(50% - .5px),#bbb calc(50% + .5px),transparent calc(50% + .5px)),
+  linear-gradient(to bottom,transparent calc(50% - .5px),#bbb calc(50% - .5px),#bbb calc(50% + .5px),transparent calc(50% + .5px))}
+.cell.hui:before{content:"";position:absolute;inset:11%;border:1px dashed #ccc}
+.cell .ch{font-family:"KaiTi","STKaiti","楷体","Kaiti SC",serif;color:#333;line-height:1;user-select:none}
+.cell.trace .ch{color:#dcdcdc}
+.tie-empty{color:#999;padding:24px 0}
+@media print{
+  @page{size:A4 portrait;margin:12mm 10mm}
+  .nav,footer,.tie-form,.eyebrow,.tie-wrap>h2,.tie-wrap>.sub{display:none!important}
+  body{background:#fff}
+  .tie-wrap{padding:0!important}
+  .tie-block{margin:0 0 8mm}
+  .tie-sheet{box-shadow:none}
+}
+</style></head>
+<body>
+<header class="nav"><div class="nav-in">
+<a class="brand" href="../index.html"><div class="seal">汉</div><div><div class="brand-t">汉字先生</div></div><div class="brand-en">Hand of Chinese</div></a>
+<nav class="nav-links">
+<a href="../chai/index.html" data-t="nav_chai">拆一拆</a>
+<a href="../cha/index.html" data-t="nav_cha">查一查</a>
+<a href="../da/index.html" class="keep" data-t="nav_da">打一打</a>
+<a href="../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
+<a href="../zidian/index.html" data-t="nav_dic">鼎氏词典</a>
+<a href="../ji/index.html" data-t="nav_ji">往上走</a>
+<a href="../tie/index.html" class="on" data-t="nav_tie">字帖</a>
+<a href="../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
+<a href="../me/index.html" class="nav-me" data-t="nav_me">我</a>
+<div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
+</nav></div></header>
+<main id="app">
+<div class="wrap tie-wrap">
+<div class="eyebrow">字帖 · COPYBOOK</div>
+<h2>把字印成格子，写完这一页</h2>
+<p class="sub">选好格子、行数，点打印就是一张 A4 字帖。字从上面输入框来，也可以从字页一键带过来。</p>
+
+<div class="tie-form">
+  <label class="tf-row"><span class="tf-l">要练的字</span>
+    <input id="zin" class="tf-in" value="汉字先生" placeholder="粘贴或输入要练的字，最多 40 个" maxlength="60"></label>
+  <div class="tf-row"><span class="tf-l">格子</span>
+    <div class="tf-opts" id="gridopts">
+      <button class="tf-o on" data-g="tian">田字格</button>
+      <button class="tf-o" data-g="mi">米字格</button>
+      <button class="tf-o" data-g="hui">回宫格</button>
+      <button class="tf-o" data-g="blank">空白格</button>
+    </div></div>
+  <div class="tf-row"><span class="tf-l">描红行</span>
+    <div class="tf-opts" id="rowopts">
+      <button class="tf-o" data-n="0">不描</button>
+      <button class="tf-o on" data-n="1">1 行</button>
+      <button class="tf-o" data-n="2">2 行</button>
+      <button class="tf-o" data-n="3">3 行</button>
+    </div></div>
+  <div class="tf-row"><span class="tf-l">空格行</span>
+    <div class="tf-opts" id="blankopts">
+      <button class="tf-o" data-m="0">0</button>
+      <button class="tf-o on" data-m="2">2</button>
+      <button class="tf-o" data-m="3">3</button>
+      <button class="tf-o" data-m="4">4</button>
+    </div></div>
+  <div class="tf-row"><span class="tf-l">每行格数</span>
+    <div class="tf-opts" id="colopts">
+      <button class="tf-o" data-c="6">6</button>
+      <button class="tf-o" data-c="8">8</button>
+      <button class="tf-o on" data-c="10">10</button>
+      <button class="tf-o" data-c="12">12</button>
+    </div></div>
+  <div class="tf-row"><span class="tf-l">标注</span>
+    <div class="tf-opts">
+      <button class="tf-o on" id="op">拼音</button>
+      <button class="tf-o on" id="oc">笔母码</button>
+    </div></div>
+  <div class="tf-row"><span class="tf-l"></span>
+    <div class="tf-btns">
+      <button class="btn-print" onclick="window.print()">打印 / 存成 PDF</button>
+      <span class="tf-hint">打印时选「纵向 A4」，缩放 100%，页边距默认即可。</span>
+    </div></div>
+</div>
+
+<div id="sheet" class="tie-sheet"></div>
+</div>
+</main>
+<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-t" data-t="f_brand">汉字先生 · 识字专家</div>
+<div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
+<div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
+<a href="../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../cha/index.html" data-t="f_l1">查一查</a><br><a href="../da/index.html" data-t="f_l4">打一打</a><br>
+<a href="../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../tie/index.html">字帖</a></div></div>
+<div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
+<a href="../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../ji/index.html" data-t="f_l5">往上走</a><br>
+Hand of Chinese</div></div>
+</div>
+<div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
+</div></footer><div class="toast" id="toast"></div>
+<script src="../assets/saylist.js"></script>
+<script src="../assets/app.js?v=20261219i"></script>
+<script>var TIE_DATA_URL="../assets/data.js";</script><script src="tie.js"></script></body>
+</html>

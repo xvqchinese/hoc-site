@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>鼎氏词典 · 词也有码｜汉字先生</title>
-<meta name="description" content="鼎氏词典收 169000 条词，每条都有一词一码。输入词语即查词码与笔母拆解。">
-<meta property="og:title" content="鼎氏词典 · 词也有码｜汉字先生">
-<meta property="og:description" content="鼎氏词典收 169000 条词，每条都有一词一码。输入词语即查词码与笔母拆解。">
+<title>汉字先生一词一码表 · 词也有码</title>
+<meta name="description" content="汉字先生一词一码表收 168999 条词，每条都有一词一码。输入词语即查词码与笔母拆解。">
+<meta property="og:title" content="汉字先生一词一码表 · 词也有码">
+<meta property="og:description" content="汉字先生一词一码表收 168999 条词，每条都有一词一码。输入词语即查词码与笔母拆解。">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="../assets/style.css">
@@ -19,17 +19,18 @@
 <a href="../cha/index.html" data-t="nav_cha">查一查</a>
 <a href="../da/index.html" class="keep" data-t="nav_da">打一打</a>
 <a href="../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
-<a href="../cidian/index.html" class="on" data-t="nav_dic">词典</a>
+<a href="../zidian/index.html" data-t="nav_dic">鼎氏词典</a>
 <a href="../ji/index.html" data-t="nav_ji">往上走</a>
+<a href="../tie/index.html" data-t="nav_tie">字帖</a>
 <a href="../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
 <a href="../me/index.html" class="nav-me" data-t="nav_me">我</a>
 <div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
 </nav></div></header>
 <main id="app">
 <div class="wrap" style="padding-top:52px;padding-bottom:72px">
-<div class="eyebrow">鼎氏词典 · DINGSHI DICTIONARY</div>
+<div class="eyebrow">汉字先生一词一码表 · YI CI YI MA</div>
 <h2>词，也有码</h2>
-<p class="sub">收 169000 条词。打字查词，出来的是词码：几个字、每个字什么笔母，一眼看完。</p>
+<p class="sub">收 168999 条词。打字查词，出来的是词码：几个字、每个字什么笔母，一眼看完。</p>
 <div class="chabar">
 <input id="dw" type="text" placeholder="输入词语，比如 人民政府 / 社会主义" autocomplete="off" oninput="dictInput(this.value)">
 </div>
@@ -38,9 +39,11 @@
 <button class="btn" onclick="dictClear()">清空</button></div>
 <div class="rescount" id="dc"></div>
 <div id="dlist" class="dictlist"></div>
-<div id="dhint" class="empty">打头一个字就能看这一片的所有词。点一行，看每个字的笔母。反过来也行：把笔母码贴进第二个框，反查是哪些字、哪些词。</div>
+<div id="dhint" class="empty">先给你看「人」这一片。换别的字就换一片；点一行，看每个字的笔母。反过来也行：把笔母码贴进第二个框，反查是哪些字、哪些词。</div>
 </div><script>window.addEventListener("DOMContentLoaded",function(){var q=new URLSearchParams(location.search).get("q");
-if(q){q=q.trim();var i=document.getElementById("dw");if(i){i.value=q;}dictInput(q);}});</script>
+var i=document.getElementById("dw");
+if(q){q=q.trim();if(i){i.value=q;}dictInput(q);}
+else{if(i){i.value="人";}dictInput("人");}});</script>
 </main>
 <footer><div class="wrap">
 <div class="f-grid">
@@ -48,9 +51,9 @@ if(q){q=q.trim();var i=document.getElementById("dw");if(i){i.value=q;}dictInput(
 <div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
 <div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
 <a href="../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../cha/index.html" data-t="f_l1">查一查</a><br><a href="../da/index.html" data-t="f_l4">打一打</a><br>
-<a href="../cai/index.html" data-t="f_l0">猜一猜</a></div></div>
+<a href="../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../tie/index.html">字帖</a></div></div>
 <div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
-<a href="../cidian/index.html" data-t="f_l3">鼎氏词典</a><br><a href="../ji/index.html" data-t="f_l5">往上走</a><br>
+<a href="../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../ji/index.html" data-t="f_l5">往上走</a><br>
 Hand of Chinese</div></div>
 </div>
 <div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
