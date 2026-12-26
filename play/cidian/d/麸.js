@@ -1,1 +1,1 @@
-W("麸",[["麸胺酸","hhshpznhhpnpzhhddzzphhszpzhhzdpnpzn+fuanqsuan","fas",0],["麸子","hhshpznhhpnzsh+fuzii","fz",0],["麸曲","hhshpznhhpnszhssh+fuqu","fq",0],["麸皮","hhshpznhhpnzpszn+fupix","fp",0],["麸素","hhshpznhhpnhhshzzdspn+fusuq","fs",0]])
+W("麸",[["麸皮","HHSHPZNHHPNZPSZN+fupix","fp",16],["麸子","HHSHPZNHHPNZSH+fuzii","fz",8],["麸胺酸","HHSHPZNHHPNPZHHDDZZPHHSZPZHHZDPNPZN+fuanqsuan","fas",3],["麸曲","HHSHPZNHHPNSZHSSH+fuqu","fq",3],["麸素","HHSHPZNHHPNHHSHZZDSPN+fusuq","fs",3]])

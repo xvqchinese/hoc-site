@@ -1,1 +1,1 @@
-W("憔",[["憔神悴力","ddspsdhhhshdddddzsdszhhsddsdhpnpnhszp+qiaoxshenxcuiqliq","qscl",0],["憔悴","ddspsdhhhshddddddsdhpnpnhs+qiaoxcuiq","qc",0]])
+W("憔",[["憔悴","DDSPSDHHHSHDDDDDDSDHPNPNHS+qiaoxcuiq","qc",385],["憔神悴力","DDSPSDHHHSHDDDDDZSDSZHHSDDSDHPNPNHSZP+qiaoxshenxcuiqliq","qscl",3]])

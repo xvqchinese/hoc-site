@@ -1,1 +1,1 @@
-W("岚",[["岚山","szspzpnszs+lanxshan","ls",0],["岚烟","szspzpndppnszhpnh+lanxyan","ly",0]])
+W("岚",[["岚山","SZSPZPNSZS+lanxshan","ls",23],["岚烟","SZSPZPNDPPNSZHPNH+lanxyan","ly",1]])

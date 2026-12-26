@@ -1,1 +1,1 @@
-W("蜿",[["蜿蜒","szhshdddzpzdzzszhshdpshzzd+wanyanx","wy",842],["蜿豌豆","szhshdddzpzdzzhszhdphddzpzdzzhszhdph+wanwandouq","wwd",0]])
+W("蜿",[["蜿蜒","SZHSHDDDZPZDZZSZHSHDPSHZZN+wanyanx","wy",842],["蜿豌豆","SZHSHDDDZPZDZZHSZHDPHDDZPZDZZHSZHDPH+wanwandouq","wwd",3]])

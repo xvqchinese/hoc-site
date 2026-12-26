@@ -1,1 +1,1 @@
-W("毙",[["毙而后已","hzpzhpzdpzhpszsspphszhzhz+biqerxhouqyiv","behy",0],["毙伤","hzpzhpzdpzpsphzp+biqshang","bs",0],["毙命","hzpzhpzdpzpnhszhzs+biqmingq","bm",0]])
+W("毙",[["毙命","HZPZHPZDPZPNHSZHZS+biqmingq","bm",285],["毙伤","HZPZHPZDPZPSPHZP+biqshang","bs",73],["毙而后已","HZPZHPZDPZHPSZSSPPHSZHZHZ+biqerxhouqyiv","behy",3]])

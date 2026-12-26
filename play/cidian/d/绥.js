@@ -1,1 +1,1 @@
-W("绥",[["绥靖主义","zzhpddpzphdhdphhhshszhhdhhshdpn+suixjingqzhuvyiq","sjzy",0],["绥宁县","zzhpddpzphddzhsszhhhzd+suixningxxianq","snx",0],["绥宁","zzhpddpzphddzhs+suixningx","sn",0],["绥靖","zzhpddpzphdhdphhhshszhh+suixjingq","sj",0]])
+W("绥",[["绥靖","ZZHPDDPZPHDHDPHHHSHSZHH+suixjingq","sj",106],["绥宁","ZZHPDDPZPHDDZHS+suixningx","sn",6],["绥靖主义","ZZHPDDPZPHDHDPHHHSHSZHHDHHSHDPN+suixjingqzhuvyiq","sjzy",5],["绥宁县","ZZHPDDPZPHDDZHSSZHHHZD+suixningxxianq","snx",3]])

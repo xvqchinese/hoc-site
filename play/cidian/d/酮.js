@@ -1,1 +1,1 @@
-W("酮",[["酮体","hszpzhhszhszhpshspnh+tongxtiv","tt",0],["酮症","hszpzhhszhszhdhpdhhshsh+tongxzhengq","tz",0],["酮类","hszpzhhszhszhdphspnhpn+tongxleiq","tl",0],["酮酸","hszpzhhszhszhhszpzhhzdpnpzn+tongxsuan","ts",0]])
+W("酮",[["酮症","HSZPZHHSZHSZHDHPDHHSHSH+tongxzhengq","tz",11],["酮酸","HSZPZHHSZHSZHHSZPZHHZDPNPZN+tongxsuan","ts",6],["酮体","HSZPZHHSZHSZHPSHSPNH+tongxtiv","tt",3],["酮类","HSZPZHHSZHSZHDPHSPNHPN+tongxleiq","tl",3]])

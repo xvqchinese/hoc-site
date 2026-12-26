@@ -1,1 +1,1 @@
-W("葭",[["葭莩之亲","hsszhshhzhznhsspddpzshdzndhdphhspn+jiafuxzhiqin","jfzq",0],["葭莩","hsszhshhzhznhsspddpzsh+jiafux","jf",0]])
+W("葭",[["葭莩之亲","HSSZHSHHZHZNHSSPDDPZSHDZNDHDPHHSPN+jiafuxzhiqin","jfzq",3],["葭莩","HSSZHSHHZHZNHSSPDDPZSH+jiafux","jf",1]])

@@ -1,1 +1,1 @@
-W("匝",[["匝地","hszszhshzsz+zadiq","zd",0],["匝月","hszszpzhh+zayueq","zy",0],["匝道","hszszdphpszhhhdzn+zadaoq","zd",0]])
+W("匝",[["匝地","HSZSZHSHZSZ+zadiq","zd",24],["匝道","HSZSZDPHPSZHHHDZN+zadaoq","zd",7],["匝月","HSZSZPZHH+zayueq","zy",3]])

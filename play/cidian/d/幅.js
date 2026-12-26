@@ -1,1 +1,1 @@
-W("幅",[["幅度","szshszhszhshdhphsshzn+fuxduq","fd",1443],["幅员","szshszhszhshszhszpn+fuxyuanx","fy",0],["幅面","szshszhszhshhpszsshhh+fuxmianq","fm",0]])
+W("幅",[["幅度","SZSHSZHSZHSHDHPHSSHZN+fuxduq","fd",1443],["幅员","SZSHSZHSZHSHSZHSZPN+fuxyuanx","fy",60],["幅面","SZSHSZHSZHSHHPSZSSHHH+fuxmianq","fm",28]])

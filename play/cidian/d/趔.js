@@ -1,1 +1,1 @@
-W("趔",[["趔趄","hshshpnhpzdsshshshpnszhhh+lieqqieq","lq",0]])
+W("趔",[["趔趄","HSHSHPNHPZDSSHSHSHPNSZHHH+lieqqieq","lq",75]])

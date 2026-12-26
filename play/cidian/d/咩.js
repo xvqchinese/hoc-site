@@ -1,1 +1,1 @@
-W("咩",[["咩咩叫","szhdphhhsszhdphhhsszhzs+miemiejiaoq","mmj",0]])
+W("咩",[["咩咩叫","SZHDPHHHSSZHDPHHHSSZHZS+miemiejiaoq","mmj",3]])

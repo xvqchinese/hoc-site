@@ -1,1 +1,1 @@
-W("毂",[["毂交蹄劘","hshdzhzshpzzndhpnpnszhshshdhdpdzszsdhphspnhspnshhhshhhss+guvjiaotixmox","gjtm",0],["毂击肩摩","hshdzhzshpzznhhszsdzhpszhhdhphspnhspnphhs+guvjijianmox","gjjm",0],["毂辘","hshdzhzshpzznhzshdhpzsshhzpz+guvluq","gl",0]])
+W("毂",[["毂辘","HSHDZHZSHPZZNHZSHDHPZSSHHZPZ+guvluq","gl",20],["毂交蹄劘","HSHDZHZSHPZZNDHPNPNSZHSHSHDHDPDZSZSDHPHSPNHSPNSHHHSHHHSS+guvjiaotixmox","gjtm",3],["毂击肩摩","HSHDZHZSHPZZNHHSZSDZHPSZHHDHPHSPNHSPNPHHS+guvjijianmox","gjjm",3]])

@@ -1,1 +1,1 @@
-W("崴",[["崴子","szshphzphzpdzsh+waivzii","wz",0],["崴泥","szshphzphzpdddhzhppz+waivnix","wn",0]])
+W("崴",[["崴子","SZSHPHZPHZPDZSH+waivzii","wz",1],["崴泥","SZSHPHZPHZPDDDHZHPPZ+waivnix","wn",1]])

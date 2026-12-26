@@ -1,1 +1,1 @@
-W("耄",[["耄耋","hshppzphhzhshppzhzdhsh+maoqdiex","md",0],["耄龄","hshppzphhzshshpnzspndzd+maoqlingx","ml",0]])
+W("耄",[["耄耋","HSHPPZPHHZHSHPPZHZDHSH+maoqdiex","md",10],["耄龄","HSHPPZPHHZSHSHPNZSPNDZD+maoqlingx","ml",3]])

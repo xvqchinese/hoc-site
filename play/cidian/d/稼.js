@@ -1,1 +1,1 @@
-W("稼",[["稼穑艰难","phspnddzhpzpppnphspnhsdphszszhhznzhhzpnznpsdhhhsh+jiaqseqjiannanx","jsjn",0],["稼穑","phspnddzhpzpppnphspnhsdphszszhh+jiaqseq","js",0]])
+W("稼",[["稼穑","PHSPNDDZHPZPPPNPHSPNHSDPHSZSZHH+jiaqseq","js",19],["稼穑艰难","PHSPNDDZHPZPPPNPHSPNHSDPHSZSZHHZNZHHZPNZNPSDHHHSH+jiaqseqjiannanx","jsjn",3]])

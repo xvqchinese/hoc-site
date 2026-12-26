@@ -1,1 +1,1 @@
-W("枵",[["枵腹从公","hspnszhhzpzhhphszhhpznpnpnpnzd+xiaofuqcongxgong","xfcg",0],["枵腹终朝","hspnszhhzpzhhphszhhpznzzhpznddhsszhhhspzhh+xiaofuqzhongchaox","xfzc",0]])
+W("枵",[["枵腹从公","HSPNSZHHZPZHHPHSZHHPZNPNPNPNZD+xiaofuqcongxgong","xfcg",3],["枵腹终朝","HSPNSZHHZPZHHPHSZHHPZNZZHPZNDDHSSZHHHSPZHH+xiaofuqzhongchaox","xfzc",1]])

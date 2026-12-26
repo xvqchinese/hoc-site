@@ -1,1 +1,1 @@
-W("纫",[["纫佩","zzhzpdpspzhszs+renqpeiq","rp",0],["纫针","zzhzpdphhhzhs+renqzhen","rz",0]])
+W("纫",[["纫针","ZZHZPDPHHHZHS+renqzhen","rz",3],["纫佩","ZZHZPDPSPZHSZS+renqpeiq","rp",1]])

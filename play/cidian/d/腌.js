@@ -1,1 +1,1 @@
-W("腌",[["腌渍","pzhhhpnszhhzddhhhshszpn+yanziq","yz",0],["腌臜","pzhhhpnszhhzpzhhphshpzphshpzszpn+aza","az",0]])
+W("腌",[["腌渍","PZHHHPNSZHHZDDHHHSHSZPN+yanziq","yz",23],["腌臜","PZHHHPNSZHHZPZHHPHSHPZPHSHPZSZPN+aza","az",3]])

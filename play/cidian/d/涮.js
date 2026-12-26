@@ -1,1 +1,1 @@
-W("涮",[["涮涮锅","ddhzhpszsssddhzhpszsssphhhzszhszpn+shuanqshuanqguo","ssg",0],["涮羊肉","ddhzhpszsssdphhhsszpnpn+shuanqyangxrouq","syr",0],["涮锅子","ddhzhpszsssphhhzszhszpnzsh+shuanqguozii","sgz",0],["涮锅","ddhzhpszsssphhhzszhszpn+shuanqguo","sg",0]])
+W("涮",[["涮羊肉","DDHZHPSZSSSDPHHHSSZPNPN+shuanqyangxrouq","syr",23],["涮涮锅","DDHZHPSZSSSDDHZHPSZSSSPHHHZSZHSZPN+shuanqshuanqguo","ssg",3],["涮锅子","DDHZHPSZSSSPHHHZSZHSZPNZSH+shuanqguozii","sgz",3],["涮锅","DDHZHPSZSSSPHHHZSZHSZPN+shuanqguo","sg",3]])

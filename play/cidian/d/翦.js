@@ -1,1 +1,1 @@
-W("翦",[["翦草除根","dphszhhsszdhzdhhssszhhhszspnhhspnhspnzhhzpn+jianvcaovchuxgen","jccg",0]])
+W("翦",[["翦草除根","DPHSZHHSSZDHZDHHSSSZHHHSZSPNHHSPNHSPNZHHZPN+jianvcaovchuxgen","jccg",3]])

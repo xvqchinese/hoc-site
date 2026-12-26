@@ -1,1 +1,1 @@
-W("赙",[["赙仪","szpnhszhhsdhsdpsdpn+fuqyix","fy",0],["赙受","szpnhszhhsdhsdpddpdzzn+fuqshouq","fs",0],["赙等","szpnhszhhsdhsdphdphdhshhsd+fuqdengv","fd",0],["赙赠","szpnhszhhsdhsdszpndpszsdphszhh+fuqzengq","fz",0]])
+W("赙",[["赙仪","SZPNHSZHHSDHSDPSDPN+fuqyix","fy",3],["赙赠","SZPNHSZHHSDHSDSZPNDPSZSDPHSZHH+fuqzengq","fz",2],["赙受","SZPNHSZHHSDHSDPDDPDZZN+fuqshouq","fs",1],["赙等","SZPNHSZHHSDHSDPHDPHDHSHHSD+fuqdengv","fd",1]])

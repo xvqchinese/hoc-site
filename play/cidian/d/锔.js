@@ -1,1 +1,1 @@
-W("锔",[["锔碗儿的","phhhzzhpzszhhpszhddzpzdzzpzpszhhpzd+juwanverxdee","jwed",0],["锔锅匠","phhhzzhpzszhphhhzszhszpnhpphsz+juguojiangq","jgj",0],["锔子","phhhzzhpzszhzsh+juzii","jz",0]])
+W("锔",[["锔锅匠","PHHHZZHPZSZHPHHHZSZHSZPNHPPHSZ+juguojiangq","jgj",3],["锔碗儿的","PHHHZZHPZSZHHPSZHDDZPZDZZPZPSZHHPZD+juwanverxdee","jwed",1],["锔子","PHHHZZHPZSZHZSH+juzii","jz",1]])

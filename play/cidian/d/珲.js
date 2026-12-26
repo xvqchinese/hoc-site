@@ -1,1 +1,1 @@
-W("珲",[["珲春","hhshdzhzhshhhpnszhh+huichun","hc",0]])
+W("珲",[["珲春","HHSHDZHZHSHHHPNSZHH+huichun","hc",34]])

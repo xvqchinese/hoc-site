@@ -1,1 +1,1 @@
-W("悸",[["悸人心神","ddsphspnzshpndzdddzsdszhhs+jiqrenxxinshenx","jrxs",0],["悸动","ddsphspnzshhhzdzp+jiqdongq","jd",0]])
+W("悸",[["悸动","DDSPHSPNZSHHHZDZP+jiqdongq","jd",17],["悸人心神","DDSPHSPNZSHPNDZDDDZSDSZHHS+jiqrenxxinshenx","jrxs",3]])

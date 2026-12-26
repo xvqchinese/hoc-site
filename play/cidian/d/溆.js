@@ -1,1 +1,1 @@
-W("溆",[["溆浦县","ddhpnhhspnznddhhszhhsdszhhhzd+xuqpuvxianq","xpx",0],["溆浦","ddhpnhhspnznddhhszhhsd+xuqpuv","xp",0]])
+W("溆",[["溆浦","DDHPNHHSPNZNDDHHSZHHSD+xuqpuv","xp",6],["溆浦县","DDHPNHHSPNZNDDHHSZHHSDSZHHHZD+xuqpuvxianq","xpx",2]])

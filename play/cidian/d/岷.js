@@ -1,1 +1,1 @@
-W("岷",[["岷山","szszhzhzszs+minxshan","ms",0],["岷江","szszhzhzddhhsh+minxjiang","mj",0]])
+W("岷",[["岷江","SZSZHZHZDDHHSH+minxjiang","mj",93],["岷山","SZSZHZHZSZS+minxshan","ms",58]])

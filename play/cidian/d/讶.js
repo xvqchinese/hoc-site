@@ -1,1 +1,1 @@
-W("讶",[["讶异","dzhzspzhzhps+yaqyiq","yy",0],["讶然","dzhzsppzddhpnddddd+yaqranx","yr",0]])
+W("讶",[["讶异","DZHZSPZHZHPS+yaqyiq","yy",69],["讶然","DZHZSPPZDDHPNDDDDD+yaqranx","yr",3]])

@@ -1,1 +1,1 @@
-W("藁",[["藁城市","hssdhszhszszhhspnhshhpzzpddhszs+gaovchengxshiq","gcs",0],["藁城","hssdhszhszszhhspnhshhpzzpd+gaovchengx","gc",0],["藁本","hssdhszhszszhhspnhspnh+gaovbenv","gb",0]])
+W("藁",[["藁城","HSSDHSZHSZSZHHSPNHSHHPZZPD+gaovchengx","gc",10],["藁城市","HSSDHSZHSZSZHHSPNHSHHPZZPDDHSZS+gaovchengxshiq","gcs",3],["藁本","HSSDHSZHSZSZHHSPNHSPNH+gaovbenv","gb",3]])

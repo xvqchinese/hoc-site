@@ -1,1 +1,1 @@
-W("钣",[["钣金件","phhhzppznpnhhsdphpsphhs+banvjinjianq","bjj",0]])
+W("钣",[["钣金件","PHHHZPPZNPNHHSDPHPSPHHS+banvjinjianq","bjj",3]])

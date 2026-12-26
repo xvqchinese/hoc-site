@@ -1,1 +1,1 @@
-W("霁",[["霁月光风","hdzsdddddhpnpspzhhsdphpzpzpn+jiqyueqguangfeng","jygf",0],["霁风朗月","hdzsdddddhpnpspzpndzhhzdpzhhpzhh+jiqfenglangvyueq","jfly",0]])
+W("霁",[["霁风朗月","HDZSDDDDDHPNPSPZPNDZHHZDPZHHPZHH+jiqfenglangvyueq","jfly",3],["霁月光风","HDZSDDDDDHPNPSPZHHSDPHPZPZPN+jiqyueqguangfeng","jygf",2]])

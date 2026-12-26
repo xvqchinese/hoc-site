@@ -1,1 +1,1 @@
-W("撵",[["撵出来","hshhhpnhhpnhzhszsszshdphspn+nianvchulaix","ncl",0],["撵出","hshhhpnhhpnhzhszsszs+nianvchu","nc",0],["撵开","hshhhpnhhpnhzhshhps+nianvkai","nk",0],["撵走","hshhhpnhhpnhzhshshshpn+nianvzouv","nz",0],["撵跑","hshhhpnhhpnhzhsszhshshpzzhz+nianvpaov","np",0]])
+W("撵",[["撵走","HSHHHPNHHPNHZHSHSHSHPN+nianvzouv","nz",30],["撵出来","HSHHHPNHHPNHZHSZSSZSHDPHSPN+nianvchulaix","ncl",3],["撵出","HSHHHPNHHPNHZHSZSSZS+nianvchu","nc",3],["撵开","HSHHHPNHHPNHZHSHHPS+nianvkai","nk",3],["撵跑","HSHHHPNHHPNHZHSSZHSHSHPZZHZ+nianvpaov","np",3]])

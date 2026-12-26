@@ -1,1 +1,1 @@
-W("茎",[["茎杆","hsszdhshhspnhhs+jinggan","jg",0],["茎秆","hsszdhshphspnhhs+jingganv","jg",0]])
+W("茎",[["茎秆","HSSZDHSHPHSPNHHS+jingganv","jg",41],["茎杆","HSSZDHSHHSPNHHS+jinggan","jg",5]])

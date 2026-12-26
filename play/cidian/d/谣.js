@@ -1,1 +1,1 @@
-W("谣",[["谣传","dzpddpphhszspshhzd+yaoxchuanx","yc",0],["谣俗","dzpddpphhszspspnpnszh+yaoxsux","ys",0],["谣言","dzpddpphhszsdhhhszh+yaoxyanx","yy",0],["谣诼","dzpddpphhszsdzhpzppdpn+yaoxzhuox","yz",0],["谣谚","dzpddpphhszsdzdhdphpppp+yaoxyanq","yy",0],["谣风","dzpddpphhszspzpn+yaoxfeng","yf",0]])
+W("谣",[["谣言","DZPDDPPHHSZSDHHHSZH+yaoxyanx","yy",574],["谣传","DZPDDPPHHSZSPSHHZD+yaoxchuanx","yc",98],["谣诼","DZPDDPPHHSZSDZHPZPPDPN+yaoxzhuox","yz",10],["谣谚","DZPDDPPHHSZSDZDHDPHPPPP+yaoxyanq","yy",10],["谣俗","DZPDDPPHHSZSPSPNPNSZH+yaoxsux","ys",3],["谣风","DZPDDPPHHSZSPZPN+yaoxfeng","yf",3]])

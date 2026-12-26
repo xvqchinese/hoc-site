@@ -1,1 +1,1 @@
-W("闽",[["闽剧","dszszhshdzhphsszhss+minvjuq","mj",0],["闽菜","dszszhshdhsspddphspn+minvcaiq","mc",0]])
+W("闽",[["闽剧","DSZSZHSHDZHPHSSZHSS+minvjuq","mj",7],["闽菜","DSZSZHSHDHSSPDDPHSPN+minvcaiq","mc",3]])

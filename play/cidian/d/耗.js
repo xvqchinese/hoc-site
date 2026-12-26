@@ -1,1 +1,1 @@
-W("耗",[["耗子","hhhspnphhzzsh+haoqzii","hz",0],["耗损","hhhspnphhzhshszhszpn+haoqsunv","hs",0],["耗神","hhhspnphhzdzsdszhhs+haoqshenx","hs",0],["耗竭","hhhspnphhzdhdphszhhpzpnz+haoqjiex","hj",0],["耗费","hhhspnphhzzhzpsszpn+haoqfeiq","hf",0],["耗资","hhhspnphhzdhpzpnszpn+haoqzi","hz",0]])
+W("耗",[["耗费","HHHSPNPHHZZHZPSSZPN+haoqfeiq","hf",602],["耗资","HHHSPNPHHZDHPZPNSZPN+haoqzi","hz",291],["耗子","HHHSPNPHHZZSH+haoqzii","hz",238],["耗竭","HHHSPNPHHZDHDPHSZHHPZPNZ+haoqjiex","hj",58],["耗损","HHHSPNPHHZHSHSZHSZPN+haoqsunv","hs",55],["耗神","HHHSPNPHHZDZSDSZHHS+haoqshenx","hs",3]])

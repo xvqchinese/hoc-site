@@ -1,1 +1,1 @@
-W("噎",[["噎嗝","szhhshdzhszhdphszhhszhszdphs+yegex","yg",0]])
+W("噎",[["噎嗝","SZHHSHDZHSZHDPHSZHHSZHSZDPHS+yegex","yg",3]])

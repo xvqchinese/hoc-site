@@ -1,1 +1,1 @@
-W("跆",[["跆拳道","szhshshzdszhdphhpnphhsdphpszhhhdzn+taixquanxdaoq","tqd",0],["跆拳","szhshshzdszhdphhpnphhs+taixquanx","tq",0]])
+W("跆",[["跆拳道","SZHSHSHZDSZHDPHHPNPHHSDPHPSZHHHDZN+taixquanxdaoq","tqd",52],["跆拳","SZHSHSHZDSZHDPHHPNPHHS+taixquanx","tq",3]])

@@ -1,1 +1,1 @@
-W("磅",[["磅礴","hpszhdhdpdzdhzphpszhhssddhhszhhsdhsd+pangxbox","pb",0],["磅秤","hpszhdhdpdzdhzpphspnhdphs+bangqchengq","bc",0]])
+W("磅",[["磅礴","HPSZHDHDPDZDHZPHPSZHHSSDDHHSZHHSDHSD+pangxbox","pb",45],["磅秤","HPSZHDHDPDZDHZPPHSPNHDPHS+bangqchengq","bc",7]])

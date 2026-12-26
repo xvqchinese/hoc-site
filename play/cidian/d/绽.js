@@ -1,1 +1,1 @@
-W("绽",[["绽出","zzhddzhshpnzsszs+zhanqchu","zc",0],["绽开","zzhddzhshpnhhps+zhanqkai","zk",0],["绽放","zzhddzhshpndhzpphpn+zhanqfangq","zf",0],["绽破","zzhddzhshpnhpszhzpszn+zhanqpoq","zp",0],["绽裂","zzhddzhshpnhpzdssdhpzpn+zhanqlieq","zl",0]])
+W("绽",[["绽放","ZZHDDZHSHPNDHZPPHPN+zhanqfangq","zf",94],["绽开","ZZHDDZHSHPNHHPS+zhanqkai","zk",83],["绽出","ZZHDDZHSHPNZSSZS+zhanqchu","zc",17],["绽破","ZZHDDZHSHPNHPSZHZPSZN+zhanqpoq","zp",3],["绽裂","ZZHDDZHSHPNHPZDSSDHPZPN+zhanqlieq","zl",3]])

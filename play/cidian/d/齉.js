@@ -1,1 +1,1 @@
-W("齉",[["齉鼻儿","pszhhhszhshhpshszhsdzszhszhhhsshpzpnpszhhhszhshhpspz+nangqbixerx","nbe",0]])
+W("齉",[["齉鼻儿","PSZHHHSZHSHHPSHSZHSDZSZHSZHHHSSHPZPNPSZHHHSZHSHHPSPZ+nangqbixerx","nbe",1]])

@@ -1,1 +1,1 @@
-W("箠",[["箠楚","phdphdphshsshhhspnhspnzshpn+chuixchuv","cc",0]])
+W("箠",[["箠楚","PHDPHDPHSHSSHHHSPNHSPNZSHPN+chuixchuv","cc",3]])

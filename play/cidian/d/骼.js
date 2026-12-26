@@ -1,1 +1,1 @@
-W("骼",[["骼炭","szzdzszhhpznszhszshpdppn+gextanq","gt",0]])
+W("骼",[["骼炭","SZZDZSZHHPZNSZHSZSHPDPPN+gextanq","gt",3]])

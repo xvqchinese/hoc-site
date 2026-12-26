@@ -1,1 +1,1 @@
-W("罄",[["罄竹难书","hshzshppzznphhszsphsphsznpsdhhhshzzsd+qingqzhuxnanxshu","qzns",0],["罄尽","hshzshppzznphhszszhpndd+qingqjinq","qj",0],["罄竭","hshzshppzznphhszsdhdphszhhpzpnz+qingqjiex","qj",0]])
+W("罄",[["罄竹难书","HSHZSHPPZZNPHHSZSPHSPHSZNPSDHHHSHZZSD+qingqzhuxnanxshu","qzns",7],["罄尽","HSHZSHPPZZNPHHSZSZHPNDD+qingqjinq","qj",3],["罄竭","HSHZSHPPZZNPHHSZSDHDPHSZHHPZPNZ+qingqjiex","qj",3]])

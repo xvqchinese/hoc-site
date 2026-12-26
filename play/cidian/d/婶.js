@@ -1,1 +1,1 @@
-W("婶",[["婶娘","zphddzszhhszphdzhhzpn+shenvniangx","sn",0],["婶婆","zphddzszhhsddhzpsznzph+shenvpox","sp",0],["婶婶","zphddzszhhszphddzszhhs+shenvshenv","ss",0],["婶子","zphddzszhhszsh+shenvzii","sz",0],["婶母","zphddzszhhszzdhd+shenvmuv","sm",0]])
+W("婶",[["婶子","ZPHDDZSZHHSZSH+shenvzii","sz",340],["婶婶","ZPHDDZSZHHSZPHDDZSZHHS+shenvshenv","ss",125],["婶娘","ZPHDDZSZHHSZPHDZHHZPN+shenvniangx","sn",74],["婶母","ZPHDDZSZHHSZZDHD+shenvmuv","sm",18],["婶婆","ZPHDDZSZHHSDDHZPSZNZPH+shenvpox","sp",3]])

@@ -1,1 +1,1 @@
-W("龅",[["龅牙","shshpnzspzzhzhzsp+baoyax","by",0]])
+W("龅",[["龅牙","SHSHPNZSPZZHZHZSP+baoyax","by",4]])

@@ -1,1 +1,1 @@
-W("梓",[["梓匠","hspndhdphhshpphsz+zivjiangq","zj",0],["梓官","hspndhdphhsddzszhzh+zivguan","zg",0],["梓树","hspndhdphhshspnznhsd+zivshuq","zs",0],["梓里","hspndhdphhsszhhshh+zivliv","zl",0]])
+W("梓",[["梓树","HSPNDHDPHHSHSPNZNHSD+zivshuq","zs",259],["梓匠","HSPNDHDPHHSHPPHSZ+zivjiangq","zj",3],["梓官","HSPNDHDPHHSDDZSZHZH+zivguan","zg",3],["梓里","HSPNDHDPHHSSZHHSHH+zivliv","zl",2]])

@@ -1,1 +1,1 @@
-W("枘",[["枘凿冰炭","hspnszpnssdphdphhszsdhszpnszshpdppn+ruiqzaoxbingtanq","rzbt",0],["枘凿方圆","hspnszpnssdphdphhszsdhzpszszhszpnh+ruiqzaoxfangyuanx","rzfy",0],["枘圆凿方","hspnszpnszszhszpnhssdphdphhszsdhzp+ruiqyuanxzaoxfang","ryzf",0],["枘凿","hspnszpnssdphdphhszs+ruiqzaox","rz",0]])
+W("枘",[["枘凿冰炭","HSPNSZPNSSDPHDPHHSZSDHSZPNSZSHPDPPN+ruiqzaoxbingtanq","rzbt",3],["枘凿方圆","HSPNSZPNSSDPHDPHHSZSDHZPSZSZHSZPNH+ruiqzaoxfangyuanx","rzfy",3],["枘圆凿方","HSPNSZPNSZSZHSZPNHSSDPHDPHHSZSDHZP+ruiqyuanxzaoxfang","ryzf",3],["枘凿","HSPNSZPNSSDPHDPHHSZS+ruiqzaox","rz",1]])

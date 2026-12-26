@@ -1,1 +1,1 @@
-W("遑",[["遑论","pszhhhhshdzndzpnpz+huangxlunq","hl",0],["遑遑","pszhhhhshdznpszhhhhshdzn+huangxhuangx","hh",0]])
+W("遑",[["遑论","PSZHHHHSHDZNDZPNPZ+huangxlunq","hl",25],["遑遑","PSZHHHHSHDZNPSZHHHHSHDZN+huangxhuangx","hh",1]])

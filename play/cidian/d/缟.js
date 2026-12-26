@@ -1,1 +1,1 @@
-W("缟",[["缟纻之交","zzhdhszhszszhzzhddzhdzndhpnpn+gaovzhuqzhijiao","gzzj",0],["缟素","zzhdhszhszszhhhshzzdspn+gaovsuq","gs",0],["缟衣","zzhdhszhszszhdhpzpn+gaovyi","gy",0]])
+W("缟",[["缟素","ZZHDHSZHSZSZHHHSHZZDSPN+gaovsuq","gs",37],["缟纻之交","ZZHDHSZHSZSZHZZHDDZHDZNDHPNPN+gaovzhuqzhijiao","gzzj",3],["缟衣","ZZHDHSZHSZSZHDHPZPN+gaovyi","gy",3]])

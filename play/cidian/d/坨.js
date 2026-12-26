@@ -1,1 +1,1 @@
-W("坨",[["坨子","hshddzpzzsh+tuoxzii","tz",0]])
+W("坨",[["坨子","HSHDDZPZZSH+tuoxzii","tz",15]])

@@ -1,1 +1,1 @@
-W("剿",[["剿灭","zzzszhhhspnsshdppn+jiaovmieq","jm",0],["剿袭","zzzszhhhspnsshpzpddhpzpn+chaoxix","cx",0],["剿说","zzzszhhhspnssdzdpszhpz+chaoshuo","cs",0],["剿除","zzzszhhhspnsszspnhhspn+jiaovchux","jc",0]])
+W("剿",[["剿灭","ZZZSZHHHSPNSSHDPPN+jiaovmieq","jm",217],["剿除","ZZZSZHHHSPNSSZSPNHHSPN+jiaovchux","jc",45],["剿袭","ZZZSZHHHSPNSSHPZPDDHPZPN+chaoxix","cx",3],["剿说","ZZZSZHHHSPNSSDZDPSZHPZ+chaoshuo","cs",1]])

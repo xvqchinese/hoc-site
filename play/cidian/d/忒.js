@@ -1,1 +1,1 @@
-W("忒",[["忒楞楞","hdzddzdhspnszsshdhzphspnszsshdhzp+teqlengxlengx","tll",0],["忒儿","hdzddzdpz+teqerx","te",0]])
+W("忒",[["忒楞楞","HDZDDZDHSPNSZSSHDHZPHSPNSZSSHDHZP+teqlengxlengx","tll",3],["忒儿","HDZDDZDPZ+teqerx","te",1]])

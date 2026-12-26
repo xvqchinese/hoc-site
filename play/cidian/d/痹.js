@@ -1,1 +1,1 @@
-W("痹",[["痹症","dhpdhszhshhpsdhpdhhshsh+biqzhengq","bz",0],["痹证","dhpdhszhshhpsdzhshsh+biqzhengq","bz",0]])
+W("痹",[["痹症","DHPDHSZHSHHPSDHPDHHSHSH+biqzhengq","bz",11],["痹证","DHPDHSZHSHHPSDZHSHSH+biqzhengq","bz",10]])

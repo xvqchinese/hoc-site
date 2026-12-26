@@ -1,1 +1,1 @@
-W("鏖",[["鏖战犹酣","dhpzsshhzpzpnhhsdphshszhhzpdpzphpzdhszpzhhhsshh+aoxzhanqyouxhan","azyh",0],["鏖兵","dhpzsshhzpzpnhhsdphpshshpn+aoxbing","ab",0],["鏖战","dhpzsshhzpzpnhhsdphshszhhzpd+aoxzhanq","az",0]])
+W("鏖",[["鏖战","DHPZSSHHZPZPNHHSDPHSHSZHHZPD+aoxzhanq","az",112],["鏖战犹酣","DHPZSSHHZPZPNHHSDPHSHSZHHZPDPZPHPZDHSZPZHHHSSHH+aoxzhanqyouxhan","azyh",3],["鏖兵","DHPZSSHHZPZPNHHSDPHPSHSHPN+aoxbing","ab",3]])

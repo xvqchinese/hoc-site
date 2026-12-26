@@ -1,1 +1,1 @@
-W("苴",[["苴麻","hssszhhhdhphspnhspn+jumax","jm",0]])
+W("苴",[["苴麻","HSSSZHHHDHPHSPNHSPN+jumax","jm",3]])

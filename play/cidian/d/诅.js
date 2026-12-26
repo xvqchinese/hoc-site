@@ -1,1 +1,1 @@
-W("诅",[["诅咒语","dzszhhhszhszhpzdzhszhszh+zuvzhouqyuv","zzy",0],["诅咒","dzszhhhszhszhpz+zuvzhouq","zz",0],["诅骂","dzszhhhszhszhzzh+zuvmaq","zm",0]])
+W("诅",[["诅咒","DZSZHHHSZHSZHPZ+zuvzhouq","zz",263],["诅咒语","DZSZHHHSZHSZHPZDZHSZHSZH+zuvzhouqyuv","zzy",3],["诅骂","DZSZHHHSZHSZHZZH+zuvmaq","zm",3]])

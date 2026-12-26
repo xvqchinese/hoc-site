@@ -1,1 +1,1 @@
-W("胴",[["胴体","pzhhszhszhpshspnh+dongqtiv","dt",0]])
+W("胴",[["胴体","PZHHSZHSZHPSHSPNH+dongqtiv","dt",20]])

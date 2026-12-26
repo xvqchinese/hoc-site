@@ -1,1 +1,1 @@
-W("谴",[["谴责","dzszhshszhzhdznhhshszpn+qianvzex","qz",1222],["谴谪","dzszhshszhzhdzndzdhdpszhsszh+qianvzhex","qz",0]])
+W("谴",[["谴责","DZSZHSHSZHZHDZNHHSHSZPN+qianvzex","qz",1222],["谴谪","DZSZHSHSZHZHDZNDZDHDPSZHSSZH+qianvzhex","qz",1]])

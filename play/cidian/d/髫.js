@@ -1,1 +1,1 @@
-W("髫",[["髫年","hshhhzdpppzpszhphhshs+tiaoxnianx","tn",0],["髫龄","hshhhzdpppzpszhshshpnzspndzd+tiaoxlingx","tl",0]])
+W("髫",[["髫年","HSHHHZDPPPZPSZHPHHSHS+tiaoxnianx","tn",1],["髫龄","HSHHHZDPPPZPSZHSHSHPNZSPNDZD+tiaoxlingx","tl",1]])

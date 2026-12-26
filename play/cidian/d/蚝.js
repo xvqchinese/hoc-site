@@ -1,1 +1,1 @@
-W("蚝",[["蚝油","szhshdphhzddhszhsh+haoxyoux","hy",0],["蚝田","szhshdphhzszhsh+haoxtianx","ht",0]])
+W("蚝",[["蚝油","SZHSHDPHHZDDHSZHSH+haoxyoux","hy",5],["蚝田","SZHSHDPHHZSZHSH+haoxtianx","ht",1]])

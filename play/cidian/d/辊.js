@@ -1,1 +1,1 @@
-W("辊",[["辊子","hzshszhhhzpzzsh+gunvzii","gz",0],["辊轴","hzshszhhhzpzhzshszhsh+gunvzhoux","gz",0]])
+W("辊",[["辊子","HZSHSZHHHZPZZSH+gunvzii","gz",3],["辊轴","HZSHSZHHHZPZHZSHSZHSH+gunvzhoux","gz",3]])

@@ -1,1 +1,1 @@
-W("喃",[["喃喃","szhhsszdphhsszhhsszdphhs+nanxnanx","nn",800],["喃喃细语","szhhsszdphhsszhhsszdphhszzhszhshdzhszhszh+nanxnanxxiqyuv","nnxy",0],["喃喃自语","szhhsszdphhsszhhsszdphhspszhhhdzhszhszh+nanxnanxziqyuv","nnzy",0],["喃语","szhhsszdphhsdzhszhszh+nanxyuv","ny",0]])
+W("喃",[["喃喃","SZHHSSZDPHHSSZHHSSZDPHHS+nanxnanx","nn",800],["喃喃自语","SZHHSSZDPHHSSZHHSSZDPHHSPSZHHHDZHSZHSZH+nanxnanxziqyuv","nnzy",119],["喃喃细语","SZHHSSZDPHHSSZHHSSZDPHHSZZHSZHSHDZHSZHSZH+nanxnanxxiqyuv","nnxy",3],["喃语","SZHHSSZDPHHSDZHSZHSZH+nanxyuv","ny",3]])

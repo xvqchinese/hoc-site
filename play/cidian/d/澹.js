@@ -1,1 +1,1 @@
-W("澹",[["澹泊寡欲","ddhpzhppndhhhszhddhpszhhddzhpszhhhpnzppnpnszhpzpn+danqboxguavyuq","dbgy",0],["澹台","ddhpzhppndhhhszhzdszh+tanxtaix","tt",0],["澹泊","ddhpzhppndhhhszhddhpszhh+danqpo","dp",0],["澹然","ddhpzhppndhhhszhpzddhpnddddd+danqranx","dr",0]])
+W("澹",[["澹台","DDHPZHPPNDHHHSZHZDSZH+tanxtaix","tt",34],["澹泊寡欲","DDHPZHPPNDHHHSZHDDHPSZHHDDZHPSZHHHPNZPPNPNSZHPZPN+danqboxguavyuq","dbgy",3],["澹泊","DDHPZHPPNDHHHSZHDDHPSZHH+danqpo","dp",1],["澹然","DDHPZHPPNDHHHSZHPZDDHPNDDDDD+danqranx","dr",1]])

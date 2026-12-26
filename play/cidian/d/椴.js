@@ -1,1 +1,1 @@
-W("椴",[["椴木","hspnpshhhpzznhspn+duanqmuq","dm",0],["椴杨","hspnpshhhpzznhspnzpp+duanqyangx","dy",0],["椴树","hspnpshhhpzznhspnznhsd+duanqshuq","ds",0]])
+W("椴",[["椴树","HSPNPSHHHPZZNHSPNZNHSD+duanqshuq","ds",30],["椴木","HSPNPSHHHPZZNHSPN+duanqmuq","dm",3],["椴杨","HSPNPSHHHPZZNHSPNZPP+duanqyangx","dy",1]])

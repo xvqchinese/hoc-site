@@ -1,1 +1,1 @@
-W("蒯",[["蒯侍郎","hsspzhhpzhhsspshshhsddzhhzdzs+kuaivshiqlangx","ksl",0],["蒯祥同","hsspzhhpzhhssdzsddphhhsszhszh+kuaivxiangxtongx","kxt",0],["蒯祥官","hsspzhhpzhhssdzsddphhhsddzszhzh+kuaivxiangxguan","kxg",0],["蒯祥死","hsspzhhpzhhssdzsddphhhshpzdpz+kuaivxiangxsiv","kxs",0]])
+W("蒯",[["蒯祥同","HSSPZHHPZHHSSDZSDDPHHHSSZHSZH+kuaivxiangxtongx","kxt",256],["蒯侍郎","HSSPZHHPZHHSSPSHSHHSDDZHHZDZS+kuaivshiqlangx","ksl",128],["蒯祥官","HSSPZHHPZHHSSDZSDDPHHHSDDZSZHZH+kuaivxiangxguan","kxg",128],["蒯祥死","HSSPZHHPZHHSSDZSDDPHHHSHPZDPZ+kuaivxiangxsiv","kxs",128]])

@@ -1,1 +1,1 @@
-W("茯",[["茯神","hsspshpnddzsdszhhs+fuxshenx","fs",0],["茯苓","hsspshpndhsspndzd+fuxlingx","fl",0]])
+W("茯",[["茯苓","HSSPSHPNDHSSPNDZD+fuxlingx","fl",424],["茯神","HSSPSHPNDDZSDSZHHS+fuxshenx","fs",3]])

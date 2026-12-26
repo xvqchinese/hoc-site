@@ -1,1 +1,1 @@
-W("瘘",[["瘘管","dhpdhdphspnzphphdphdddzszhzh+louqguanv","lg",0]])
+W("瘘",[["瘘管","DHPDHDPHSPNZPHPHDPHDDDZSZHZH+louqguanv","lg",17]])

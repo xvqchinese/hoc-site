@@ -1,1 +1,1 @@
-W("皈",[["皈依","pszhhppznpsdhpzpn+guiyi","gy",0]])
+W("皈",[["皈依","PSZHHPPZNPSDHPZPN+guiyi","gy",257]])

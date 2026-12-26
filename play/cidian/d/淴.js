@@ -1,1 +1,1 @@
-W("淴",[["淴浴","ddhpzppdzddddhpnpnszh+huyuq","hy",0]])
+W("淴",[["淴浴","DDHPZPPDZDDDDHPNPNSZH+huyuq","hy",1]])

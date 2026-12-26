@@ -1,1 +1,1 @@
-W("戆",[["戆大","dhdphszhhhspznhshszpndzddhpn+gangqdaq","gd",0],["戆头","dhdphszhhhspznhshszpndzddddhpn+gangqtoux","gt",0],["戆直","dhdphszhhhspznhshszpndzddhsszhhhh+gangqzhix","gz",0]])
+W("戆",[["戆直","DHDPHSZHHHSPZNHSHSZPNDZDDHSSZHHHH+gangqzhix","gz",6],["戆大","DHDPHSZHHHSPZNHSHSZPNDZDDHPN+gangqdaq","gd",1],["戆头","DHDPHSZHHHSPZNHSHSZPNDZDDDDHPN+gangqtoux","gt",1]])

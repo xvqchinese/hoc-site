@@ -1,1 +1,1 @@
-W("漓",[["漓水","ddhdhpnzsszzdszpn+lixshuiv","ls",0],["漓江","ddhdhpnzsszzdddhhsh+lixjiang","lj",0]])
+W("漓",[["漓江","DDHDHPNZSSZZDDDHHSH+lixjiang","lj",127],["漓水","DDHDHPNZSSZZDSZPN+lixshuiv","ls",3]])

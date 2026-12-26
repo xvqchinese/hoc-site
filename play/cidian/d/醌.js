@@ -1,1 +1,1 @@
-W("醌",[["醌氢醌","hszpzhhszhhhzpzphhzzdhshhszpzhhszhhhzpz+kunqingkun","kqk",0],["醌霉素","hszpzhhszhhhzpzhdzsddddphzzdhdhhshzzdspn+kunmeixsuq","kms",0]])
+W("醌",[["醌氢醌","HSZPZHHSZHHHZPZPHHZZDHSHHSZPZHHSZHHHZPZ+kunqingkun","kqk",3],["醌霉素","HSZPZHHSZHHHZPZHDZSDDDDPHZZDHDHHSHZZDSPN+kunmeixsuq","kms",3]])

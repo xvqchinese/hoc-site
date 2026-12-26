@@ -1,1 +1,1 @@
-W("盅",[["盅子","szhsszsshzsh+zhongzii","zz",0]])
+W("盅",[["盅子","SZHSSZSSHZSH+zhongzii","zz",5]])

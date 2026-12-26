@@ -1,1 +1,1 @@
-W("憬",[["憬然有悟","ddsszhhdhszhspnpzddhpndddddhpszhhddshszhszh+jingvranxyouvwuq","jryw",0],["憬悟","ddsszhhdhszhspnddshszhszh+jingvwuq","jw",0]])
+W("憬",[["憬然有悟","DDSSZHHDHSZHSPNPZDDHPNDDDDDHPSZHHDDSHSZHSZH+jingvranxyouvwuq","jryw",3],["憬悟","DDSSZHHDHSZHSPNDDSHSZHSZH+jingvwuq","jw",3]])

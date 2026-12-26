@@ -1,1 +1,1 @@
-W("稂",[["稂莠不齐","phspndzhhzpnhssphspnzphpsndhpnps+langxyouvbuqqix","lybq",0],["稂莠","phspndzhhzpnhssphspnzp+langxyouv","ly",0]])
+W("稂",[["稂莠不齐","PHSPNDZHHZPNHSSPHSPNZPHPSNDHPNPS+langxyouvbuqqix","lybq",3],["稂莠","PHSPNDZHHZPNHSSPHSPNZP+langxyouv","ly",3]])

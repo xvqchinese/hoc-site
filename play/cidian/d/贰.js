@@ -1,1 +1,1 @@
-W("贰",[["贰心","hhhszpnzddzdd+erqxin","ex",0],["贰本","hhhszpnzdhspnh+erqbenv","eb",0],["贰臣","hhhszpnzdhszhsz+erqchenx","ec",0]])
+W("贰",[["贰心","HHHSZPNZDDZDD+erqxin","ex",11],["贰臣","HHHSZPNZDHSZHSZ+erqchenx","ec",6],["贰本","HHHSZPNZDHSPNH+erqbenv","eb",2]])

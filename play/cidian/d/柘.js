@@ -1,1 +1,1 @@
-W("柘",[["柘城","hspnhpszhhshhpzzpd+zheqchengx","zc",0],["柘林","hspnhpszhhspnhspn+zheqlinx","zl",0],["柘荣","hspnhpszhhssdzhspn+zheqrongx","zr",0]])
+W("柘",[["柘林","HSPNHPSZHHSPNHSPN+zheqlinx","zl",10],["柘城","HSPNHPSZHHSHHPZZPD+zheqchengx","zc",8],["柘荣","HSPNHPSZHHSSDZHSPN+zheqrongx","zr",3]])

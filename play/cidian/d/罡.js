@@ -1,1 +1,1 @@
-W("罡",[["罡风","szsshhshshpzpn+gangfeng","gf",0]])
+W("罡",[["罡风","SZSSHHSHSHPZPN+gangfeng","gf",4]])

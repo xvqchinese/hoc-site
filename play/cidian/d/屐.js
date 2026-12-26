@@ -1,1 +1,1 @@
-W("屐",[["屐齿之折","zhpppshsznshshpnzsdznhshpphs+jichivzhizhex","jczz",0]])
+W("屐",[["屐齿之折","ZHPPPSHSZNSHSHPNZSDZNHSHPPHS+jichivzhizhex","jczz",3]])

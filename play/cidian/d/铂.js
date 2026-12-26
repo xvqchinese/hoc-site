@@ -1,1 +1,1 @@
-W("铂",[["铂电阻","phhhzpszhhszhhzzsszhhh+boxdianqzuv","bdz",0],["铂金版","phhhzpszhhpnhhsdphpshzppzn+boxjinbanv","bjb",0],["铂金","phhhzpszhhpnhhsdph+boxjin","bj",0]])
+W("铂",[["铂金","PHHHZPSZHHPNHHSDPH+boxjin","bj",34],["铂电阻","PHHHZPSZHHSZHHZZSSZHHH+boxdianqzuv","bdz",3],["铂金版","PHHHZPSZHHPNHHSDPHPSHZPPZN+boxjinbanv","bjb",3]])

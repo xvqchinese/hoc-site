@@ -1,1 +1,1 @@
-W("棍",[["棍儿茶","hspnszhhhzpzpzhsspnhspn+gunqerxchax","gec",0],["棍子","hspnszhhhzpzzsh+gunqzii","gz",0],["棍棒","hspnszhhhzpzhspnhhhpnhhs+gunqbangq","gb",0]])
+W("棍",[["棍子","HSPNSZHHHZPZZSH+gunqzii","gz",444],["棍棒","HSPNSZHHHZPZHSPNHHHPNHHS+gunqbangq","gb",316],["棍儿茶","HSPNSZHHHZPZPZHSSPNHSPN+gunqerxchax","gec",3]])

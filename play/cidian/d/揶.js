@@ -1,1 +1,1 @@
-W("揶",[["揶揄","hshhsshhhzshshpnhszhhss+yexyux","yy",0]])
+W("揶",[["揶揄","HSHHSSHHHZSHSHPNHSZHHSS+yexyux","yy",58]])

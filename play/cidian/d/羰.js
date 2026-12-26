@@ -1,1 +1,1 @@
-W("羰",[["羰基镍","dphhhpszshpdppnhsshhhpnhshphhhzpszhhhhspn+tangjinieq","tjn",0],["羰基","dphhhpszshpdppnhsshhhpnhsh+tangji","tj",0]])
+W("羰",[["羰基","DPHHHPSZSHPDPPNHSSHHHPNHSH+tangji","tj",106],["羰基镍","DPHHHPSZSHPDPPNHSSHHHPNHSHPHHHZPSZHHHHSPN+tangjinieq","tjn",7]])

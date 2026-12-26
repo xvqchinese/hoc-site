@@ -1,1 +1,1 @@
-W("吖",[["吖啶黄素","szhdpsszhddzhshpnhsshszhshpnhhshzzdspn+adingqhuangxsuq","adhs",0],["吖啶黄","szhdpsszhddzhshpnhsshszhshpn+adingqhuangx","adh",0],["吖啶","szhdpsszhddzhshpn+adingq","ad",0],["吖嗪","szhdpsszhhhhpnphspn+yaqinx","yq",0]])
+W("吖",[["吖啶黄素","SZHDPSSZHDDZHSHPNHSSHSZHSHPNHHSHZZDSPN+adingqhuangxsuq","adhs",3],["吖啶黄","SZHDPSSZHDDZHSHPNHSSHSZHSHPN+adingqhuangx","adh",3],["吖啶","SZHDPSSZHDDZHSHPN+adingq","ad",3],["吖嗪","SZHDPSSZHHHHPNPHSPN+yaqinx","yq",3]])

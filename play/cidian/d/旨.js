@@ -1,1 +1,1 @@
-W("旨",[["旨在","pzszhhhpshsh+zhivzaiq","zz",801],["旨酒佳肴","pzszhhddhhszpzhhpshshhshpnhpszhh+zhivjiuvjiayaox","zjjy",0],["旨酒嘉肴","pzszhhddhhszpzhhhshszhdphzpszhpnhpszhh+zhivjiuvjiayaox","zjjy",0],["旨意","pzszhhdhdphszhhdzdd+zhivyiq","zy",0],["旨趣","pzszhhhshshpnhsshhhzn+zhivquq","zq",0]])
+W("旨",[["旨在","PZSZHHHPSHSH+zhivzaiq","zz",801],["旨意","PZSZHHDHDPHSZHHDZDD+zhivyiq","zy",438],["旨趣","PZSZHHHSHSHPNHSSHHHZN+zhivquq","zq",29],["旨酒佳肴","PZSZHHDDHHSZPZHHPSHSHHSHPNHPSZHH+zhivjiuvjiayaox","zjjy",3],["旨酒嘉肴","PZSZHHDDHHSZPZHHHSHSZHDPHZPSZHPNHPSZHH+zhivjiuvjiayaox","zjjy",3]])

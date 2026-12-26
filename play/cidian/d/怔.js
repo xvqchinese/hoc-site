@@ -1,1 +1,1 @@
-W("怔",[["怔住","ddshshshpsdhhsh+zhengqzhuq","zz",0],["怔忡","ddshshshddsszhs+zhengchong","zc",0],["怔忪","ddshshshddspnzd+zhengzhong","zz",0],["怔怔","ddshshshddshshsh+zhengzheng","zz",0],["怔营","ddshshshhssdzszhszh+zhengyingx","zy",0]])
+W("怔",[["怔住","DDSHSHSHPSDHHSH+zhengqzhuq","zz",142],["怔忡","DDSHSHSHDDSSZHS+zhengchong","zc",59],["怔怔","DDSHSHSHDDSHSHSH+zhengzheng","zz",3],["怔忪","DDSHSHSHDDSPNZD+zhengzhong","zz",1],["怔营","DDSHSHSHHSSDZSZHSZH+zhengyingx","zy",1]])

@@ -1,1 +1,1 @@
-W("阙",[["阙一不可","dszdphzsppzpnhhpsnhszhs+queqyibuqkev","qybk",0],["阙如","dszdphzsppzpnzphszh+querux","qr",0],["阙疑","dszdphzsppzpnpzphhpnzdzshpn+queyix","qy",0]])
+W("阙",[["阙如","DSZDPHZSPPZPNZPHSZH+querux","qr",10],["阙一不可","DSZDPHZSPPZPNHHPSNHSZHS+queqyibuqkev","qybk",3],["阙疑","DSZDPHZSPPZPNPZPHHPNZDZSHPN+queyix","qy",3]])

@@ -1,1 +1,1 @@
-W("抡",[["抡购风","hshpnpzszpnpzzdpzpn+lungouqfeng","lgf",0]])
+W("抡",[["抡购风","HSHPNPZSZPNPZZDPZPN+lungouqfeng","lgf",3]])

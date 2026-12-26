@@ -1,1 +1,1 @@
-W("嘘",[["嘘寒问暖","szhshzphzssdphddzhhsshpndddszszhszhhpddphhpzn+xuhanxwenqnuanv","xhwn",0],["嘘唏","szhshzphzssdphszhpnhpszs+xuxi","xx",0],["嘘枯吹生","szhshzphzssdphhspnhsszhszhpzpnphhsh+xukuchuisheng","xkcs",0]])
+W("嘘",[["嘘寒问暖","SZHSHZPHZSSDPHDDZHHSSHPNDDDSZSZHSZHHPDDPHHPZN+xuhanxwenqnuanv","xhwn",40],["嘘枯吹生","SZHSHZPHZSSDPHHSPNHSSZHSZHPZPNPHHSH+xukuchuisheng","xkcs",3],["嘘唏","SZHSHZPHZSSDPHSZHPNHPSZS+xuxi","xx",1]])

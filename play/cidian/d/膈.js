@@ -1,1 +1,1 @@
-W("膈",[["膈食病","pzhhhszhszdphspndzhhzpndhpdhhszpn+gexshixbingq","gsb",0],["膈疝","pzhhhszhszdphsdhpdhszs+gexshanq","gs",0]])
+W("膈",[["膈食病","PZHHHSZHSZDPHSPNDZHHZPNDHPDHHSZPN+gexshixbingq","gsb",1],["膈疝","PZHHHSZHSZDPHSDHPDHSZS+gexshanq","gs",1]])

@@ -1,1 +1,1 @@
-W("狙",[["狙公","pzpszhhhpnzd+jugong","jg",0],["狙击","pzpszhhhhhszs+juji","jj",0],["狙诈","pzpszhhhdzphshh+juzhaq","jz",0]])
+W("狙",[["狙击","PZPSZHHHHHSZS+juji","jj",176],["狙公","PZPSZHHHPNZD+jugong","jg",3],["狙诈","PZPSZHHHDZPHSHH+juzhaq","jz",3]])

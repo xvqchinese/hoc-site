@@ -1,1 +1,1 @@
-W("獠",[["獠牙","pzphpndpszhhspnhzsp+liaoxyax","ly",0]])
+W("獠",[["獠牙","PZPHPNDPSZHHSPNHZSP+liaoxyax","ly",76]])

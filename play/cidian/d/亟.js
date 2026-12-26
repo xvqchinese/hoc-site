@@ -1,1 +1,1 @@
-W("亟",[["亟疾苛察","zsszhznhdhpdhphhpnhsshszhsddzpzddznhhspn+jixjixkechax","jjkc",0],["亟亟","zsszhznhzsszhznh+jixjix","jj",0]])
+W("亟",[["亟疾苛察","ZSSZHZNHDHPDHPHHPNHSSHSZHSDDZPZDDZNHHSPN+jixjixkechax","jjkc",3],["亟亟","ZSSZHZNHZSSZHZNH+jixjix","jj",1]])

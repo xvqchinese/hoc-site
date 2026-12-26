@@ -1,1 +1,1 @@
-W("佝",[["佝偻病","pspzszhpsdphspnzphdhpdhhszpn+goulouxbingq","glb",0],["佝偻","pspzszhpsdphspnzph+gouloux","gl",0]])
+W("佝",[["佝偻","PSPZSZHPSDPHSPNZPH+gouloux","gl",127],["佝偻病","PSPZSZHPSDPHSPNZPHDHPDHHSZPN+goulouxbingq","glb",52]])

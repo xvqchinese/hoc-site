@@ -1,1 +1,1 @@
-W("詹",[["詹言曲说","pzhppndhhhszhdhhhszhszhsshdzdpszhpz+zhanyanxquvshuo","zyqs",0],["詹詹炎炎","pzhppndhhhszhpzhppndhhhszhdppndppndppndppn+zhanzhanyanxyanx","zzyy",0]])
+W("詹",[["詹言曲说","PZHPPNDHHHSZHDHHHSZHSZHSSHDZDPSZHPZ+zhanyanxquvshuo","zyqs",3],["詹詹炎炎","PZHPPNDHHHSZHPZHPPNDHHHSZHDPPNDPPNDPPNDPPN+zhanzhanyanxyanx","zzyy",3]])

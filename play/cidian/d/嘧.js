@@ -1,1 +1,1 @@
-W("嘧",[["嘧啶","szhddzdzdpdszsszhddzhshpn+miqdingq","md",0]])
+W("嘧",[["嘧啶","SZHDDZDZDPDSZSSZHDDZHSHPN+miqdingq","md",55]])

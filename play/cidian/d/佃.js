@@ -1,1 +1,1 @@
-W("佃",[["佃东","psszhshhzspn+dianqdong","dd",0],["佃农","psszhshdzpzpn+dianqnongx","dn",0],["佃权","psszhshhspnzn+dianqquanx","dq",0],["佃租","psszhshphspnszhhh+dianqzu","dz",0]])
+W("佃",[["佃农","PSSZHSHDZPZPN+dianqnongx","dn",169],["佃权","PSSZHSHHSPNZN+dianqquanx","dq",59],["佃租","PSSZHSHPHSPNSZHHH+dianqzu","dz",2],["佃东","PSSZHSHHZSPN+dianqdong","dd",1]])

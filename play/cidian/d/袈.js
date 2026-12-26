@@ -1,1 +1,1 @@
-W("袈",[["袈裟","zpszhdhpzpnddhspnpdhpzpn+jiasha","js",0]])
+W("袈",[["袈裟","ZPSZHDHPZPNDDHSPNPDHPZPN+jiasha","js",315]])

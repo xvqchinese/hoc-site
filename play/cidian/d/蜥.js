@@ -1,1 +1,1 @@
-W("蜥",[["蜥蜴人","szhshdhspnpphsszhshdszhhpzpppn+xiyiqrenx","xyr",0],["蜥蜴","szhshdhspnpphsszhshdszhhpzpp+xiyiq","xy",0],["蜥蟀","szhshdhspnpphsszhshddhzzddhpnhs+xishuaiq","xs",0]])
+W("蜥",[["蜥蜴","SZHSHDHSPNPPHSSZHSHDSZHHPZPP+xiyiq","xy",129],["蜥蜴人","SZHSHDHSPNPPHSSZHSHDSZHHPZPPPN+xiyiqrenx","xyr",3],["蜥蟀","SZHSHDHSPNPPHSSZHSHDDHZZDDHPNHS+xishuaiq","xs",3]])

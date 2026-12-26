@@ -1,1 +1,1 @@
-W("鹘",[["鹘仑吞枣","szzdzszhhpzdzhpnpzhhpnszhhszspndd+guvlunxtunzaov","gltz",0],["鹘入鸦群","szzdzszhhpzdzhpnhzsppzdzhzhhpszhdphhhs+guvruqyaqunx","gryq",0],["鹘突","szzdzszhhpzdzhddzpnhpnd+guvtu","gt",0],["鹘鵃","szzdzszhhpzdzhppzdhdpzhhhzdddd+guvzhou","gz",0]])
+W("鹘",[["鹘仑吞枣","SZZDZSZHHPZDZHPNPZHHPNSZHHSZSPNDD+guvlunxtunzaov","gltz",3],["鹘入鸦群","SZZDZSZHHPZDZHPNHZSPPZDZHZHHPSZHDPHHHS+guvruqyaqunx","gryq",3],["鹘突","SZZDZSZHHPZDZHDDZPNHPND+guvtu","gt",1],["鹘鵃","SZZDZSZHHPZDZHPPZDHDPZHHHZDDDD+guvzhou","gz",1]])

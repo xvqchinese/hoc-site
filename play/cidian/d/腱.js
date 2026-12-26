@@ -1,1 +1,1 @@
-W("腱",[["腱子","pzhhzhhhhsznzsh+jianqzii","jz",0],["腱鞘","pzhhzhhhhsznhsshszhhssdpszhh+jianqqiaoq","jq",0]])
+W("腱",[["腱鞘","PZHHZHHHHSZNHSSHSZHHSSDPSZHH+jianqqiaoq","jq",8],["腱子","PZHHZHHHHSZNZSH+jianqzii","jz",3]])

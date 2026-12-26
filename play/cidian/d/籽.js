@@ -1,1 +1,1 @@
-W("籽",[["籽实","dphspnzshddzddhpn+zivshix","zs",0],["籽晶","dphspnzshszhhszhhszhh+zivjing","zj",0],["籽棉","dphspnzshhspnpszhhszs+zivmianx","zm",0],["籽粒","dphspnzshdphspndhdph+zivliq","zl",0]])
+W("籽",[["籽粒","DPHSPNZSHDPHSPNDHDPH+zivliq","zl",20],["籽实","DPHSPNZSHDDZDDHPN+zivshix","zs",18],["籽棉","DPHSPNZSHHSPNPSZHHSZS+zivmianx","zm",4],["籽晶","DPHSPNZSHSZHHSZHHSZHH+zivjing","zj",3]])

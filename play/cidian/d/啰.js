@@ -1,1 +1,1 @@
-W("啰",[["啰啰嗦嗦","szhszsshpzdszhszsshpzdszhhsdzzzdspnszhhsdzzzdspn+luoluosuoosuoo","llss",0],["啰唆","szhszsshpzdszhzdpnpzn+luosuo","ls",0],["啰嗦","szhszsshpzdszhhsdzzzdspn+luosuoo","ls",0]])
+W("啰",[["啰啰嗦嗦","SZHSZSSHPZDSZHSZSSHPZDSZHHSDZZZDSPNSZHHSDZZZDSPN+luoluosuoosuoo","llss",3],["啰唆","SZHSZSSHPZDSZHZDPNPZN+luosuo","ls",3],["啰嗦","SZHSZSSHPZDSZHHSDZZZDSPN+luosuoo","ls",3]])

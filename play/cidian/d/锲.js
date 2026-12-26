@@ -1,1 +1,1 @@
-W("锲",[["锲而不舍","phhhzhhhszphpnhpszsshpsnpnhhsszh+qieqerxbuqshev","qebs",0]])
+W("锲",[["锲而不舍","PHHHZHHHSZPHPNHPSZSSHPSNPNHHSSZH+qieqerxbuqshev","qebs",66]])

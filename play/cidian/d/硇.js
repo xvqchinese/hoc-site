@@ -1,1 +1,1 @@
-W("硇",[["硇洲","hpszhpszpnhddhdpdsds+naoxzhou","nz",0],["硇砂","hpszhpszpnhhpszhspnp+naoxsha","ns",0],["硇纱","hpszhpszpnhzzhspnp+naoxsha","ns",0]])
+W("硇",[["硇洲","HPSZHPSZPNHDDHDPDSDS+naoxzhou","nz",6],["硇砂","HPSZHPSZPNHHPSZHSPNP+naoxsha","ns",4],["硇纱","HPSZHPSZPNHZZHSPNP+naoxsha","ns",1]])

@@ -1,1 +1,1 @@
-W("菇",[["菇农","hsszphhsszhdzpzpn+gunongx","gn",0],["菇类","hsszphhsszhdphspnhpn+guleiq","gl",0]])
+W("菇",[["菇类","HSSZPHHSSZHDPHSPNHPN+guleiq","gl",6],["菇农","HSSZPHHSSZHDZPZPN+gunongx","gn",3]])

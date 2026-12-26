@@ -1,1 +1,1 @@
-W("凹",[["凹透镜","szszhphspnzpdznphhhzdhdphszhhpz+aotouqjingq","atj",0],["凹面镜","szszhhpszsshhhphhhzdhdphszhhpz+aomianqjingq","amj",0],["凹凸","szszhshszh+aotu","at",0],["凹版","szszhpshzppzn+aobanv","ab",0],["凹陷","szszhzspzpshzhh+aoxianq","ax",0]])
+W("凹",[["凹陷","SZSZHZSPZPSHZHH+aoxianq","ax",178],["凹凸","SZSZHSHSZH+aotu","at",123],["凹面镜","SZSZHHPSZSSHHHPHHHZDHDPHSZHHPZ+aomianqjingq","amj",31],["凹版","SZSZHPSHZPPZN+aobanv","ab",21],["凹透镜","SZSZHPHSPNZPDZNPHHHZDHDPHSZHHPZ+aotouqjingq","atj",12]])

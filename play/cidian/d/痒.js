@@ -1,1 +1,1 @@
-W("痒",[["痒斯斯","dhpdhdphhhshsshhhpnpphshsshhhpnpphs+yangvsisi","yss",0],["痒酥酥","dhpdhdphhhshszpzhhphspnhszpzhhphspn+yangvsusu","yss",0],["痒生","dhpdhdphhhsphhsh+yangvsheng","ys",0],["痒痒","dhpdhdphhhsdhpdhdphhhs+yangvyangv","yy",0]])
+W("痒",[["痒痒","DHPDHDPHHHSDHPDHDPHHHS+yangvyangv","yy",162],["痒斯斯","DHPDHDPHHHSHSSHHHPNPPHSHSSHHHPNPPHS+yangvsisi","yss",3],["痒酥酥","DHPDHDPHHHSHSZPZHHPHSPNHSZPZHHPHSPN+yangvsusu","yss",3],["痒生","DHPDHDPHHHSPHHSH+yangvsheng","ys",3]])

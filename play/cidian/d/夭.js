@@ -1,1 +1,1 @@
-W("夭",[["夭亡","phpndhz+yaowangx","yw",0],["夭折","phpnhshpphs+yaozhex","yz",0],["夭矫","phpnphhpnphpnps+yaojiaov","yj",0],["夭桃秾李","phpnhspnpdhzpnphspndzpzpnhspnzsh+yaotaoxnongxliv","ytnl",0]])
+W("夭",[["夭折","PHPNHSHPPHS+yaozhex","yz",132],["夭亡","PHPNDHZ+yaowangx","yw",28],["夭矫","PHPNPHHPNPHPNPS+yaojiaov","yj",12],["夭桃秾李","PHPNHSPNPDHZPNPHSPNDZPZPNHSPNZSH+yaotaoxnongxliv","ytnl",3]])

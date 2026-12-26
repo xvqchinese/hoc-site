@@ -1,1 +1,1 @@
-W("鞅",[["鞅鞅不乐","hsshszhhsszhpnhsshszhhsszhpnhpsnpzspn+yangyangbuqleq","yybl",0]])
+W("鞅",[["鞅鞅不乐","HSSHSZHHSSZHPNHSSHSZHHSSZHPNHPSNPZSPN+yangyangbuqleq","yybl",3]])

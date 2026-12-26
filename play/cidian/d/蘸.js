@@ -1,1 +1,1 @@
-W("蘸",[["蘸水笔","hsshszpzhhpsdhhhshddddszpnphdphdphhz+zhanqshuivbiv","zsb",0],["蘸上","hsshszpzhhpsdhhhshddddshh+zhanqshangq","zs",0],["蘸火","hsshszpzhhpsdhhhshdddddppn+zhanqhuov","zh",0],["蘸笔","hsshszpzhhpsdhhhshddddphdphdphhz+zhanqbiv","zb",0]])
+W("蘸",[["蘸水笔","HSSHSZPZHHPSDHHHSHDDDDSZPNPHDPHDPHHZ+zhanqshuivbiv","zsb",3],["蘸上","HSSHSZPZHHPSDHHHSHDDDDSHH+zhanqshangq","zs",3],["蘸火","HSSHSZPZHHPSDHHHSHDDDDDPPN+zhanqhuov","zh",3],["蘸笔","HSSHSZPZHHPSDHHHSHDDDDPHDPHDPHHZ+zhanqbiv","zb",3]])

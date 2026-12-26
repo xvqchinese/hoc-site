@@ -1,1 +1,1 @@
-W("咳",[["咳嗽","szhdhzppdszhhszhspnpzpn+kexsouq","ks",1235],["咳唾成珠","szhdhzppdszhphshsshhhpzzpdhhshphhspn+kextuoqchengxzhu","ktcz",0],["咳声叹气","szhdhzppdhshzshpszhznphhz+haishengtanqqiq","hstq",0],["咳珠唾玉","szhdhzppdhhshphhspnszhphshsshhhhshd+kexzhutuoqyuq","kzty",0]])
+W("咳",[["咳嗽","SZHDHZPPDSZHHSZHSPNPZPN+kexsouq","ks",1235],["咳唾成珠","SZHDHZPPDSZHPHSHSSHHHPZZPDHHSHPHHSPN+kextuoqchengxzhu","ktcz",3],["咳珠唾玉","SZHDHZPPDHHSHPHHSPNSZHPHSHSSHHHHSHD+kexzhutuoqyuq","kzty",3],["咳声叹气","SZHDHZPPDHSHZSHPSZHZNPHHZ+haishengtanqqiq","hstq",2]])

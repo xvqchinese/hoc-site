@@ -1,1 +1,1 @@
-W("诮",[["诮呵","dzsdpszhhszhhszhs+qiaoqhe","qh",0]])
+W("诮",[["诮呵","DZSDPSZHHSZHHSZHS+qiaoqhe","qh",1]])

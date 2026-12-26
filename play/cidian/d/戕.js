@@ -1,1 +1,1 @@
-W("戕",[["戕身伐命","zshphzpdpszhhhppshzpdpnhszhzs+qiangshenfaxmingq","qsfm",0],["戕害","zshphzpdddzhhhsszh+qianghaiq","qh",0],["戕贼","zshphzpdszpnhhpzpd+qiangzeix","qz",0]])
+W("戕",[["戕害","ZSHPHZPDDDZHHHSSZH+qianghaiq","qh",43],["戕身伐命","ZSHPHZPDPSZHHHPPSHZPDPNHSZHZS+qiangshenfaxmingq","qsfm",3],["戕贼","ZSHPHZPDSZPNHHPZPD+qiangzeix","qz",3]])

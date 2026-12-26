@@ -1,1 +1,1 @@
-W("诿",[["诿卸","dzphspnzphphhshshzs+weivxieq","wx",0],["诿罪","dzphspnzphszsshshhhshhh+weivzuiq","wz",0],["诿过","dzphspnzphhsddzn+weivguoq","wg",0]])
+W("诿",[["诿卸","DZPHSPNZPHPHHSHSHZS+weivxieq","wx",1],["诿罪","DZPHSPNZPHSZSSHSHHHSHHH+weivzuiq","wz",1],["诿过","DZPHSPNZPHHSDDZN+weivguoq","wg",1]])

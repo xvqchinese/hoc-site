@@ -1,1 +1,1 @@
-W("搐",[["搐动","hshdhzzdszhshhhzdzp+chuqdongq","cd",0],["搐搦","hshdhzzdszhshhshzhzdhzhzdh+chuqnuoq","cn",0],["搐缩","hshdhzzdszhshzzhddzpshpszhh+chuqsuo","cs",0]])
+W("搐",[["搐搦","HSHDHZZDSZHSHHSHZHZDHZHZDH+chuqnuoq","cn",4],["搐动","HSHDHZZDSZHSHHHZDZP+chuqdongq","cd",3],["搐缩","HSHDHZZDSZHSHZZHDDZPSHPSZHH+chuqsuo","cs",3]])

@@ -1,1 +1,1 @@
-W("厮",[["厮守","hphsshhhpnpphsddzhsd+sishouv","ss",0],["厮打","hphsshhhpnpphshshhs+sidav","sd",0],["厮杀","hphsshhhpnpphspnhspn+sisha","ss",0],["厮混","hphsshhhpnpphsddhszhhhzpz+sihunq","sh",0],["厮缠","hphsshhhpnpphszzhdhpszhhshh+sichanx","sc",0]])
+W("厮",[["厮杀","HPHSSHHHPNPPHSPNHSPN+sisha","ss",505],["厮守","HPHSSHHHPNPPHSDDZHSD+sishouv","ss",111],["厮打","HPHSSHHHPNPPHSHSHHS+sidav","sd",110],["厮混","HPHSSHHHPNPPHSDDHSZHHHZPZ+sihunq","sh",68],["厮缠","HPHSSHHHPNPPHSZZHDHPSZHHSHH+sichanx","sc",2]])

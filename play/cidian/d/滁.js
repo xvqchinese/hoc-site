@@ -1,1 +1,1 @@
-W("滁",[["滁州市","ddhzspnhhspndpdsdsdhszs+chuxzhoushiq","czs",0],["滁州","ddhzspnhhspndpdsds+chuxzhou","cz",0]])
+W("滁",[["滁州","DDHZSPNHHSPNDPDSDS+chuxzhou","cz",77],["滁州市","DDHZSPNHHSPNDPDSDSDHSZS+chuxzhoushiq","czs",9]])

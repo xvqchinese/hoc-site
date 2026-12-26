@@ -1,1 +1,1 @@
-W("踞",[["踞炉炭上","szhshshzhphsszhdppndzhpszshpdppnshh+juqluxtanqshangq","jlts",0],["踞虎盘龙","szhshshzhphsszhshzphzpzppzdhdszsshhpzpd+juqhuvpanxlongx","jhpl",0]])
+W("踞",[["踞炉炭上","SZHSHSHZHPHSSZHDPPNDZHPSZSHPDPPNSHH+juqluxtanqshangq","jlts",3],["踞虎盘龙","SZHSHSHZHPHSSZHSHZPHZPZPPZDHDSZSSHHPZPD+juqhuvpanxlongx","jhpl",3]])

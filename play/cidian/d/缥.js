@@ -1,1 +1,1 @@
-W("缥",[["缥渺","zzhhszsshhhspnddhszhhhspnp+piaomiaov","pm",0],["缥缈","zzhhszsshhhspnzzhszhhhspnp+piaomiaov","pm",0]])
+W("缥",[["缥缈","ZZHHSZSSHHHSPNZZHSZHHHSPNP+piaomiaov","pm",167],["缥渺","ZZHHSZSSHHHSPNDDHSZHHHSPNP+piaomiaov","pm",5]])

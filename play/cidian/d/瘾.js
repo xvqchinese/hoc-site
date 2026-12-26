@@ -1,1 +1,1 @@
-W("瘾",[["瘾头花序","dhpdhzspzzhhdzddddhpnhsspspzdhpzdzs+yinvtouxhuaxuq","ythx",0],["瘾君子","dhpdhzspzzhhdzddzhhpszhzsh+yinvjunziv","yjz",0],["瘾头","dhpdhzspzzhhdzddddhpn+yinvtoux","yt",0]])
+W("瘾",[["瘾头","DHPDHZSPZZHHDZDDDDHPN+yinvtoux","yt",14],["瘾君子","DHPDHZSPZZHHDZDDZHHPSZHZSH+yinvjunziv","yjz",10],["瘾头花序","DHPDHZSPZZHHDZDDDDHPNHSSPSPZDHPZDZS+yinvtouxhuaxuq","ythx",1]])

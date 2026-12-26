@@ -1,1 +1,1 @@
-W("帚",[["帚子","zhhdzszszsh+zhouvzii","zz",0],["帚柄","zhhdzszshspnhszpn+zhouvbingv","zb",0]])
+W("帚",[["帚子","ZHHDZSZSZSH+zhouvzii","zz",3],["帚柄","ZHHDZSZSHSPNHSZPN+zhouvbingv","zb",3]])

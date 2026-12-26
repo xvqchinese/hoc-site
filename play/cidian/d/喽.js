@@ -1,1 +1,1 @@
-W("喽",[["喽啰","szhdphspnzphszhszsshpzd+louxluo","ll",0],["喽罗","szhdphspnzphszsshpzd+louxluox","ll",0]])
+W("喽",[["喽罗","SZHDPHSPNZPHSZSSHPZD+louxluox","ll",255],["喽啰","SZHDPHSPNZPHSZHSZSSHPZD+louxluo","ll",3]])

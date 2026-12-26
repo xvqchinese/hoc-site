@@ -1,1 +1,1 @@
-W("眄",[["眄视指使","szhhhhszzdzsdszpzhshpzszhhpshszhpn+mianvshiqzhivshiv","mszs",0],["眄视","szhhhhszzdzsdszpz+mianvshiq","ms",0]])
+W("眄",[["眄视指使","SZHHHHSZZDZSDSZPZHSHPZSZHHPSHSZHPN+mianvshiqzhivshiv","mszs",3],["眄视","SZHHHHSZZDZSDSZPZ+mianvshiq","ms",1]])

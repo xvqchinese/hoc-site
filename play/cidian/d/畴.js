@@ -1,1 +1,1 @@
-W("畴",[["畴咨之忧","szhshhhhphsddhpzpnszhdznddshpzd+chouxzizhiyou","czzy",0],["畴咨博采","szhshhhhphsddhpzpnszhhshszhhsdhsdpddphspn+chouxziboxcaiv","czbc",0],["畴日","szhshhhhphsdszhh+chouxriq","cr",0],["畴昔","szhshhhhphsdhsshszhh+chouxxi","cx",0]])
+W("畴",[["畴昔","SZHSHHHHPHSDHSSHSZHH+chouxxi","cx",5],["畴咨之忧","SZHSHHHHPHSDDHPZPNSZHDZNDDSHPZD+chouxzizhiyou","czzy",3],["畴咨博采","SZHSHHHHPHSDDHPZPNSZHHSHSZHHSDHSDPDDPHSPN+chouxziboxcaiv","czbc",3],["畴日","SZHSHHHHPHSDSZHH+chouxriq","cr",1]])

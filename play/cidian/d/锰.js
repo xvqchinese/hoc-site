@@ -1,1 +1,1 @@
-W("锰",[["锰矿石","phhhzzshszsshhpszhdhphpszh+mengvkuangqshix","mks",0],["锰酸钾","phhhzzshszsshhszpzhhzdpnpznphhhzszhhs+mengvsuanjiav","msj",0],["锰矿","phhhzzshszsshhpszhdhp+mengvkuangq","mk",0],["锰钢","phhhzzshszsshphhhzszpn+mengvgang","mg",0],["锰铁","phhhzzshszsshphhhzphhpn+mengvtiev","mt",0]])
+W("锰",[["锰矿","PHHHZZSHSZSSHHPSZHDHP+mengvkuangq","mk",118],["锰铁","PHHHZZSHSZSSHPHHHZPHHPN+mengvtiev","mt",12],["锰钢","PHHHZZSHSZSSHPHHHZSZPN+mengvgang","mg",9],["锰矿石","PHHHZZSHSZSSHHPSZHDHPHPSZH+mengvkuangqshix","mks",3],["锰酸钾","PHHHZZSHSZSSHHSZPZHHZDPNPZNPHHHZSZHHS+mengvsuanjiav","msj",3]])

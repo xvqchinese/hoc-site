@@ -1,1 +1,1 @@
-W("篦",[["篦子","phdphdpszpnhhzpzzsh+biqzii","bz",0]])
+W("篦",[["篦子","PHDPHDPSZPNHHZPZZSH+biqzii","bz",12]])

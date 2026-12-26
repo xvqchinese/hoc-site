@@ -1,1 +1,1 @@
-W("檀",[["檀郎谢女","hspndhszszhhszhhhdzhhzdzsdzpszhhhphsdzph+tanxlangxxieqnvv","tlxn",0],["檀板","hspndhszszhhszhhhhspnppzn+tanxbanv","tb",0],["檀越","hspndhszszhhszhhhhshshpnhzzpd+tanxyueq","ty",0]])
+W("檀",[["檀板","HSPNDHSZSZHHSZHHHHSPNPPZN+tanxbanv","tb",33],["檀郎谢女","HSPNDHSZSZHHSZHHHDZHHZDZSDZPSZHHHPHSDZPH+tanxlangxxieqnvv","tlxn",3],["檀越","HSPNDHSZSZHHSZHHHHSHSHPNHZZPD+tanxyueq","ty",1]])

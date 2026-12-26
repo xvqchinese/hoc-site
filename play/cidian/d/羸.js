@@ -1,1 +1,1 @@
-W("羸",[["羸弱","dhzszhpzhhdphhhspzdzhzdhzhzdh+leixruoq","lr",0],["羸顿","dhzszhpzhhdphhhspzdhzszhpszpn+leixdunq","ld",0]])
+W("羸",[["羸弱","DHZSZHPZHHDPHHHSPZDZHZDHZHZDH+leixruoq","lr",29],["羸顿","DHZSZHPZHHDPHHHSPZDHZSZHPSZPN+leixdunq","ld",1]])

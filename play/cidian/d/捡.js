@@ -1,1 +1,1 @@
-W("捡",[["捡洋落儿","hshpnhddphddhdphhhshssddhpznszhpz+jianvyangxluoqerx","jyle",0],["捡破烂儿","hshpnhddphhpszhzpszndppndphhhpz+jianvpoqlanqerx","jple",0],["捡破烂","hshpnhddphhpszhzpszndppndphhh+jianvpoqlanq","jpl",0],["捡漏","hshpnhddphddhzhphszsdddd+jianvlouq","jl",0]])
+W("捡",[["捡破烂","HSHPNHDDPHHPSZHZPSZNDPPNDPHHH+jianvpoqlanq","jpl",12],["捡洋落儿","HSHPNHDDPHDDHDPHHHSHSSDDHPZNSZHPZ+jianvyangxluoqerx","jyle",3],["捡破烂儿","HSHPNHDDPHHPSZHZPSZNDPPNDPHHHPZ+jianvpoqlanqerx","jple",3],["捡漏","HSHPNHDDPHDDHZHPHSZSDDDD+jianvlouq","jl",2]])

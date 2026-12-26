@@ -1,1 +1,1 @@
-W("掘",[["掘井及泉","hshzhpzsszshhpspznpszhhszpn+juexjingvjixquanx","jjjq",0],["掘室求鼠","hshzhpzsszsddzhzdhshhsdhpndpshzhhzddzddz+juexshiqqiuxshuv","jsqs",0],["掘土机","hshzhpzsszshshhspnpz+juextuvji","jtj",0],["掘进","hshzhpzsszshhpsdzn+juexjinq","jj",0]])
+W("掘",[["掘进","HSHZHPZSSZSHHPSDZN+juexjinq","jj",73],["掘土机","HSHZHPZSSZSHSHHSPNPZ+juextuvji","jtj",4],["掘井及泉","HSHZHPZSSZSHHPSPZNPSZHHSZPN+juexjingvjixquanx","jjjq",3],["掘室求鼠","HSHZHPZSSZSDDZHZDHSHHSDHPNDPSHZHHZDDZDDZ+juexshiqqiuxshuv","jsqs",3]])

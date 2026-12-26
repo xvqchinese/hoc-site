@@ -1,1 +1,1 @@
-W("喔",[["喔唷","szhzhphzdhshszhdhzdszhh+oyo","oy",0]])
+W("喔",[["喔唷","SZHZHPHZDHSHSZHDHZDSZHH+oyo","oy",1]])

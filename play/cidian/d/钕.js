@@ -1,1 +1,1 @@
-W("钕",[["钕铁硼","phhhzzphphhhzphhpnhpszhpzhhpzhh+nvvtievpengx","ntp",0]])
+W("钕",[["钕铁硼","PHHHZZPHPHHHZPHHPNHPSZHPZHHPZHH+nvvtievpengx","ntp",5]])

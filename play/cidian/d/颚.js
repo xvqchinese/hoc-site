@@ -1,1 +1,1 @@
-W("颚",[["颚裂","szhszhhhzhpszpnhpzdssdhpzpn+eqlieq","el",0],["颚足","szhszhhhzhpszpnszhshpn+eqzux","ez",0],["颚骨","szhszhhhzhpszpnszzdzszhh+eqguv","eg",0]])
+W("颚",[["颚骨","SZHSZHHHZHPSZPNSZZDZSZHH+eqguv","eg",9],["颚足","SZHSZHHHZHPSZPNSZHSHPN+eqzux","ez",3],["颚裂","SZHSZHHHZHPSZPNHPZDSSDHPZPN+eqlieq","el",2]])

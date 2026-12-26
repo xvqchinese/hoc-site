@@ -1,1 +1,1 @@
-W("秕",[["秕言谬说","phspnhzpzdhhhszhdzzdhzdhpnpppdzdpszhpz+bivyanxmiuqshuo","byms",0],["秕子","phspnhzpzzsh+bivzii","bz",0],["秕政","phspnhzpzhshshphpn+bivzhengq","bz",0],["秕糠","phspnhzpzdphspndhpzhhsdhpn+bivkang","bk",0],["秕谷","phspnhzpzpnpnszh+bivguv","bg",0]])
+W("秕",[["秕言谬说","PHSPNHZPZDHHHSZHDZZDHZDHPNPPPDZDPSZHPZ+bivyanxmiuqshuo","byms",3],["秕子","PHSPNHZPZZSH+bivzii","bz",3],["秕政","PHSPNHZPZHSHSHPHPN+bivzhengq","bz",3],["秕糠","PHSPNHZPZDPHSPNDHPZHHSDHPN+bivkang","bk",3],["秕谷","PHSPNHZPZPNPNSZH+bivguv","bg",2]])

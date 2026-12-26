@@ -1,1 +1,1 @@
-W("磋",[["磋商","hpszhdphhhphshdhdpszpnszh+cuoshang","cs",0],["磋磨","hpszhdphhhphshdhphspnhspnhpszh+cuomox","cm",0],["磋谈","hpszhdphhhphshdzdppndppn+cuotanx","ct",0]])
+W("磋",[["磋商","HPSZHDPHHHPHSHDHDPSZPNSZH+cuoshang","cs",464],["磋磨","HPSZHDPHHHPHSHDHPHSPNHSPNHPSZH+cuomox","cm",3],["磋谈","HPSZHDPHHHPHSHDZDPPNDPPN+cuotanx","ct",3]])

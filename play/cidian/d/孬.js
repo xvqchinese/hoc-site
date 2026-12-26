@@ -1,1 +1,1 @@
-W("孬",[["孬种","hpsnzphzshphspnszhs+naozhongv","nz",0]])
+W("孬",[["孬种","HPSNZPHZSHPHSPNSZHS+naozhongv","nz",32]])

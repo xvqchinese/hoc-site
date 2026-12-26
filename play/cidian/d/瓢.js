@@ -1,1 +1,1 @@
-W("瓢",[["瓢泼大雨","hszsshhhspnppzdnddhzpzndhpnhszsdddd+piaoxpodaqyuv","ppdy",0],["瓢儿菜","hszsshhhspnppzdnpzhsspddphspn+piaoxerxcaiq","pec",0],["瓢子","hszsshhhspnppzdnzsh+piaoxzii","pz",0],["瓢泼","hszsshhhspnppzdnddhzpznd+piaoxpo","pp",0],["瓢虫","hszsshhhspnppzdnszhshd+piaoxchongx","pc",0]])
+W("瓢",[["瓢虫","HSZSSHHHSPNPPZDNSZHSHD+piaoxchongx","pc",73],["瓢泼大雨","HSZSSHHHSPNPPZDNDDHZPZNDHPNHSZSDDDD+piaoxpodaqyuv","ppdy",26],["瓢泼","HSZSSHHHSPNPPZDNDDHZPZND+piaoxpo","pp",12],["瓢子","HSZSSHHHSPNPPZDNZSH+piaoxzii","pz",3],["瓢儿菜","HSZSSHHHSPNPPZDNPZHSSPDDPHSPN+piaoxerxcaiq","pec",1]])

@@ -1,1 +1,1 @@
-W("碉",[["碉堡","hpszhpzhshszhpsszhhspnhsh+diaobaov","db",0],["碉楼","hpszhpzhshszhhspndphspnzph+diaoloux","dl",0],["碉群","hpszhpzhshszhzhhpszhdphhhs+diaoqunx","dq",0]])
+W("碉",[["碉堡","HPSZHPZHSHSZHPSSZHHSPNHSH+diaobaov","db",158],["碉楼","HPSZHPZHSHSZHHSPNDPHSPNZPH+diaoloux","dl",38],["碉群","HPSZHPZHSHSZHZHHPSZHDPHHHS+diaoqunx","dq",3]])

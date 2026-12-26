@@ -1,1 +1,1 @@
-W("溥",[["溥天同庆","ddhhszhhsdhsdhhpnszhszhdhphpn+puvtiantongxqingq","pttq",0],["溥天率土","ddhhszhhsdhsdhhpndhzzddhpnhshsh+puvtianshuaiqtuv","ptst",0]])
+W("溥",[["溥天同庆","DDHHSZHHSDHSDHHPNSZHSZHDHPHPN+puvtiantongxqingq","pttq",3],["溥天率土","DDHHSZHHSDHSDHHPNDHZZDDHPNHSHSH+puvtianshuaiqtuv","ptst",3]])

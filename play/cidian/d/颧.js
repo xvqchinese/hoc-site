@@ -1,1 +1,1 @@
-W("颧",[["颧骨","hssszhszhpsdhhhshhpszpnszzdzszhh+quanxguv","qg",0],["颧髎","hssszhszhpsdhhhshhpszpnszzdzszhhzdhzdhpnppp+quanxliaox","ql",0]])
+W("颧",[["颧骨","HSSSZHSZHPSDHHHSHHPSZPNSZZDZSZHH+quanxguv","qg",106],["颧髎","HSSSZHSZHPSDHHHSHHPSZPNSZZDZSZHHZDHZDHPNPPP+quanxliaox","ql",3]])

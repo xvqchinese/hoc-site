@@ -1,1 +1,1 @@
-W("炯",[["炯炯有神","dppnszszhdppnszszhhpszhhdzsdszhhs+jiongvjiongvyouvshenx","jjys",0],["炯介","dppnszszhpnps+jiongvjieq","jj",0],["炯炯","dppnszszhdppnszszh+jiongvjiongv","jj",0],["炯然","dppnszszhpzddhpnddddd+jiongvranx","jr",0]])
+W("炯",[["炯炯","DPPNSZSZHDPPNSZSZH+jiongvjiongv","jj",94],["炯炯有神","DPPNSZSZHDPPNSZSZHHPSZHHDZSDSZHHS+jiongvjiongvyouvshenx","jjys",76],["炯介","DPPNSZSZHPNPS+jiongvjieq","jj",3],["炯然","DPPNSZSZHPZDDHPNDDDDD+jiongvranx","jr",3]])

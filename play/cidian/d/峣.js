@@ -1,1 +1,1 @@
-W("峣",[["峣峣易缺","szshzphpzszshzphpzszhhpzppphhszszhpn+yaoxyaoxyiqque","yyyq",0]])
+W("峣",[["峣峣易缺","SZSHZPHPZSZSHZPHPZSZHHPZPPPHHSZSZHPN+yaoxyaoxyiqque","yyyq",3]])

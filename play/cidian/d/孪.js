@@ -1,1 +1,1 @@
-W("孪",[["孪井滩","dhsspnzshhhpsddhznpsdhhhsh+luanxjingvtan","ljt",0],["孪生子","dhsspnzshphhshzsh+luanxshengzii","lsz",0],["孪生","dhsspnzshphhsh+luanxsheng","ls",0]])
+W("孪",[["孪生","DHSSPNZSHPHHSH+luanxsheng","ls",82],["孪生子","DHSSPNZSHPHHSHZSH+luanxshengzii","lsz",8],["孪井滩","DHSSPNZSHHHPSDDHZNPSDHHHSH+luanxjingvtan","ljt",2]])

@@ -1,1 +1,1 @@
-W("涝",[["涝坝","ddhhssdzzphshszpn+laoqbaq","lb",0],["涝害","ddhhssdzzpddzhhhsszh+laoqhaiq","lh",0],["涝患","ddhhssdzzpszhszhsdzdd+laoqhuanq","lh",0],["涝情","ddhhssdzzpddshhshszhh+laoqqingx","lq",0],["涝灾","ddhhssdzzpddzdppn+laoqzai","lz",0]])
+W("涝",[["涝灾","DDHHSSDZZPDDZDPPN+laoqzai","lz",11],["涝害","DDHHSSDZZPDDZHHHSSZH+laoqhaiq","lh",8],["涝坝","DDHHSSDZZPHSHSZPN+laoqbaq","lb",3],["涝患","DDHHSSDZZPSZHSZHSDZDD+laoqhuanq","lh",3],["涝情","DDHHSSDZZPDDSHHSHSZHH+laoqqingx","lq",3]])

@@ -1,1 +1,1 @@
-W("且",[["且住为佳","szhhhpsdhhshdpzdpshshhsh+qievzhuqweixjia","qzwj",0],["且食蛤蜊","szhhhpndzhhzpnszhshdpnhszhszhshdphspnss+qievshixhaxlix","qshl",0],["且慢","szhhhddsszhhszsshzn+qievmanq","qm",0],["且说","szhhhdzdpszhpz+qievshuo","qs",0]])
+W("且",[["且说","SZHHHDZDPSZHPZ+qievshuo","qs",647],["且慢","SZHHHDDSSZHHSZSSHZN+qievmanq","qm",332],["且住为佳","SZHHHPSDHHSHDPZDPSHSHHSH+qievzhuqweixjia","qzwj",3],["且食蛤蜊","SZHHHPNDZHHZPNSZHSHDPNHSZHSZHSHDPHSPNSS+qievshixhaxlix","qshl",1]])

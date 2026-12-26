@@ -1,1 +1,1 @@
-W("掎",[["掎挈伺诈","hshhpnhszhshhhszpphhspszhszhdzphshh+jivqieqsiqzhaq","jqsz",0],["掎裳连袂","hshhpnhszhssdpdzszhdhpzpnhzhsdzndzspnzhpn+jivchangxlianxmeiq","jclm",0],["掎角之势","hshhpnhszhspzpzhhsdznhshpzdzp+jivjiaovzhishiq","jjzs",0]])
+W("掎",[["掎角之势","HSHHPNHSZHSPZPZHHSDZNHSHPZDZP+jivjiaovzhishiq","jjzs",12],["掎挈伺诈","HSHHPNHSZHSHHHSZPPHHSPSZHSZHDZPHSHH+jivqieqsiqzhaq","jqsz",3],["掎裳连袂","HSHHPNHSZHSSDPDZSZHDHPZPNHZHSDZNDZSPNZHPN+jivchangxlianxmeiq","jclm",1]])

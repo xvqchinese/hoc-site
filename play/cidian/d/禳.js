@@ -1,1 +1,1 @@
-W("禳",[["禳解","dzsddhszhszhhhsshpzpnpzpzhhszpphhs+rangxjiev","rj",0]])
+W("禳",[["禳解","DZSDDHSZHSZHHHSSHPZPNPZPZHHSZPPHHS+rangxjiev","rj",1]])

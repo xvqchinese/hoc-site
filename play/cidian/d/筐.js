@@ -1,1 +1,1 @@
-W("筐",[["筐箧中物","phdphdhhhshzphdphdhhdphpnzszhsphshpzpp+kuangqieqzhongwuq","kqzw",0],["筐头子","phdphdhhhshzddhpnzsh+kuangtouxzii","ktz",0],["筐子","phdphdhhhshzzsh+kuangzii","kz",0],["筐笼","phdphdhhhshzphdphdhpzpd+kuanglongx","kl",0]])
+W("筐",[["筐子","PHDPHDHHHSHZZSH+kuangzii","kz",34],["筐箧中物","PHDPHDHHHSHZPHDPHDHHDPHPNZSZHSPHSHPZPP+kuangqieqzhongwuq","kqzw",3],["筐头子","PHDPHDHHHSHZDDHPNZSH+kuangtouxzii","ktz",3],["筐笼","PHDPHDHHHSHZPHDPHDHPZPD+kuanglongx","kl",3]])

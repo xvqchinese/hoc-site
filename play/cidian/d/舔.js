@@ -1,1 +1,1 @@
-W("舔",[["舔瓜子","phsszhhhpnsdddppzdnzsh+tianvguazii","tgz",0]])
+W("舔",[["舔瓜子","PHSSZHHHPNSDDDPPZDNZSH+tianvguazii","tgz",3]])

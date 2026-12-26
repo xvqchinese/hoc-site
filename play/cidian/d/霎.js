@@ -1,1 +1,1 @@
-W("霎",[["霎时之间","hdzsdddddhdphzphszhhhsddzndszszhh+shaqshixzhijian","sszj",0],["霎时间","hdzsdddddhdphzphszhhhsddszszhh+shaqshixjian","ssj",0],["霎时","hdzsdddddhdphzphszhhhsd+shaqshix","ss",0]])
+W("霎",[["霎时","HDZSDDDDDHDPHZPHSZHHHSD+shaqshix","ss",548],["霎时间","HDZSDDDDDHDPHZPHSZHHHSDDSZSZHH+shaqshixjian","ssj",307],["霎时之间","HDZSDDDDDHDPHZPHSZHHHSDDZNDSZSZHH+shaqshixzhijian","sszj",3]])

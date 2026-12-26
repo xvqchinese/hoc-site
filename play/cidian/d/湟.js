@@ -1,1 +1,1 @@
-W("湟",[["湟中","ddhpszhhhhshszhs+huangxzhong","hz",0],["湟水","ddhpszhhhhshszpn+huangxshuiv","hs",0],["湟源","ddhpszhhhhshddhhppszhhspn+huangxyuanx","hy",0],["湟鱼","ddhpszhhhhshpzszhshh+huangxyux","hy",0]])
+W("湟",[["湟水","DDHPSZHHHHSHSZPN+huangxshuiv","hs",79],["湟中","DDHPSZHHHHSHSZHS+huangxzhong","hz",15],["湟源","DDHPSZHHHHSHDDHHPPSZHHSPN+huangxyuanx","hy",8],["湟鱼","DDHPSZHHHHSHPZSZHSHH+huangxyux","hy",3]])

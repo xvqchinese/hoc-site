@@ -1,1 +1,1 @@
-W("橱",[["橱子","hspnhphszhdphhsdzsh+chuxzii","cz",0],["橱柜","hspnhphszhdphhsdhspnhzhz+chuxguiq","cg",0],["橱窗","hspnhphszhdphhsdddzpnpszpzdh+chuxchuang","cc",0]])
+W("橱",[["橱窗","HSPNHPHSZHDPHHSDDDZPNPSZPZDH+chuxchuang","cc",126],["橱柜","HSPNHPHSZHDPHHSDHSPNHZHZ+chuxguiq","cg",22],["橱子","HSPNHPHSZHDPHHSDZSH+chuxzii","cz",3]])

@@ -1,1 +1,1 @@
-W("晌",[["晌午","szhhpszszhphhs+shangvwuv","sw",0],["晌觉","szhhpszszhddpdzszpz+shangvjuex","sj",0],["晌饭","szhhpszszhpzzppzn+shangvfanq","sf",0]])
+W("晌",[["晌午","SZHHPSZSZHPHHS+shangvwuv","sw",178],["晌觉","SZHHPSZSZHDDPDZSZPZ+shangvjuex","sj",1],["晌饭","SZHHPSZSZHPZZPPZN+shangvfanq","sf",1]])

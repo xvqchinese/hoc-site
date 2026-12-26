@@ -1,1 +1,1 @@
-W("或",[["或者","hszhhzpdhshpszhh+huoqzhev","hz",16633],["或许","hszhhzpddzphhs+huoqxuv","hx",1849],["或然率","hszhhzpdpzddhpnddddddhzzddhpnhs+huoqranxlvq","hrl",0],["或则","hszhhzpdszpnss+huoqzex","hz",0],["或然","hszhhzpdpzddhpnddddd+huoqranx","hr",0]])
+W("或",[["或者","HSZHHZPDHSHPSZHH+huoqzhev","hz",16633],["或许","HSZHHZPDDZPHHS+huoqxuv","hx",1849],["或则","HSZHHZPDSZPNSS+huoqzex","hz",32],["或然","HSZHHZPDPZDDHPNDDDDD+huoqranx","hr",3],["或然率","HSZHHZPDPZDDHPNDDDDDDHZZDDHPNHS+huoqranxlvq","hrl",2]])

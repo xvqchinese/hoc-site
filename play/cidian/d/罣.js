@@ -1,1 +1,1 @@
-W("罣",[["罣碍","szsshhshhshhpszhszhhhhsd+guaqaiq","ga",0],["罣误","szsshhshhshdzszhhhpn+guaqwuq","gw",0]])
+W("罣",[["罣碍","SZSSHHSHHSHHPSZHSZHHHHSD+guaqaiq","ga",3],["罣误","SZSSHHSHHSHDZSZHHHPN+guaqwuq","gw",1]])

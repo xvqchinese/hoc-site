@@ -1,1 +1,1 @@
-W("亵",[["亵慢","dhhshpzdpzpnddsszhhszsshzn+xieqmanq","xm",0],["亵渎","dhhshpzdpzpnddhhszddhpn+xieqdux","xd",0],["亵玩","dhhshpzdpzpnhhshhhpz+xieqwanx","xw",0],["亵臣","dhhshpzdpzpnhszhsz+xieqchenx","xc",0],["亵衣","dhhshpzdpzpndhpzpn+xieqyi","xy",0]])
+W("亵",[["亵渎","DHHSHPZDPZPNDDHHSZDDHPN+xieqdux","xd",163],["亵慢","DHHSHPZDPZPNDDSSZHHSZSSHZN+xieqmanq","xm",3],["亵玩","DHHSHPZDPZPNHHSHHHPZ+xieqwanx","xw",3],["亵臣","DHHSHPZDPZPNHSZHSZ+xieqchenx","xc",3],["亵衣","DHHSHPZDPZPNDHPZPN+xieqyi","xy",3]])

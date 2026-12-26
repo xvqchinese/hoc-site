@@ -1,1 +1,1 @@
-W("髭",[["髭毛","hshhhzdpppshshpzphhz+zimaox","zm",0],["髭须","hshhhzdpppshshpzppphpszpn+zixu","zx",0]])
+W("髭",[["髭须","HSHHHZDPPPSHSHPZPPPHPSZPN+zixu","zx",33],["髭毛","HSHHHZDPPPSHSHPZPHHZ+zimaox","zm",3]])

@@ -1,1 +1,1 @@
-W("薅",[["薅锄","hsszphhphhzpnhsdphhhzszhhhzp+haochux","hc",0]])
+W("薅",[["薅锄","HSSZPHHPHHZPNHSDPHHHZSZHHHZP+haochux","hc",1]])

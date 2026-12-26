@@ -1,1 +1,1 @@
-W("吨",[["吨公里","szhhzszpnzdszhhshh+dungongliv","dgl",0],["吨海里","szhhzszddhphzzdhdszhhshh+dunhaivliv","dhl",0],["吨粮田","szhhzszdphspndzhhzpnszhsh+dunliangxtianx","dlt",0],["吨位","szhhzszpsdhdph+dunweiq","dw",0],["吨粮","szhhzszdphspndzhhzpn+dunliangx","dl",0]])
+W("吨",[["吨粮田","SZHHZSZDPHSPNDZHHZPNSZHSH+dunliangxtianx","dlt",258],["吨位","SZHHZSZPSDHDPH+dunweiq","dw",140],["吨公里","SZHHZSZPNZDSZHHSHH+dungongliv","dgl",8],["吨粮","SZHHZSZDPHSPNDZHHZPN+dunliangx","dl",3],["吨海里","SZHHZSZDDHPHZZDHDSZHHSHH+dunhaivliv","dhl",1]])

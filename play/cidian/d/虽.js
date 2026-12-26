@@ -1,1 +1,1 @@
-W("虽",[["虽然","szhszhshdpzddhpnddddd+suiranx","sr",24267],["虽说","szhszhshddzdpszhpz+suishuo","ss",1072],["虽死犹生","szhszhshdhpzdpzpzphpzdphhsh+suisivyouxsheng","ssys",0],["虽覆能复","szhszhshdhszsshppsphszhhpznzdszhhpzpzphszhhpzn+suifuqnengxfuq","sfnf",0],["虽则","szhszhshdszpnss+suizex","sz",0]])
+W("虽",[["虽然","SZHSZHSHDPZDDHPNDDDDD+suiranx","sr",24267],["虽说","SZHSZHSHDDZDPSZHPZ+suishuo","ss",1072],["虽则","SZHSZHSHDSZPNSS+suizex","sz",94],["虽死犹生","SZHSZHSHDHPZDPZPZPHPZDPHHSH+suisivyouxsheng","ssys",6],["虽覆能复","SZHSZHSHDHSZSSHPPSPHSZHHPZNZDSZHHPZPZPHSZHHPZN+suifuqnengxfuq","sfnf",3]])

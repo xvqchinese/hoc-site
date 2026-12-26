@@ -1,1 +1,1 @@
-W("饽",[["饽饽","pzzhsdzzshpzzhsdzzsh+bobo","bb",0]])
+W("饽",[["饽饽","PZZHSDZZSHPZZHSDZZSH+bobo","bb",72]])

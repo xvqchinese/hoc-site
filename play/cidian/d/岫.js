@@ -1,1 +1,1 @@
-W("岫",[["岫云","szsszhshhhzd+xiuqyunx","xy",0],["岫岩","szsszhshszshpszh+xiuqyanx","xy",0]])
+W("岫",[["岫岩","SZSSZHSHSZSHPSZH+xiuqyanx","xy",16],["岫云","SZSSZHSHHHZD+xiuqyunx","xy",3]])

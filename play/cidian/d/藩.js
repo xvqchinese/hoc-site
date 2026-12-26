@@ -1,1 +1,1 @@
-W("藩",[["藩国","hssddhpdphspnszhshszhhshdh+fanguox","fg",0],["藩属","hssddhpdphspnszhshzhppszhszshd+fanshuv","fs",0],["藩王","hssddhpdphspnszhshhhsh+fanwangx","fw",0],["藩篱","hssddhpdphspnszhshphdphddhpnzsszzd+fanlix","fl",0],["藩镇","hssddhpdphspnszhshphhhzhsszhhhhpn+fanzhenq","fz",0]])
+W("藩",[["藩镇","HSSDDHPDPHSPNSZHSHPHHHZHSSZHHHHPN+fanzhenq","fz",191],["藩王","HSSDDHPDPHSPNSZHSHHHSH+fanwangx","fw",127],["藩属","HSSDDHPDPHSPNSZHSHZHPPSZHSZSHD+fanshuv","fs",50],["藩篱","HSSDDHPDPHSPNSZHSHPHDPHDDHPNZSSZZD+fanlix","fl",33],["藩国","HSSDDHPDPHSPNSZHSHSZHHSHDH+fanguox","fg",23]])

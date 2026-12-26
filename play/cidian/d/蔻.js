@@ -1,1 +1,1 @@
-W("蔻",[["蔻丹","hssddzhhpzshzdpzdh+kouqdan","kd",0]])
+W("蔻",[["蔻丹","HSSDDZHHPZSHZDPZDH+kouqdan","kd",3]])

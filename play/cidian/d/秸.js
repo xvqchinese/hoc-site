@@ -1,1 +1,1 @@
-W("秸",[["秸秆","phspnhshszhphspnhhs+jieganv","jg",0]])
+W("秸",[["秸秆","PHSPNHSHSZHPHSPNHHS+jieganv","jg",131]])

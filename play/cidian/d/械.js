@@ -1,1 +1,1 @@
-W("械",[["械器","hspnhhpszpdszhszhhpndszhszh+xieqqiq","xq",0],["械斗","hspnhhpszpdddhs+xieqdouq","xd",0],["械材","hspnhhpszpdhspnhsp+xieqcaix","xc",0]])
+W("械",[["械斗","HSPNHHPSZPDDDHS+xieqdouq","xd",31],["械器","HSPNHHPSZPDSZHSZHHPNDSZHSZH+xieqqiq","xq",3],["械材","HSPNHHPSZPDHSPNHSP+xieqcaix","xc",3]])

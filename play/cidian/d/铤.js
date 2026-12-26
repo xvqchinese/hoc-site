@@ -1,1 +1,1 @@
-W("铤",[["铤而走险","phhhzphshznhpszsshshshpnzspnhddph+tingverxzouvxianv","tezx",0],["铤鹿走险","phhhzphshzndhpzsshhzpzhshshpnzspnhddph+dingqluqzouvxianv","dlzx",0]])
+W("铤",[["铤而走险","PHHHZPHSHZNHPSZSSHSHSHPNZSPNHDDPH+tingverxzouvxianv","tezx",128],["铤鹿走险","PHHHZPHSHZNDHPZSSHHZPZHSHSHPNZSPNHDDPH+dingqluqzouvxianv","dlzx",3]])

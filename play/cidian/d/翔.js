@@ -1,1 +1,1 @@
-W("翔",[["翔宇","dphhhpzdhzdhddzhhs+xiangxyuv","xy",0],["翔安","dphhhpzdhzdhddzzph+xiangxan","xa",0],["翔实","dphhhpzdhzdhddzddhpn+xiangxshix","xs",0],["翔泳","dphhhpzdhzdhddhdzzpn+xiangxyongv","xy",0],["翔集","dphhhpzdhzdhpsdhhhshhspn+xiangxjix","xj",0]])
+W("翔",[["翔实","DPHHHPZDHZDHDDZDDHPN+xiangxshix","xs",94],["翔宇","DPHHHPZDHZDHDDZHHS+xiangxyuv","xy",4],["翔安","DPHHHPZDHZDHDDZZPH+xiangxan","xa",3],["翔泳","DPHHHPZDHZDHDDHDZZPN+xiangxyongv","xy",3],["翔集","DPHHHPZDHZDHPSDHHHSHHSPN+xiangxjix","xj",3]])

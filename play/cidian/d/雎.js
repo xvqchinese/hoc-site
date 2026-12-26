@@ -1,1 +1,1 @@
-W("雎",[["雎鸠","szhhhpsdhhhshpzpzdzh+jujiu","jj",0]])
+W("雎",[["雎鸠","SZHHHPSDHHHSHPZPZDZH+jujiu","jj",3]])

@@ -1,1 +1,1 @@
-W("夤",[["夤夜","pzdddzhszhshpndhpspzdn+yinxyeq","yy",0],["夤缘","pzdddzhszhshpnzzhzzhpzpppn+yinxyuanx","yy",0],["夤缘攀附","pzdddzhszhshpnzzhzzhpzpppnhspnpnpnhspnhpnphhszspshsd+yinxyuanxpanfuq","yypf",0]])
+W("夤",[["夤夜","PZDDDZHSZHSHPNDHPSPZDN+yinxyeq","yy",37],["夤缘","PZDDDZHSZHSHPNZZHZZHPZPPPN+yinxyuanx","yy",7],["夤缘攀附","PZDDDZHSZHSHPNZZHZZHPZPPPNHSPNPNPNHSPNHPNPHHSZSPSHSD+yinxyuanxpanfuq","yypf",3]])

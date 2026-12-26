@@ -1,1 +1,1 @@
-W("姘",[["姘头","zphdphhpsddhpn+pintouu","pt",0],["姘妇","zphdphhpszphzhh+pinfuq","pf",0],["姘居","zphdphhpszhphsszh+pinju","pj",0],["姘识","zphdphhpsdzszhpn+pinshix","ps",0]])
+W("姘",[["姘头","ZPHDPHHPSDDHPN+pintouu","pt",44],["姘妇","ZPHDPHHPSZPHZHH+pinfuq","pf",4],["姘居","ZPHDPHHPSZHPHSSZH+pinju","pj",4],["姘识","ZPHDPHHPSDZSZHPN+pinshix","ps",1]])

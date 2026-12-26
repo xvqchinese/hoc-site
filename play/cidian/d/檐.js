@@ -1,1 +1,1 @@
-W("檐",[["檐口","hspnpzhppndhhhszhszh+yanxkouv","yk",0],["檐子","hspnpzhppndhhhszhzsh+yanxzii","yz",0],["檐沟","hspnpzhppndhhhszhddhpzzd+yanxgou","yg",0],["檐溜","hspnpzhppndhhhszhddhpzdzpszhsh+yanxliuq","yl",0]])
+W("檐",[["檐子","HSPNPZHPPNDHHHSZHZSH+yanxzii","yz",3],["檐沟","HSPNPZHPPNDHHHSZHDDHPZZD+yanxgou","yg",3],["檐口","HSPNPZHPPNDHHHSZHSZH+yanxkouv","yk",2],["檐溜","HSPNPZHPPNDHHHSZHDDHPZDZPSZHSH+yanxliuq","yl",1]])

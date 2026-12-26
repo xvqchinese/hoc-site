@@ -1,1 +1,1 @@
-W("懋",[["懋勤殿","hspnzdzsphspndzddhsshszhhhshzpzhphsshpnpzzd+maoqqinxdianq","mqd",0],["懋功","hspnzdzsphspndzddhshzp+maoqgong","mg",0],["懋绩","hspnzdzsphspndzddzzhhhshszpn+maoqjiq","mj",0]])
+W("懋",[["懋功","HSPNZDZSPHSPNDZDDHSHZP+maoqgong","mg",28],["懋勤殿","HSPNZDZSPHSPNDZDDHSSHSZHHHSHZPZHPHSSHPNPZZD+maoqqinxdianq","mqd",3],["懋绩","HSPNZDZSPHSPNDZDDZZHHHSHSZPN+maoqjiq","mj",3]])

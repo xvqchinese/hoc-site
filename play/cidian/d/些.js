@@ -1,1 +1,1 @@
-W("些",[["些个","shshpzhhpns+xiegeq","xg",0],["些子","shshpzhhzsh+xiezii","xz",0],["些小","shshpzhhspn+xiexiaov","xx",0],["些微","shshpzhhppsszshpzphpn+xiewei","xw",0],["些许","shshpzhhdzphhs+xiexuv","xx",0],["些须","shshpzhhppphpszpn+xiexu","xx",0]])
+W("些",[["些许","SHSHPZHHDZPHHS+xiexuv","xx",163],["些小","SHSHPZHHSPN+xiexiaov","xx",116],["些微","SHSHPZHHPPSSZSHPZPHPN+xiewei","xw",75],["些个","SHSHPZHHPNS+xiegeq","xg",3],["些须","SHSHPZHHPPPHPSZPN+xiexu","xx",3],["些子","SHSHPZHHZSH+xiezii","xz",1]])

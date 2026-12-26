@@ -1,1 +1,1 @@
-W("焌",[["焌油","dppnzdpnpznddhszhsh+junqyoux","jy",0]])
+W("焌",[["焌油","DPPNZDPNPZNDDHSZHSH+junqyoux","jy",1]])

@@ -1,1 +1,1 @@
-W("湍",[["湍急","ddhszshpszsspzzhhdzdd+tuanjix","tj",0],["湍流","ddhszshpszssddhdhzdpsz+tuanliux","tl",0]])
+W("湍",[["湍流","DDHSZSHPSZSSDDHDHZDPSZ+tuanliux","tl",194],["湍急","DDHSZSHPSZSSPZZHHDZDD+tuanjix","tj",191]])

@@ -1,1 +1,1 @@
-W("坷",[["坷垃","hshhszhshshdhdph+kela","kl",0],["坷拉","hshhszhshshdhdph+kevla","kl",0]])
+W("坷",[["坷垃","HSHHSZHSHSHDHDPH+kela","kl",8],["坷拉","HSHHSZHSHSHDHDPH+kevla","kl",1]])

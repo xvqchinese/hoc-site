@@ -1,1 +1,1 @@
-W("埒",[["埒才角妙","hshpddphsdhsppzpzhhszphspnp+lieqcaixjuexmiaoq","lcjm",0],["埒材角妙","hshpddphsdhspnhsppzpzhhszphspnp+lieqcaixjiaovmiaoq","lcjm",0]])
+W("埒",[["埒才角妙","HSHPDDPHSDHSPPZPZHHSZPHSPNP+lieqcaixjuexmiaoq","lcjm",3],["埒材角妙","HSHPDDPHSDHSPNHSPPZPZHHSZPHSPNP+lieqcaixjiaovmiaoq","lcjm",3]])

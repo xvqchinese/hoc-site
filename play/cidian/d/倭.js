@@ -1,1 +1,1 @@
-W("倭",[["倭寇","psphspnzphddzhhpzshzn+wokouq","wk",0],["倭瓜","psphspnzphppzdn+wogua","wg",0]])
+W("倭",[["倭寇","PSPHSPNZPHDDZHHPZSHZN+wokouq","wk",496],["倭瓜","PSPHSPNZPHPPZDN+wogua","wg",9]])

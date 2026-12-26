@@ -1,1 +1,1 @@
-W("荏",[["荏弱","hsspsphshzhzdhzhzdh+renvruoq","rr",0],["荏苒","hsspsphshhssszshh+renvranv","rr",0]])
+W("荏",[["荏苒","HSSPSPHSHHSSSZSHH+renvranv","rr",22],["荏弱","HSSPSPHSHZHZDHZHZDH+renvruoq","rr",5]])

@@ -1,1 +1,1 @@
-W("菡",[["菡子","hsszsdhpnzszsh+hanqzii","hz",0],["菡萏","hsszsdhpnzshsspzpshzhh+hanqdanq","hd",0]])
+W("菡",[["菡萏","HSSZSDHPNZSHSSPZPSHZHH+hanqdanq","hd",7],["菡子","HSSZSDHPNZSZSH+hanqzii","hz",2]])

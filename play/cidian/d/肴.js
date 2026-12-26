@@ -1,1 +1,1 @@
-W("肴",[["肴酒","pnhpszhhddhhszpzhh+yaoxjiuv","yj",0],["肴馔","pnhpszhhpzzzhzzhzhsshpn+yaoxzhuanq","yz",0]])
+W("肴",[["肴馔","PNHPSZHHPZZZHZZHZHSSHPN+yaoxzhuanq","yz",25],["肴酒","PNHPSZHHDDHHSZPZHH+yaoxjiuv","yj",3]])

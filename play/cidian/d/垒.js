@@ -1,1 +1,1 @@
-W("垒",[["垒球","zdzdzdhshhhshhsdhpnd+leivqiux","lq",0]])
+W("垒",[["垒球","ZDZDZDHSHHHSHHSDHPND+leivqiux","lq",61]])

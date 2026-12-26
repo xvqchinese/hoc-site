@@ -1,1 +1,1 @@
-W("匾",[["匾额","hdzhpszhsszddzpzdszhhpszpn+bianvex","be",1798],["匾文","hdzhpszhsszdhpn+bianvwenx","bw",0],["匾牌","hdzhpszhsszpshzpszhhphs+bianvpaix","bp",0],["匾联","hdzhpszhsszhsshhhdphhpn+bianvlianx","bl",0]])
+W("匾",[["匾额","HDZHPSZHSSZDDZPZDSZHHPSZPN+bianvex","be",1798],["匾牌","HDZHPSZHSSZPSHZPSZHHPHS+bianvpaix","bp",10],["匾联","HDZHPSZHSSZHSSHHHDPHHPN+bianvlianx","bl",4],["匾文","HDZHPSZHSSZDHPN+bianvwenx","bw",3]])

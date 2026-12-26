@@ -1,1 +1,1 @@
-W("揩",[["揩拭","hshhzpzpszhhhshhhshzd+kaishiq","ks",0],["揩油","hshhzpzpszhhddhszhsh+kaiyoux","ky",0]])
+W("揩",[["揩拭","HSHHZPZPSZHHHSHHHSHZD+kaishiq","ks",20],["揩油","HSHHZPZPSZHHDDHSZHSH+kaiyoux","ky",5]])

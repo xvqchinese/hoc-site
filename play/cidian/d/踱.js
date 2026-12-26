@@ -1,1 +1,1 @@
-W("踱",[["踱来","szhshshdhphsshznhdphspn+duoxlaix","dl",0],["踱步","szhshshdhphsshznshshspp+duoxbuq","db",0]])
+W("踱",[["踱步","SZHSHSHDHPHSSHZNSHSHSPP+duoxbuq","db",115],["踱来","SZHSHSHDHPHSSHZNHDPHSPN+duoxlaix","dl",3]])

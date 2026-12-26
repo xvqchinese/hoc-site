@@ -1,1 +1,1 @@
-W("酢",[["酢浆草","hszpzhhphshhdhspzdszpnhssszhhhs+cuqjiangcaov","cjc",0]])
+W("酢",[["酢浆草","HSZPZHHPHSHHDHSPZDSZPNHSSSZHHHS+cuqjiangcaov","cjc",3]])

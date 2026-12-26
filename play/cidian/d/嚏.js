@@ -1,1 +1,1 @@
-W("嚏",[["嚏喷","szhhsdzszhshzshpnszhhshssszpn+tiqpen","tp",0]])
+W("嚏",[["嚏喷","SZHHSDZSZHSHZSHPNSZHHSHSSSZPN+tiqpen","tp",4]])

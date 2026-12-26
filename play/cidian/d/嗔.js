@@ -1,1 +1,1 @@
-W("嗔",[["嗔目切齿","szhhsszhhhhpnszhhhhzzpshshpnzs+chenmuqqiechiv","cmqc",0],["嗔怒","szhhsszhhhhpnzphzndzdd+chennuq","cn",0],["嗔怪","szhhsszhhhhpnddsznhsh+chenguaiq","cg",0]])
+W("嗔",[["嗔怪","SZHHSSZHHHHPNDDSZNHSH+chenguaiq","cg",68],["嗔怒","SZHHSSZHHHHPNZPHZNDZDD+chennuq","cn",30],["嗔目切齿","SZHHSSZHHHHPNSZHHHHZZPSHSHPNZS+chenmuqqiechiv","cmqc",3]])

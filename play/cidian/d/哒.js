@@ -1,1 +1,1 @@
-W("哒",[["哒嗪","szhhpndznszhhhhpnphspn+daxqinx","dq",0]])
+W("哒",[["哒嗪","SZHHPNDZNSZHHHHPNPHSPN+daxqinx","dq",3]])

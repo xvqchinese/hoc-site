@@ -1,1 +1,1 @@
-W("钗",[["钗横鬓乱","phhhzzndhspnhsshszhshpnhshhhzdpppddzpshshpnphsszhz+chaihengxbinqluanq","chbl",0],["钗荆裙布","phhhzzndhsshhpsssdzspnzhhpszhhpszs+chaijingqunxbuq","cjqb",0],["钗头凤","phhhzzndddhpnpzzn+chaitouxfengq","ctf",0],["钗镮","phhhzzndphhhzszsshhszhpzpn+chaihuanx","ch",0]])
+W("钗",[["钗头凤","PHHHZZNDDDHPNPZZN+chaitouxfengq","ctf",4],["钗横鬓乱","PHHHZZNDHSPNHSSHSZHSHPNHSHHHZDPPPDDZPSHSHPNPHSSZHZ+chaihengxbinqluanq","chbl",3],["钗荆裙布","PHHHZZNDHSSHHPSSSDZSPNZHHPSZHHPSZS+chaijingqunxbuq","cjqb",3],["钗镮","PHHHZZNDPHHHZSZSSHHSZHPZPN+chaihuanx","ch",1]])

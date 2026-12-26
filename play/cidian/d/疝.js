@@ -1,1 +1,1 @@
-W("疝",[["疝气","dhpdhszsphhz+shanqqiq","sq",0]])
+W("疝",[["疝气","DHPDHSZSPHHZ+shanqqiq","sq",12]])

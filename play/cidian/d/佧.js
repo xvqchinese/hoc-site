@@ -1,1 +1,1 @@
-W("佧",[["佧佤族","psshhsdpshzzddhzpphphhpn+kavwavzux","kwz",0]])
+W("佧",[["佧佤族","PSSHHSDPSHZZDDHZPPHPHHPN+kavwavzux","kwz",1]])

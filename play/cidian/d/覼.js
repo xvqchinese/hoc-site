@@ -1,1 +1,1 @@
-W("覼",[["覼缕","hpnszspnpnpnpnszhhhpzzzhdphspnzph+luoxlvv","ll",0]])
+W("覼",[["覼缕","HPNSZSPNPNPNPNSZHHHPZZZHDPHSPNZPH+luoxlvv","ll",1]])

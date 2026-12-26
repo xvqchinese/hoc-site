@@ -1,1 +1,1 @@
-W("芯",[["芯片","hssdzddpshz+xinpianq","xp",1031],["芯片型号","hssdzddpshzhhpssshshszhhz+xinpianqxingxhaoq","xpxh",0],["芯片业","hssdzddpshzssdph+xinpianqyeq","xpy",0],["芯片组","hssdzddpshzzzhszhhh+xinpianqzuv","xpz",0],["芯子","hssdzddzsh+xinqziv","xz",0],["芯线","hssdzddzzhhhzpd+xinxianq","xx",0]])
+W("芯",[["芯片","HSSDZDDPSHZ+xinpianq","xp",1031],["芯片组","HSSDZDDPSHZZZHSZHHH+xinpianqzuv","xpz",70],["芯子","HSSDZDDZSH+xinqziv","xz",22],["芯片型号","HSSDZDDPSHZHHPSSSHSHSZHHZ+xinpianqxingxhaoq","xpxh",3],["芯片业","HSSDZDDPSHZSSDPH+xinpianqyeq","xpy",3],["芯线","HSSDZDDZZHHHZPD+xinxianq","xx",2]])

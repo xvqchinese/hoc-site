@@ -1,1 +1,1 @@
-W("赝",[["赝品","hppspsdhhhshszpnszhszhszh+yanqpinv","yp",0],["赝币","hppspsdhhhshszpnpszs+yanqbiq","yb",0],["赝本","hppspsdhhhshszpnhspnh+yanqbenv","yb",0],["赝鼎","hppspsdhhhshszpnszhhhzhpshsz+yanqdingv","yd",0]])
+W("赝",[["赝品","HPPSPSDHHHSHSZPNSZHSZHSZH+yanqpinv","yp",63],["赝鼎","HPPSPSDHHHSHSZPNSZHHHZHPSHSZ+yanqdingv","yd",5],["赝币","HPPSPSDHHHSHSZPNPSZS+yanqbiq","yb",3],["赝本","HPPSPSDHHHSHSZPNHSPNH+yanqbenv","yb",3]])

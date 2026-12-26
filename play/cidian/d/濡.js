@@ -1,1 +1,1 @@
-W("濡",[["濡染","ddhhdzsddddhpszssddhpzhspn+ruxranv","rr",0],["濡湿","ddhhdzsddddhpszssddhszhhssdph+ruxshi","rs",0]])
+W("濡",[["濡染","DDHHDZSDDDDHPSZSSDDHPZHSPN+ruxranv","rr",9],["濡湿","DDHHDZSDDDDHPSZSSDDHSZHHSSDPH+ruxshi","rs",6]])

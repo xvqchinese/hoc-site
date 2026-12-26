@@ -1,1 +1,1 @@
-W("籀",[["籀文","phdphdhshpzdzpszhshdhpn+zhouqwenx","zw",0]])
+W("籀",[["籀文","PHDPHDHSHPZDZPSZHSHDHPN+zhouqwenx","zw",1]])

@@ -1,1 +1,1 @@
-W("馏",[["馏出物","pzzpzdzpszhshzsszsphshpzpp+liuxchuwuq","lcw",0],["馏分油","pzzpzdzpszhshpnzpddhszhsh+liuxfenqyoux","lfy",0],["馏分","pzzpzdzpszhshpnzp+liuxfenq","lf",0],["馏程","pzzpzdzpszhshphspnszhhhsh+liuxchengx","lc",0]])
+W("馏",[["馏分","PZZPZDZPSZHSHPNZP+liuxfenq","lf",42],["馏分油","PZZPZDZPSZHSHPNZPDDHSZHSH+liuxfenqyoux","lfy",9],["馏出物","PZZPZDZPSZHSHZSSZSPHSHPZPP+liuxchuwuq","lcw",8],["馏程","PZZPZDZPSZHSHPHSPNSZHHHSH+liuxchengx","lc",7]])

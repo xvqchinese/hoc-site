@@ -1,1 +1,1 @@
-W("吗",[["吗啡烷","szhzzhszhshhhshhhdppnddzhhpz+mavfeiwanx","mfw",0],["吗啉","szhzzhszhhspnhspn+maalinx","ml",0],["吗啡","szhzzhszhshhhshhh+mavfei","mf",0]])
+W("吗",[["吗啡","SZHZZHSZHSHHHSHHH+mavfei","mf",89],["吗啉","SZHZZHSZHHSPNHSPN+maalinx","ml",7],["吗啡烷","SZHZZHSZHSHHHSHHHDPPNDDZHHPZ+mavfeiwanx","mfw",3]])

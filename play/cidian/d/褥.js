@@ -1,1 +1,1 @@
-W("褥",[["褥单","dzspnhphhzpnhsddpszhhhs+ruqdan","rd",0],["褥套","dzspnhphhzpnhsdhpnhshhhzd+ruqtaoq","rt",0],["褥子","dzspnhphhzpnhsdzsh+ruqzii","rz",0],["褥疮","dzspnhphhzpnhsddhpdhpnzz+ruqchuang","rc",0]])
+W("褥",[["褥子","DZSPNHPHHZPNHSDZSH+ruqzii","rz",60],["褥疮","DZSPNHPHHZPNHSDDHPDHPNZZ+ruqchuang","rc",15],["褥单","DZSPNHPHHZPNHSDDPSZHHHS+ruqdan","rd",6],["褥套","DZSPNHPHHZPNHSDHPNHSHHHZD+ruqtaoq","rt",3]])

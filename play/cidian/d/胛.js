@@ -1,1 +1,1 @@
-W("胛",[["胛骨","pzhhszhhsszzdzszhh+jiavguv","jg",0]])
+W("胛",[["胛骨","PZHHSZHHSSZZDZSZHH+jiavguv","jg",3]])

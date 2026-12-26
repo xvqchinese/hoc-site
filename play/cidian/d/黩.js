@@ -1,1 +1,1 @@
-W("黩",[["黩武穷兵","szdphshhddddhszddhpnhhshshzdddzpnzppshshpn+duxwuvqiongxbing","dwqb",0],["黩武","szdphshhddddhszddhpnhhshshzd+duxwuv","dw",0]])
+W("黩",[["黩武","SZDPHSHHDDDDHSZDDHPNHHSHSHZD+duxwuv","dw",10],["黩武穷兵","SZDPHSHHDDDDHSZDDHPNHHSHSHZDDDZPNZPPSHSHPN+duxwuvqiongxbing","dwqb",3]])

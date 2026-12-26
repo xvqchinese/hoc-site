@@ -1,1 +1,1 @@
-W("纰",[["纰漏","zzhhzpzddhzhphszsdddd+pilouq","pl",0],["纰缪","zzhhzpzzzhzdhzdhpnppp+pimiuq","pm",0]])
+W("纰",[["纰漏","ZZHHZPZDDHZHPHSZSDDDD+pilouq","pl",71],["纰缪","ZZHHZPZZZHZDHZDHPNPPP+pimiuq","pm",17]])

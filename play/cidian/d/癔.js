@@ -1,1 +1,1 @@
-W("癔",[["癔病","dhpdhdhdphszhhdzdddhpdhhszpn+yiqbingq","yb",0],["癔症","dhpdhdhdphszhhdzdddhpdhhshsh+yiqzhengq","yz",0]])
+W("癔",[["癔病","DHPDHDHDPHSZHHDZDDDHPDHHSZPN+yiqbingq","yb",25],["癔症","DHPDHDHDPHSZHHDZDDDHPDHHSHSH+yiqzhengq","yz",9]])

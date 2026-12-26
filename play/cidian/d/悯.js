@@ -1,1 +1,1 @@
-W("悯",[["悯时病俗","ddsdszdhpnszhhhsddhpdhhszpnpspnpnszh+minvshixbingqsux","msbs",0],["悯恤","ddsdszdhpnddspszssh+minvxuq","mx",0],["悯惜","ddsdszdhpnddshsshszhh+minvxi","mx",0]])
+W("悯",[["悯时病俗","DDSDSZDHPNSZHHHSDDHPDHHSZPNPSPNPNSZH+minvshixbingqsux","msbs",3],["悯惜","DDSDSZDHPNDDSHSSHSZHH+minvxi","mx",3],["悯恤","DDSDSZDHPNDDSPSZSSH+minvxuq","mx",1]])

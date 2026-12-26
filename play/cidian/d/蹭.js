@@ -1,1 +1,1 @@
-W("蹭",[["蹭蹬","szhshshdpszsdphszhhszhshshzdppnhszhdph+cengqdengq","cd",0]])
+W("蹭",[["蹭蹬","SZHSHSHDPSZSDPHSZHHSZHSHSHZDPPNHSZHDPH+cengqdengq","cd",16]])

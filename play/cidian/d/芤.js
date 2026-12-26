@@ -1,1 +1,1 @@
-W("芤",[["芤脉","hsszshzpzhhdzzpn+koumaiq","km",0]])
+W("芤",[["芤脉","HSSZSHZPZHHDZZPN+koumaiq","km",2]])

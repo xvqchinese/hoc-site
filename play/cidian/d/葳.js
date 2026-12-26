@@ -1,1 +1,1 @@
-W("葳",[["葳蕤","hsshphzphzpdhsshpzpppnphhsh+weiruix","wr",0]])
+W("葳",[["葳蕤","HSSHPHZPHZPDHSSHPZPPPNPHHSH+weiruix","wr",7]])

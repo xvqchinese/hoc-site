@@ -1,1 +1,1 @@
-W("蚯",[["蚯蚓","szhshdpshshszhshdzhzs+qiuyinv","qy",0]])
+W("蚯",[["蚯蚓","SZHSHDPSHSHSZHSHDZHZS+qiuyinv","qy",407]])

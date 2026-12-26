@@ -1,1 +1,1 @@
-W("渎",[["渎职","ddhhszddhpnhsshhhszhpn+duxzhix","dz",0]])
+W("渎",[["渎职","DDHHSZDDHPNHSSHHHSZHPN+duxzhix","dz",91]])

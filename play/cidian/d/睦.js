@@ -1,1 +1,1 @@
-W("睦",[["睦邻友好","szhhhhshpnhshpndzdzshpznzphzsh+muqlinxyouvhaov","mlyh",0],["睦邻政策","szhhhhshpnhshpndzdzshshshphpnphdphdhszspn+muqlinxzhengqceq","mlzc",0],["睦邻","szhhhhshpnhshpndzdzs+muqlinx","ml",0]])
+W("睦",[["睦邻","SZHHHHSHPNHSHPNDZDZS+muqlinx","ml",144],["睦邻友好","SZHHHHSHPNHSHPNDZDZSHPZNZPHZSH+muqlinxyouvhaov","mlyh",102],["睦邻政策","SZHHHHSHPNHSHPNDZDZSHSHSHPHPNPHDPHDHSZSPN+muqlinxzhengqceq","mlzc",3]])

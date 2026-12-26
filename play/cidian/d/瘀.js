@@ -1,1 +1,1 @@
-W("瘀",[["瘀伤","dhpdhdhzppnddpsphzp+yushang","ys",0],["瘀斑","dhpdhdhzppnddhhshdhpnhhsh+yuban","yb",0],["瘀积","dhpdhdhzppnddphspnszhpn+yuji","yj",0],["瘀脓","dhpdhdhzppnddpzhhdzpzpn+yunongx","yn",0],["瘀血","dhpdhdhzppnddpszssh+yuxueq","yx",0]])
+W("瘀",[["瘀斑","DHPDHDHZPPNDDHHSHDHPNHHSH+yuban","yb",22],["瘀伤","DHPDHDHZPPNDDPSPHZP+yushang","ys",3],["瘀积","DHPDHDHZPPNDDPHSPNSZHPN+yuji","yj",3],["瘀脓","DHPDHDHZPPNDDPZHHDZPZPN+yunongx","yn",3],["瘀血","DHPDHDHZPPNDDPSZSSH+yuxueq","yx",3]])

@@ -1,1 +1,1 @@
-W("倩",[["倩人捉刀","pshhshszhhpnhshszhshpnzp+qianqrenxzhuodao","qrzd",0],["倩女离魂","pshhshszhhzphdhpnzsszzdhhzdpszhhpzzd+qianqnvvlixhunx","qnlh",0],["倩影","pshhshszhhszhhdhszhspnppp+qianqyingv","qy",0]])
+W("倩",[["倩影","PSHHSHSZHHSZHHDHSZHSPNPPP+qianqyingv","qy",42],["倩人捉刀","PSHHSHSZHHPNHSHSZHSHPNZP+qianqrenxzhuodao","qrzd",3],["倩女离魂","PSHHSHSZHHZPHDHPNZSSZZDHHZDPSZHHPZZD+qianqnvvlixhunx","qnlh",3]])

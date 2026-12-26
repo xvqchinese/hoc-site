@@ -1,1 +1,1 @@
-W("豫",[["豫剧","zdzspzszhpzpppnzhphsszhss+yuqjuq","yj",0],["豫章","zdzspzszhpzpppndhdphszhhhs+yuqzhang","yz",0]])
+W("豫",[["豫剧","ZDZSPZSZHPZPPPNZHPHSSZHSS+yuqjuq","yj",72],["豫章","ZDZSPZSZHPZPPPNDHDPHSZHHHS+yuqzhang","yz",30]])

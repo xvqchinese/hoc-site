@@ -1,1 +1,1 @@
-W("尻",[["尻舆神马","zhppzpshhhzhszhhhpndzsdszhhszzh+kaoyuxshenxmav","kysm",0],["尻轮神马","zhppzhzshpnpzdzsdszhhszzh+kaolunxshenxmav","klsm",0],["尻子","zhppzzsh+kaozii","kz",0]])
+W("尻",[["尻舆神马","ZHPPZPSHHHZHSZHHHPNDZSDSZHHSZZH+kaoyuxshenxmav","kysm",3],["尻轮神马","ZHPPZHZSHPNPZDZSDSZHHSZZH+kaolunxshenxmav","klsm",3],["尻子","ZHPPZZSH+kaozii","kz",1]])

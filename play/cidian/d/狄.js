@@ -1,1 +1,1 @@
-W("狄",[["狄克推多","pzpdppnhsszhpzhshpsdhhhshpzdpzd+dixkeqtuiduo","dktd",0]])
+W("狄",[["狄克推多","PZPDPPNHSSZHPZHSHPSDHHHSHPZDPZD+dixkeqtuiduo","dktd",1]])

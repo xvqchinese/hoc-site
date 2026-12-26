@@ -1,1 +1,1 @@
-W("鲇",[["鲇鱼上竹","pzszhshhshszhpzszhshhshhphsphs+nianxyuxshangqzhux","nysz",0],["鲇鱼上竿","pzszhshhshszhpzszhshhshhphdphdhhs+nianxyuxshangqgan","nysg",0]])
+W("鲇",[["鲇鱼上竹","PZSZHSHHSHSZHPZSZHSHHSHHPHSPHS+nianxyuxshangqzhux","nysz",3],["鲇鱼上竿","PZSZHSHHSHSZHPZSZHSHHSHHPHDPHDHHS+nianxyuxshangqgan","nysg",3]])

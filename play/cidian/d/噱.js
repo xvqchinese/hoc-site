@@ -1,1 +1,1 @@
-W("噱",[["噱头","szhshzphzhpzpppnddhpn+xuextouu","xt",0]])
+W("噱",[["噱头","SZHSHZPHZHPZPPPNDDHPN+xuextouu","xt",50]])

@@ -1,10 +1,11 @@
+@font-face{font-family:"HZXS";src:url("font/hoc.ttf") format("truetype");font-weight:400;font-display:swap}
 
 :root{
   --paper:#FBFAF7; --paper2:#F3F0E8; --paper3:#EAE5DA;
   --ink:#191714; --ink2:#4C463D; --muted:#8B8478;
   --line:#DED8CB; --red:#B23A2F; --red-soft:#F3E3DF;
-  --serif:"Noto Serif SC","Songti SC","STSong",serif;
-  --sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"HZXS","Noto Serif SC","Songti SC","STSong",serif;
+  --sans:"HZXS","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -202,6 +203,13 @@ footer a:hover{color:#fff}
 .hwctl{margin-top:14px}
 @media(max-width:720px){.hwbox{width:180px;height:180px}}
 
+/* 返回条：所有内页通用 */
+.backbar{max-width:1120px;margin:0 auto;padding:14px 24px 0}
+.backbar a{display:inline-flex;align-items:center;gap:6px;color:#555;font-size:14px;text-decoration:none;
+  border:1px solid #e6e6e6;border-radius:999px;padding:5px 14px;background:#fff}
+.backbar a:hover{color:#b3261e;border-color:#f0c9c3}
+@media (max-width:640px){.backbar{padding:10px 14px 0}}
+
 /* ==== 网页版补充 ==== */
 .langsw{display:flex;margin-left:14px;border:1px solid var(--line);align-self:center}
 .langsw a{font-size:11px;padding:5px 8px;color:var(--muted);cursor:pointer;letter-spacing:.06em}
@@ -336,7 +344,7 @@ footer a:hover{color:#fff}
 .modesw{display:flex;border:1px solid var(--line)}
 .modesw a{font-size:12px;padding:6px 14px;cursor:pointer;color:var(--muted);letter-spacing:.04em}
 .modesw a+a{border-left:1px solid var(--line)}
-.modesw a.on{background:var(--ink);color:#fff}
+.modesw a.on{font-weight:700;box-shadow:0 0 0 2px #c0392b inset;background:var(--ink);color:#fff}
 .imehint{margin:8px 0 0}
 .keys.bs{display:none;max-width:620px;grid-template-columns:repeat(6,1fr)}
 .key.bmk{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 0}

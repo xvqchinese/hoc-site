@@ -1,1 +1,1 @@
-W("筵",[["筵上","phdphdpshzzdshh+yanxshangq","ys",0],["筵几","phdphdpshzzdpz+yanxjiv","yj",0],["筵宴","phdphdpshzzdddzszhhzph+yanxyanq","yy",0],["筵席","phdphdpshzzddhphsshszs+yanxxix","yx",0]])
+W("筵",[["筵席","PHDPHDPSHZZNDHPHSSHSZS+yanxxix","yx",355],["筵宴","PHDPHDPSHZZNDDZSZHHZPH+yanxyanq","yy",116],["筵上","PHDPHDPSHZZNSHH+yanxshangq","ys",3],["筵几","PHDPHDPSHZZNPZ+yanxjiv","yj",3]])

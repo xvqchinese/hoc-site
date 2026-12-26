@@ -1,1 +1,1 @@
-W("喀",[["喀期特","szhddzpznszhhsshhhpnpzhhphshhshhsd+kaqiteq","kqt",0],["喀秋莎","szhddzpznszhphspndppnhssddhspnp+kaqiusha","kqs",0],["喀吧","szhddzpznszhszhzshz+kaba","kb",0],["喀哒","szhddzpznszhszhhpndzn+kadax","kd",0],["喀嚓","szhddzpznszhszhddzpzddznhhspn+kacha","kc",0]])
+W("喀",[["喀嚓","SZHDDZPZNSZHSZHDDZPZDDZNHHSPN+kacha","kc",64],["喀秋莎","SZHDDZPZNSZHPHSPNDPPNHSSDDHSPNP+kaqiusha","kqs",16],["喀吧","SZHDDZPZNSZHSZHZSHZ+kaba","kb",6],["喀期特","SZHDDZPZNSZHHSSHHHPNPZHHPHSHHSHHSD+kaqiteq","kqt",1],["喀哒","SZHDDZPZNSZHSZHHPNDZN+kadax","kd",1]])

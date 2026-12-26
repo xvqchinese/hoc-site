@@ -1,1 +1,1 @@
-W("腧",[["腧穴","pzhhpnhszhhssddzpn+shuqxuex","sx",0]])
+W("腧",[["腧穴","PZHHPNHSZHHSSDDZPN+shuqxuex","sx",174]])

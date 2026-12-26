@@ -1,1 +1,1 @@
-W("疫",[["疫情","dhpdhpzznddshhshszhh+yiqqingx","yq",0],["疫疬","dhpdhpzzndhpdhhpzp+yiqliq","yl",0],["疫病","dhpdhpzzndhpdhhszpn+yiqbingq","yb",0],["疫苗","dhpdhpzznhssszhsh+yiqmiaox","ym",0]])
+W("疫",[["疫苗","DHPDHPZZNHSSSZHSH+yiqmiaox","ym",373],["疫情","DHPDHPZZNDDSHHSHSZHH+yiqqingx","yq",204],["疫病","DHPDHPZZNDHPDHHSZPN+yiqbingq","yb",53],["疫疬","DHPDHPZZNDHPDHHPZP+yiqliq","yl",1]])

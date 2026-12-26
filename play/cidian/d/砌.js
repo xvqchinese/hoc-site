@@ -1,1 +1,1 @@
-W("砌",[["砌红堆绿","hpszhhzzpzzhhshhshpsdhhhshzzhzhhsdhpn+qiqhongxduilvq","qhdl",0],["砌词捏控","hpszhhzzpdzzhszhhshszhhhshhshddzpnhsh+qiqcixniekongq","qcnk",0]])
+W("砌",[["砌红堆绿","HPSZHHZZPZZHHSHHSHPSDHHHSHZZHZHHSDHPN+qiqhongxduilvq","qhdl",3],["砌词捏控","HPSZHHZZPDZZHSZHHSHSZHHHSHHSHDDZPNHSH+qiqcixniekongq","qcnk",3]])

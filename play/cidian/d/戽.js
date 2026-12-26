@@ -1,1 +1,1 @@
-W("戽",[["戽斗","dzhpddhsddhs+huqdouv","hd",0]])
+W("戽",[["戽斗","DZHPDDHSDDHS+huqdouv","hd",1]])

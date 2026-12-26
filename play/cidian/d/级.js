@@ -1,1 +1,1 @@
-W("级",[["级别","zzhpznszhzpss+jixbiex","jb",1161],["级任","zzhpznpsphsh+jixrenq","jr",0],["级差","zzhpzndphhhphsh+jixchaq","jc",0],["级数","zzhpzndphspnzphphpn+jixshuq","js",0]])
+W("级",[["级别","ZZHPZNSZHZPSS+jixbiex","jb",1161],["级差","ZZHPZNDPHHHPHSH+jixchaq","jc",447],["级数","ZZHPZNDPHSPNZPHPHPN+jixshuq","js",267],["级任","ZZHPZNPSPHSH+jixrenq","jr",3]])

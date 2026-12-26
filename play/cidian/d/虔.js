@@ -1,1 +1,1 @@
-W("虔",[["虔婆","shzphzdhpnddhzpsznzph+qianxpox","qp",0],["虔心","shzphzdhpndzdd+qianxxin","qx",0],["虔敬","shzphzdhpnhsspzszhphpn+qianxjingq","qj",0],["虔诚","shzphzdhpndzhpzzpd+qianxchengx","qc",0]])
+W("虔",[["虔诚","SHZPHZDHPNDZHPZZPD+qianxchengx","qc",419],["虔敬","SHZPHZDHPNHSSPZSZHPHPN+qianxjingq","qj",65],["虔婆","SHZPHZDHPNDDHZPSZNZPH+qianxpox","qp",27],["虔心","SHZPHZDHPNDZDD+qianxxin","qx",3]])

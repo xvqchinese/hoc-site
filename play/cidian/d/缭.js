@@ -1,1 +1,1 @@
-W("缭",[["缭乱","zzhhpndpszhhspnphsszhz+liaoxluanq","ll",0],["缭绕","zzhhpndpszhhspnzzhhzphpz+liaoxraoq","lr",0]])
+W("缭",[["缭绕","ZZHHPNDPSZHHSPNZZHHZPHPZ+liaoxraoq","lr",196],["缭乱","ZZHHPNDPSZHHSPNPHSSZHZ+liaoxluanq","ll",12]])

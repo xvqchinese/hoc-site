@@ -1,1 +1,1 @@
-W("翌",[["翌日","zdhzdhdhdphszhh+yiqriq","yr",0]])
+W("翌",[["翌日","ZDHZDHDHDPHSZHH+yiqriq","yr",54]])

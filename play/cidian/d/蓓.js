@@ -1,1 +1,1 @@
-W("蓓",[["蓓尔","hsspsdhdphszhpzspn+beiqerv","be",0],["蓓蕾","hsspsdhdphszhhsshdzsddddszhsh+beiqleiv","bl",0]])
+W("蓓",[["蓓蕾","HSSPSDHDPHSZHHSSHDZSDDDDSZHSH+beiqleiv","bl",21],["蓓尔","HSSPSDHDPHSZHPZSPN+beiqerv","be",2]])

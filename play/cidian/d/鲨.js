@@ -1,1 +1,1 @@
-W("鲨",[["鲨肝醇","ddhspnppzszhshhpzhhhhshszpzhhdhszhzsh+shaganchunx","sgc",0],["鲨鱼肉","ddhspnppzszhshhpzszhshhszpnpn+shayuxrouq","syr",0],["鲨烯","ddhspnppzszhshhdppnpnhpszs+shaxi","sx",0],["鲨鱼","ddhspnppzszhshhpzszhshh+shayux","sy",0]])
+W("鲨",[["鲨鱼","DDHSPNPPZSZHSHHPZSZHSHH+shayux","sy",387],["鲨烯","DDHSPNPPZSZHSHHDPPNPNHPSZS+shaxi","sx",9],["鲨肝醇","DDHSPNPPZSZHSHHPZHHHHSHSZPZHHDHSZHZSH+shaganchunx","sgc",3],["鲨鱼肉","DDHSPNPPZSZHSHHPZSZHSHHSZPNPN+shayuxrouq","syr",3]])

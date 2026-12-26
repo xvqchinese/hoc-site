@@ -1,1 +1,1 @@
-W("诎",[["诎寸信尺","dzzsszshsdpsdhhhszhzhpn+qucunqxinqchiv","qcxc",0]])
+W("诎",[["诎寸信尺","DZZSSZSHSDPSDHHHSZHZHPN+qucunqxinqchiv","qcxc",3]])

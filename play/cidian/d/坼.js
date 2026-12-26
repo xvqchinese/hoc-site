@@ -1,1 +1,1 @@
-W("坼",[["坼裂","hshpphsdhpzdssdhpzpn+cheqlieq","cl",0]])
+W("坼",[["坼裂","HSHPPHSDHPZDSSDHPZPN+cheqlieq","cl",1]])

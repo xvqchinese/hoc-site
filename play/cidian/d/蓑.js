@@ -1,1 +1,1 @@
-W("蓑",[["蓑草","hssdhszhhpzpnhssszhhhs+suocaov","sc",0],["蓑衣","hssdhszhhpzpndhpzpn+suoyi","sy",0]])
+W("蓑",[["蓑衣","HSSDHSZHHPZPNDHPZPN+suoyi","sy",64],["蓑草","HSSDHSZHHPZPNHSSSZHHHS+suocaov","sc",3]])

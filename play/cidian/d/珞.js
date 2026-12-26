@@ -1,1 +1,1 @@
-W("珞",[["珞巴族","hhshpznszhzshzdhzpphphhpn+luoqbazux","lbz",0],["珞珈山","hhshpznszhhhshzpszhszs+luoqjiashan","ljs",0],["珞巴","hhshpznszhzshz+luoqba","lb",0],["珞狮","hhshpznszhpzpsphszs+luoqshi","ls",0],["珞珈","hhshpznszhhhshzpszh+luoqjia","lj",0]])
+W("珞",[["珞狮","HHSHPZNSZHPZPSPHSZS+luoqshi","ls",768],["珞珈","HHSHPZNSZHHHSHZPSZH+luoqjia","lj",256],["珞巴族","HHSHPZNSZHZSHZDHZPPHPHHPN+luoqbazux","lbz",37],["珞巴","HHSHPZNSZHZSHZ+luoqba","lb",14],["珞珈山","HHSHPZNSZHHHSHZPSZHSZS+luoqjiashan","ljs",3]])

@@ -1,1 +1,1 @@
-W("捋",[["捋袖揎拳","hshpddphsddzspnszhshhshddzhszhhhdphhpnphhs+luoxiuqxuanquanx","lxxq",0],["捋胳膊","hshpddphsdpzhhpznszhpzhhhszhhsdhsd+lvvgebox","lgb",0],["捋虎须","hshpddphsdshzphzpzppphpszpn+luohuvxu","lhx",0]])
+W("捋",[["捋虎须","HSHPDDPHSDSHZPHZPZPPPHPSZPN+luohuvxu","lhx",10],["捋袖揎拳","HSHPDDPHSDDZSPNSZHSHHSHDDZHSZHHHDPHHPNPHHS+luoxiuqxuanquanx","lxxq",3],["捋胳膊","HSHPDDPHSDPZHHPZNSZHPZHHHSZHHSDHSD+lvvgebox","lgb",3]])

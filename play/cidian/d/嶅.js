@@ -1,1 +1,1 @@
-W("嶅",[["嶅阳","hhshzpphpnszszsszhh+aoxyangx","ay",0]])
+W("嶅",[["嶅阳","HHSHZPPHPNSZSZSSZHH+aoxyangx","ay",1]])

@@ -1,1 +1,1 @@
-W("陀",[["陀螺","zsddzpzszhshdszhshzzdspn+tuoxluox","tl",0]])
+W("陀",[["陀螺","ZSDDZPZSZHSHDSZHSHZZDSPN+tuoxluox","tl",202]])

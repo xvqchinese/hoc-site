@@ -1,1 +1,1 @@
-W("鬣",[["鬣狗","hshhhzdpppzzzszpnhzddzddzpzppzszh+lieqgouv","lg",0],["鬣羚","hshhhzdpppzzzszpnhzddzddzdphhhppndzd+lieqlingx","ll",0],["鬣蜥","hshhhzdpppzzzszpnhzddzddzszhshdhspnpphs+lieqxi","lx",0],["鬣鬃","hshhhzdpppzzzszpnhzddzddzhshhhzdpppddzhhspn+lieqzong","lz",0]])
+W("鬣",[["鬣狗","HSHHHZDPPPZZZSZPNHZDDZDDZPZPPZSZH+lieqgouv","lg",48],["鬣羚","HSHHHZDPPPZZZSZPNHZDDZDDZDPHHHPPNDZD+lieqlingx","ll",13],["鬣蜥","HSHHHZDPPPZZZSZPNHZDDZDDZSZHSHDHSPNPPHS+lieqxi","lx",3],["鬣鬃","HSHHHZDPPPZZZSZPNHZDDZDDZHSHHHZDPPPDDZHHSPN+lieqzong","lz",3]])

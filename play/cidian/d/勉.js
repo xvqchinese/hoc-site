@@ -1,1 +1,1 @@
-W("勉",[["勉强","pzszhpzzpzhzszhszhshd+mianvqiangv","mq",1486],["勉为其难","pzszhpzzpdpzdhsshhhpnznpsdhhhsh+mianvweixqixnanx","mwqn",0],["勉为","pzszhpzzpdpzd+mianvweiq","mw",0],["勉力","pzszhpzzpzp+mianvliq","ml",0],["勉励","pzszhpzzphphzpzp+mianvliq","ml",0]])
+W("勉",[["勉强","PZSZHPZZPZHZSZHSZHSHD+mianvqiangv","mq",1486],["勉励","PZSZHPZZPHPHZPZP+mianvliq","ml",136],["勉力","PZSZHPZZPZP+mianvliq","ml",100],["勉为其难","PZSZHPZZPDPZDHSSHHHPNZNPSDHHHSH+mianvweixqixnanx","mwqn",83],["勉为","PZSZHPZZPDPZD+mianvweiq","mw",3]])

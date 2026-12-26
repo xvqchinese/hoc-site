@@ -1,1 +1,1 @@
-W("祟",[["祟高","zsszshhspndhszhszszh+suiqgao","sg",0]])
+W("祟",[["祟高","ZSSZSHHSPNDHSZHSZSZH+suiqgao","sg",3]])

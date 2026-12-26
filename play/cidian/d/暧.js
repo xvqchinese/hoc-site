@@ -1,1 +1,1 @@
-W("暧",[["暧昧不明","szhhpddpdzhpznszhhhhspnhpsnszhhpzhh+aiqmeiqbuqmingx","ambm",0],["暧昧之情","szhhpddpdzhpznszhhhhspndznddshhshszhh+aiqmeiqzhiqingx","amzq",0]])
+W("暧",[["暧昧不明","SZHHPDDPDZHPZNSZHHHHSPNHPSNSZHHPZHH+aiqmeiqbuqmingx","ambm",3],["暧昧之情","SZHHPDDPDZHPZNSZHHHHSPNDZNDDSHHSHSZHH+aiqmeiqzhiqingx","amzq",3]])

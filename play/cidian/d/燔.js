@@ -1,1 +1,1 @@
-W("燔",[["燔书坑儒","dppnpdphspnszhshzzsdhshdhpzpshdzsddddhpszss+fanxshukengrux","fskr",0],["燔书阬儒","dppnpdphspnszhshzzsdzsdhpzpshdzsddddhpszss+fanxshukengrux","fskr",0]])
+W("燔",[["燔书坑儒","DPPNPDPHSPNSZHSHZZSDHSHDHPZPSHDZSDDDDHPSZSS+fanxshukengrux","fskr",3],["燔书阬儒","DPPNPDPHSPNSZHSHZZSDZSDHPZPSHDZSDDDDHPSZSS+fanxshukengrux","fskr",3]])

@@ -1,1 +1,1 @@
-W("卜",[["卜夜卜昼","sddhpspzdnsdzhpnszhhh+buvyeqbuvzhouq","bybz",0],["卜昼卜夜","sdzhpnszhhhsddhpspzdn+buvzhouqbuvyeq","bzby",0],["卜居","sdzhphsszh+buvju","bj",0],["卜筮","sdphdphdhspnpnh+buvshiq","bs",0],["卜课","sddzszhhhspn+bookeq","bk",0],["卜辞","sdphsszhdhdphhs+buvcix","bc",0]])
+W("卜",[["卜辞","SDPHSSZHDHDPHHS+buvcix","bc",112],["卜筮","SDPHDPHDHSPNPNH+buvshiq","bs",39],["卜居","SDZHPHSSZH+buvju","bj",4],["卜夜卜昼","SDDHPSPZDNSDZHPNSZHHH+buvyeqbuvzhouq","bybz",3],["卜昼卜夜","SDZHPNSZHHHSDDHPSPZDN+buvzhouqbuvyeq","bzby",3],["卜课","SDDZSZHHHSPN+bookeq","bk",1]])

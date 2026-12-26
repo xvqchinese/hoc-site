@@ -1,1 +1,1 @@
-W("眺",[["眺望","szhhhpdhzpndhzpzhhhhsh+tiaoqwangq","tw",0]])
+W("眺",[["眺望","SZHHHPDHZPNDHZPZHHHHSH+tiaoqwangq","tw",225]])

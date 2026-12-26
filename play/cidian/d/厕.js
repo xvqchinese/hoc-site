@@ -1,1 +1,1 @@
-W("厕",[["厕所","hpszpnssppzhpphs+ceqsuov","cs",906],["厕足其间","hpszpnssszhshpnhsshhhpndszszhh+ceqzuxqixjian","czqj",0],["厕身其间","hpszpnsspszhhhphsshhhpndszszhh+ceqshenqixjian","csqj",0],["厕足","hpszpnssszhshpn+ceqzux","cz",0],["厕身","hpszpnsspszhhhp+ceqshen","cs",0]])
+W("厕",[["厕所","HPSZPNSSPPZHPPHS+ceqsuov","cs",906],["厕足其间","HPSZPNSSSZHSHPNHSSHHHPNDSZSZHH+ceqzuxqixjian","czqj",3],["厕身其间","HPSZPNSSPSZHHHPHSSHHHPNDSZSZHH+ceqshenqixjian","csqj",3],["厕身","HPSZPNSSPSZHHHP+ceqshen","cs",3],["厕足","HPSZPNSSSZHSHPN+ceqzux","cz",1]])

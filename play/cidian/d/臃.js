@@ -1,1 +1,1 @@
-W("臃",[["臃肿","pzhhdhzzppsdhhhshpzhhszhs+yongzhongv","yz",0]])
+W("臃",[["臃肿","PZHHDHZZPPSDHHHSHPZHHSZHS+yongzhongv","yz",105]])

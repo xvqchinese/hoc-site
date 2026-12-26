@@ -1,1 +1,1 @@
-W("殖",[["殖民地","hpzdhsszhhhhzhzhzhshzsz+zhixminxdiq","zmd",1600],["殖民","hpzdhsszhhhhzhzhz+zhixminx","zm",1002],["殖民主义","hpzdhsszhhhhzhzhzdhhshdpn+zhixminxzhuvyiq","zmzy",0]])
+W("殖",[["殖民地","HPZDHSSZHHHHZHZHZHSHZSZ+zhixminxdiq","zmd",1600],["殖民","HPZDHSSZHHHHZHZHZ+zhixminx","zm",1002],["殖民主义","HPZDHSSZHHHHZHZHZDHHSHDPN+zhixminxzhuvyiq","zmzy",307]])

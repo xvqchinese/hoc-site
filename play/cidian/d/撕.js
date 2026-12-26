@@ -1,1 +1,1 @@
-W("撕",[["撕扯","hshhsshhhpnpphshshshsh+sichev","sc",0],["撕毁","hshhsshhhpnpphspshzhhhshpzzn+sihuiv","sh",0],["撕票","hshhsshhhpnpphshszsshhhspn+sipiaoq","sp",0]])
+W("撕",[["撕毁","HSHHSSHHHPNPPHSPSHZHHHSHPZZN+sihuiv","sh",178],["撕扯","HSHHSSHHHPNPPHSHSHSHSH+sichev","sc",62],["撕票","HSHHSSHHHPNPPHSHSZSSHHHSPN+sipiaoq","sp",11]])

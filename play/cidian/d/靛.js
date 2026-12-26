@@ -1,1 +1,1 @@
-W("靛",[["靛颏儿","hhshszhhddzhshpndhzppdhpszpnpz+dianqkeerx","dke",0],["靛紫","hhshszhhddzhshpnshshpzzzdspn+dianqziv","dz",0],["靛蓝","hhshszhhddzhshpnhssssphdszssh+dianqlanx","dl",0],["靛青","hhshszhhddzhshpnhhshszhh+dianqqing","dq",0]])
+W("靛",[["靛蓝","HHSHSZHHDDZHSHPNHSSSSPHDSZSSH+dianqlanx","dl",45],["靛青","HHSHSZHHDDZHSHPNHHSHSZHH+dianqqing","dq",9],["靛紫","HHSHSZHHDDZHSHPNSHSHPZZZDSPN+dianqziv","dz",3],["靛颏儿","HHSHSZHHDDZHSHPNDHZPPDHPSZPNPZ+dianqkeerx","dke",1]])

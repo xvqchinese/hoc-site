@@ -1,1 +1,1 @@
-W("桴",[["桴鼓相应","hspnpddpzshhshszhdphhsznhspnszhhhdhpddph+fuxguvxiangyingq","fgxy",0],["桴子","hspnpddpzshzsh+fuxzii","fz",0]])
+W("桴",[["桴鼓相应","HSPNPDDPZSHHSHSZHDPHHSZNHSPNSZHHHDHPDDPH+fuxguvxiangyingq","fgxy",3],["桴子","HSPNPDDPZSHZSH+fuxzii","fz",1]])

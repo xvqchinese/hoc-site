@@ -1,1 +1,1 @@
-W("揖",[["揖让","hshszhhsshhhdzshh+yirangq","yr",0],["揖盗开门","hshszhhsshhhdhpzpnszsshhhpsdsz+yidaoqkaimenx","ydkm",0]])
+W("揖",[["揖让","HSHSZHHSSHHHDZSHH+yirangq","yr",10],["揖盗开门","HSHSZHHSSHHHDHPZPNSZSSHHHPSDSZ+yidaoqkaimenx","ydkm",3]])

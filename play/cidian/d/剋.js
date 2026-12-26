@@ -1,1 +1,1 @@
-W("剋",[["剋架","hsszhpzsszpszhhspn+keqjiaq","kj",0]])
+W("剋",[["剋架","HSSZHPZSSZPSZHHSPN+keqjiaq","kj",1]])

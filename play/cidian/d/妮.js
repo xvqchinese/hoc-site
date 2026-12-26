@@ -1,1 +1,1 @@
-W("妮",[["妮维雅","zphzhppzzzhpsdhhhshhzsppsdhhhsh+niweixyav","nwy",0],["妮丝","zphzhppzzzzzh+nisi","ns",0],["妮克","zphzhppzhsszhpz+nikeq","nk",0],["妮可","zphzhppzhszhs+nikev","nk",0],["妮子","zphzhppzzsh+nizii","nz",0],["妮斯","zphzhppzhsshhhpnpphs+nisi","ns",0]])
+W("妮",[["妮子","ZPHZHPPZZSH+nizii","nz",34],["妮可","ZPHZHPPZHSZHS+nikev","nk",9],["妮丝","ZPHZHPPZZZZZH+nisi","ns",4],["妮克","ZPHZHPPZHSSZHPZ+nikeq","nk",4],["妮维雅","ZPHZHPPZZZHPSDHHHSHHZSPPSDHHHSH+niweixyav","nwy",3],["妮斯","ZPHZHPPZHSSHHHPNPPHS+nisi","ns",2]])

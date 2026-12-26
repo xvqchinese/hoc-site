@@ -1,1 +1,1 @@
-W("哌",[["哌嗪二酮","szhpppzpnszhhhhpnphspnhhhszpzhhszhszh+paiqqinxerqtongx","pqet",0],["哌啶","szhpppzpnszhddzhshpn+paiqdingq","pd",0],["哌嗪","szhpppzpnszhhhhpnphspn+paiqqinx","pq",0]])
+W("哌",[["哌啶","SZHPPPZPNSZHDDZHSHPN+paiqdingq","pd",10],["哌嗪","SZHPPPZPNSZHHHHPNPHSPN+paiqqinx","pq",5],["哌嗪二酮","SZHPPPZPNSZHHHHPNPHSPNHHHSZPZHHSZHSZH+paiqqinxerqtongx","pqet",3]])

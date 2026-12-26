@@ -1,1 +1,1 @@
-W("疰",[["疰夏","dhpnhdhhshhpszhhhpzn+zhuqxiaq","zx",0]])
+W("疰",[["疰夏","DHPNHDHHSHHPSZHHHPZN+zhuqxiaq","zx",6]])

@@ -1,1 +1,1 @@
-W("矗",[["矗力","hsszhhhhhsszhhhhhsszhhhhzp+chuqliq","cl",0],["矗立","hsszhhhhhsszhhhhhsszhhhhdhdph+chuqliq","cl",0],["矗起","hsszhhhhhsszhhhhhsszhhhhhshshpnzhz+chuqqiv","cq",0]])
+W("矗",[["矗立","HSSZHHHHHSSZHHHHHSSZHHHHDHDPH+chuqliq","cl",359],["矗力","HSSZHHHHHSSZHHHHHSSZHHHHZP+chuqliq","cl",3],["矗起","HSSZHHHHHSSZHHHHHSSZHHHHHSHSHPNZHZ+chuqqiv","cq",2]])

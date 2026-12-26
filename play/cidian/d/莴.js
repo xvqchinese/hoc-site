@@ -1,1 +1,1 @@
-W("莴",[["莴笋","hssszhszpnphdphdzhhp+wosunv","ws",0],["莴苣","hssszhszpnhsshzhz+wojuq","wj",0]])
+W("莴",[["莴苣","HSSSZHSZPNHSSHZHZ+wojuq","wj",36],["莴笋","HSSSZHSZPNPHDPHDZHHP+wosunv","ws",13]])

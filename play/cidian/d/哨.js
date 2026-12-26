@@ -1,1 +1,1 @@
-W("哨",[["哨位","szhsdpszhhpsdhdph+shaoqweiq","sw",0],["哨兵","szhsdpszhhpshshpn+shaoqbing","sb",0],["哨卡","szhsdpszhhshhsd+shaoqqiav","sq",0],["哨子","szhsdpszhhzsh+shaoqzii","sz",0],["哨所","szhsdpszhhppzhpphs+shaoqsuov","ss",0]])
+W("哨",[["哨兵","SZHSDPSZHHPSHSHPN+shaoqbing","sb",284],["哨子","SZHSDPSZHHZSH+shaoqzii","sz",63],["哨所","SZHSDPSZHHPPZHPPHS+shaoqsuov","ss",57],["哨位","SZHSDPSZHHPSDHDPH+shaoqweiq","sw",21],["哨卡","SZHSDPSZHHSHHSD+shaoqqiav","sq",19]])

@@ -1,1 +1,1 @@
-W("喋",[["喋喋不休","szhhsshzhspnszhhsshzhspnhpsnpshspn+diexdiexbuqxiu","ddbx",0],["喋喋","szhhsshzhspnszhhsshzhspn+diexdiex","dd",0],["喋血","szhhsshzhspnpszssh+diexxueq","dx",0]])
+W("喋",[["喋喋不休","SZHHSSHZHSPNSZHHSSHZHSPNHPSNPSHSPN+diexdiexbuqxiu","ddbx",78],["喋血","SZHHSSHZHSPNPSZSSH+diexxueq","dx",19],["喋喋","SZHHSSHZHSPNSZHHSSHZHSPN+diexdiex","dd",3]])

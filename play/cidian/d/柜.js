@@ -1,1 +1,1 @@
-W("柜",[["柜上","hspnhzhzshh+guiqshangq","gs",0],["柜台","hspnhzhzzdszh+guiqtaix","gt",0],["柜子","hspnhzhzzsh+guiqzii","gz",0],["柜房","hspnhzhzdzhpdhzp+guiqfangx","gf",0],["柜柳","hspnhzhzhspnpzpzs+guiqliuv","gl",0],["柜橱","hspnhzhzhspnhphszhdphhsd+guiqchux","gc",0]])
+W("柜",[["柜台","HSPNHZHZZDSZH+guiqtaix","gt",373],["柜子","HSPNHZHZZSH+guiqzii","gz",205],["柜上","HSPNHZHZSHH+guiqshangq","gs",3],["柜房","HSPNHZHZDZHPDHZP+guiqfangx","gf",3],["柜橱","HSPNHZHZHSPNHPHSZHDPHHSD+guiqchux","gc",3],["柜柳","HSPNHZHZHSPNPZPZS+guiqliuv","gl",1]])

@@ -1,1 +1,1 @@
-W("粱",[["粱山","ddhzpdddphspnszs+liangxshan","ls",0],["粱肉","ddhzpdddphspnszpnpn+liangxrouq","lr",0]])
+W("粱",[["粱山","DDHZPDDDPHSPNSZS+liangxshan","ls",3],["粱肉","DDHZPDDDPHSPNSZPNPN+liangxrouq","lr",3]])

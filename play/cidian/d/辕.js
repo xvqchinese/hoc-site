@@ -1,1 +1,1 @@
-W("辕",[["辕子","hzshhshszhpzpnzsh+yuanxzii","yz",0],["辕门","hzshhshszhpzpndsz+yuanxmenx","ym",0],["辕马","hzshhshszhpzpnzzh+yuanxmav","ym",0],["辕骡","hzshhshszhpzpnzzhszhshzzdspn+yuanxluox","yl",0]])
+W("辕",[["辕门","HZSHHSHSZHPZPNDSZ+yuanxmenx","ym",169],["辕马","HZSHHSHSZHPZPNZZH+yuanxmav","ym",4],["辕子","HZSHHSHSZHPZPNZSH+yuanxzii","yz",1],["辕骡","HZSHHSHSZHPZPNZZHSZHSHZZDSPN+yuanxluox","yl",1]])

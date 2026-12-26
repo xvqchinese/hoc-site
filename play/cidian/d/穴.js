@@ -1,1 +1,1 @@
-W("穴",[["穴道","ddzpndphpszhhhdzn+xuexdaoq","xd",1500],["穴居野处","ddzpnzhphsszhszhhshhzdzspznsd+xuexjuyevchuv","xjyc",0],["穴位","ddzpnpsdhdph+xuexweiq","xw",0],["穴头","ddzpnddhpn+xuextoux","xt",0],["穴播","ddzpnhshpdphspnszhsh+xuexbo","xb",0],["穴施","ddzpndhzpphzsz+xuexshi","xs",0]])
+W("穴",[["穴道","DDZPNDPHPSZHHHDZN+xuexdaoq","xd",1500],["穴位","DDZPNPSDHDPH+xuexweiq","xw",216],["穴施","DDZPNDHZPPHZSZ+xuexshi","xs",5],["穴播","DDZPNHSHPDPHSPNSZHSH+xuexbo","xb",3],["穴居野处","DDZPNZHPHSSZHSZHHSHHZDZSPZNSD+xuexjuyevchuv","xjyc",2],["穴头","DDZPNDDHPN+xuextoux","xt",2]])

@@ -1,1 +1,1 @@
-W("懈",[["懈怠","ddspzpzhhszpphhszdszhdzdd+xieqdaiq","xd",0],["懈惰","ddspzpzhhszpphhsddshphshszhh+xieqduoq","xd",0],["懈慢","ddspzpzhhszpphhsddsszhhszsshzn+xieqmanq","xm",0],["懈气","ddspzpzhhszpphhsphhz+xieqqiq","xq",0]])
+W("懈",[["懈怠","DDSPZPZHHSZPPHHSZDSZHDZDD+xieqdaiq","xd",111],["懈惰","DDSPZPZHHSZPPHHSDDSHPHSHSZHH+xieqduoq","xd",3],["懈慢","DDSPZPZHHSZPPHHSDDSSZHHSZSSHZN+xieqmanq","xm",3],["懈气","DDSPZPZHHSZPPHHSPHHZ+xieqqiq","xq",3]])

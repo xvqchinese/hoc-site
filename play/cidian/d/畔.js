@@ -1,1 +1,1 @@
-W("畔",[["畔湖湾","szhshdphhsddhhsszhpzhhddhdhsspnzhz+panqhuxwan","phw",0]])
+W("畔",[["畔湖湾","SZHSHDPHHSDDHHSSZHPZHHDDHDHSSPNZHZ+panqhuxwan","phw",1]])

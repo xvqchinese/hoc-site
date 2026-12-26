@@ -1,1 +1,1 @@
-W("臬",[["臬兀","pszhhhhspnhpz+nieqwuq","nw",0]])
+W("臬",[["臬兀","PSZHHHHSPNHPZ+nieqwuq","nw",1]])

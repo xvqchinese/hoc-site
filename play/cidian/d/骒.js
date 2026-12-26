@@ -1,1 +1,1 @@
-W("骒",[["骒马","zzhszhhhspnzzh+keqmav","km",0]])
+W("骒",[["骒马","ZZHSZHHHSPNZZH+keqmav","km",4]])

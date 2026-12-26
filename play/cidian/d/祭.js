@@ -1,1 +1,1 @@
-W("祭",[["祭祀","pzddznhhspndzsdzhz+jiqsiq","js",2014],["祭坛","pzddznhhspnhshhhzd+jiqtanx","jt",0],["祭奠","pzddznhhspndphszpzhhhpn+jiqdianq","jd",0],["祭文","pzddznhhspndhpn+jiqwenx","jw",0],["祭灶","pzddznhhspndppnhsh+jiqzaoq","jz",0],["祭礼","pzddznhhspndzsdz+jiqliv","jl",0]])
+W("祭",[["祭祀","PZDDZNHHSPNDZSDZHZ+jiqsiq","js",2014],["祭坛","PZDDZNHHSPNHSHHHZD+jiqtanx","jt",187],["祭文","PZDDZNHHSPNDHPN+jiqwenx","jw",176],["祭礼","PZDDZNHHSPNDZSDZ+jiqliv","jl",169],["祭奠","PZDDZNHHSPNDPHSZPZHHHPN+jiqdianq","jd",165],["祭灶","PZDDZNHHSPNDPPNHSH+jiqzaoq","jz",25]])

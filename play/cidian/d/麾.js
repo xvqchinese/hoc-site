@@ -1,1 +1,1 @@
-W("麾",[["麾之即去","dhphspnhspnphhzdznzhhzdzshshzd+huizhijixquq","hzjq",0],["麾下","dhphspnhspnphhzhsd+huixiaq","hx",0],["麾军","dhphspnhspnphhzdzhzhs+huijun","hj",0]])
+W("麾",[["麾下","DHPHSPNHSPNPHHZHSD+huixiaq","hx",383],["麾之即去","DHPHSPNHSPNPHHZDZNZHHZDZSHSHZD+huizhijixquq","hzjq",3],["麾军","DHPHSPNHSPNPHHZDZHZHS+huijun","hj",3]])

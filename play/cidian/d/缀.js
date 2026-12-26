@@ -1,1 +1,1 @@
-W("缀",[["缀合","zzhznznznznpnhszh+zhuiqhex","zh",0],["缀文","zzhznznznzndhpn+zhuiqwenx","zw",0]])
+W("缀",[["缀合","ZZHZNZNZNZNPNHSZH+zhuiqhex","zh",3],["缀文","ZZHZNZNZNZNDHPN+zhuiqwenx","zw",2]])

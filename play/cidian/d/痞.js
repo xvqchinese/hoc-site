@@ -1,1 +1,1 @@
-W("痞",[["痞子男","dhpdhhpsnszhzshszhshzp+pivziinanx","pzn",0],["痞块","dhpdhhpsnszhhshzhpn+pivkuaiq","pk",0],["痞子","dhpdhhpsnszhzsh+pivzii","pz",0],["痞积","dhpdhhpsnszhphspnszhpn+pivji","pj",0]])
+W("痞",[["痞子","DHPDHHPSNSZHZSH+pivzii","pz",49],["痞块","DHPDHHPSNSZHHSHZHPN+pivkuaiq","pk",8],["痞子男","DHPDHHPSNSZHZSHSZHSHZP+pivziinanx","pzn",3],["痞积","DHPDHHPSNSZHPHSPNSZHPN+pivji","pj",3]])

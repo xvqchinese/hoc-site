@@ -1,1 +1,1 @@
-W("剁",[["剁斧石","pzhspnsspnpnpphshpszh+duoqfuvshix","dfs",0],["剁成","pzhspnsshpzzpd+duoqchengx","dc",0],["剁碎","pzhspnsshpszhdhpnpnhs+duoqsuiq","ds",0],["剁肉","pzhspnssszpnpn+duoqrouq","dr",0]])
+W("剁",[["剁碎","PZHSPNSSHPSZHDHPNPNHS+duoqsuiq","ds",16],["剁成","PZHSPNSSHPZZPD+duoqchengx","dc",3],["剁肉","PZHSPNSSSZPNPN+duoqrouq","dr",3],["剁斧石","PZHSPNSSPNPNPPHSHPSZH+duoqfuvshix","dfs",1]])

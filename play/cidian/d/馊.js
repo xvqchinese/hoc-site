@@ -1,1 +1,1 @@
-W("馊",[["馊主意","pzzpshzhhszndhhshdhdphszhhdzdd+souzhuvyiq","szy",0],["馊水油","pzzpshzhhsznszpnddhszhsh+soushuivyoux","ssy",0],["馊水","pzzpshzhhsznszpn+soushuiv","ss",0]])
+W("馊",[["馊主意","PZZPSHZHHSZNDHHSHDHDPHSZHHDZDD+souzhuvyiq","szy",47],["馊水油","PZZPSHZHHSZNSZPNDDHSZHSH+soushuivyoux","ssy",3],["馊水","PZZPSHZHHSZNSZPN+soushuiv","ss",3]])

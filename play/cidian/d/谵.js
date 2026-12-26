@@ -1,1 +1,1 @@
-W("谵",[["谵妄","dzpzhppndhhhszhdhzzph+zhanwangq","zw",0],["谵语","dzpzhppndhhhszhdzhszhszh+zhanyuv","zy",0]])
+W("谵",[["谵妄","DZPZHPPNDHHHSZHDHZZPH+zhanwangq","zw",35],["谵语","DZPZHPPNDHHHSZHDZHSZHSZH+zhanyuv","zy",22]])

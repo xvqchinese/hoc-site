@@ -1,1 +1,1 @@
-W("蝌",[["蝌子","szhshdphspnddhszsh+kezii","kz",0],["蝌蚪","szhshdphspnddhsszhshdddhs+kedouv","kd",0]])
+W("蝌",[["蝌蚪","SZHSHDPHSPNDDHSSZHSHDDDHS+kedouv","kd",321],["蝌子","SZHSHDPHSPNDDHSZSH+kezii","kz",1]])

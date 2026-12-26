@@ -1,1 +1,1 @@
-W("癣",[["癣疥之疾","dhpdhpzszhshhdphhhsdhpdhpnpsdzndhpdhphhpn+xuanvjieqzhijix","xjzj",0],["癣疥","dhpdhpzszhshhdphhhsdhpdhpnps+xuanvjieq","xj",0]])
+W("癣",[["癣疥之疾","DHPDHPZSZHSHHDPHHHSDHPDHPNPSDZNDHPDHPHHPN+xuanvjieqzhijix","xjzj",7],["癣疥","DHPDHPZSZHSHHDPHHHSDHPDHPNPS+xuanvjieq","xj",3]])

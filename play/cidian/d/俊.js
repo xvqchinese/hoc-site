@@ -1,1 +1,1 @@
-W("俊",[["俊杰廉悍","pszdpnpznhspndddddhpdphzhhsspnddsszhhhhs+junqjiexlianxhanq","jjlh",0],["俊俏","pszdpnpznpssdpszhh+junqqiaoq","jq",0],["俊杰","pszdpnpznhspndddd+junqjiex","jj",0],["俊秀","pszdpnpznphspnzp+junqxiuq","jx",0]])
+W("俊",[["俊俏","PSZDPNPZNPSSDPSZHH+junqqiaoq","jq",113],["俊秀","PSZDPNPZNPHSPNZP+junqxiuq","jx",82],["俊杰","PSZDPNPZNHSPNDDDD+junqjiex","jj",27],["俊杰廉悍","PSZDPNPZNHSPNDDDDDHPDPHZHHSSPNDDSSZHHHHS+junqjiexlianxhanq","jjlh",3]])

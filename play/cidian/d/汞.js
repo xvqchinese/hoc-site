@@ -1,1 +1,1 @@
-W("汞",[["汞量法","hshszpnszhhhszhhshhddhhshzd+gongvliangqfav","glf",0],["汞柱","hshszpnhspndhhsh+gongvzhuq","gz",0],["汞液","hshszpnddhdhpspzdn+gongvyeq","gy",0],["汞灯","hshszpndppnhs+gongvdeng","gd",0]])
+W("汞",[["汞柱","HSHSZPNHSPNDHHSH+gongvzhuq","gz",81],["汞灯","HSHSZPNDPPNHS+gongvdeng","gd",22],["汞量法","HSHSZPNSZHHHSZHHSHHDDHHSHZD+gongvliangqfav","glf",3],["汞液","HSHSZPNDDHDHPSPZDN+gongvyeq","gy",3]])

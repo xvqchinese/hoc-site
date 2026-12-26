@@ -1,1 +1,1 @@
-W("吏",[["吏官","hszhpnddzszhzh+liqguan","lg",0],["吏治","hszhpnddhzdszh+liqzhiq","lz",0],["吏目","hszhpnszhhh+liqmuq","lm",0],["吏胥","hszhpnzshpnszhh+liqxu","lx",0]])
+W("吏",[["吏治","HSZHPNDDHZDSZH+liqzhiq","lz",192],["吏目","HSZHPNSZHHH+liqmuq","lm",32],["吏官","HSZHPNDDZSZHZH+liqguan","lg",3],["吏胥","HSZHPNZSHPNSZHH+liqxu","lx",1]])

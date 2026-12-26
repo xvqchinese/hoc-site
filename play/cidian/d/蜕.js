@@ -1,1 +1,1 @@
-W("蜕",[["蜕化变质","szhshddpszhpzpspzdhsspnznpphsszpn+tuiqhuaqbianqzhiq","thbz",0],["蜕化","szhshddpszhpzpspz+tuiqhuaq","th",0],["蜕变","szhshddpszhpzdhsspnzn+tuiqbianq","tb",0],["蜕皮","szhshddpszhpzzpszn+tuiqpix","tp",0]])
+W("蜕",[["蜕变","SZHSHDDPSZHPZDHSSPNZN+tuiqbianq","tb",108],["蜕皮","SZHSHDDPSZHPZZPSZN+tuiqpix","tp",62],["蜕化变质","SZHSHDDPSZHPZPSPZDHSSPNZNPPHSSZPN+tuiqhuaqbianqzhiq","thbz",31],["蜕化","SZHSHDDPSZHPZPSPZ+tuiqhuaq","th",15]])

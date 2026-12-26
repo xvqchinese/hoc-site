@@ -1,1 +1,1 @@
-W("峡",[["峡谷","szshdphpnpnpnszh+xiaxguv","xg",901],["峡弯海岸","szshdphpndhsspnzhzddhphzzdhdszshphhs+xiaxwanhaivanq","xwha",0],["峡口","szshdphpnszh+xiaxkouv","xk",0],["峡山","szshdphpnszs+xiaxshan","xs",0],["峡江","szshdphpnddhhsh+xiaxjiang","xj",0],["峡湾","szshdphpnddhdhsspnzhz+xiaxwan","xw",0]])
+W("峡",[["峡谷","SZSHDPHPNPNPNSZH+xiaxguv","xg",901],["峡湾","SZSHDPHPNDDHDHSSPNZHZ+xiaxwan","xw",66],["峡口","SZSHDPHPNSZH+xiaxkouv","xk",46],["峡江","SZSHDPHPNDDHHSH+xiaxjiang","xj",14],["峡山","SZSHDPHPNSZS+xiaxshan","xs",7],["峡弯海岸","SZSHDPHPNDHSSPNZHZDDHPHZZDHDSZSHPHHS+xiaxwanhaivanq","xwha",3]])

@@ -1,1 +1,1 @@
-W("诧",[["诧异","dzddzphzzhzhps+chaqyiq","cy",1008],["诧愕","dzddzphzddsszhszhhhz+chaqeq","ce",0],["诧然","dzddzphzpzddhpnddddd+chaqranx","cr",0]])
+W("诧",[["诧异","DZDDZPHZZHZHPS+chaqyiq","cy",1008],["诧愕","DZDDZPHZDDSSZHSZHHHZ+chaqeq","ce",3],["诧然","DZDDZPHZPZDDHPNDDDDD+chaqranx","cr",3]])

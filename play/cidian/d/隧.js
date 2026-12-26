@@ -1,1 +1,1 @@
-W("隧",[["隧道","zsdphpzpppndzndphpszhhhdzn+suiqdaoq","sd",1207],["隧洞","zsdphpzpppndznddhszhszh+suiqdongq","sd",0]])
+W("隧",[["隧道","ZSDPHPZPPPNDZNDPHPSZHHHDZN+suiqdaoq","sd",1207],["隧洞","ZSDPHPZPPPNDZNDDHSZHSZH+suiqdongq","sd",71]])

@@ -1,1 +1,1 @@
-W("硒",[["硒整流器","hpszhhszpzhhszhspnphpnhshshddhdhzdpszszhszhhpndszhszh+xizhengvliuxqiq","xzlq",0],["硒片","hpszhhszpzhpshz+xipianq","xp",0],["硒矿","hpszhhszpzhhpszhdhp+xikuangq","xk",0],["硒鼓","hpszhhszpzhhshszhdphhszn+xiguv","xg",0]])
+W("硒",[["硒整流器","HPSZHHSZPZHHSZHSPNPHPNHSHSHDDHDHZDPSZSZHSZHHPNDSZHSZH+xizhengvliuxqiq","xzlq",3],["硒片","HPSZHHSZPZHPSHZ+xipianq","xp",3],["硒矿","HPSZHHSZPZHHPSZHDHP+xikuangq","xk",3],["硒鼓","HPSZHHSZPZHHSHSZHDPHHSZN+xiguv","xg",3]])

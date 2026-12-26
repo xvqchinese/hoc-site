@@ -1,1 +1,1 @@
-W("婀",[["婀娜多姿","zphzshszhszphzhhpzspzdpzddhpzpnzph+enuoxduozi","endz",0],["婀娜","zphzshszhszphzhhpzs+enuox","en",0]])
+W("婀",[["婀娜","ZPHZSHSZHSZPHZHHPZS+enuox","en",74],["婀娜多姿","ZPHZSHSZHSZPHZHHPZSPZDPZDDHPZPNZPH+enuoxduozi","endz",31]])

@@ -1,1 +1,1 @@
-W("泯",[["泯没","ddhzhzhzddhpzzn+minvmoq","mm",0],["泯灭","ddhzhzhzhdppn+minvmieq","mm",0]])
+W("泯",[["泯灭","DDHZHZHZHDPPN+minvmieq","mm",56],["泯没","DDHZHZHZDDHPZZN+minvmoq","mm",3]])

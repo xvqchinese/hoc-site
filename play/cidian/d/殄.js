@@ -1,1 +1,1 @@
-W("殄",[["殄灭","hpzdpnppphdppn+tianvmieq","tm",0]])
+W("殄",[["殄灭","HPZDPNPPPHDPPN+tianvmieq","tm",3]])

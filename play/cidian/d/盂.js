@@ -1,1 +1,1 @@
-W("盂",[["盂兰盆会","hhsszsshdphhhpnzpszsshpnhhzd+yuxlanxpenxhuiq","ylph",0],["盂方水方","hhsszsshdhzpszpndhzp+yuxfangshuivfang","yfsf",0]])
+W("盂",[["盂兰盆会","HHSSZSSHDPHHHPNZPSZSSHPNHHZD+yuxlanxpenxhuiq","ylph",3],["盂方水方","HHSSZSSHDHZPSZPNDHZP+yuxfangshuivfang","yfsf",3]])

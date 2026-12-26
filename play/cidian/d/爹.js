@@ -1,1 +1,1 @@
-W("爹",[["爹爹","pnpnpzdpzdpnpnpzdpzd+diedie","dd",2952],["爹妈","pnpnpzdpzdzphzzh+diema","dm",0],["爹娘","pnpnpzdpzdzphdzhhzpn+dieniangx","dn",0]])
+W("爹",[["爹爹","PNPNPZDPZDPNPNPZDPZD+diedie","dd",2952],["爹娘","PNPNPZDPZDZPHDZHHZPN+dieniangx","dn",321],["爹妈","PNPNPZDPZDZPHZZH+diema","dm",141]])

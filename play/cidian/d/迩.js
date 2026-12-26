@@ -1,1 +1,1 @@
-W("迩",[["迩安远至","pzspndznddzzphhhpzdznhzdhsh+ervanyuanvzhiq","eayz",0],["迩来","pzspndznhdphspn+ervlaix","el",0]])
+W("迩",[["迩安远至","PZSPNDZNDDZZPHHHPZDZNHZDHSH+ervanyuanvzhiq","eayz",3],["迩来","PZSPNDZNHDPHSPN+ervlaix","el",3]])

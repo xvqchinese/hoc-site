@@ -1,1 +1,1 @@
-W("踟",[["踟蹰不前","szhshshphhpnszhszhshshhphszhdphhsdhpsndphszhhss+chixchuxbuqqianx","ccbq",0],["踟蹰","szhshshphhpnszhszhshshhphszhdphhsd+chixchux","cc",0],["踟躇","szhshshphhpnszhszhshshhsshshpszhh+chixchux","cc",0]])
+W("踟",[["踟蹰","SZHSHSHPHHPNSZHSZHSHSHHPHSZHDPHHSD+chixchux","cc",60],["踟蹰不前","SZHSHSHPHHPNSZHSZHSHSHHPHSZHDPHHSDHPSNDPHSZHHSS+chixchuxbuqqianx","ccbq",3],["踟躇","SZHSHSHPHHPNSZHSZHSHSHHSSHSHPSZHH+chixchux","cc",3]])

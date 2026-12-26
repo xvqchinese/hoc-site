@@ -1,1 +1,1 @@
-W("噻",[["噻烯霉素","szhddzhhsshpnhshdppnpnhpszshdzsddddphzzdhdhhshzzdspn+saiximeixsuq","sxms",0],["噻吩","szhddzhhsshpnhshszhpnzp+saifen","sf",0],["噻唑","szhddzhhsshpnhshszhpnpnhsh+saizuoq","sz",0],["噻嗪","szhddzhhsshpnhshszhhhhpnphspn+saiqinx","sq",0]])
+W("噻",[["噻嗪","SZHDDZHHSSHPNHSHSZHHHHPNPHSPN+saiqinx","sq",31],["噻唑","SZHDDZHHSSHPNHSHSZHPNPNHSH+saizuoq","sz",21],["噻吩","SZHDDZHHSSHPNHSHSZHPNZP+saifen","sf",20],["噻烯霉素","SZHDDZHHSSHPNHSHDPPNPNHPSZSHDZSDDDDPHZZDHDHHSHZZDSPN+saiximeixsuq","sxms",3]])

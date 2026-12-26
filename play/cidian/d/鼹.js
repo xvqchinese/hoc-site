@@ -1,1 +1,1 @@
-W("鼹",[["鼹鼠","pshzhhzddzddzszhhddzzphpshzhhzddzddz+yanvshuv","ys",0]])
+W("鼹",[["鼹鼠","PSHZHHZDDZDDZSZHHDDZZPHPSHZHHZDDZDDZ+yanvshuv","ys",20]])

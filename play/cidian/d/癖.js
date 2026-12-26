@@ -1,1 +1,1 @@
-W("癖",[["癖习","dhpdhzhpszhdhdphhszdh+pivxix","px",0],["癖好","dhpdhzhpszhdhdphhszphzsh+pivhaoq","ph",0],["癖性","dhpdhzhpszhdhdphhsddsphhsh+pivxingq","px",0]])
+W("癖",[["癖好","DHPDHZHPSZHDHDPHHSZPHZSH+pivhaoq","ph",33],["癖性","DHPDHZHPSZHDHDPHHSDDSPHHSH+pivxingq","px",9],["癖习","DHPDHZHPSZHDHDPHHSZDH+pivxix","px",3]])

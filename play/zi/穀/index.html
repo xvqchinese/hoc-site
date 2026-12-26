@@ -20,14 +20,13 @@
 <a href="../../cha/index.html" data-t="nav_cha">查一查</a>
 <a href="../../da/index.html" class="keep" data-t="nav_da">打一打</a>
 <a href="../../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
-<a href="../../zidian/index.html" data-t="nav_dic">鼎氏词典</a>
-<a href="../../ji/index.html" data-t="nav_ji">往上走</a>
-<a href="../../tie/index.html" data-t="nav_tie">字帖</a>
+<a href="../../ji/index.html" data-t="nav_ji">变色龙</a>
 <a href="../../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
 <a href="../../me/index.html" class="nav-me" data-t="nav_me">我</a>
 <div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
 </nav></div></header>
 <main id="app">
+<div class="backbar"><a href="../../index.html" onclick="if(window.history.length>1){window.history.back();return false;}">← <span data-l="zh">返回</span><span data-l="en">Back</span><span data-l="jp">戻る</span></a></div>
 <div class="wrap">
 <div class="crumb"><a href="../../index.html" data-t="nav_home">首页</a><span>/</span><b>穀</b></div>
 <div class="zhead">
@@ -64,14 +63,14 @@
 <div class="zblock"><h3 data-t="zi_samepy">同一个音</h3><div class="tags"><span class="dim" data-t="zi_only">就它一个</span></div>
 <div class="hint-line"><span data-t="zi_py">鼎氏拼音</span> <b>koku</b> —— <span data-t="zi_samepy_d">读音相同的字。</span></div></div>
 
-<div class="zblock"><h3>练这个字</h3>
-<div class="tags"><a class="chip" href="../../tie/index.html?z=穀">做成字帖 · 打印出来练</a></div>
-<div class="hint-line">田字格 / 米字格，一按就出 A4 纸。</div></div>
+<div class="zblock"><h3>练这个字 · 分享这个字</h3>
+<div class="tags"><a class="chip" href="../../tie/index.html?z=穀">做成字帖 · 打印出来练</a><button class="chip" type="button" data-share="1" data-z="穀" data-py="koku" data-code="HSHDZPHSPDPZZN" data-def="" data-word="" onclick="hocShareZi(this)">生成字卡 · 发出去</button></div>
+<div class="hint-line">田字格 / 米字格，一按就出 A4 纸；字卡带拼音、笔母码、释义，长按就能存图。</div></div>
 
 <div class="zblock"><h3 data-t="zi_star">我的星星</h3>
 <div class="stars" id="mystars" data-z="穀">☆☆☆☆☆</div>
 <div class="hint-line" data-t="zi_star_d">在「打一打」里认对这个字，就会亮一颗星。</div></div>
-</div><script>window.HZJP={"w":109,"h":109,"d":["M21.53,22.65c1.72,0.22,3.63,0.23,4.98,0.07c6.77-0.78,13.87-1.85,19.96-2.72c1.3-0.19,2.35-0.12,3.01,0.03","M35.64,11c0.68,0.68,1.12,1.5,1.12,2.73c0,3.27,0.1,10.77,0.1,17.89","M22.98,34c1.53,0.35,3.1,0.19,4.63-0.02c6.51-0.86,10.63-1.48,17.66-2.5c1.2-0.17,2.47-0.17,3.09-0.08","M17.5,43.38c0,3.48-2.58,13.05-3.75,15.38","M19.24,44.74C30,42,39.75,40.25,48.7,39.09c7.57-0.98,2.55,6.16-0.45,8.28","M39.51,48.25c-0.01,1-0.56,2.21-1.39,2.87c-3.25,2.63-7.45,5.32-16.62,9.13","M14.62,69.85c2.13,0.53,4.2,0.31,6.02-0.02c7.24-1.32,18.66-3.54,25.6-4.73c1.31-0.22,3.92-0.45,5.24-0.02","M35.33,57.66c0.82,0.82,1.16,2.22,1.16,3.44c0,0.67,0.02,20.33-0.03,30.9c-0.01,2.53-0.03,4.5-0.04,5.5","M34.68,68.22c0,1.41-0.65,3.33-1.46,4.67c-4.16,6.91-8.85,12.61-17.97,19.86","M39.62,73c3.72,1.81,6.87,5.42,8.88,7.75","M64.09,17.22c0.53,0.53,0.95,1.66,0.95,2.93c0,10.91-1.92,22.69-7.62,27.55","M66.12,19.77c5.76-1.65,9.13-2.77,11.9-3.46c2.06-0.51,2.42,0.53,2.22,2.38c-0.39,3.63-1.33,9.52-1.33,13.15c0,6.9,1.09,8.66,7.63,8.66c5.96,0,7.38-1.25,7.38-9.14","M60.36,53.5c1.36,0.4,2.78,0.49,5.49-0.1c2.71-0.59,13.94-4.29,15.82-4.83c2.83-0.81,4.64,1.33,3.54,4.1C77.25,72.88,65.79,87.08,49.5,96.92","M59.59,61.37c3.79,0.46,14.79,16.01,26.45,27.24c2.17,2.09,4.46,4.52,6.81,6.01"]};</script>
+</div><script>window.HZJP={"w":109,"h":109,"d":["M21.53,22.65c1.72,0.22,3.63,0.23,4.98,0.07c6.77-0.78,13.87-1.85,19.96-2.72c1.3-0.19,2.35-0.12,3.01,0.03","M35.64,11c0.68,0.68,1.12,1.5,1.12,2.73c0,3.27,0.1,10.77,0.1,17.89","M22.98,34c1.53,0.35,3.1,0.19,4.63-0.02c6.51-0.86,10.63-1.48,17.66-2.5c1.2-0.17,2.47-0.17,3.09-0.08","M17.5,43.38c0,3.48-2.58,13.05-3.75,15.38","M19.24,44.74C30,42,39.75,40.25,48.7,39.09c7.57-0.98,2.55,6.16-0.45,8.28","M39.51,48.25c-0.01,1-0.56,2.21-1.39,2.87c-3.25,2.63-7.45,5.32-16.62,9.13","M14.62,69.85c2.13,0.53,4.2,0.31,6.02-0.02c7.24-1.32,18.66-3.54,25.6-4.73c1.31-0.22,3.92-0.45,5.24-0.02","M35.33,57.66c0.82,0.82,1.16,2.22,1.16,3.44c0,0.67,0.02,20.33-0.03,30.9c-0.01,2.53-0.03,4.5-0.04,5.5","M34.68,68.22c0,1.41-0.65,3.33-1.46,4.67c-4.16,6.91-8.85,12.61-17.97,19.86","M39.62,73c3.72,1.81,6.87,5.42,8.88,7.75","M64.09,17.22c0.53,0.53,0.95,1.66,0.95,2.93c0,10.91-1.92,22.69-7.62,27.55","M66.12,19.77c5.76-1.65,9.13-2.77,11.9-3.46c2.06-0.51,2.42,0.53,2.22,2.38c-0.39,3.63-1.33,9.52-1.33,13.15c0,6.9,1.09,8.66,7.63,8.66c5.96,0,7.38-1.25,7.38-9.14","M60.36,53.5c1.36,0.4,2.78,0.49,5.49-0.1c2.71-0.59,13.94-4.29,15.82-4.83c2.83-0.81,4.64,1.33,3.54,4.1C77.25,72.88,65.79,87.08,49.5,96.92","M59.59,61.37c3.79,0.46,14.79,16.01,26.45,27.24c2.17,2.09,4.46,4.52,6.81,6.01"]};</script><script src="../../assets/share.js?v=20261220d"></script>
 <div class="lockbar"><b>这一步往上是买的</b><span>笔顺一笔一笔放、释义、常用词、星星进度，都在墙这边。¥128 一次买断，九条轨道第 2 步往上全打开。</span><a class="btn solid" href="../../vip/index.html">去开通</a></div>
 </div>
 </main>
@@ -81,14 +80,14 @@
 <div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
 <div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
 <a href="../../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../../cha/index.html" data-t="f_l1">查一查</a><br><a href="../../da/index.html" data-t="f_l4">打一打</a><br>
-<a href="../../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../../tie/index.html">字帖</a></div></div>
+<a href="../../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../../tie/index.html">字帖</a><br><a href="../../zidian/index.html" data-t="f_l6">鼎氏词典</a><br><a href="../../xue/index.html" data-t="f_l7">识字卡</a></div></div>
 <div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
-<a href="../../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../../ji/index.html" data-t="f_l5">往上走</a><br>
+<a href="../../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../../ji/index.html" data-t="f_l5">变色龙</a><br>
 Hand of Chinese</div></div>
 </div>
 <div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
 </div></footer><div class="toast" id="toast"></div>
 <script src="../../assets/saylist.js"></script>
-<script src="../../assets/app.js?v=20261219i"></script>
+<script src="../../assets/app.js?v=20261224c"></script>
 </body>
 </html>

@@ -1,1 +1,1 @@
-W("庖",[["庖丁解牛","dhppzzhzhspzpzhhszpphhsphhs+paoxdingjievniux","pdjn",0],["庖代","dhppzzhzpshzd+paoxdaiq","pd",0],["庖厨","dhppzzhzhphszhdphhsd+paoxchux","pc",0]])
+W("庖",[["庖厨","DHPPZZHZHPHSZHDPHHSD+paoxchux","pc",20],["庖丁解牛","DHPPZZHZHSPZPZHHSZPPHHSPHHS+paoxdingjievniux","pdjn",6],["庖代","DHPPZZHZPSHZD+paoxdaiq","pd",3]])

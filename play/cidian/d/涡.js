@@ -1,1 +1,1 @@
-W("涡",[["涡电流","ddhszhszpnszhhzddhdhzdpsz+wodianqliux","wdl",0],["涡轮机","ddhszhszpnhzshpnpzhspnpz+wolunxji","wlj",0],["涡流","ddhszhszpnddhdhzdpsz+woliux","wl",0],["涡虫","ddhszhszpnszhshd+wochongx","wc",0]])
+W("涡",[["涡流","DDHSZHSZPNDDHDHZDPSZ+woliux","wl",78],["涡轮机","DDHSZHSZPNHZSHPNPZHSPNPZ+wolunxji","wlj",44],["涡虫","DDHSZHSZPNSZHSHD+wochongx","wc",14],["涡电流","DDHSZHSZPNSZHHZDDHDHZDPSZ+wodianqliux","wdl",1]])

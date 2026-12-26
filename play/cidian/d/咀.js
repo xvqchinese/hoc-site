@@ -1,1 +1,1 @@
-W("咀",[["咀嚼英华","szhszhhhszhpddpszsshzhhzdhsdhssszhpnpspzhs+juvjuexyinghuax","jjyh",0],["咀嚼","szhszhhhszhpddpszsshzhhzdhsd+juvjuex","jj",0]])
+W("咀",[["咀嚼","SZHSZHHHSZHPDDPSZSSHZHHZDHSD+juvjuex","jj",337],["咀嚼英华","SZHSZHHHSZHPDDPSZSSHZHHZDHSDHSSSZHPNPSPZHS+juvjuexyinghuax","jjyh",3]])

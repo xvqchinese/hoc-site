@@ -1,1 +1,1 @@
-W("坂",[["坂田荣男","hshppznszhshhssdzhspnszhshzp+banvtianxrongxnanx","btrn",0],["坂垣征","hshppznhshhszhhhppshshsh+banvyuanxzheng","byz",0],["坂田黄","hshppznszhshhsshszhshpn+banvtianxhuangx","bth",0]])
+W("坂",[["坂田荣男","HSHPPZNSZHSHHSSDZHSPNSZHSHZP+banvtianxrongxnanx","btrn",3],["坂垣征","HSHPPZNHSHHSZHHHPPSHSHSH+banvyuanxzheng","byz",2],["坂田黄","HSHPPZNSZHSHHSSHSZHSHPN+banvtianxhuangx","bth",2]])

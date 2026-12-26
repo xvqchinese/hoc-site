@@ -1,1 +1,1 @@
-W("瞟",[["瞟向","szhhhhszsshhhspnpszszh+piaovxiangq","px",0]])
+W("瞟",[["瞟向","SZHHHHSZSSHHHSPNPSZSZH+piaovxiangq","px",3]])

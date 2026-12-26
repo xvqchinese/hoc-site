@@ -1,1 +1,1 @@
-W("晖",[["晖光日新","szhhdzhzhssdphpzszhhdhdphhspnpphs+huiguangriqxin","hgrx",0],["晖映","szhhdzhzhsszhhszhpn+huiyingq","hy",0]])
+W("晖",[["晖光日新","SZHHDZHZHSSDPHPZSZHHDHDPHHSPNPPHS+huiguangriqxin","hgrx",3],["晖映","SZHHDZHZHSSZHHSZHPN+huiyingq","hy",3]])

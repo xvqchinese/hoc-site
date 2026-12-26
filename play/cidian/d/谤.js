@@ -1,1 +1,1 @@
-W("谤",[["谤书","dzdhdpdzdhzpzzsd+bangqshu","bs",0],["谤毁","dzdhdpdzdhzppshzhhhshpzzn+bangqhuiv","bh",0],["谤议","dzdhdpdzdhzpdzdpn+bangqyiq","by",0]])
+W("谤",[["谤议","DZDHDPDZDHZPDZDPN+bangqyiq","by",3],["谤书","DZDHDPDZDHZPZZSD+bangqshu","bs",1],["谤毁","DZDHDPDZDHZPPSHZHHHSHPZZN+bangqhuiv","bh",1]])

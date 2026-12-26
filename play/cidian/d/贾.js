@@ -1,1 +1,1 @@
-W("贾",[["贾宪三角","hszsshszpnddzphshpzhhhpzpzhhs+jiavxianqsanjiaov","jxsj",0],["贾人","hszsshszpnpn+guvrenx","gr",0]])
+W("贾",[["贾宪三角","HSZSSHSZPNDDZPHSHPZHHHPZPZHHS+jiavxianqsanjiaov","jxsj",12],["贾人","HSZSSHSZPNPN+guvrenx","gr",3]])

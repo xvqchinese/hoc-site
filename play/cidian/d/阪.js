@@ -1,1 +1,1 @@
-W("阪",[["阪上走丸","zsppzdshhhshshpnpzd+banvshangqzouvwanx","bszw",0],["阪田","zsppzdszhsh+banvtianx","bt",0],["阪神","zsppzddzsdszhhs+banvshenx","bs",0]])
+W("阪",[["阪神","ZSPPZDDZSDSZHHS+banvshenx","bs",16],["阪田","ZSPPZDSZHSH+banvtianx","bt",3],["阪上走丸","ZSPPZDSHHHSHSHPNPZD+banvshangqzouvwanx","bszw",1]])

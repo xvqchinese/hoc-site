@@ -1,1 +1,1 @@
-W("窈",[["窈窕","ddzpnzzdzpddzpnpdhzpn+yaovtiaov","yt",0],["窈窕淑女","ddzpnzzdzpddzpnpdhzpnddhshhspnznzph+yaovtiaovshunvv","ytsn",0]])
+W("窈",[["窈窕","DDZPNZZDZPDDZPNPDHZPN+yaovtiaov","yt",42],["窈窕淑女","DDZPNZZDZPDDZPNPDHZPNDDHSHHSPNZNZPH+yaovtiaovshunvv","ytsn",11]])

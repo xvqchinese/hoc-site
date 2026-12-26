@@ -1,1 +1,1 @@
-W("璇",[["璇宫","hhshdhzpphzshpnddzszhszh+xuanxgong","xg",0],["璇玑","hhshdhzpphzshpnhhshpz+xuanxji","xj",0],["璇霄丹阙","hhshdhzpphzshpnhdzsddddsdpszhhpzdhdszdphzsppzpn+xuanxxiaodanqueq","xxdq",0],["璇霄丹台","hhshdhzpphzshpnhdzsddddsdpszhhpzdhzdszh+xuanxxiaodantaix","xxdt",0]])
+W("璇",[["璇玑","HHSHDHZPPHZSHPNHHSHPZ+xuanxji","xj",23],["璇宫","HHSHDHZPPHZSHPNDDZSZHSZH+xuanxgong","xg",3],["璇霄丹阙","HHSHDHZPPHZSHPNHDZSDDDDSDPSZHHPZDHDSZDPHZSPPZPN+xuanxxiaodanqueq","xxdq",3],["璇霄丹台","HHSHDHZPPHZSHPNHDZSDDDDSDPSZHHPZDHZDSZH+xuanxxiaodantaix","xxdt",3]])

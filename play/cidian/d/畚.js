@@ -1,1 +1,1 @@
-W("畚",[["畚斗","zdhpnszhshddhs+benvdouv","bd",0],["畚箕","zdhpnszhshphdphdhsshhhpn+benvji","bj",0]])
+W("畚",[["畚斗","ZDHPNSZHSHDDHS+benvdouv","bd",3],["畚箕","ZDHPNSZHSHPHDPHDHSSHHHPN+benvji","bj",3]])

@@ -1,1 +1,1 @@
-W("蒟",[["蒟蒻","hssdhdphpzszhhsszhzdhzhzdh+juvruoq","jr",0],["蒟酱","hssdhdphpzszhdhspzdhszpzhh+juvjiangq","jj",0]])
+W("蒟",[["蒟蒻","HSSDHDPHPZSZHHSSZHZDHZHZDH+juvruoq","jr",1],["蒟酱","HSSDHDPHPZSZHDHSPZDHSZPZHH+juvjiangq","jj",1]])

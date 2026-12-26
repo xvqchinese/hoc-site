@@ -1,1 +1,1 @@
-W("癫",[["癫痫病","dhpdhhsszhhhhpnhpszpndhpdhdszhspndhpdhhszpn+dianxianxbingq","dxb",0],["癫子","dhpdhhsszhhhhpnhpszpnzsh+dianzii","dz",0],["癫狂","dhpdhhsszhhhhpnhpszpnpzphhsh+diankuangx","dk",0],["癫痫","dhpdhhsszhhhhpnhpszpndhpdhdszhspn+dianxianx","dx",0]])
+W("癫",[["癫痫","DHPDHHSSZHHHHPNHPSZPNDHPDHDSZHSPN+dianxianx","dx",134],["癫狂","DHPDHHSSZHHHHPNHPSZPNPZPHHSH+diankuangx","dk",53],["癫痫病","DHPDHHSSZHHHHPNHPSZPNDHPDHDSZHSPNDHPDHHSZPN+dianxianxbingq","dxb",18],["癫子","DHPDHHSSZHHHHPNHPSZPNZSH+dianzii","dz",17]])

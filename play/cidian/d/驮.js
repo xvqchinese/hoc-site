@@ -1,1 +1,1 @@
-W("驮",[["驮子","zzhhpnzsh+tuoxzii","tz",0],["驮轿","zzhhpnhzshphpnps+tuoxjiaoq","tj",0],["驮马","zzhhpnzzh+tuoxmav","tm",0]])
+W("驮",[["驮子","ZZHHPNZSH+tuoxzii","tz",24],["驮轿","ZZHHPNHZSHPHPNPS+tuoxjiaoq","tj",6],["驮马","ZZHHPNZZH+tuoxmav","tm",4]])

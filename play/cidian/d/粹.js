@@ -1,1 +1,1 @@
-W("粹",[["粹白","dphspndhpnpnhspszhh+cuiqbaix","cb",0]])
+W("粹",[["粹白","DPHSPNDHPNPNHSPSZHH+cuiqbaix","cb",1]])

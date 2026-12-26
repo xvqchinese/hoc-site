@@ -1,1 +1,1 @@
-W("葚",[["葚葚","hsshsshhhpnzhsshsshhhpnz+renqrenq","rr",0]])
+W("葚",[["葚葚","HSSHSSHHHPNZHSSHSSHHHPNZ+renqrenq","rr",1]])

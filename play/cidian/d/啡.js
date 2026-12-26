@@ -1,1 +1,1 @@
-W("啡",[["啡厅","szhshhhshhhhphs+feiting","ft",0]])
+W("啡",[["啡厅","SZHSHHHSHHHHPHS+feiting","ft",3]])

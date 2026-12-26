@@ -1,1 +1,1 @@
-W("擀",[["擀面仗","hshhsszhhhspnhhshpszsshhhpshpn+ganvmianqzhangq","gmz",0],["擀面杖","hshhsszhhhspnhhshpszsshhhhspnhpn+ganvmianqzhangq","gmz",0],["擀杖","hshhsszhhhspnhhshspnhpn+ganvzhangq","gz",0],["擀毡","hshhsszhhhspnhhsphhzshszh+ganvzhan","gz",0]])
+W("擀",[["擀面杖","HSHHSSZHHHSPNHHSHPSZSSHHHHSPNHPN+ganvmianqzhangq","gmz",27],["擀杖","HSHHSSZHHHSPNHHSHSPNHPN+ganvzhangq","gz",11],["擀面仗","HSHHSSZHHHSPNHHSHPSZSSHHHPSHPN+ganvmianqzhangq","gmz",3],["擀毡","HSHHSSZHHHSPNHHSPHHZSHSZH+ganvzhan","gz",2]])

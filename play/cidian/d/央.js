@@ -1,1 +1,1 @@
-W("央",[["央中","szhpnszhs+yangzhong","yz",0],["央告","szhpnphshszh+yanggaoq","yg",0],["央托","szhpnhshphz+yangtuo","yt",0],["央求","szhpnhsdhpnd+yangqiux","yq",0]])
+W("央",[["央求","SZHPNHSDHPND+yangqiux","yq",136],["央告","SZHPNPHSHSZH+yanggaoq","yg",63],["央托","SZHPNHSHPHZ+yangtuo","yt",3],["央中","SZHPNSZHS+yangzhong","yz",1]])

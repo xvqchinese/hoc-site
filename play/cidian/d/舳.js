@@ -1,1 +1,1 @@
-W("舳",[["舳舻相继","ppzdhdszhshppzdhdshzhphspnszhhhzzhdphspnz+zhuxluxxiangjiq","zlxj",0],["舳舻","ppzdhdszhshppzdhdshzhp+zhuxlux","zl",0]])
+W("舳",[["舳舻","PPZDHDSZHSHPPZDHDSHZHP+zhuxlux","zl",9],["舳舻相继","PPZDHDSZHSHPPZDHDSHZHPHSPNSZHHHZZHDPHSPNZ+zhuxluxxiangjiq","zlxj",3]])

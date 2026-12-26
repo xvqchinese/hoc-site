@@ -1,1 +1,1 @@
-W("涟",[["涟源县","ddhhzhsdznddhhppszhhspnszhhhzd+lianxyuanxxianq","lyx",0],["涟源","ddhhzhsdznddhhppszhhspn+lianxyuanx","ly",0],["涟漪","ddhhzhsdznddhpzphpnhszhs+lianxyi","ly",0]])
+W("涟",[["涟漪","DDHHZHSDZNDDHPZPHPNHSZHS+lianxyi","ly",56],["涟源","DDHHZHSDZNDDHHPPSZHHSPN+lianxyuanx","ly",10],["涟源县","DDHHZHSDZNDDHHPPSZHHSPNSZHHHZD+lianxyuanxxianq","lyx",1]])

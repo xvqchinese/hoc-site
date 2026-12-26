@@ -1,1 +1,1 @@
-W("觥",[["觥筹交错","pzpzhhssdphpzphdphdhhhphsddhpnpnphhhzhsshszhh+gongchouxjiaocuoq","gcjc",0],["觥筹","pzpzhhssdphpzphdphdhhhphsd+gongchoux","gc",0],["觥觥","pzpzhhssdphpzpzpzhhssdphpz+gonggong","gg",0]])
+W("觥",[["觥筹交错","PZPZHHSSDPHPZPHDPHDHHHPHSDDHPNPNPHHHZHSSHSZHH+gongchouxjiaocuoq","gcjc",22],["觥筹","PZPZHHSSDPHPZPHDPHDHHHPHSD+gongchoux","gc",3],["觥觥","PZPZHHSSDPHPZPZPZHHSSDPHPZ+gonggong","gg",1]])

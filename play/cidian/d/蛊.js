@@ -1,1 +1,1 @@
-W("蛊",[["蛊惑人心","szhshdszsshhszhhzpddzddpndzdd+guvhuoqrenxxin","ghrx",0],["蛊惑","szhshdszsshhszhhzpddzdd+guvhuoq","gh",0]])
+W("蛊",[["蛊惑","SZHSHDSZSSHHSZHHZPDDZDD+guvhuoq","gh",60],["蛊惑人心","SZHSHDSZSSHHSZHHZPDDZDDPNDZDD+guvhuoqrenxxin","ghrx",49]])

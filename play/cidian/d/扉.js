@@ -1,1 +1,1 @@
-W("扉",[["扉用","dzhpshhhshhhpzhhs+feiyongq","fy",0],["扉画","dzhpshhhshhhhszhshzs+feihuaq","fh",0],["扉页","dzhpshhhshhhhpszpn+feiyeq","fy",0]])
+W("扉",[["扉页","DZHPSHHHSHHHHPSZPN+feiyeq","fy",38],["扉用","DZHPSHHHSHHHPZHHS+feiyongq","fy",3],["扉画","DZHPSHHHSHHHHSZHSHZS+feihuaq","fh",3]])

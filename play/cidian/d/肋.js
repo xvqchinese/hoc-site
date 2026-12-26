@@ -1,1 +1,1 @@
-W("肋",[["肋膜炎","pzhhzppzhhhssszhhhpndppndppn+lemoxyanx","lmy",0],["肋间肌","pzhhzpdszszhhpzhhpz+lejianji","ljj",0],["肋条","pzhhzppznhspn+leiqtiaox","lt",0],["肋脦","pzhhzppzhhhdzddzd+ledee","ld",0],["肋膜","pzhhzppzhhhssszhhhpn+lemox","lm",0],["肋骨","pzhhzpszzdzszhh+leiqguv","lg",0]])
+W("肋",[["肋骨","PZHHZPSZZDZSZHH+leiqguv","lg",252],["肋条","PZHHZPPZNHSPN+leiqtiaox","lt",12],["肋膜炎","PZHHZPPZHHHSSSZHHHPNDPPNDPPN+lemoxyanx","lmy",3],["肋间肌","PZHHZPDSZSZHHPZHHPZ+lejianji","ljj",3],["肋膜","PZHHZPPZHHHSSSZHHHPN+lemox","lm",3],["肋脦","PZHHZPPZHHHDZDDZD+ledee","ld",1]])

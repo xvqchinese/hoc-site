@@ -1,1 +1,1 @@
-W("讼",[["讼师","dzpnzdsphszs+songqshi","ss",0],["讼棍","dzpnzdhspnszhhhzpz+songqgunq","sg",0]])
+W("讼",[["讼师","DZPNZDSPHSZS+songqshi","ss",6],["讼棍","DZPNZDHSPNSZHHHZPZ+songqgunq","sg",6]])

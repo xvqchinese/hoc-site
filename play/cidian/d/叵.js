@@ -1,1 +1,1 @@
-W("叵",[["叵测之心","hszhzddhszpnssdzndzdd+povceqzhixin","pczx",0],["叵测","hszhzddhszpnss+povceq","pc",0],["叵罗","hszhzszsshpzd+povluox","pl",0],["叵耐","hszhzhpszsshsd+povnaiq","pn",0]])
+W("叵",[["叵耐","HSZHZHPSZSSHSD+povnaiq","pn",49],["叵测","HSZHZDDHSZPNSS+povceq","pc",14],["叵测之心","HSZHZDDHSZPNSSDZNDZDD+povceqzhixin","pczx",3],["叵罗","HSZHZSZSSHPZD+povluox","pl",1]])

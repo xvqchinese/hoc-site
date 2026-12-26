@@ -1,1 +1,1 @@
-W("阀",[["阀门网","dszpshzpddszszpnpn+faxmenxwangv","fmw",0],["阀体","dszpshzpdpshspnh+faxtiv","ft",0],["阀值","dszpshzpdpshsszhhhh+faxzhix","fz",0],["阀座","dszpshzpddhppnpnhsh+faxzuoq","fz",0],["阀门","dszpshzpddsz+faxmenx","fm",0],["阀阅","dszpshzpddszdpszhpz+faxyueq","fy",0]])
+W("阀",[["阀门","DSZPSHZPDDSZ+faxmenx","fm",67],["阀体","DSZPSHZPDPSHSPNH+faxtiv","ft",5],["阀门网","DSZPSHZPDDSZSZPNPN+faxmenxwangv","fmw",3],["阀值","DSZPSHZPDPSHSSZHHHH+faxzhix","fz",3],["阀座","DSZPSHZPDDHPPNPNHSH+faxzuoq","fz",3],["阀阅","DSZPSHZPDDSZDPSZHPZ+faxyueq","fy",3]])

@@ -1,1 +1,1 @@
-W("乍",[["乍猛的","phshhpzpzshszsshpszhhpzd+zhaqmengvdee","zmd",0],["乍毛变色","phshhphhzdhsspnznpzzshz+zhaqmaoxbianqseq","zmbs",0],["乍暖还寒","phshhszhhpddphhpznhpsndznddzhhsshpndd+zhaqnuanvhuanxhanx","znhh",0]])
+W("乍",[["乍暖还寒","PHSHHSZHHPDDPHHPZNHPSNDZNDDZHHSSHPNDD+zhaqnuanvhuanxhanx","znhh",12],["乍毛变色","PHSHHPHHZDHSSPNZNPZZSHZ+zhaqmaoxbianqseq","zmbs",3],["乍猛的","PHSHHPZPZSHSZSSHPSZHHPZD+zhaqmengvdee","zmd",1]])

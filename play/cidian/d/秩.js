@@ -1,1 +1,1 @@
-W("秩",[["秩序","phspnphhpndhpzdzs+zhiqxuq","zx",2935],["秩序井然","phspnphhpndhpzdzshhpspzddhpnddddd+zhiqxuqjingvranx","zxjr",0],["秩序性","phspnphhpndhpzdzsddsphhsh+zhiqxuqxingq","zxx",0],["秩边","phspnphhpnzpdzn+zhiqbian","zb",0]])
+W("秩",[["秩序","PHSPNPHHPNDHPZDZS+zhiqxuq","zx",2935],["秩序井然","PHSPNPHHPNDHPZDZSHHPSPZDDHPNDDDDD+zhiqxuqjingvranx","zxjr",58],["秩边","PHSPNPHHPNZPDZN+zhiqbian","zb",3],["秩序性","PHSPNPHHPNDHPZDZSDDSPHHSH+zhiqxuqxingq","zxx",2]])

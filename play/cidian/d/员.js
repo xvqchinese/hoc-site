@@ -1,1 +1,1 @@
-W("员",[["员工","szhszpnhsh+yuanxgong","yg",3748],["员司","szhszpnzhszh+yuanxsi","ys",0],["员外","szhszpnpzdsd+yuanxwaiq","yw",0],["员额","szhszpnddzpzdszhhpszpn+yuanxex","ye",0]])
+W("员",[["员工","SZHSZPNHSH+yuanxgong","yg",3748],["员外","SZHSZPNPZDSD+yuanxwaiq","yw",194],["员额","SZHSZPNDDZPZDSZHHPSZPN+yuanxex","ye",181],["员司","SZHSZPNZHSZH+yuanxsi","ys",3]])

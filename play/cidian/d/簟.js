@@ -1,1 +1,1 @@
-W("簟",[["簟纹如水","phdphdhszsshszhhhszzhdhpnzphszhszpn+dianqwenxruxshuiv","dwrs",0]])
+W("簟",[["簟纹如水","PHDPHDHSZSSHSZHHHSZZHDHPNZPHSZHSZPN+dianqwenxruxshuiv","dwrs",3]])

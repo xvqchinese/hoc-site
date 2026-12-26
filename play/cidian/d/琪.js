@@ -1,1 +1,1 @@
-W("琪",[["琪花玉树","hhshhsshhhpnhsspspzhhshdhspnznhsd+qixhuayuqshuq","qhys",0],["琪花瑶草","hhshhsshhhpnhsspspzhhshpddpphhszshssszhhhs+qixhuayaoxcaov","qhyc",0],["琪琪","hhshhsshhhpnhhshhsshhhpn+qixqix","qq",0],["琪花","hhshhsshhhpnhsspspz+qixhua","qh",0]])
+W("琪",[["琪花瑶草","HHSHHSSHHHPNHSSPSPZHHSHPDDPPHHSZSHSSSZHHHS+qixhuayaoxcaov","qhyc",5],["琪花玉树","HHSHHSSHHHPNHSSPSPZHHSHDHSPNZNHSD+qixhuayuqshuq","qhys",3],["琪琪","HHSHHSSHHHPNHHSHHSSHHHPN+qixqix","qq",3],["琪花","HHSHHSSHHHPNHSSPSPZ+qixhua","qh",3]])

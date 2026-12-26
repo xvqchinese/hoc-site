@@ -1,1 +1,1 @@
-W("呷",[["呷醋节帅","szhszhhshszpzhhhsshszhhhsszsspszs+xiacuqjiexshuaiq","xcjs",0],["呷呷","szhszhhsszhszhhs+gaga","gg",0]])
+W("呷",[["呷醋节帅","SZHSZHHSHSZPZHHHSSHSZHHHSSZSSPSZS+xiacuqjiexshuaiq","xcjs",3],["呷呷","SZHSZHHSSZHSZHHS+gaga","gg",1]])

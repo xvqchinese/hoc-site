@@ -1,1 +1,1 @@
-W("圬",[["圬工","hshhhzhsh+wugong","wg",0]])
+W("圬",[["圬工","HSHHHZHSH+wugong","wg",1]])

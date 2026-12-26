@@ -1,1 +1,1 @@
-W("嵊",[["嵊州市","szsphsshhpzpndpdsdsdhszs+shengqzhoushiq","szs",0],["嵊州","szsphsshhpzpndpdsds+shengqzhou","sz",0],["嵊泗","szsphsshhpzpnddhszpzh+shengqsiq","ss",0]])
+W("嵊",[["嵊州","SZSPHSSHHPZPNDPDSDS+shengqzhou","sz",12],["嵊泗","SZSPHSSHHPZPNDDHSZPZH+shengqsiq","ss",10],["嵊州市","SZSPHSSHHPZPNDPDSDSDHSZS+shengqzhoushiq","szs",5]])

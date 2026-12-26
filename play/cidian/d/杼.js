@@ -1,1 +1,1 @@
-W("杼",[["杼轴","hspnzdzshzshszhsh+zhuqzhoux","zz",0],["杼柚空虚","hspnzdzshspnszhshddzpnhshshzphzssdph+zhuqzhouxkongxu","zzkx",0],["杼柚其空","hspnzdzshspnszhshhsshhhpnddzpnhsh+zhuqzhouxqixkong","zzqk",0],["杼柚之空","hspnzdzshspnszhshdznddzpnhsh+zhuqzhouxzhikong","zzzk",0]])
+W("杼",[["杼轴","HSPNZDZSHZSHSZHSH+zhuqzhoux","zz",3],["杼柚空虚","HSPNZDZSHSPNSZHSHDDZPNHSHSHZPHZSSDPH+zhuqzhouxkongxu","zzkx",3],["杼柚其空","HSPNZDZSHSPNSZHSHHSSHHHPNDDZPNHSH+zhuqzhouxqixkong","zzqk",3],["杼柚之空","HSPNZDZSHSPNSZHSHDZNDDZPNHSH+zhuqzhouxzhikong","zzzk",3]])

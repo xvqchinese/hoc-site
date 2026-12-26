@@ -1,1 +1,1 @@
-W("璞",[["璞玉浑金","hhshssdphdphhhpnhhshdddhdzhzhspnhhsdph+puxyuqhunxjin","pyhj",0],["璞玉","hhshssdphdphhhpnhhshd+puxyuq","py",0]])
+W("璞",[["璞玉浑金","HHSHSSDPHDPHHHPNHHSHDDDHDZHZHSPNHHSDPH+puxyuqhunxjin","pyhj",3],["璞玉","HHSHSSDPHDPHHHPNHHSHD+puxyuq","py",3]])

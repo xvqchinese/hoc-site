@@ -1,1 +1,1 @@
-W("胀",[["胀库","pzhhphzndhphzhs+zhangqkuq","zk",0],["胀闸","pzhhphzndszszhhs+zhangqzhax","zz",0]])
+W("胀",[["胀库","PZHHPHZNDHPHZHS+zhangqkuq","zk",3],["胀闸","PZHHPHZNDSZSZHHS+zhangqzhax","zz",3]])

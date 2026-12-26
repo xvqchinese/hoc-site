@@ -1,1 +1,1 @@
-W("恪",[["恪守不渝","ddspznszhddzhsdhpsnddhpnhszhhss+keqshouvbuqyux","ksby",0],["恪守成宪","ddspznszhddzhsdhpzzpdddzphshpz+keqshouvchengxxianq","kscx",0],["恪守","ddspznszhddzhsd+keqshouv","ks",0],["恪尽","ddspznszhzhpndd+keqjinv","kj",0]])
+W("恪",[["恪守","DDSPZNSZHDDZHSD+keqshouv","ks",215],["恪尽","DDSPZNSZHZHPNDD+keqjinv","kj",5],["恪守不渝","DDSPZNSZHDDZHSDHPSNDDHPNHSZHHSS+keqshouvbuqyux","ksby",3],["恪守成宪","DDSPZNSZHDDZHSDHPZZPDDDZPHSHPZ+keqshouvchengxxianq","kscx",3]])

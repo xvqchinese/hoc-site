@@ -1,1 +1,1 @@
-W("蟑",[["蟑螂","szhshddhdphszhhhsszhshddzhhzdzs+zhanglangx","zl",0]])
+W("蟑",[["蟑螂","SZHSHDDHDPHSZHHHSSZHSHDDZHHZDZS+zhanglangx","zl",91]])

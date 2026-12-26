@@ -1,1 +1,1 @@
-W("皲",[["皲手茧足","dzhzshzpsznphhshssszhshdszhshpn+junshouvjianvzux","jsjz",0],["皲裂","dzhzshzpsznhpzdssdhpzpn+junlieq","jl",0]])
+W("皲",[["皲裂","DZHZSHZPSZNHPZDSSDHPZPN+junlieq","jl",30],["皲手茧足","DZHZSHZPSZNPHHSHSSSZHSHDSZHSHPN+junshouvjianvzux","jsjz",3]])

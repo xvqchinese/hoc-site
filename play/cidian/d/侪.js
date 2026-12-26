@@ -1,1 +1,1 @@
-W("侪",[["侪辈","psdhpnpsshhhshhhhzhs+chaixbeiq","cb",0]])
+W("侪",[["侪辈","PSDHPNPSSHHHSHHHHZHS+chaixbeiq","cb",26]])

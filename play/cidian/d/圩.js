@@ -1,1 +1,1 @@
-W("圩",[["圩场","hshhhshshzpp+xuchangx","xc",0],["圩垸","hshhhshshddzhhpz+weixyuanq","wy",0],["圩子","hshhhszsh+weixziv","wz",0],["圩日","hshhhsszhh+weixriq","wr",0],["圩田","hshhhsszhsh+weixtianx","wt",0]])
+W("圩",[["圩场","HSHHHSHSHZPP+xuchangx","xc",26],["圩田","HSHHHSSZHSH+weixtianx","wt",7],["圩垸","HSHHHSHSHDDZHHPZ+weixyuanq","wy",6],["圩子","HSHHHSZSH+weixziv","wz",5],["圩日","HSHHHSSZHH+weixriq","wr",1]])

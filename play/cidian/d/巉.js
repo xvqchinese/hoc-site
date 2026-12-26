@@ -1,1 +1,1 @@
-W("巉",[["巉岩","szspzszhhzpzpzszhpzdszshpszh+chanxyanx","cy",0],["巉峻","szspzszhhzpzpzszhpzdszszdpnpzn+chanxjunq","cj",0]])
+W("巉",[["巉岩","SZSPZSZHHZPZPZSZHPZDSZSHPSZH+chanxyanx","cy",3],["巉峻","SZSPZSZHHZPZPZSZHPZDSZSZDPNPZN+chanxjunq","cj",1]])

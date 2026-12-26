@@ -1,1 +1,1 @@
-W("俸",[["俸恤","pshhhpnhhsddspszssh+fengqxuq","fx",0],["俸禄","pshhhpnhhsdzsdzhhsdhpn+fengqluq","fl",0]])
+W("俸",[["俸禄","PSHHHPNHHSDZSDZHHSDHPN+fengqluq","fl",241],["俸恤","PSHHHPNHHSDDSPSZSSH+fengqxuq","fx",3]])

@@ -1,1 +1,1 @@
-W("铠",[["铠甲","phhhzszszhzszhhs+kaivjiav","kj",0],["铠装","phhhzszszhzdhshshdhpzpn+kaivzhuang","kz",0]])
+W("铠",[["铠甲","PHHHZSZSZHZSZHHS+kaivjiav","kj",161],["铠装","PHHHZSZSZHZDHSHSHDHPZPN+kaivzhuang","kz",2]])

@@ -1,1 +1,1 @@
-W("缜",[["缜密性","zzhhsszhhhhpnddzdzdpdszsddsphhsh+zhenvmiqxingq","zmx",0],["缜密","zzhhsszhhhhpnddzdzdpdszs+zhenvmiq","zm",0]])
+W("缜",[["缜密","ZZHHSSZHHHHPNDDZDZDPDSZS+zhenvmiq","zm",132],["缜密性","ZZHHSSZHHHHPNDDZDZDPDSZSDDSPHHSH+zhenvmiqxingq","zmx",3]])

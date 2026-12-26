@@ -1,1 +1,1 @@
-W("傧",[["傧相","psddzpshshpnhspnszhhh+binxiangq","bx",0]])
+W("傧",[["傧相","PSDDZPSHSHPNHSPNSZHHH+binxiangq","bx",10]])

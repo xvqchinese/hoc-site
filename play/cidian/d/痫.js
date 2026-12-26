@@ -1,1 +1,1 @@
-W("痫",[["痫速康","dhpdhdszhspnhszhspndzndhpzhhsdhpn+xianxsuqkang","xsk",0],["痫症","dhpdhdszhspndhpdhhshsh+xianxzhengq","xz",0],["痫证","dhpdhdszhspndzhshsh+xianxzhengq","xz",0]])
+W("痫",[["痫症","DHPDHDSZHSPNDHPDHHSHSH+xianxzhengq","xz",3],["痫证","DHPDHDSZHSPNDZHSHSH+xianxzhengq","xz",3],["痫速康","DHPDHDSZHSPNHSZHSPNDZNDHPZHHSDHPN+xianxsuqkang","xsk",2]])

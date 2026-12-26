@@ -1,1 +1,1 @@
-W("芋",[["芋头","hsshhsddhpn+yuqtouu","yt",0],["芋艿","hsshhshsszp+yuqnaiv","yn",0]])
+W("芋",[["芋头","HSSHHSDDHPN+yuqtouu","yt",55],["芋艿","HSSHHSHSSZP+yuqnaiv","yn",7]])

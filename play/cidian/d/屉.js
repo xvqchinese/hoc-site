@@ -1,1 +1,1 @@
-W("屉",[["屉儿","zhphsshzpz+tiqerx","te",0],["屉子","zhphsshzzsh+tiqzii","tz",0]])
+W("屉",[["屉子","ZHPHSSHZZSH+tiqzii","tz",9],["屉儿","ZHPHSSHZPZ+tiqerx","te",1]])

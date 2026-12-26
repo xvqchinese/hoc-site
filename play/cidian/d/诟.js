@@ -1,1 +1,1 @@
-W("诟",[["诟如不闻","dzpphszhzphszhhpsndszhsshhh+gouqruxbuqwenx","grbw",0],["诟龟呼天","dzpphszhpzszhhzszhpdphshhpn+gouqguihutian","gght",0],["诟病","dzpphszhdhpdhhszpn+gouqbingq","gb",0],["诟骂","dzpphszhszhszhzzh+gouqmaq","gm",0]])
+W("诟",[["诟病","DZPPHSZHDHPDHHSZPN+gouqbingq","gb",48],["诟骂","DZPPHSZHSZHSZHZZH+gouqmaq","gm",20],["诟如不闻","DZPPHSZHZPHSZHHPSNDSZHSSHHH+gouqruxbuqwenx","grbw",3],["诟龟呼天","DZPPHSZHPZSZHHZSZHPDPHSHHPN+gouqguihutian","gght",3]])

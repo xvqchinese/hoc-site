@@ -1,1 +1,1 @@
-W("钥",[["钥匙","phhhzpzhhszhhhshpnpz+yaoqshii","ys",0],["钥子","phhhzpzhhzsh+yaoqzii","yz",0]])
+W("钥",[["钥匙","PHHHZPZHHSZHHHSHPNPZ+yaoqshii","ys",721],["钥子","PHHHZPZHHZSH+yaoqzii","yz",3]])

@@ -1,1 +1,1 @@
-W("偕",[["偕同","pshzpzpszhhszhszh+xiextongx","xt",0],["偕老","pshzpzpszhhhshppz+xiexlaov","xl",0],["偕生之疾","pshzpzpszhhphhshdzndhpdhphhpn+xiexshengzhijix","xszj",0]])
+W("偕",[["偕同","PSHZPZPSZHHSZHSZH+xiextongx","xt",42],["偕老","PSHZPZPSZHHHSHPPZ+xiexlaov","xl",30],["偕生之疾","PSHZPZPSZHHPHHSHDZNDHPDHPHHPN+xiexshengzhijix","xszj",1]])

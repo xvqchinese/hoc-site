@@ -1,1 +1,1 @@
-W("钽",[["钽铁矿","phhhzszhhhphhhzphhpnhpszhdhp+tanvtievkuangq","ttk",0]])
+W("钽",[["钽铁矿","PHHHZSZHHHPHHHZPHHPNHPSZHDHP+tanvtievkuangq","ttk",12]])

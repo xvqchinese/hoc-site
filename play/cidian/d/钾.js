@@ -1,1 +1,1 @@
-W("钾",[["钾血症","phhhzszhhspszsshdhpdhhshsh+jiavxueqzhengq","jxz",0],["钾盐","phhhzszhhshshsdszssh+jiavyanx","jy",0],["钾矿","phhhzszhhshpszhdhp+jiavkuangq","jk",0],["钾肥","phhhzszhhspzhhzshz+jiavfeix","jf",0],["钾钠","phhhzszhhsphhhzszpn+jiavnaq","jn",0]])
+W("钾",[["钾盐","PHHHZSZHHSHSHSDSZSSH+jiavyanx","jy",117],["钾肥","PHHHZSZHHSPZHHZSHZ+jiavfeix","jf",51],["钾血症","PHHHZSZHHSPSZSSHDHPDHHSHSH+jiavxueqzhengq","jxz",30],["钾钠","PHHHZSZHHSPHHHZSZPN+jiavnaq","jn",4],["钾矿","PHHHZSZHHSHPSZHDHP+jiavkuangq","jk",3]])

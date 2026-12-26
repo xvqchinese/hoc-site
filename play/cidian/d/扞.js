@@ -1,1 +1,1 @@
-W("扞",[["扞格","hshhhshspnpznszh+ganvgex","gg",0]])
+W("扞",[["扞格","HSHHHSHSPNPZNSZH+ganvgex","gg",3]])

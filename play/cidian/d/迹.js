@@ -1,1 +1,1 @@
-W("迹",[["迹地","dhpspndznhshzsz+jiqdiq","jd",0],["迹线","dhpspndznzzhhhzpd+jiqxianq","jx",0],["迹象","dhpspndznpzszhpzpppn+jiqxiangq","jx",0]])
+W("迹",[["迹象","DHPSPNDZNPZSZHPZPPPN+jiqxiangq","jx",780],["迹地","DHPSPNDZNHSHZSZ+jiqdiq","jd",9],["迹线","DHPSPNDZNZZHHHZPD+jiqxianq","jx",3]])

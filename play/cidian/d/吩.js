@@ -1,1 +1,1 @@
-W("吩",[["吩咐","szhpnzpszhpshsd+fenfuq","ff",3208],["吩嗪","szhpnzpszhhhhpnphspn+fenqinx","fq",0]])
+W("吩",[["吩咐","SZHPNZPSZHPSHSD+fenfuq","ff",3208],["吩嗪","SZHPNZPSZHHHHPNPHSPN+fenqinx","fq",3]])

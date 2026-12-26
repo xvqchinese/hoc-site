@@ -1,1 +1,1 @@
-W("鲠",[["鲠直","pzszhshhhszhhpnhsszhhhh+gengvzhix","gz",0]])
+W("鲠",[["鲠直","PZSZHSHHHSZHHPNHSSZHHHH+gengvzhix","gz",6]])

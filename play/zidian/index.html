@@ -56,7 +56,7 @@ h1{font-size:34px;line-height:1.25;margin:0 0 10px;font-weight:600;letter-spacin
  .big .z{font-size:58px} .fields{grid-template-columns:1fr 1fr}
  .ch{font-size:26px;min-width:36px}
 }
-</style></head><body><div class="wrap"><div class="eyebrow">鼎氏词典 · DINGSHI DICTIONARY</div><h1>查一个字，看清楚它</h1><p class="sub">鼎氏拼音、鼎氏笔画、标准拼音、中文释义、英文、五笔、四角、仓颉、康熙部首——一个字全套。按字查、按拼音查、按码查、按意思查都行。</p><div class="stat">收 8888 个字 · 36773 个词 · 更新于 2026年12月20日</div><div class="chabar"><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="字 / 拼音 / 鼎氏码 / 意思，比如 爱 / aiq / pddp / 喜欢"></div><div class="count" id="count"></div><div class="list" id="list"></div></div><div class="mask" id="mask" onclick="close1()"></div><div class="panel" id="panel"><div class="ph"><b>词条</b><button class="x" onclick="close1()">×</button></div><div class="pb" id="body"></div></div><script src="ci_index.js"></script><script>
+</style></head><body><div class="wrap"><a href="../index.html" onclick="if(window.history.length>1){window.history.back();return false;}" style="display:inline-block;margin:20px 0 0;color:#555;font-size:14px;text-decoration:none;border:1px solid #e6e6e6;border-radius:999px;padding:5px 14px;background:#fff">← 返回</a><div class="eyebrow" style="margin-top:22px">鼎氏词典 · DINGSHI DICTIONARY</div><h1>查一个字，看清楚它</h1><p class="sub">鼎氏拼音、鼎氏笔画、标准拼音、中文释义、英文、五笔、四角、仓颉、康熙部首——一个字全套。按字查、按拼音查、按码查、按意思查都行。</p><div class="stat">收 8888 个字 · 36773 个词 · 更新于 2026年12月26日</div><div class="chabar"><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="字 / 拼音 / 鼎氏码 / 意思，比如 爱 / aiq / pddp / 喜欢"></div><div class="count" id="count"></div><div class="list" id="list"></div></div><div class="mask" id="mask" onclick="close1()"></div><div class="panel" id="panel"><div class="ph"><b>词条</b><button class="x" onclick="close1()">×</button></div><div class="pb" id="body"></div></div><script src="ci_index.js"></script><script>
 var IDX=[], ROWS=[], SHARD={};
 var NB=window.CI_N||16;
 function shardOf(k){var s=0;for(var i=0;i<k.length;i++){s+=k.charCodeAt(i)*(i+1);}return s%NB;}
@@ -109,6 +109,7 @@ function match(q){
  var ql=q.toLowerCase(), qu=q.toUpperCase(), out=[];
  for(var i=0;i<ROWS.length;i++){
   var r=ROWS[i];
+  if(r[0]===q){ out.push({r:r,rank:-1}); continue; }
   if(q.length>=2 && r[0].indexOf(q)>=0){ out.push({r:r,rank:0}); continue; }
   if(r[0]===q || (r[1]||'').toLowerCase()===ql || (r[2]||'').toUpperCase()===qu
      || (r[3]||'').toLowerCase()===ql || (r[1]||'').toLowerCase().indexOf(ql)===0

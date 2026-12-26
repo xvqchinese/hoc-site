@@ -1,1 +1,1 @@
-W("茱",[["茱萸","hssphhspnhsspshzhhpn+zhuyux","zy",0]])
+W("茱",[["茱萸","HSSPHHSPNHSSPSHZHHPN+zhuyux","zy",19]])

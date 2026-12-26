@@ -1,1 +1,1 @@
-W("仳",[["仳离","pshzpzdhpnzsszzd+pivlix","pl",0]])
+W("仳",[["仳离","PSHZPZDHPNZSSZZD+pivlix","pl",1]])

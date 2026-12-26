@@ -1,1 +1,1 @@
-W("镖",[["镖局子","phhhzhszsshhhspnzhpzszhzsh+biaojuxzii","bjz",0],["镖客","phhhzhszsshhhspnddzpznszh+biaokeq","bk",0],["镖局","phhhzhszsshhhspnzhpzszh+biaojux","bj",0],["镖师","phhhzhszsshhhspnsphszs+biaoshi","bs",0]])
+W("镖",[["镖局","PHHHZHSZSSHHHSPNZHPZSZH+biaojux","bj",467],["镖师","PHHHZHSZSSHHHSPNSPHSZS+biaoshi","bs",177],["镖局子","PHHHZHSZSSHHHSPNZHPZSZHZSH+biaojuxzii","bjz",44],["镖客","PHHHZHSZSSHHHSPNDDZPZNSZH+biaokeq","bk",31]])

@@ -1,1 +1,1 @@
-W("紊",[["紊乱如麻","dhpnzzdspnphsszhzzphszhdhphspnhspn+wenvluanqruxmax","wlrm",0],["紊乱","dhpnzzdspnphsszhz+wenvluanq","wl",0],["紊流","dhpnzzdspnddhdhzdpsz+wenvliux","wl",0]])
+W("紊",[["紊乱","DHPNZZDSPNPHSSZHZ+wenvluanq","wl",707],["紊乱如麻","DHPNZZDSPNPHSSZHZZPHSZHDHPHSPNHSPN+wenvluanqruxmax","wlrm",3],["紊流","DHPNZZDSPNDDHDHZDPSZ+wenvliux","wl",3]])

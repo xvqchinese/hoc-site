@@ -1,1 +1,1 @@
-W("炕",[["炕桌儿","dppndhpzshszhhhspnpz+kangqzhuoerx","kze",0],["炕头","dppndhpzddhpn+kangqtoux","kt",0],["炕席","dppndhpzdhphsshszs+kangqxix","kx",0],["炕梢","dppndhpzhspnsdpszhh+kangqshao","ks",0]])
+W("炕",[["炕头","DPPNDHPZDDHPN+kangqtoux","kt",108],["炕席","DPPNDHPZDHPHSSHSZS+kangqxix","kx",32],["炕桌儿","DPPNDHPZSHSZHHHSPNPZ+kangqzhuoerx","kze",3],["炕梢","DPPNDHPZHSPNSDPSZHH+kangqshao","ks",3]])

@@ -1,1 +1,1 @@
-W("倥",[["倥侗","psddzpnhshpsszhszh+kongtongx","kt",0],["倥偬","psddzpnhshpspzppddzdd+kongzongv","kz",0]])
+W("倥",[["倥偬","PSDDZPNHSHPSPZPPDDZDD+kongzongv","kz",21],["倥侗","PSDDZPNHSHPSSZHSZH+kongtongx","kt",1]])

@@ -1,1 +1,1 @@
-W("靓",[["靓仔","hhshszhhszpzpszsh+liangqzaiv","lz",0],["靓女","hhshszhhszpzzph+liangqnvv","ln",0],["靓妆","hhshszhhszpzdhszph+jingqzhuang","jz",0]])
+W("靓",[["靓女","HHSHSZHHSZPZZPH+liangqnvv","ln",13],["靓妆","HHSHSZHHSZPZDHSZPH+jingqzhuang","jz",5],["靓仔","HHSHSZHHSZPZPSZSH+liangqzaiv","lz",3]])

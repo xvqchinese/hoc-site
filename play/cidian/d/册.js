@@ -1,1 +1,1 @@
-W("册",[["册子","pzpzhzsh+ceqzii","cz",0],["册封","pzpzhhshhshhsd+ceqfeng","cf",0],["册立","pzpzhdhdph+ceqliq","cl",0],["册页","pzpzhhpszpn+ceqyeq","cy",0]])
+W("册",[["册立","PZPZHDHDPH+ceqliq","cl",356],["册封","PZPZHHSHHSHHSD+ceqfeng","cf",312],["册子","PZPZHZSH+ceqzii","cz",89],["册页","PZPZHHPSZPN+ceqyeq","cy",27]])

@@ -1,1 +1,1 @@
-W("诰",[["诰命","dzphshszhpnhszhzs+gaoqmingq","gm",0],["诰封","dzphshszhhshhshhsd+gaoqfeng","gf",0]])
+W("诰",[["诰命","DZPHSHSZHPNHSZHZS+gaoqmingq","gm",46],["诰封","DZPHSHSZHHSHHSHHSD+gaoqfeng","gf",22]])

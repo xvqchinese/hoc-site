@@ -1,1 +1,1 @@
-W("哮",[["哮喘病","szhhshpzshszhszshpszssdhpdhhszpn+xiaochuanvbingq","xcb",0],["哮鸣音","szhhshpzshszhpzdzhdhdphszhh+xiaomingxyin","xmy",0],["哮喘","szhhshpzshszhszshpszss+xiaochuanv","xc",0],["哮证","szhhshpzshdzhshsh+xiaozhengq","xz",0]])
+W("哮",[["哮喘","SZHHSHPZSHSZHSZSHPSZSS+xiaochuanv","xc",328],["哮喘病","SZHHSHPZSHSZHSZSHPSZSSDHPDHHSZPN+xiaochuanvbingq","xcb",60],["哮鸣音","SZHHSHPZSHSZHPZDZHDHDPHSZHH+xiaomingxyin","xmy",7],["哮证","SZHHSHPZSHDZHSHSH+xiaozhengq","xz",3]])

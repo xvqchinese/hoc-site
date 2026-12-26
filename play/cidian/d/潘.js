@@ -1,1 +1,1 @@
-W("潘",[["潘文乐旨","ddhpdphspnszhshdhpnpzspnpzszhh+panwenxleqzhiv","pwlz",0],["潘江陆海","ddhpdphspnszhshddhhshzshhszsddhphzzdhd+panjiangluqhaiv","pjlh",0]])
+W("潘",[["潘文乐旨","DDHPDPHSPNSZHSHDHPNPZSPNPZSZHH+panwenxleqzhiv","pwlz",3],["潘江陆海","DDHPDPHSPNSZHSHDDHHSHZSHHSZSDDHPHZZDHD+panjiangluqhaiv","pjlh",3]])

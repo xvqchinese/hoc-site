@@ -1,1 +1,1 @@
-W("帏",[["帏箔不修","szshhzsphdphdddhpszhhhpsnpsspznppp+weixboxbuqxiu","wbbx",0],["帏薄不修","szshhzshssddhhszhhsdhsdhpsnpsspznppp+weixbaoxbuqxiu","wbbx",0]])
+W("帏",[["帏箔不修","SZSHHZSPHDPHDDDHPSZHHHPSNPSSPZNPPP+weixboxbuqxiu","wbbx",3],["帏薄不修","SZSHHZSHSSDDHHSZHHSDHSDHPSNPSSPZNPPP+weixbaoxbuqxiu","wbbx",3]])

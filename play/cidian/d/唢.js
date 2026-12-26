@@ -1,1 +1,1 @@
-W("唢",[["唢呐","szhsdpszpnszhszpn+suovnaq","sn",0]])
+W("唢",[["唢呐","SZHSDPSZPNSZHSZPN+suovnaq","sn",165]])

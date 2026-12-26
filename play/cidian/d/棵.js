@@ -1,1 +1,1 @@
-W("棵",[["棵儿","hspnszhhhspnpz+keerx","ke",0],["棵子","hspnszhhhspnzsh+kezii","kz",0]])
+W("棵",[["棵子","HSPNSZHHHSPNZSH+kezii","kz",15],["棵儿","HSPNSZHHHSPNPZ+keerx","ke",2]])

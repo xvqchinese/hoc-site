@@ -1,1 +1,1 @@
-W("嗣",[["嗣业","szhszhsszhszhssdph+siqyeq","sy",0],["嗣位","szhszhsszhszhpsdhdph+siqweiq","sw",0],["嗣后","szhszhsszhszhpphszh+siqhouq","sh",0],["嗣子","szhszhsszhszhzsh+siqziv","sz",0],["嗣宗","szhszhsszhszhddzhhspn+siqzong","sz",0]])
+W("嗣",[["嗣后","SZHSZHSSZHSZHPPHSZH+siqhouq","sh",99],["嗣业","SZHSZHSSZHSZHSSDPH+siqyeq","sy",3],["嗣位","SZHSZHSSZHSZHPSDHDPH+siqweiq","sw",3],["嗣子","SZHSZHSSZHSZHZSH+siqziv","sz",3],["嗣宗","SZHSZHSSZHSZHDDZHHSPN+siqzong","sz",3]])

@@ -1,1 +1,1 @@
-W("谥",[["谥号","dzdphpnszsshszhhz+shiqhaoq","sh",0]])
+W("谥",[["谥号","DZDPHPNSZSSHSZHHZ+shiqhaoq","sh",78]])

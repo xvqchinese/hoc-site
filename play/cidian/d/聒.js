@@ -1,1 +1,1 @@
-W("聒",[["聒聒叫","hsshhhphsszhhsshhhphsszhszhzs+guoguojiaoq","ggj",0],["聒噪","hsshhhphsszhszhszhszhszhhspn+guozaoq","gz",0],["聒耳","hsshhhphsszhhsshhh+guoerv","ge",0]])
+W("聒",[["聒噪","HSSHHHPHSSZHSZHSZHSZHSZHHSPN+guozaoq","gz",67],["聒耳","HSSHHHPHSSZHHSSHHH+guoerv","ge",6],["聒聒叫","HSSHHHPHSSZHHSSHHHPHSSZHSZHZS+guoguojiaoq","ggj",3]])

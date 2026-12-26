@@ -1,1 +1,1 @@
-W("丐",[["丐帮","hshzhhhpzsszs+gaiqbang","gb",1555],["丐养","hshzdphhhpnps+gaiqyangv","gy",0]])
+W("丐",[["丐帮","HSHZHHHPZSSZS+gaiqbang","gb",1555],["丐养","HSHZDPHHHPNPS+gaiqyangv","gy",3]])

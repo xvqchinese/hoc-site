@@ -1,1 +1,1 @@
-W("谍",[["谍中谍","dzhsshzhspnszhsdzhsshzhspn+diexzhongdiex","dzd",0],["谍报","dzhsshzhspnhshzszn+diexbaoq","db",0]])
+W("谍",[["谍报","DZHSSHZHSPNHSHZSZN+diexbaoq","db",50],["谍中谍","DZHSSHZHSPNSZHSDZHSSHZHSPN+diexzhongdiex","dzd",3]])

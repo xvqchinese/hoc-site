@@ -1,1 +1,1 @@
-W("囫",[["囫囵半片","szpzpphszpnpzhdphhspshz+huxlunxbanqpianq","hlbp",0],["囫囵吞枣","szpzpphszpnpzhhhpnszhhszspndd+huxlunxtunzaov","hltz",0],["囫囵竹","szpzpphszpnpzhphsphs+huxlunxzhux","hlz",0],["囫囵觉","szpzpphszpnpzhddpdzszpz+huxlunxjuex","hlj",0],["囫囵","szpzpphszpnpzh+huxlunx","hl",0]])
+W("囫",[["囫囵","SZPZPPHSZPNPZH+huxlunx","hl",83],["囫囵吞枣","SZPZPPHSZPNPZHHHPNSZHHSZSPNDD+huxlunxtunzaov","hltz",13],["囫囵半片","SZPZPPHSZPNPZHDPHHSPSHZ+huxlunxbanqpianq","hlbp",3],["囫囵竹","SZPZPPHSZPNPZHPHSPHS+huxlunxzhux","hlz",3],["囫囵觉","SZPZPPHSZPNPZHDDPDZSZPZ+huxlunxjuex","hlj",1]])

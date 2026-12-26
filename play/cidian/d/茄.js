@@ -1,1 +1,1 @@
-W("茄",[["茄克","hsszpszhhsszhpz+jiakeq","jk",0],["茄子","hsszpszhzsh+qiexzii","qz",0]])
+W("茄",[["茄子","HSSZPSZHZSH+qiexzii","qz",122],["茄克","HSSZPSZHHSSZHPZ+jiakeq","jk",9]])

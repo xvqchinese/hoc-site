@@ -1,1 +1,1 @@
-W("跺",[["跺步","szhshshpzhspnshshspp+duoqbuq","db",0],["跺脚","szhshshpzhspnpzhhhshzdzs+duoqjiaov","dj",0]])
+W("跺",[["跺脚","SZHSHSHPZHSPNPZHHHSHZDZS+duoqjiaov","dj",228],["跺步","SZHSHSHPZHSPNSHSHSPP+duoqbuq","db",3]])

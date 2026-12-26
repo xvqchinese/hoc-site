@@ -1,1 +1,1 @@
-W("蕨",[["蕨类植物","hsshpdphzsppzpndphspnhpnhspnhsszhhhhphshpzpp+juexleiqzhixwuq","jlzw",0],["蕨类","hsshpdphzsppzpndphspnhpn+juexleiq","jl",0],["蕨菜","hsshpdphzsppzpnhsspddphspn+juexcaiq","jc",0]])
+W("蕨",[["蕨类","HSSHPDPHZSPPZPNDPHSPNHPN+juexleiq","jl",56],["蕨类植物","HSSHPDPHZSPPZPNDPHSPNHPNHSPNHSSZHHHHPHSHPZPP+juexleiqzhixwuq","jlzw",55],["蕨菜","HSSHPDPHZSPPZPNHSSPDDPHSPN+juexcaiq","jc",40]])

@@ -1,1 +1,1 @@
-W("酎",[["酎金","hszpzhhhsdpnhhsdph+zhouqjin","zj",0]])
+W("酎",[["酎金","HSZPZHHHSDPNHHSDPH+zhouqjin","zj",1]])

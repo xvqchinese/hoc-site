@@ -1,1 +1,1 @@
-W("疙",[["疙疙瘩瘩","dhpdhphzdhpdhphzdhpdhhsspnhszhdhpdhhsspnhszh+gegedadax","ggdd",0],["疙里疙瘩","dhpdhphzszhhshhdhpdhphzdhpdhhsspnhszh+gelivgedaa","glgd",0],["疙疤","dhpdhphzdhpdhzshz+geba","gb",0],["疙疸","dhpdhphzdhpdhszhhh+gedanv","gd",0],["疙瘩","dhpdhphzdhpdhhsspnhszh+gedaa","gd",0]])
+W("疙",[["疙瘩","DHPDHPHZDHPDHHSSPNHSZH+gedaa","gd",479],["疙疙瘩瘩","DHPDHPHZDHPDHPHZDHPDHHSSPNHSZHDHPDHHSSPNHSZH+gegedadax","ggdd",15],["疙里疙瘩","DHPDHPHZSZHHSHHDHPDHPHZDHPDHHSSPNHSZH+gelivgedaa","glgd",8],["疙疤","DHPDHPHZDHPDHZSHZ+geba","gb",3],["疙疸","DHPDHPHZDHPDHSZHHH+gedanv","gd",3]])

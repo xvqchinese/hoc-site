@@ -1,1 +1,1 @@
-W("蝮",[["蝮蛇","szhshdphszhhpznszhshdddzpz+fuqshex","fs",0]])
+W("蝮",[["蝮蛇","SZHSHDPHSZHHPZNSZHSHDDDZPZ+fuqshex","fs",69]])

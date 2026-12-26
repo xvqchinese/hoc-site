@@ -1,1 +1,1 @@
-W("唆",[["唆使","szhzdpnpznpshszhpn+suoshiv","ss",0]])
+W("唆",[["唆使","SZHZDPNPZNPSHSZHPN+suoshiv","ss",250]])

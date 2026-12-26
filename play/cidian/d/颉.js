@@ -1,1 +1,1 @@
-W("颉",[["颉颃","hshszhhpszpndhpzhpszpn+xiexhangx","xh",0]])
+W("颉",[["颉颃","HSHSZHHPSZPNDHPZHPSZPN+xiexhangx","xh",16]])

@@ -1,1 +1,1 @@
-W("谿",[["谿刻","pndpzzdhpnpnpnszhdhzppdss+xikeq","xk",0],["谿卡","pndpzzdhpnpnpnszhshhsd+xikav","xk",0],["谿壑","pndpzzdhpnpnpnszhshdzhpnpnszhznhsh+xiheq","xh",0]])
+W("谿",[["谿壑","PNDPZZDHPNPNPNSZHSHDZHPNPNSZHZNHSH+xiheq","xh",3],["谿刻","PNDPZZDHPNPNPNSZHDHZPPDSS+xikeq","xk",1],["谿卡","PNDPZZDHPNPNPNSZHSHHSD+xikav","xk",1]])

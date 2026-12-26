@@ -1,1 +1,1 @@
-W("蒌",[["蒌叶","hssdphspnzphszhhs+louxyeq","ly",0],["蒌蒿","hssdphspnzphhssdhszhszszh+louxhao","lh",0]])
+W("蒌",[["蒌叶","HSSDPHSPNZPHSZHHS+louxyeq","ly",1],["蒌蒿","HSSDPHSPNZPHHSSDHSZHSZSZH+louxhao","lh",1]])

@@ -1,1 +1,1 @@
-W("囹",[["囹圄","szpndzdhszhszhszhh+lingxyuv","ly",0],["囹圉","szpndzdhszhshdphhsh+lingxyuv","ly",0]])
+W("囹",[["囹圄","SZPNDZDHSZHSZHSZHH+lingxyuv","ly",19],["囹圉","SZPNDZDHSZHSHDPHHSH+lingxyuv","ly",1]])

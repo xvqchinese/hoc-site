@@ -1,1 +1,1 @@
-W("挫",[["挫骨扬灰","hshpnpnhshszzdzszhhhshzpphpdppn+cuoqguvyangxhui","cgyh",0],["挫伤","hshpnpnhshpsphzp+cuoqshang","cs",0],["挫折","hshpnpnhshhshpphs+cuoqzhex","cz",0],["挫损","hshpnpnhshhshszhszpn+cuoqsunv","cs",0],["挫败","hshpnpnhshszpnphpn+cuoqbaiq","cb",0]])
+W("挫",[["挫折","HSHPNPNHSHHSHPPHS+cuoqzhex","cz",763],["挫败","HSHPNPNHSHSZPNPHPN+cuoqbaiq","cb",342],["挫伤","HSHPNPNHSHPSPHZP+cuoqshang","cs",91],["挫损","HSHPNPNHSHHSHSZHSZPN+cuoqsunv","cs",3],["挫骨扬灰","HSHPNPNHSHSZZDZSZHHHSHZPPHPDPPN+cuoqguvyangxhui","cgyh",2]])

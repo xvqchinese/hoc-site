@@ -1,1 +1,1 @@
-W("绶",[["绶带","zzhpddpdzznhsssdzszs+shouqdaiq","sd",0]])
+W("绶",[["绶带","ZZHPDDPDZZNHSSSDZSZS+shouqdaiq","sd",19]])

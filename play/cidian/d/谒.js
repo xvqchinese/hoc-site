@@ -1,1 +1,1 @@
-W("谒",[["谒拜","dzszhhpzpnzphhphhhhs+yeqbaiq","yb",0],["谒见","dzszhhpzpnzszpz+yeqjianq","yj",0],["谒陵","dzszhhpzpnzzshshpnpzn+yeqlingx","yl",0]])
+W("谒",[["谒陵","DZSZHHPZPNZZSHSHPNPZN+yeqlingx","yl",21],["谒拜","DZSZHHPZPNZPHHPHHHHS+yeqbaiq","yb",3],["谒见","DZSZHHPZPNZSZPZ+yeqjianq","yj",3]])

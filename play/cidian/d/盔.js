@@ -1,1 +1,1 @@
-W("盔",[["盔头","hpdppnszsshddhpn+kuitoux","kt",0],["盔子","hpdppnszsshzsh+kuizii","kz",0],["盔帽","hpdppnszsshszsszhhszhhh+kuimaoq","km",0],["盔甲","hpdppnszsshszhhs+kuijiav","kj",0],["盔胄","hpdppnszsshszhshszhh+kuizhouq","kz",0]])
+W("盔",[["盔甲","HPDPPNSZSSHSZHHS+kuijiav","kj",202],["盔帽","HPDPPNSZSSHSZSSZHHSZHHH+kuimaoq","km",7],["盔子","HPDPPNSZSSHZSH+kuizii","kz",3],["盔胄","HPDPPNSZSSHSZHSHSZHH+kuizhouq","kz",3],["盔头","HPDPPNSZSSHDDHPN+kuitoux","kt",1]])

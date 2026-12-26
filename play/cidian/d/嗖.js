@@ -1,1 +1,1 @@
-W("嗖",[["嗖嗖","szhpshzhhsznszhpshzhhszn+sousou","ss",0]])
+W("嗖",[["嗖嗖","SZHPSHZHHSZNSZHPSHZHHSZN+sousou","ss",94]])

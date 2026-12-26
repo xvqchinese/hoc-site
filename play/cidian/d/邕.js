@@ -1,1 +1,1 @@
-W("邕",[["邕剧","zzzszhzshzzhphsszhss+yongjuq","yj",0],["邕城","zzzszhzshzhshhpzzpd+yongchengx","yc",0],["邕江","zzzszhzshzddhhsh+yongjiang","yj",0]])
+W("邕",[["邕江","ZZZSZHZSHZDDHHSH+yongjiang","yj",16],["邕剧","ZZZSZHZSHZZHPHSSZHSS+yongjuq","yj",3],["邕城","ZZZSZHZSHZHSHHPZZPD+yongchengx","yc",3]])

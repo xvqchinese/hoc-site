@@ -1,1 +1,1 @@
-W("歹",[["歹人","hpzdpn+daivrenx","dr",0],["歹徒","hpzdppshshshpn+daivtux","dt",0],["歹毒","hpzdhhshzzdhd+daivdux","dd",0]])
+W("歹",[["歹毒","HPZDHHSHZZDHD+daivdux","dd",157],["歹徒","HPZDPPSHSHSHPN+daivtux","dt",156],["歹人","HPZDPN+daivrenx","dr",101]])

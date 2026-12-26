@@ -1,1 +1,1 @@
-W("弭",[["弭乱","zhzhsshhhphsszhz+mivluanq","ml",0],["弭兵","zhzhsshhhpshshpn+mivbing","mb",0],["弭患","zhzhsshhhszhszhsdzdd+mivhuanq","mh",0],["弭谤","zhzhsshhhdzdhdpdzdhzp+mivbangq","mb",0],["弭除","zhzhsshhhzspnhhspn+mivchux","mc",0]])
+W("弭",[["弭乱","ZHZHSSHHHPHSSZHZ+mivluanq","ml",1],["弭兵","ZHZHSSHHHPSHSHPN+mivbing","mb",1],["弭患","ZHZHSSHHHSZHSZHSDZDD+mivhuanq","mh",1],["弭谤","ZHZHSSHHHDZDHDPDZDHZP+mivbangq","mb",1],["弭除","ZHZHSSHHHZSPNHHSPN+mivchux","mc",1]])

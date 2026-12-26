@@ -1,1 +1,1 @@
-W("崆",[["崆峒山","szsddzpnhshszsszhszhszs+kongdongqshan","kds",0],["崆峒岛","szsddzpnhshszsszhszhpzdzszs+kongdongqdaov","kdd",0],["崆峒","szsddzpnhshszsszhszh+kongdongq","kd",0],["崆鳂","szsddzpnhshpzszhshhszhshhzpn+kongwei","kw",0]])
+W("崆",[["崆峒","SZSDDZPNHSHSZSSZHSZH+kongdongq","kd",203],["崆峒山","SZSDDZPNHSHSZSSZHSZHSZS+kongdongqshan","kds",31],["崆峒岛","SZSDDZPNHSHSZSSZHSZHPZDZSZS+kongdongqdaov","kdd",4],["崆鳂","SZSDDZPNHSHPZSZHSHHSZHSHHZPN+kongwei","kw",3]])

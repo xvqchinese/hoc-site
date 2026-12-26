@@ -1,1 +1,1 @@
-W("猩",[["猩猩草","pzpszhhphhshpzpszhhphhshhssszhhhs+xingxingcaov","xxc",0],["猩红热","pzpszhhphhshzzhhshhshpzddddd+xinghongxreq","xhr",0],["猩猩","pzpszhhphhshpzpszhhphhsh+xingxing","xx",0],["猩红","pzpszhhphhshzzhhsh+xinghongx","xh",0]])
+W("猩",[["猩猩","PZPSZHHPHHSHPZPSZHHPHHSH+xingxing","xx",108],["猩红","PZPSZHHPHHSHZZHHSH+xinghongx","xh",50],["猩红热","PZPSZHHPHHSHZZHHSHHSHPZDDDDD+xinghongxreq","xhr",22],["猩猩草","PZPSZHHPHHSHPZPSZHHPHHSHHSSSZHHHS+xingxingcaov","xxc",3]])

@@ -1,1 +1,1 @@
-W("抻",[["抻面","hshszhhshpszsshhh+chenmianq","cm",0]])
+W("抻",[["抻面","HSHSZHHSHPSZSSHHH+chenmianq","cm",1]])

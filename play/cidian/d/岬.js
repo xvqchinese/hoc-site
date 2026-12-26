@@ -1,1 +1,1 @@
-W("岬",[["岬角","szsszhhspzpzhhs+jiavjiaov","jj",0]])
+W("岬",[["岬角","SZSSZHHSPZPZHHS+jiavjiaov","jj",52]])

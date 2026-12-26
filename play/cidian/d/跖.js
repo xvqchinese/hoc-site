@@ -1,1 +1,1 @@
-W("跖",[["跖犬吠尧","szhshshhpszhhpndszhhpndhzphpz+zhixquanvfeiqyaox","zqfy",0],["跖犬噬尧","szhshshhpszhhpndszhphdphdhspnpnhhzphpz+zhixquanvshiqyaox","zqsy",0],["跖狗吠尧","szhshshhpszhpzppzszhszhhpndhzphpz+zhixgouvfeiqyaox","zgfy",0],["跖骨","szhshshhpszhszzdzszhh+zhixguv","zg",0]])
+W("跖",[["跖骨","SZHSHSHHPSZHSZZDZSZHH+zhixguv","zg",6],["跖犬吠尧","SZHSHSHHPSZHHPNDSZHHPNDHZPHPZ+zhixquanvfeiqyaox","zqfy",3],["跖犬噬尧","SZHSHSHHPSZHHPNDSZHPHDPHDHSPNPNHHZPHPZ+zhixquanvshiqyaox","zqsy",3],["跖狗吠尧","SZHSHSHHPSZHPZPPZSZHSZHHPNDHZPHPZ+zhixgouvfeiqyaox","zgfy",3]])

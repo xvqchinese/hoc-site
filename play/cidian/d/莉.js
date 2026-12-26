@@ -1,1 +1,1 @@
-W("莉",[["莉莉丝","hssphspnsshssphspnsszzzzh+liqliqsi","lls",0],["莉妮","hssphspnsszphzhppz+liqni","ln",0],["莉娅","hssphspnsszphhssdph+liqyaq","ly",0],["莉斯","hssphspnsshsshhhpnpphs+liqsi","ls",0],["莉莉","hssphspnsshssphspnss+liqliq","ll",0],["莉雅","hssphspnsshzsppsdhhhsh+liqyav","ly",0]])
+W("莉",[["莉娅","HSSPHSPNSSZPHHSSDPH+liqyaq","ly",23],["莉莉丝","HSSPHSPNSSHSSPHSPNSSZZZZH+liqliqsi","lls",3],["莉妮","HSSPHSPNSSZPHZHPPZ+liqni","ln",2],["莉斯","HSSPHSPNSSHSSHHHPNPPHS+liqsi","ls",2],["莉莉","HSSPHSPNSSHSSPHSPNSS+liqliq","ll",2],["莉雅","HSSPHSPNSSHZSPPSDHHHSH+liqyav","ly",2]])

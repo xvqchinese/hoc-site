@@ -1,1 +1,1 @@
-W("啜",[["啜英咀华","szhznznznznhssszhpnszhszhhhpspzhs+chuoqyingjuvhuax","cyjh",0],["啜菽饮水","szhznznznznhssshhspnznpzzpzpnszpn+chuoqshuyinvshuiv","csys",0],["啜食吐哺","szhznznznznpndzhhzpnszhhshszhhszhhsd+chuoqshixtuvbuv","cstb",0],["啜泣","szhznznznznddhdhdph+chuoqqiq","cq",0]])
+W("啜",[["啜泣","SZHZNZNZNZNDDHDHDPH+chuoqqiq","cq",79],["啜英咀华","SZHZNZNZNZNHSSSZHPNSZHSZHHHPSPZHS+chuoqyingjuvhuax","cyjh",3],["啜菽饮水","SZHZNZNZNZNHSSSHHSPNZNPZZPZPNSZPN+chuoqshuyinvshuiv","csys",3],["啜食吐哺","SZHZNZNZNZNPNDZHHZPNSZHHSHSZHHSZHHSD+chuoqshixtuvbuv","cstb",1]])

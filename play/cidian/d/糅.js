@@ -1,1 +1,1 @@
-W("糅",[["糅合","dphspnzdzsphspnpnhszh+rouxhex","rh",0],["糅杂","dphspnzdzsphspnpzhspn+rouxzax","rz",0]])
+W("糅",[["糅合","DPHSPNZDZSPHSPNPNHSZH+rouxhex","rh",48],["糅杂","DPHSPNZDZSPHSPNPZHSPN+rouxzax","rz",3]])

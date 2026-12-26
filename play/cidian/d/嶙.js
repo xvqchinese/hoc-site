@@ -1,1 +1,1 @@
-W("嶙",[["嶙峋","szsdphspnpzdhzsszspzszhh+linxxunx","lx",0],["嶙嶙","szsdphspnpzdhzsszsdphspnpzdhzs+linxlinx","ll",0]])
+W("嶙",[["嶙峋","SZSDPHSPNPZDHZSSZSPZSZHH+linxxunx","lx",66],["嶙嶙","SZSDPHSPNPZDHZSSZSDPHSPNPZDHZS+linxlinx","ll",1]])

@@ -1,1 +1,1 @@
-W("苫",[["苫眼铺眉","hssshszhszhhhzhhzpnphhhzhszhhsdzshpszhhh+shanyanvpumeix","sypm",0],["苫块","hssshszhhshzhpn+shankuaiq","sk",0],["苫子","hssshszhzsh+shanzii","sz",0],["苫布","hssshszhhpszs+shanqbuq","sb",0],["苫背","hssshszhshhpzszhh+shanbeiq","sb",0]])
+W("苫",[["苫布","HSSSHSZHHPSZS+shanqbuq","sb",6],["苫眼铺眉","HSSSHSZHSZHHHZHHZPNPHHHZHSZHHSDZSHPSZHHH+shanyanvpumeix","sypm",3],["苫块","HSSSHSZHHSHZHPN+shankuaiq","sk",3],["苫子","HSSSHSZHZSH+shanzii","sz",3],["苫背","HSSSHSZHSHHPZSZHH+shanbeiq","sb",1]])

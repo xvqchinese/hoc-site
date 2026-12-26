@@ -1,1 +1,1 @@
-W("钎",[["钎头","phhhzphsddhpn+qiantoux","qt",0],["钎子","phhhzphszsh+qianzii","qz",0],["钎焊","phhhzphsdppnszhhhhs+qianhanq","qh",0]])
+W("钎",[["钎焊","PHHHZPHSDPPNSZHHHHS+qianhanq","qh",10],["钎子","PHHHZPHSZSH+qianzii","qz",5],["钎头","PHHHZPHSDDHPN+qiantoux","qt",3]])

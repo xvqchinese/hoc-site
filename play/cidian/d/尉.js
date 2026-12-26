@@ -1,1 +1,1 @@
-W("尉",[["尉官","zhphhspnhsdddzszhzh+weiqguan","wg",0],["尉犁","zhphhspnhsdphspnssphhs+yuqlix","yl",0],["尉迟","zhphhspnhsdzhpndzn+yuqchix","yc",0]])
+W("尉",[["尉迟","ZHPHHSPNHSDZHPNDZN+yuqchix","yc",49],["尉官","ZHPHHSPNHSDDDZSZHZH+weiqguan","wg",30],["尉犁","ZHPHHSPNHSDPHSPNSSPHHS+yuqlix","yl",10]])

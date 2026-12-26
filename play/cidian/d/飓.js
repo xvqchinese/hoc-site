@@ -1,1 +1,1 @@
-W("飓",[["飓风","pzpnszhhhhpnpzpn+juqfeng","jf",0]])
+W("飓",[["飓风","PZPNSZHHHHPNPZPN+juqfeng","jf",202]])

@@ -1,1 +1,1 @@
-W("弈",[["弈具","dhpspnhpsszhhhhpn+yiqjuq","yj",0]])
+W("弈",[["弈具","DHPSPNHPSSZHHHHPN+yiqjuq","yj",3]])

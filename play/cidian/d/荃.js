@@ -1,1 +1,1 @@
-W("荃",[["荃湾","hsspnhhshddhdhsspnzhz+quanxwan","qw",0]])
+W("荃",[["荃湾","HSSPNHHSHDDHDHSSPNZHZ+quanxwan","qw",3]])

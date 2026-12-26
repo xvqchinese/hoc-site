@@ -1,1 +1,1 @@
-W("蹒",[["蹒跚","szhshshhsshszpnpnszhshshpzpzh+panxshan","ps",0]])
+W("蹒",[["蹒跚","SZHSHSHHSSHSZPNPNSZHSHSHPZPZH+panxshan","ps",124]])

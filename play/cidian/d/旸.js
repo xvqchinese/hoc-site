@@ -1,1 +1,1 @@
-W("旸",[["旸谷","szhhzpppnpnszh+yangxguv","yg",0]])
+W("旸",[["旸谷","SZHHZPPPNPNSZH+yangxguv","yg",1]])

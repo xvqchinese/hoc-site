@@ -1,1 +1,1 @@
-W("鱿",[["鱿鱼丝","pzszhshhhpzdpzszhshhzzzzh+youxyuxsi","yys",0],["鱿鱼片","pzszhshhhpzdpzszhshhpshz+youxyuxpianq","yyp",0],["鱿鱼","pzszhshhhpzdpzszhshh+youxyux","yy",0]])
+W("鱿",[["鱿鱼","PZSZHSHHHPZDPZSZHSHH+youxyux","yy",336],["鱿鱼丝","PZSZHSHHHPZDPZSZHSHHZZZZH+youxyuxsi","yys",3],["鱿鱼片","PZSZHSHHHPZDPZSZHSHHPSHZ+youxyuxpianq","yyp",3]])

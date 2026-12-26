@@ -1,1 +1,1 @@
-W("髑",[["髑髅","szzdzszhhszsshpzszhshdszzdzszhhdphspnzph+duxloux","dl",0]])
+W("髑",[["髑髅","SZZDZSZHHSZSSHPZSZHSHDSZZDZSZHHDPHSPNZPH+duxloux","dl",7]])

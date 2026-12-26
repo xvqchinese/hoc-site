@@ -1,1 +1,1 @@
-W("俺",[["俺们","pshpnszhhzpsdsz+anvmen","am",0],["俺村","pshpnszhhzhspnhsd+anvcun","ac",0]])
+W("俺",[["俺们","PSHPNSZHHZPSDSZ+anvmen","am",311],["俺村","PSHPNSZHHZHSPNHSD+anvcun","ac",11]])

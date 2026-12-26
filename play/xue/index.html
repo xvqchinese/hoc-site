@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>识字卡 · 打过的字生成识字卡｜汉字先生</title>
+<meta name="description" content="选轨道选级别，一级一级往上走；拼音打一次、笔画打一次算一遍，攒够了生成识字卡。">
+<meta property="og:title" content="识字卡 · 打过的字生成识字卡｜汉字先生">
+<meta property="og:description" content="选轨道选级别，一级一级往上走；拼音打一次、笔画打一次算一遍，攒够了生成识字卡。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.xue-wrap{padding-top:52px;padding-bottom:72px}
+.xue-bar{display:flex;align-items:center;gap:14px;padding:8px 0;flex-wrap:wrap}
+.xb-l{width:52px;flex:0 0 52px;color:#888;font-size:14px}
+.xb-opts{display:flex;gap:8px;flex-wrap:wrap}
+.xb-o{border:1px solid #ddd;background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;color:#444;cursor:pointer}
+.xb-o.on{background:#b3261e;border-color:#b3261e;color:#fff}
+.xue-stat{margin:14px 0 6px;padding:14px 18px;border:1px solid #eee;border-radius:12px;background:#fff;
+  display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:14px;color:#555}
+.xue-stat b{font-size:22px;color:#111;margin-right:4px}
+.xue-bar2{height:8px;background:#eee;border-radius:99px;overflow:hidden;flex:1;min-width:160px}
+.xue-bar2 i{display:block;height:100%;background:#b3261e;width:0}
+.xue-btns{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 20px}
+.xue-go{background:#111;color:#fff;border-radius:10px;padding:10px 18px;font-size:14px}
+.xue-go.alt{background:#fff;color:#111;border:1px solid #ddd}
+.xue-share{background:#b3261e;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-size:14px;cursor:pointer}
+.xue-tip{color:#999;font-size:13px;margin:0 0 14px}
+.xue-wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:18px}
+.cham{margin:10px 0 22px;padding:14px 16px 16px;border:1px solid #eee;border-radius:14px;background:#fff}
+.cham-hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 10px;flex-wrap:wrap}
+.cham-t{font-size:17px;font-weight:600;letter-spacing:.04em;color:#111}
+.cham-t em{color:#b3261e;font-style:normal}
+.cham-l{font-size:12px;color:#8a8a8a;display:flex;gap:10px;flex-wrap:wrap}
+.cham-l i{width:9px;height:9px;border-radius:2px;display:inline-block;margin-right:4px;vertical-align:-1px}
+#chamcv{display:block;width:100%}
+.zc{border:1px solid #e8e8e8;border-radius:14px;background:#fff;padding:18px 14px 12px;text-align:center}
+.zc .z{font-family:"KaiTi","STKaiti","楷体",serif;font-size:80px;line-height:1.06;color:#111}
+.zc .duo{display:flex;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid #f0f0f0}
+.zc .duo button{flex:1 1 50%;border:1px solid #e2e2e2;background:#fafafa;border-radius:9px;
+  padding:8px 4px;cursor:pointer;color:#333;font-size:15px;line-height:1.25;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.zc .duo button.c{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.02em}
+.zc .duo button:active{background:#f0f0f0}
+.zc.done-1{border-color:#cfe3ff;background:#f7fbff}
+.zc.done-2{border-color:#c9ecd4;background:#f6fdf8}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;margin:24px 0 6px;color:#666;font-size:14px}
+.pager button{border:1px solid #ddd;background:#fff;border-radius:9px;padding:8px 16px;font-size:14px;cursor:pointer}
+.pager button:disabled{opacity:.4;cursor:default}
+.xue-empty{padding:40px 0;color:#999}
+.xue-modal,.wrt-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:999;align-items:center;justify-content:center}
+.xue-modal.on,.wrt-modal.on{display:flex}
+.xm-in{background:#fff;border-radius:16px;padding:16px;max-width:92vw;max-height:92vh;overflow:auto;text-align:center}
+.wm-in{background:#fff;border-radius:16px;width:min(460px,92vw);height:min(640px,86vh);display:flex;flex-direction:column;overflow:hidden}
+.wm-h{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #eee;font-size:15px;font-weight:700}
+.wm-h button{border:0;background:#f1f1f1;border-radius:8px;padding:6px 14px;font-size:14px;cursor:pointer}
+.wm-in iframe{flex:1;border:0;width:100%}
+.xm-h{font-size:15px;font-weight:700;margin-bottom:10px}
+.xm-in canvas{max-width:min(360px,80vw);height:auto;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.xm-b{display:flex;gap:10px;justify-content:center;margin-top:12px}
+.xm-b a,.xm-b button{border:0;border-radius:9px;padding:9px 18px;font-size:14px;cursor:pointer}
+.xm-b a{background:#b3261e;color:#fff}
+.xm-b button{background:#f1f1f1;color:#333}
+.xm-t{color:#999;font-size:12px;margin-top:8px}
+</style></head>
+<body>
+<header class="nav"><div class="nav-in">
+<a class="brand" href="../index.html"><div class="seal">汉</div><div><div class="brand-t">汉字先生</div></div><div class="brand-en">Hand of Chinese</div></a>
+<nav class="nav-links">
+<a href="../chai/index.html" data-t="nav_chai">拆一拆</a>
+<a href="../cha/index.html" data-t="nav_cha">查一查</a>
+<a href="../da/index.html" class="keep" data-t="nav_da">打一打</a>
+<a href="../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
+<a href="../ji/index.html" data-t="nav_ji">变色龙</a>
+<a href="../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
+<a href="../me/index.html" class="nav-me" data-t="nav_me">我</a>
+<div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
+</nav></div></header>
+<main id="app">
+<div class="backbar"><a href="../index.html" onclick="if(window.history.length>1){window.history.back();return false;}">← <span data-l="zh">返回</span><span data-l="en">Back</span><span data-l="jp">戻る</span></a></div>
+<div class="wrap xue-wrap">
+<div class="eyebrow">识字卡 · LITERACY CARD</div>
+<h2>一级一级往上走，认过的字都记着</h2>
+<p class="sub">挑一条路、挑一级，字都在这儿。左边鼎氏拼音，点一下读出来；右边鼎氏笔母码，点一下一笔一笔写出来。点字进字页。</p><p class="xue-tip">拼音打一次、笔画打一次，这才算一遍。一遍一种颜色，隔一天升一色，紫了再稳三天就落印。</p>
+
+<div class="xue-bar"><div class="xb-l">轨道</div><div class="xb-opts" id="tops"></div></div>
+<div class="xue-bar"><div class="xb-l">级别</div><div class="xb-opts" id="lvops"></div></div>
+<div class="xue-stat" id="stat"></div>
+<div class="cham" id="cham"><div class="cham-hd"><span class="cham-t">变色<em>龙</em></span><span class="cham-l" id="chamlg"></span></div><canvas id="chamcv"></canvas></div>
+<div class="xue-btns">
+  <a class="xue-go" id="gonext" href="#">接着认下一个</a>
+  <a class="xue-go alt" id="gosheet" href="../tie/index.html">做成字帖打印</a>
+  <button class="xue-share" id="sharebtn">生成识字卡</button>
+</div>
+<div id="wall" class="xue-wall"></div>
+</div>
+<div class="xue-modal" id="modal"><div class="xm-in">
+  <div class="xm-h">你的识字卡</div>
+  <canvas id="card" width="1080" height="1350"></canvas>
+  <div class="xm-b"><a id="dl" download="汉字先生-学习卡.png">保存图片</a>
+  <button id="xmclose">关掉</button></div>
+  <div class="xm-t">手机上长按图片也能存。</div>
+</div></div>
+</main>
+<footer><div class="wrap">
+<div class="f-grid">
+<div><div class="f-t" data-t="f_brand">汉字先生 · 识字专家</div>
+<div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
+<div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
+<a href="../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../cha/index.html" data-t="f_l1">查一查</a><br><a href="../da/index.html" data-t="f_l4">打一打</a><br>
+<a href="../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../tie/index.html">字帖</a><br><a href="../zidian/index.html" data-t="f_l6">鼎氏词典</a><br><a href="../xue/index.html" data-t="f_l7">识字卡</a></div></div>
+<div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
+<a href="../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../ji/index.html" data-t="f_l5">变色龙</a><br>
+Hand of Chinese</div></div>
+</div>
+<div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
+</div></footer><div class="toast" id="toast"></div>
+<script src="../assets/saylist.js"></script>
+<script src="../assets/app.js?v=20261224c"></script>
+<script src="../assets/levels.js?v=20261220a"></script><script src="../assets/zic.js?v=20261220a"></script><script src="../xue/xue.js?v=20261220a"></script></body>
+</html>

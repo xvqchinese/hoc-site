@@ -1,1 +1,1 @@
-W("呦",[["呦呦","szhzzdzpszhzzdzp+youyou","yy",0]])
+W("呦",[["呦呦","SZHZZDZPSZHZZDZP+youyou","yy",1]])

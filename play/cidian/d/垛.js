@@ -1,1 +1,1 @@
-W("垛",[["垛口","hshpzhspnszh+duovkouv","dk",0],["垛堞","hshpzhspnhshhsshzhspn+duovdiex","dd",0],["垛子","hshpzhspnzsh+duovzii","dz",0]])
+W("垛",[["垛口","HSHPZHSPNSZH+duovkouv","dk",409],["垛子","HSHPZHSPNZSH+duovzii","dz",25],["垛堞","HSHPZHSPNHSHHSSHZHSPN+duovdiex","dd",1]])

@@ -1,1 +1,1 @@
-W("陛",[["陛下","zshzpzhshhsd+biqxiaq","bx",2326]])
+W("陛",[["陛下","ZSHZPZHSHHSD+biqxiaq","bx",2326]])

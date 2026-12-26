@@ -1,1 +1,1 @@
-W("酦",[["酦酵","hszpzhhzpzndhszpzhhhshpzsh+poqjiaoq","pj",0],["酦醅","hszpzhhzpzndhszpzhhdhdphszh+poqpei","pp",0]])
+W("酦",[["酦酵","HSZPZHHZPZNDHSZPZHHHSHPZSH+poqjiaoq","pj",1],["酦醅","HSZPZHHZPZNDHSZPZHHDHDPHSZH+poqpei","pp",1]])

@@ -1,1 +1,1 @@
-W("稔",[["稔恶不悛","phspnpndzdzddhssdphdzddhpsnddszdpnpzn+renveqbuqquan","rebq",0],["稔恶盈贯","phspnpndzdzddhssdphdzddzpznszsshzzshszpn+renveqyingxguanq","reyg",0],["稔恶藏奸","phspnpndzdzddhssdphdzddhsshpzhphszhszzpdzphhhs+renveqcangxjian","recj",0],["稔知","phspnpndzdzddphhpnszh+renvzhi","rz",0]])
+W("稔",[["稔恶不悛","PHSPNPNDZDZDDHSSDPHDZDDHPSNDDSZDPNPZN+renveqbuqquan","rebq",3],["稔恶盈贯","PHSPNPNDZDZDDHSSDPHDZDDZPZNSZSSHZZSHSZPN+renveqyingxguanq","reyg",3],["稔恶藏奸","PHSPNPNDZDZDDHSSDPHDZDDHSSHPZHPHSZHSZZPDZPHHHS+renveqcangxjian","recj",3],["稔知","PHSPNPNDZDZDDPHHPNSZH+renvzhi","rz",1]])

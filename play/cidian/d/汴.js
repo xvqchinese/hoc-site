@@ -1,1 +1,1 @@
-W("汴",[["汴京","ddhdhsddhszhspn+bianqjing","bj",0],["汴州","ddhdhsddpdsds+bianqzhou","bz",0],["汴梁","ddhdhsdddhzpddhspn+bianqliangx","bl",0],["汴河","ddhdhsdddhhszhs+bianqhex","bh",0]])
+W("汴",[["汴梁","DDHDHSDDDHZPDDHSPN+bianqliangx","bl",110],["汴京","DDHDHSDDHSZHSPN+bianqjing","bj",106],["汴河","DDHDHSDDDHHSZHS+bianqhex","bh",92],["汴州","DDHDHSDDPDSDS+bianqzhou","bz",72]])

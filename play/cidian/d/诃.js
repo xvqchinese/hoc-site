@@ -1,1 +1,1 @@
-W("诃",[["诃佛诋巫","dzhszhspszhzpsdzpzhzdhspnpnh+hefoxdivwu","hfdw",0],["诃佛骂祖","dzhszhspszhzpsszhszhzzhdzsdszhhh+hefuxmaqzuv","hfmz",0],["诃子","dzhszhszsh+heziv","hz",0],["诃德","dzhszhsppshsszsshhdzdd+hedex","hd",0]])
+W("诃",[["诃佛诋巫","DZHSZHSPSZHZPSDZPZHZDHSPNPNH+hefoxdivwu","hfdw",3],["诃子","DZHSZHSZSH+heziv","hz",3],["诃德","DZHSZHSPPSHSSZSSHHDZDD+hedex","hd",2],["诃佛骂祖","DZHSZHSPSZHZPSSZHSZHZZHDZSDSZHHH+hefuxmaqzuv","hfmz",1]])

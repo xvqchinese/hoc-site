@@ -1,1 +1,1 @@
-W("恙",[["恙虫","dphhshdzddszhshd+yangqchongx","yc",0]])
+W("恙",[["恙虫","DPHHSHDZDDSZHSHD+yangqchongx","yc",9]])

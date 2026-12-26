@@ -1,1 +1,1 @@
-W("毅",[["毅力","dhdphpzpppnpzznzp+yiqliq","yl",0],["毅勇","dhdphpzpppnpzznzdszhhszp+yiqyongv","yy",0],["毅然","dhdphpzpppnpzznpzddhpnddddd+yiqranx","yr",0],["毅然决然","dhdphpzpppnpzznpzddhpnddddddhzhpnpzddhpnddddd+yiqranxjuexranx","yrjr",0]])
+W("毅",[["毅然","DHDPHPZPPPNPZZNPZDDHPNDDDDD+yiqranx","yr",466],["毅力","DHDPHPZPPPNPZZNZP+yiqliq","yl",224],["毅然决然","DHDPHPZPPPNPZZNPZDDHPNDDDDDDHZHPNPZDDHPNDDDDD+yiqranxjuexranx","yrjr",31],["毅勇","DHDPHPZPPPNPZZNZDSZHHSZP+yiqyongv","yy",5]])

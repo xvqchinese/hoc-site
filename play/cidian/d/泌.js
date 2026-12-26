@@ -1,1 +1,1 @@
-W("泌",[["泌尿器","ddhdzddpzhpszpnszhszhhpndszhszh+miqniaoqqiq","mnq",0]])
+W("泌",[["泌尿器","DDHDZDDPZHPSZPNSZHSZHHPNDSZHSZH+miqniaoqqiq","mnq",3]])

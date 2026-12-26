@@ -1,1 +1,1 @@
-W("怫",[["怫然不悦","ddszhzpspzddhpndddddhpsnddsdpszhpz+fuxranxbuqyueq","frby",0],["怫然作色","ddszhzpspzddhpndddddpsphshhpzzshz+fuxranxzuoqseq","frzs",0],["怫然","ddszhzpspzddhpnddddd+fuxranx","fr",0]])
+W("怫",[["怫然不悦","DDSZHZPSPZDDHPNDDDDDHPSNDDSDPSZHPZ+fuxranxbuqyueq","frby",3],["怫然作色","DDSZHZPSPZDDHPNDDDDDPSPHSHHPZZSHZ+fuxranxzuoqseq","frzs",3],["怫然","DDSZHZPSPZDDHPNDDDDD+fuxranx","fr",1]])

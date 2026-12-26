@@ -1,1 +1,1 @@
-W("咪",[["咪咪叫","szhdphspnszhdphspnszhzs+mimijiaoq","mmj",0],["咪咪","szhdphspnszhdphspn+mimi","mm",0]])
+W("咪",[["咪咪","SZHDPHSPNSZHDPHSPN+mimi","mm",26],["咪咪叫","SZHDPHSPNSZHDPHSPNSZHZS+mimijiaoq","mmj",3]])

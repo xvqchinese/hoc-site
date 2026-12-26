@@ -1,1 +1,1 @@
-W("蜈",[["蜈支洲岛","szhshdszhhhpnhsznddhdpdsdspzdzszs+wuxzhizhoudaov","wzzd",0],["蜈蚣草","szhshdszhhhpnszhshdpnzdhssszhhhs+wuxgongcaov","wgc",0],["蜈蚣","szhshdszhhhpnszhshdpnzd+wuxgong","wg",0]])
+W("蜈",[["蜈蚣","SZHSHDSZHHHPNSZHSHDPNZD+wuxgong","wg",595],["蜈支洲岛","SZHSHDSZHHHPNHSZNDDHDPDSDSPZDZSZS+wuxzhizhoudaov","wzzd",3],["蜈蚣草","SZHSHDSZHHHPNSZHSHDPNZDHSSSZHHHS+wuxgongcaov","wgc",2]])

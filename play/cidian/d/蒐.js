@@ -1,1 +1,1 @@
-W("蒐",[["蒐录","hsspszhhpzzdzhhsdhpn+souluq","sl",0],["蒐求","hsspszhhpzzdhsdhpnd+souqiux","sq",0],["蒐罗","hsspszhhpzzdszsshpzd+souluox","sl",0],["蒐证","hsspszhhpzzddzhshsh+souzhengq","sz",0],["蒐购","hsspszhhpzzdszpnpzzd+sougouq","sg",0],["蒐集","hsspszhhpzzdpsdhhhshhspn+soujix","sj",0]])
+W("蒐",[["蒐录","HSSPSZHHPZZDZHHSDHPN+souluq","sl",3],["蒐求","HSSPSZHHPZZDHSDHPND+souqiux","sq",3],["蒐罗","HSSPSZHHPZZDSZSSHPZD+souluox","sl",3],["蒐证","HSSPSZHHPZZDDZHSHSH+souzhengq","sz",3],["蒐购","HSSPSZHHPZZDSZPNPZZD+sougouq","sg",3],["蒐集","HSSPSZHHPZZDPSDHHHSHHSPN+soujix","sj",3]])

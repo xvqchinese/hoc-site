@@ -1,1 +1,1 @@
-W("茚",[["茚三酮","hsspzhzshhhhszpzhhszhszh+yinqsantongx","yst",0]])
+W("茚",[["茚三酮","HSSPZHZSHHHHSZPZHHSZHSZH+yinqsantongx","yst",5]])

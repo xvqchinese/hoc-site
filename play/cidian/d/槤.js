@@ -1,1 +1,1 @@
-W("槤",[["槤枷","hspnhszhhhsdznhspnzpszh+lianxjia","lj",0]])
+W("槤",[["槤枷","HSPNHSZHHHSDZNHSPNZPSZH+lianxjia","lj",1]])

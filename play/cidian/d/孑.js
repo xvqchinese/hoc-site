@@ -1,1 +1,1 @@
-W("孑",[["孑然一身","zshpzddhpndddddhpszhhhp+jiexranxyishen","jrys",0],["孑遗生物","zshszhshszpndznphhshphshpzpp+jiexyixshengwuq","jysw",0],["孑口","zshszh+jiexkouv","jk",0],["孑孓","zshzsn+jiexjuex","jj",0],["孑然","zshpzddhpnddddd+jiexranx","jr",0]])
+W("孑",[["孑然一身","ZSHPZDDHPNDDDDDHPSZHHHP+jiexranxyishen","jrys",16],["孑孓","ZSHZSN+jiexjuex","jj",7],["孑口","ZSHSZH+jiexkouv","jk",3],["孑然","ZSHPZDDHPNDDDDD+jiexranx","jr",3],["孑遗生物","ZSHSZHSHSZPNDZNPHHSHPHSHPZPP+jiexyixshengwuq","jysw",1]])

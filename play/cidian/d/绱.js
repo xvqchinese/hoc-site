@@ -1,1 +1,1 @@
-W("绱",[["绱鞋","zzhsdpszszhhsshszhhshshhsh+shangqxiex","sx",0]])
+W("绱",[["绱鞋","ZZHSDPSZSZHHSSHSZHHSHSHHSH+shangqxiex","sx",1]])

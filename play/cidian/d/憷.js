@@ -1,1 +1,1 @@
-W("憷",[["憷场","ddshspnhspnzshpnhshzpp+chuqchangv","cc",0],["憷头","ddshspnhspnzshpnddhpn+chuqtoux","ct",0]])
+W("憷",[["憷场","DDSHSPNHSPNZSHPNHSHZPP+chuqchangv","cc",1],["憷头","DDSHSPNHSPNZSHPNDDHPN+chuqtoux","ct",1]])

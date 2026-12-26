@@ -1,1 +1,1 @@
-W("者",[["者奈","hshpszhhhpnhhspn+zhevnaiq","zn",0],["者也之乎","hshpszhhzszdznpdphs+zhevyevzhihu","zyzh",0]])
+W("者",[["者奈","HSHPSZHHHPNHHSPN+zhevnaiq","zn",3],["者也之乎","HSHPSZHHZSZDZNPDPHS+zhevyevzhihu","zyzh",1]])

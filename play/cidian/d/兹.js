@@ -1,1 +1,1 @@
-W("兹",[["兹事体大","dphzzdzzdhszhzhhspshspnhhpn+zishiqtivdaq","zstd",0]])
+W("兹",[["兹事体大","DPHZZDZZDHSZHZHHSPSHSPNHHPN+zishiqtivdaq","zstd",10]])

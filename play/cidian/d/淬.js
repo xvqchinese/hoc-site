@@ -1,1 +1,1 @@
-W("淬",[["淬火装置","ddhdhpnpnhsdppndhshshdhpzpnszsshhsszhhhh+cuiqhuovzhuangzhiq","chzz",0],["淬火炉","ddhdhpnpnhsdppndppndzhp+cuiqhuovlux","chl",0],["淬勉","ddhdhpnpnhspzszhpzzp+cuiqmianv","cm",0],["淬火","ddhdhpnpnhsdppn+cuiqhuov","ch",0],["淬砺","ddhdhpnpnhshpszhhphzp+cuiqliq","cl",0]])
+W("淬",[["淬火","DDHDHPNPNHSDPPN+cuiqhuov","ch",103],["淬火装置","DDHDHPNPNHSDPPNDHSHSHDHPZPNSZSSHHSSZHHHH+cuiqhuovzhuangzhiq","chzz",3],["淬火炉","DDHDHPNPNHSDPPNDPPNDZHP+cuiqhuovlux","chl",3],["淬勉","DDHDHPNPNHSPZSZHPZZP+cuiqmianv","cm",3],["淬砺","DDHDHPNPNHSHPSZHHPHZP+cuiqliq","cl",3]])

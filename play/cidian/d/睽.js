@@ -1,1 +1,1 @@
-W("睽",[["睽异","szhhhzdppnhhpnzhzhps+kuixyiq","ky",0],["睽睽","szhhhzdppnhhpnszhhhzdppnhhpn+kuixkuix","kk",0]])
+W("睽",[["睽睽","SZHHHZDPPNHHPNSZHHHZDPPNHHPN+kuixkuix","kk",3],["睽异","SZHHHZDPPNHHPNZHZHPS+kuixyiq","ky",1]])

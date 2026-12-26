@@ -1,1 +1,1 @@
-W("苁",[["苁蓉","hsspnpnhssddzpnpnszh+congrongx","cr",0]])
+W("苁",[["苁蓉","HSSPNPNHSSDDZPNPNSZH+congrongx","cr",6]])

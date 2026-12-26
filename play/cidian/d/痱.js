@@ -1,1 +1,1 @@
-W("痱",[["痱子粉","dhpdhshhhshhhzshdphspnpnzp+feiqzivfenv","fzf",0],["痱子","dhpdhshhhshhhzsh+feiqzii","fz",0],["痱粉","dhpdhshhhshhhdphspnpnzp+feiqfenv","ff",0]])
+W("痱",[["痱子","DHPDHSHHHSHHHZSH+feiqzii","fz",17],["痱粉","DHPDHSHHHSHHHDPHSPNPNZP+feiqfenv","ff",3],["痱子粉","DHPDHSHHHSHHHZSHDPHSPNPNZP+feiqzivfenv","fzf",2]])

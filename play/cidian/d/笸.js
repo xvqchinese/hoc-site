@@ -1,1 +1,1 @@
-W("笸",[["笸箩","phdphdhszhzphdphdszsshpzd+povluox","pl",0],["笸篮","phdphdhszhzphdphdssphdszssh+povlanx","pl",0]])
+W("笸",[["笸箩","PHDPHDHSZHZPHDPHDSZSSHPZD+povluox","pl",23],["笸篮","PHDPHDHSZHZPHDPHDSSPHDSZSSH+povlanx","pl",3]])

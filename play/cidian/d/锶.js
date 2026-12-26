@@ -1,1 +1,1 @@
-W("锶",[["锶盐","phhhzszhshdzddhshsdszssh+siyanx","sy",0]])
+W("锶",[["锶盐","PHHHZSZHSHDZDDHSHSDSZSSH+siyanx","sy",3]])

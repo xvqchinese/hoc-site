@@ -1,1 +1,1 @@
-W("愈",[["愈演愈烈","pnhszhhssdzddddhddzhszhshpnpnhszhhssdzddhpzdssdddd+yuqyanvyuqlieq","yyyl",0],["愈加","pnhszhhssdzddzpszh+yuqjia","yj",0],["愈合","pnhszhhssdzddpnhszh+yuqhex","yh",0],["愈益","pnhszhhssdzdddphpnszssh+yuqyiq","yy",0]])
+W("愈",[["愈合","PNHSZHHSSDZDDPNHSZH+yuqhex","yh",609],["愈加","PNHSZHHSSDZDDZPSZH+yuqjia","yj",354],["愈演愈烈","PNHSZHHSSDZDDDDHDDZHSZHSHPNPNHSZHHSSDZDDHPZDSSDDDD+yuqyanvyuqlieq","yyyl",208],["愈益","PNHSZHHSSDZDDDPHPNSZSSH+yuqyiq","yy",147]])

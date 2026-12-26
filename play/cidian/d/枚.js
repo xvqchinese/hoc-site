@@ -1,1 +1,1 @@
-W("枚",[["枚速马工","hspnphpnhszhspndznzzhhsh+meixsuqmavgong","msmg",0],["枚举法","hspnphpnddphpnhhsddhhshzd+meixjuvfav","mjf",0],["枚举","hspnphpnddphpnhhs+meixjuv","mj",0]])
+W("枚",[["枚举","HSPNPHPNDDPHPNHHS+meixjuv","mj",15],["枚速马工","HSPNPHPNHSZHSPNDZNZZHHSH+meixsuqmavgong","msmg",3],["枚举法","HSPNPHPNDDPHPNHHSDDHHSHZD+meixjuvfav","mjf",2]])

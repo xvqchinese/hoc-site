@@ -1,1 +1,1 @@
-W("昙",[["昙花一现","szhhhhzdhsspspzhhhshszpz+tanxhuayixianq","thyx",0],["昙花","szhhhhzdhsspspz+tanxhua","th",0]])
+W("昙",[["昙花一现","SZHHHHZDHSSPSPZHHHSHSZPZ+tanxhuayixianq","thyx",57],["昙花","SZHHHHZDHSSPSPZ+tanxhua","th",19]])

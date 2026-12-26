@@ -1,1 +1,1 @@
-W("趿",[["趿拉板儿","szhshshpznhshdhdphhspnppznpz+talabanverx","tlbe",0],["趿拉儿","szhshshpznhshdhdphpz+talaerx","tle",0],["趿拉","szhshshpznhshdhdph+tala","tl",0]])
+W("趿",[["趿拉","SZHSHSHPZNHSHDHDPH+tala","tl",26],["趿拉板儿","SZHSHSHPZNHSHDHDPHHSPNPPZNPZ+talabanverx","tlbe",1],["趿拉儿","SZHSHSHPZNHSHDHDPHPZ+talaerx","tle",1]])

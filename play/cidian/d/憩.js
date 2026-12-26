@@ -1,1 +1,1 @@
-W("憩",[["憩室","phsszhpszhhhdzddddzhzdhsh+qiqshiq","qs",0],["憩息","phsszhpszhhhdzddpszhhhdzdd+qiqxi","qx",0]])
+W("憩",[["憩息","PHSSZHPSZHHHDZDDPSZHHHDZDD+qiqxi","qx",160],["憩室","PHSSZHPSZHHHDZDDDDZHZDHSH+qiqshiq","qs",1]])

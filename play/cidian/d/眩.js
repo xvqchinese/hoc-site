@@ -1,1 +1,1 @@
-W("眩",[["眩晕","szhhhdhzzdszhhdzhzhs+xuanqyun","xy",0],["眩碧成朱","szhhhdhzzdhhshpszhhhpszhhpzzpdphhspn+xuanqbiqchengxzhu","xbcz",0],["眩目惊心","szhhhdhzzdszhhhddsdhszhspndzdd+xuanqmuqjingxin","xmjx",0],["眩视惑听","szhhhdhzzddzsdszpzhszhhzpddzddszhpphs+xuanqshiqhuoqting","xsht",0]])
+W("眩",[["眩晕","SZHHHDHZZDSZHHDZHZHS+xuanqyun","xy",205],["眩碧成朱","SZHHHDHZZDHHSHPSZHHHPSZHHPZZPDPHHSPN+xuanqbiqchengxzhu","xbcz",3],["眩目惊心","SZHHHDHZZDSZHHHDDSDHSZHSPNDZDD+xuanqmuqjingxin","xmjx",3],["眩视惑听","SZHHHDHZZDDZSDSZPZHSZHHZPDDZDDSZHPPHS+xuanqshiqhuoqting","xsht",3]])

@@ -1,1 +1,1 @@
-W("耘",[["耘田","hhhspnhhzdszhsh+yunxtianx","yt",0],["耘耥","hhhspnhhzdhhhspnsdpszszh+yunxtangv","yt",0],["耘艺","hhhspnhhzdhssz+yunxyiq","yy",0],["耘锄","hhhspnhhzdphhhzszhhhzp+yunxchux","yc",0]])
+W("耘",[["耘田","HHHSPNHHZDSZHSH+yunxtianx","yt",3],["耘艺","HHHSPNHHZDHSSZ+yunxyiq","yy",3],["耘锄","HHHSPNHHZDPHHHZSZHHHZP+yunxchux","yc",3],["耘耥","HHHSPNHHZDHHHSPNSDPSZSZH+yunxtangv","yt",1]])

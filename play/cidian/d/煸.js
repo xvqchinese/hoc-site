@@ -1,1 +1,1 @@
-W("煸",[["煸动","dppndzhpszhsshhzdzp+biandongq","bd",0],["煸炒","dppndzhpszhssdppnspnp+bianchaov","bc",0]])
+W("煸",[["煸动","DPPNDZHPSZHSSHHZDZP+biandongq","bd",3],["煸炒","DPPNDZHPSZHSSDPPNSPNP+bianchaov","bc",3]])

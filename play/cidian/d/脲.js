@@ -1,1 +1,1 @@
-W("脲",[["脲醛树脂","pzhhzhpszpnhszpzhhhsspnhhshhspnznhsdpzhhpzszhh+niaoqquanxshuqzhi","nqsz",0],["脲受体","pzhhzhpszpnpddpdzznpshspnh+niaoqshouqtiv","nst",0],["脲酶","pzhhzhpszpnhszpzhhphzzdhd+niaoqmeix","nm",0],["脲醛","pzhhzhpszpnhszpzhhhsspnhhsh+niaoqquanx","nq",0]])
+W("脲",[["脲醛","PZHHZHPSZPNHSZPZHHHSSPNHHSH+niaoqquanx","nq",12],["脲醛树脂","PZHHZHPSZPNHSZPZHHHSSPNHHSHHSPNZNHSDPZHHPZSZHH+niaoqquanxshuqzhi","nqsz",3],["脲受体","PZHHZHPSZPNPDDPDZZNPSHSPNH+niaoqshouqtiv","nst",3],["脲酶","PZHHZHPSZPNHSZPZHHPHZZDHD+niaoqmeix","nm",3]])

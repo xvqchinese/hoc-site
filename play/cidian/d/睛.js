@@ -1,1 +1,1 @@
-W("睛",[["睛天霹雳","szhhhhhshszhhhhpnhdzsddddzhpszhdhdphhshdzsddddhpzp+jingtianpiliq","jtpl",0],["睛天","szhhhhhshszhhhhpn+jingtian","jt",0],["睛明","szhhhhhshszhhszhhpzhh+jingmingx","jm",0],["睛隆","szhhhhhshszhhzspznhphhsh+jinglongx","jl",0]])
+W("睛",[["睛天霹雳","SZHHHHHSHSZHHHHPNHDZSDDDDZHPSZHDHDPHHSHDZSDDDDHPZP+jingtianpiliq","jtpl",3],["睛天","SZHHHHHSHSZHHHHPN+jingtian","jt",3],["睛明","SZHHHHHSHSZHHSZHHPZHH+jingmingx","jm",3],["睛隆","SZHHHHHSHSZHHZSPZNHPHHSH+jinglongx","jl",3]])

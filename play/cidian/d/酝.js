@@ -1,1 +1,1 @@
-W("酝",[["酝成","hszpzhhhhzdhpzzpd+yunqchengx","yc",0],["酝积","hszpzhhhhzdphspnszhpn+yunqji","yj",0],["酝酿","hszpzhhhhzdhszpzhhdzhhzpn+yunqniangq","yn",0]])
+W("酝",[["酝酿","HSZPZHHHHZDHSZPZHHDZHHZPN+yunqniangq","yn",467],["酝成","HSZPZHHHHZDHPZZPD+yunqchengx","yc",3],["酝积","HSZPZHHHHZDPHSPNSZHPN+yunqji","yj",3]])

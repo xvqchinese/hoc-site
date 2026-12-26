@@ -1,1 +1,1 @@
-W("酩",[["酩酊大醉","hszpzhhpzdszhhszpzhhhshpnhszpzhhdhpnpnhs+mingvdingvdaqzuiq","mddz",0],["酩酊烂醉","hszpzhhpzdszhhszpzhhhsdppndphhhhszpzhhdhpnpnhs+mingvdingvlanqzuiq","mdlz",0],["酩酊","hszpzhhpzdszhhszpzhhhs+mingvdingv","md",0]])
+W("酩",[["酩酊大醉","HSZPZHHPZDSZHHSZPZHHHSHPNHSZPZHHDHPNPNHS+mingvdingvdaqzuiq","mddz",21],["酩酊","HSZPZHHPZDSZHHSZPZHHHS+mingvdingv","md",4],["酩酊烂醉","HSZPZHHPZDSZHHSZPZHHHSDPPNDPHHHHSZPZHHDHPNPNHS+mingvdingvlanqzuiq","mdlz",3]])

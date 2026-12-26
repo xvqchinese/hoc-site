@@ -1,1 +1,1 @@
-W("皴",[["皴擦","zdpnpzdzpsznhshddzpzddznhhspn+cunca","cc",0],["皴法","zdpnpzdzpsznddhhshzd+cunfav","cf",0],["皴裂","zdpnpzdzpsznhpzdssdhpzpn+cunlieq","cl",0]])
+W("皴",[["皴法","ZDPNPZDZPSZNDDHHSHZD+cunfav","cf",12],["皴擦","ZDPNPZDZPSZNHSHDDZPZDDZNHHSPN+cunca","cc",10],["皴裂","ZDPNPZDZPSZNHPZDSSDHPZPN+cunlieq","cl",4]])

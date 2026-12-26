@@ -1,1 +1,1 @@
-W("炷",[["炷头香","dppndhhshddhpnphspnszhh+zhuqtouxxiang","ztx",0]])
+W("炷",[["炷头香","DPPNDHHSHDDHPNPHSPNSZHH+zhuqtouxxiang","ztx",3]])

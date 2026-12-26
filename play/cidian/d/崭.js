@@ -1,1 +1,1 @@
-W("崭",[["崭露头角","szshzshpphshdzsddddszhshshpznszhddhpnpzpzhhs+zhanvluqtouxjiaov","zltj",0],["崭新","szshzshpphsdhdphhspnpphs+zhanvxin","zx",0],["崭然","szshzshpphspzddhpnddddd+zhanvranx","zr",0],["崭露头脚","szshzshpphshdzsddddszhshshpznszhddhpnpzhhhshzdzs+zhanvluqtouxjiaov","zltj",0]])
+W("崭",[["崭新","SZSHZSHPPHSDHDPHHSPNPPHS+zhanvxin","zx",520],["崭露头角","SZSHZSHPPHSHDZSDDDDSZHSHSHPZNSZHDDHPNPZPZHHS+zhanvluqtouxjiaov","zltj",72],["崭然","SZSHZSHPPHSPZDDHPNDDDDD+zhanvranx","zr",3],["崭露头脚","SZSHZSHPPHSHDZSDDDDSZHSHSHPZNSZHDDHPNPZHHHSHZDZS+zhanvluqtouxjiaov","zltj",3]])

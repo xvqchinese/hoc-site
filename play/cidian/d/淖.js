@@ -1,1 +1,1 @@
-W("淖",[["淖尔","ddhshszhhhspzspn+naoqerv","ne",0]])
+W("淖",[["淖尔","DDHSHSZHHHSPZSPN+naoqerv","ne",3]])

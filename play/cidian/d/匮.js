@@ -1,1 +1,1 @@
-W("匮",[["匮乏","hszhshszpnzpdzn+kuiqfax","kf",0],["匮竭","hszhshszpnzdhdphszhhpzpnz+kuiqjiex","kj",0],["匮缺","hszhshszpnzphhszszhpn+kuiqque","kq",0]])
+W("匮",[["匮乏","HSZHSHSZPNZPDZN+kuiqfax","kf",228],["匮缺","HSZHSHSZPNZPHHSZSZHPN+kuiqque","kq",5],["匮竭","HSZHSHSZPNZDHDPHSZHHPZPNZ+kuiqjiex","kj",3]])

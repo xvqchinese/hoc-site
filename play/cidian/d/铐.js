@@ -1,1 +1,1 @@
-W("铐",[["铐起来","phhhzhshphzhshshpnzhzhdphspn+kaoqqivlaix","kql",0],["铐子","phhhzhshphzzsh+kaoqzii","kz",0]])
+W("铐",[["铐起来","PHHHZHSHPHZHSHSHPNZHZHDPHSPN+kaoqqivlaix","kql",3],["铐子","PHHHZHSHPHZZSH+kaoqzii","kz",1]])

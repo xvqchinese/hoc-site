@@ -1,1 +1,1 @@
-W("髋",[["髋臼","szzdzszhhddzhssszpzpshzhh+kuanjiuq","kj",0],["髋骨","szzdzszhhddzhssszpzszzdzszhh+kuanguv","kg",0]])
+W("髋",[["髋骨","SZZDZSZHHDDZHSSSZPZSZZDZSZHH+kuanguv","kg",19],["髋臼","SZZDZSZHHDDZHSSSZPZPSHZHH+kuanjiuq","kj",2]])

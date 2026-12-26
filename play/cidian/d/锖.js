@@ -1,1 +1,1 @@
-W("锖",[["锖色","phhhzhhshszhhpzzshz+qiangseq","qs",0]])
+W("锖",[["锖色","PHHHZHHSHSZHHPZZSHZ+qiangseq","qs",3]])

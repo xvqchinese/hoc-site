@@ -1,1 +1,1 @@
-W("蓖",[["蓖麻子","hsspszpnhhzpzdhphspnhspnzsh+biqmaxzii","bmz",0],["蓖麻油","hsspszpnhhzpzdhphspnhspnddhszhsh+biqmaxyoux","bmy",0],["蓖麻蚕","hsspszpnhhzpzdhphspnhspnhhpnszhshd+biqmaxcanx","bmc",0],["蓖麻","hsspszpnhhzpzdhphspnhspn+biqmax","bm",0]])
+W("蓖",[["蓖麻","HSSPSZPNHHZPZDHPHSPNHSPN+biqmax","bm",60],["蓖麻油","HSSPSZPNHHZPZDHPHSPNHSPNDDHSZHSH+biqmaxyoux","bmy",8],["蓖麻蚕","HSSPSZPNHHZPZDHPHSPNHSPNHHPNSZHSHD+biqmaxcanx","bmc",7],["蓖麻子","HSSPSZPNHHZPZDHPHSPNHSPNZSH+biqmaxzii","bmz",5]])

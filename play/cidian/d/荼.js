@@ -1,1 +1,1 @@
-W("荼",[["荼毒生灵","hsspnhhspnhhshzzdhdphhshzhhdppn+tuxduxshenglingx","tdsl",0],["荼毒","hsspnhhspnhhshzzdhd+tuxdux","td",0]])
+W("荼",[["荼毒","HSSPNHHSPNHHSHZZDHD+tuxdux","td",50],["荼毒生灵","HSSPNHHSPNHHSHZZDHDPHHSHZHHDPPN+tuxduxshenglingx","tdsl",3]])

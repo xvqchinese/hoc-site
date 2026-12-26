@@ -1,1 +1,1 @@
-W("冢",[["冢中枯骨","dzhpzppdpnszhshspnhsszhszzdzszhh+zhongvzhongkuguv","zzkg",0],["冢木已拱","dzhpzppdpnhspnzhzhshhsshpn+zhongvmuqyivgongv","zmyg",0]])
+W("冢",[["冢木已拱","DZHPZPPDPNHSPNZHZHSHHSSHPN+zhongvmuqyivgongv","zmyg",3],["冢中枯骨","DZHPZPPDPNSZHSHSPNHSSZHSZZDZSZHH+zhongvzhongkuguv","zzkg",2]])

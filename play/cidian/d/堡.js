@@ -1,1 +1,1 @@
-W("堡",[["堡垒","psszhhspnhshzdzdzdhsh+baovleiv","bl",0],["堡子","psszhhspnhshzsh+buvzii","bz",0],["堡寨","psszhhspnhshddzhhsshpnhspn+baovzhaiq","bz",0]])
+W("堡",[["堡垒","PSSZHHSPNHSHZDZDZDHSH+baovleiv","bl",323],["堡寨","PSSZHHSPNHSHDDZHHSSHPNHSPN+baovzhaiq","bz",12],["堡子","PSSZHHSPNHSHZSH+buvzii","bz",11]])

@@ -1,1 +1,1 @@
-W("份",[["份额","pspnzpddzpzdszhhpszpn+fenqex","fe",1082],["份儿饭","pspnzppzpzzppzn+fenqerxfanq","fef",0],["份儿","pspnzppz+fenqerx","fe",0],["份子","pspnzpzsh+fenqzii","fz",0]])
+W("份",[["份额","PSPNZPDDZPZDSZHHPSZPN+fenqex","fe",1082],["份儿","PSPNZPPZ+fenqerx","fe",165],["份子","PSPNZPZSH+fenqzii","fz",66],["份儿饭","PSPNZPPZPZZPPZN+fenqerxfanq","fef",3]])

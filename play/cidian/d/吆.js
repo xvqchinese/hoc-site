@@ -1,1 +1,1 @@
-W("吆",[["吆五喝六","szhzzdhszhszhszhhpzpnzdhpn+yaowuvheqliuq","ywhl",0],["吆喊","szhzzdszhhphszhzpd+yaohanv","yh",0]])
+W("吆",[["吆五喝六","SZHZZDHSZHSZHSZHHPZPNZDHPN+yaowuvheqliuq","ywhl",15],["吆喊","SZHZZDSZHHPHSZHZPD+yaohanv","yh",3]])

@@ -1,1 +1,1 @@
-W("恤",[["恤孤","ddspszsshzshppzdn+xuqgu","xg",0],["恤衫","ddspszsshdzspnppp+xuqshan","xs",0],["恤贫","ddspszsshpnzpszpn+xuqpinx","xp",0],["恤金","ddspszsshpnhhsdph+xuqjin","xj",0],["恤老怜贫","ddspszsshhshppzddspndzdpnzpszpn+xuqlaovlianxpinx","xllp",0]])
+W("恤",[["恤衫","DDSPSZSSHDZSPNPPP+xuqshan","xs",29],["恤孤","DDSPSZSSHZSHPPZDN+xuqgu","xg",3],["恤贫","DDSPSZSSHPNZPSZPN+xuqpinx","xp",3],["恤老怜贫","DDSPSZSSHHSHPPZDDSPNDZDPNZPSZPN+xuqlaovlianxpinx","xllp",3],["恤金","DDSPSZSSHPNHHSDPH+xuqjin","xj",2]])

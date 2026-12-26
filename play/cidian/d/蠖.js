@@ -1,1 +1,1 @@
-W("蠖",[["蠖屈不伸","szhshdhsspsdhhhshznzhpzsszshpsnpsszhhs+huoqqubuqshen","hqbs",0],["蠖屈求伸","szhshdhsspsdhhhshznzhpzsszshsdhpndpsszhhs+huoqquqiuxshen","hqqs",0]])
+W("蠖",[["蠖屈不伸","SZHSHDHSSPSDHHHSHZNZHPZSSZSHPSNPSSZHHS+huoqqubuqshen","hqbs",3],["蠖屈求伸","SZHSHDHSSPSDHHHSHZNZHPZSSZSHSDHPNDPSSZHHS+huoqquqiuxshen","hqqs",3]])

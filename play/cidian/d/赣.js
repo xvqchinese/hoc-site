@@ -1,1 +1,1 @@
-W("赣",[["赣剧","dhdphszhhhspznhshszpnzhphsszhss+ganqjuq","gj",0]])
+W("赣",[["赣剧","DHDPHSZHHHSPZNHSHSZPNZHPHSSZHSS+ganqjuq","gj",8]])

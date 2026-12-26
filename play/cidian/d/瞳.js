@@ -1,1 +1,1 @@
-W("瞳",[["瞳子髎","szhhhdhdphszhhshhzshszzdzszhhzdhzdhpnppp+tongxziiliaox","tzl",0],["瞳人","szhhhdhdphszhhshhpn+tongxrenx","tr",0],["瞳仁","szhhhdhdphszhhshhpshh+tongxrenx","tr",0],["瞳子","szhhhdhdphszhhshhzsh+tongxzii","tz",0],["瞳孔","szhhhdhdphszhhshhzshz+tongxkongv","tk",0]])
+W("瞳",[["瞳孔","SZHHHDHDPHSZHHSHHZSHZ+tongxkongv","tk",217],["瞳仁","SZHHHDHDPHSZHHSHHPSHH+tongxrenx","tr",24],["瞳人","SZHHHDHDPHSZHHSHHPN+tongxrenx","tr",8],["瞳子","SZHHHDHDPHSZHHSHHZSH+tongxzii","tz",4],["瞳子髎","SZHHHDHDPHSZHHSHHZSHSZZDZSZHHZDHZDHPNPPP+tongxziiliaox","tzl",3]])

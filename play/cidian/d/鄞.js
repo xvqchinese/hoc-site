@@ -1,1 +1,1 @@
-W("鄞",[["鄞俨话","hsshszhhhshzspshssdphpdzphsszh+yinxyanvhuaq","yyh",0],["鄞僖挥","hsshszhhhshzspshshszhdphszhhshdzhzhs+yinxxihui","yxh",0]])
+W("鄞",[["鄞俨话","HSSHSZHHHSHZSPSHSSDPHPDZPHSSZH+yinxyanvhuaq","yyh",3],["鄞僖挥","HSSHSZHHHSHZSPSHSHSZHDPHSZHHSHDZHZHS+yinxxihui","yxh",3]])

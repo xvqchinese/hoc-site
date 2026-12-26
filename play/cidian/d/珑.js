@@ -1,1 +1,1 @@
-W("珑",[["珑玲","hhshhpzpdhhshpndzd+longxlingx","ll",0],["珑璁","hhshhpzpdhhshpszpzdhdzdd+longxcong","lc",0]])
+W("珑",[["珑玲","HHSHHPZPDHHSHPNDZD+longxlingx","ll",1],["珑璁","HHSHHPZPDHHSHPSZPZDHDZDD+longxcong","lc",1]])

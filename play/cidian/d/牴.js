@@ -1,1 +1,1 @@
-W("牴",[["牴触","phshpzhzdpzpzhhsszhshd+divchuq","dc",0]])
+W("牴",[["牴触","PHSHPZHZDPZPZHHSSZHSHD+divchuq","dc",3]])

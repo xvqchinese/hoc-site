@@ -1,1 +1,1 @@
-W("拓",[["拓扑学","hshhpszhhshsdddpdzzsh+tuoqpuxuex","tpx",0],["拓宽","hshhpszhddzhssszpz+tuoqkuan","tk",0],["拓本","hshhpszhhspnh+taqbenv","tb",0],["拓片","hshhpszhpshz+taqpianq","tp",0],["拓荒","hshhpszhhssdhzpsz+tuoqhuang","th",0]])
+W("拓",[["拓宽","HSHHPSZHDDZHSSSZPZ+tuoqkuan","tk",313],["拓扑学","HSHHPSZHHSHSDDDPDZZSH+tuoqpuxuex","tpx",88],["拓片","HSHHPSZHPSHZ+taqpianq","tp",69],["拓本","HSHHPSZHHSPNH+taqbenv","tb",34],["拓荒","HSHHPSZHHSSDHZPSZ+tuoqhuang","th",34]])

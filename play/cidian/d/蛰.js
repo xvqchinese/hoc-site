@@ -1,1 +1,1 @@
-W("蛰",[["蛰伏","hshpzdszhshdpshpnd+zhexfux","zf",0],["蛰居","hshpzdszhshdzhphsszh+zhexju","zj",0],["蛰雷","hshpzdszhshdhdzsddddszhsh+zhexleix","zl",0]])
+W("蛰",[["蛰伏","HSHPZDSZHSHDPSHPND+zhexfux","zf",45],["蛰居","HSHPZDSZHSHDZHPHSSZH+zhexju","zj",17],["蛰雷","HSHPZDSZHSHDHDZSDDDDSZHSH+zhexleix","zl",3]])

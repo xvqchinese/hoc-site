@@ -1,1 +1,1 @@
-W("绯",[["绯红","zzhshhhshhhzzhhsh+feihongx","fh",0],["绯闻","zzhshhhshhhdszhsshhh+feiwenx","fw",0]])
+W("绯",[["绯红","ZZHSHHHSHHHZZHHSH+feihongx","fh",78],["绯闻","ZZHSHHHSHHHDSZHSSHHH+feiwenx","fw",53]])

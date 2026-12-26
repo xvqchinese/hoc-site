@@ -1,1 +1,1 @@
-W("龌",[["龌龊","shshpnzszhphzdhshshshpnzsszhshpn+woqchuoq","wc",0]])
+W("龌",[["龌龊","SHSHPNZSZHPHZDHSHSHSHPNZSSZHSHPN+woqchuoq","wc",74]])

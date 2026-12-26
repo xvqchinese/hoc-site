@@ -1,1 +1,1 @@
-W("唠",[["唠唠叨叨","szhhssdzzpszhhssdzzpszhzpszhzp+laoxlaoxdaodao","lldd",0],["唠叨","szhhssdzzpszhzp+laoxdao","ld",0],["唠嗑","szhhssdzzpszhhshzdszssh+laoqke","lk",0],["唠扯","szhhssdzzphshshsh+laoqchev","lc",0]])
+W("唠",[["唠叨","SZHHSSDZZPSZHZP+laoxdao","ld",172],["唠唠叨叨","SZHHSSDZZPSZHHSSDZZPSZHZPSZHZP+laoxlaoxdaodao","lldd",67],["唠嗑","SZHHSSDZZPSZHHSHZDSZSSH+laoqke","lk",12],["唠扯","SZHHSSDZZPHSHSHSH+laoqchev","lc",3]])

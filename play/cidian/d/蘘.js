@@ -1,1 +1,1 @@
-W("蘘",[["蘘荷","hssdhszhszhhhsshpzpnhsspshszhs+rangxhex","rh",0]])
+W("蘘",[["蘘荷","HSSDHSZHSZHHHSSHPZPNHSSPSHSZHS+rangxhex","rh",2]])

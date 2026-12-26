@@ -1,1 +1,1 @@
-W("瀑",[["瀑布","ddhszhhhsshpnsdhpnhpszs+puqbuq","pb",1236]])
+W("瀑",[["瀑布","DDHSZHHHSSHPNSDHPNHPSZS+puqbuq","pb",1236]])

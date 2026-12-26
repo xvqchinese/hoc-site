@@ -1,1 +1,1 @@
-W("崛",[["崛地而起","szszhpzsszshshzszhpszsshshshpnzhz+juexdiqerxqiv","jdeq",0],["崛起","szszhpzsszshshshpnzhz+juexqiv","jq",0]])
+W("崛",[["崛起","SZSZHPZSSZSHSHSHPNZHZ+juexqiv","jq",785],["崛地而起","SZSZHPZSSZSHSHZSZHPSZSSHSHSHPNZHZ+juexdiqerxqiv","jdeq",3]])

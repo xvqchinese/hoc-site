@@ -1,1 +1,1 @@
-W("痉",[["痉挛性","dhpdhzdhshdhsspnphhsddsphhsh+jingqluanxxingq","jlx",0],["痉挛","dhpdhzdhshdhsspnphhs+jingqluanx","jl",0],["痉证","dhpdhzdhshdzhshsh+jingqzhengq","jz",0]])
+W("痉",[["痉挛","DHPDHZDHSHDHSSPNPHHS+jingqluanx","jl",301],["痉挛性","DHPDHZDHSHDHSSPNPHHSDDSPHHSH+jingqluanxxingq","jlx",17],["痉证","DHPDHZDHSHDZHSHSH+jingqzhengq","jz",3]])

@@ -1,1 +1,1 @@
-W("匼",[["匼匝","hpnhszhzhszsz+keza","kz",0],["匼河","hpnhszhzddhhszhs+kehex","kh",0]])
+W("匼",[["匼匝","HPNHSZHZHSZSZ+keza","kz",1],["匼河","HPNHSZHZDDHHSZHS+kehex","kh",1]])

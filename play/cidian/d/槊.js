@@ -1,1 +1,1 @@
-W("槊",[["槊血满袖","dphzsppzhhhspnpszsshddhhsshszpnpndzspnszhsh+shuoqxueqmanvxiuq","sxmx",0]])
+W("槊",[["槊血满袖","DPHZSPPZHHHSPNPSZSSHDDHHSSHSZPNPNDZSPNSZHSH+shuoqxueqmanvxiuq","sxmx",3]])

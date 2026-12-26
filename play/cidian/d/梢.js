@@ -1,1 +1,1 @@
-W("梢",[["梢公","hspnsdpszhhpnzd+shaogong","sg",0],["梢头","hspnsdpszhhddhpn+shaotoux","st",0]])
+W("梢",[["梢公","HSPNSDPSZHHPNZD+shaogong","sg",59],["梢头","HSPNSDPSZHHDDHPN+shaotoux","st",22]])

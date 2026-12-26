@@ -1,1 +1,1 @@
-W("颁",[["颁布","pnzphpszpnhpszs+banbuq","bb",2537],["颁发","pnzphpszpnzpznd+banfa","bf",1395],["颁奖","pnzphpszpndhspzdhpn+banjiangv","bj",0],["颁白","pnzphpszpnpszhh+banbaix","bb",0],["颁行","pnzphpszpnppshhs+banxingx","bx",0]])
+W("颁",[["颁布","PNZPHPSZPNHPSZS+banbuq","bb",2537],["颁发","PNZPHPSZPNZPZND+banfa","bf",1395],["颁奖","PNZPHPSZPNDHSPZDHPN+banjiangv","bj",317],["颁行","PNZPHPSZPNPPSHHS+banxingx","bx",273],["颁白","PNZPHPSZPNPSZHH+banbaix","bb",1]])

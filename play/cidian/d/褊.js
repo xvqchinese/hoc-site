@@ -1,1 +1,1 @@
-W("褊",[["褊急","dzspndzhpszhsspzzhhdzdd+bianvjix","bj",0],["褊狭","dzspndzhpszhsspzphdphpn+bianvxiax","bx",0]])
+W("褊",[["褊狭","DZSPNDZHPSZHSSPZPHDPHPN+bianvxiax","bx",15],["褊急","DZSPNDZHPSZHSSPZZHHDZDD+bianvjix","bj",3]])

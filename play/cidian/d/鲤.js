@@ -1,1 +1,1 @@
-W("鲤",[["鲤鱼打挺","pzszhshhszhhshhpzszhshhhshhshshphshzn+livyuxdavtingv","lydt",0],["鲤鱼门","pzszhshhszhhshhpzszhshhdsz+livyuxmenx","lym",0],["鲤科","pzszhshhszhhshhphspnddhs+livke","lk",0],["鲤素","pzszhshhszhhshhhhshzzdspn+livsuq","ls",0],["鲤鱼","pzszhshhszhhshhpzszhshh+livyux","ly",0]])
+W("鲤",[["鲤鱼","PZSZHSHHSZHHSHHPZSZHSHH+livyux","ly",355],["鲤科","PZSZHSHHSZHHSHHPHSPNDDHS+livke","lk",49],["鲤鱼打挺","PZSZHSHHSZHHSHHPZSZHSHHHSHHSHSHPHSHZN+livyuxdavtingv","lydt",21],["鲤鱼门","PZSZHSHHSZHHSHHPZSZHSHHDSZ+livyuxmenx","lym",3],["鲤素","PZSZHSHHSZHHSHHHHSHZZDSPN+livsuq","ls",3]])

@@ -1,1 +1,1 @@
-W("熹",[["熹宗","hshszhdphszhddddddzhhspn+xizong","xz",0],["熹微","hshszhdphszhddddppsszshpzphpn+xiwei","xw",0]])
+W("熹",[["熹宗","HSHSZHDPHSZHDDDDDDZHHSPN+xizong","xz",40],["熹微","HSHSZHDPHSZHDDDDPPSSZSHPZPHPN+xiwei","xw",31]])

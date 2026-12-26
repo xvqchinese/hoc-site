@@ -1,1 +1,1 @@
-W("谅",[["谅察","dzdhszhspnddzpzddznhhspn+liangqchax","lc",0],["谅山","dzdhszhspnszs+liangqshan","ls",0],["谅必","dzdhszhspndzddp+liangqbiq","lb",0],["谅解","dzdhszhspnpzpzhhszpphhs+liangqjiev","lj",0]])
+W("谅",[["谅解","DZDHSZHSPNPZPZHHSZPPHHS+liangqjiev","lj",248],["谅山","DZDHSZHSPNSZS+liangqshan","ls",25],["谅必","DZDHSZHSPNDZDDP+liangqbiq","lb",15],["谅察","DZDHSZHSPNDDZPZDDZNHHSPN+liangqchax","lc",3]])

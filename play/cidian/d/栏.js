@@ -1,1 +1,1 @@
-W("栏",[["栏杆","hspndphhhhspnhhs+lanxgan","lg",0],["栏柜","hspndphhhhspnhzhz+lanxguiq","lg",0],["栏目","hspndphhhszhhh+lanxmuq","lm",0]])
+W("栏",[["栏杆","HSPNDPHHHHSPNHHS+lanxgan","lg",776],["栏目","HSPNDPHHHSZHHH+lanxmuq","lm",450],["栏柜","HSPNDPHHHHSPNHZHZ+lanxguiq","lg",3]])

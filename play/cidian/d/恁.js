@@ -1,1 +1,1 @@
-W("恁",[["恁地","psphshdzddhshzsz+nenqdiq","nd",0]])
+W("恁",[["恁地","PSPHSHDZDDHSHZSZ+nenqdiq","nd",3]])

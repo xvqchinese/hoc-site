@@ -1,1 +1,1 @@
-W("挚",[["挚交","hshpzdphhsdhpnpn+zhiqjiao","zj",0],["挚友","hshpzdphhshpzn+zhiqyouv","zy",0],["挚情","hshpzdphhsddshhshszhh+zhiqqingx","zq",0],["挚爱","hshpzdphhspddpdzhpzn+zhiqaiq","za",0],["挚诚","hshpzdphhsdzhpzzpd+zhiqchengx","zc",0]])
+W("挚",[["挚爱","HSHPZDPHHSPDDPDZHPZN+zhiqaiq","za",79],["挚友","HSHPZDPHHSHPZN+zhiqyouv","zy",71],["挚诚","HSHPZDPHHSDZHPZZPD+zhiqchengx","zc",5],["挚交","HSHPZDPHHSDHPNPN+zhiqjiao","zj",3],["挚情","HSHPZDPHHSDDSHHSHSZHH+zhiqqingx","zq",3]])

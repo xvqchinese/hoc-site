@@ -1,1 +1,1 @@
-W("煨",[["煨干就湿","dppnszhshhzpnhhsdhszhspnhpzdddhszhhssdph+weiganjiuqshi","wgjs",0],["煨干避湿","dppnszhshhzpnhhszhpszhdhdphhsdznddhszhhssdph+weiganbiqshi","wgbs",0]])
+W("煨",[["煨干就湿","DPPNSZHSHHZPNHHSDHSZHSPNHPZDDDHSZHHSSDPH+weiganjiuqshi","wgjs",3],["煨干避湿","DPPNSZHSHHZPNHHSZHPSZHDHDPHHSDZNDDHSZHHSSDPH+weiganbiqshi","wgbs",3]])

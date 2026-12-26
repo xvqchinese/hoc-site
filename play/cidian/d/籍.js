@@ -1,1 +1,1 @@
-W("籍",[["籍没","phdphdhhhspnhsshszhhddhpzzn+jixmoq","jm",0],["籍贯","phdphdhhhspnhsshszhhzzshszpn+jixguanq","jg",0]])
+W("籍",[["籍贯","PHDPHDHHHSPNHSSHSZHHZZSHSZPN+jixguanq","jg",132],["籍没","PHDPHDHHHSPNHSSHSZHHDDHPZZN+jixmoq","jm",52]])

@@ -1,1 +1,1 @@
-W("颍",[["颍川","pzszpnhpszpnpss+yingvchuan","yc",0],["颍河","pzszpnhpszpnddhhszhs+yingvhex","yh",0],["颍阳","pzszpnhpszpnzsszhh+yingvyangx","yy",0]])
+W("颍",[["颍川","PZSZPNHPSZPNPSS+yingvchuan","yc",44],["颍河","PZSZPNHPSZPNDDHHSZHS+yingvhex","yh",32],["颍阳","PZSZPNHPSZPNZSSZHH+yingvyangx","yy",2]])

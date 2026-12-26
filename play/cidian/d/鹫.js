@@ -1,1 +1,1 @@
-W("鹫",[["鹫峰山","dhszhspnhpzdpzdzhszspznhhhsszs+jiuqfengshan","jfs",0],["鹫山","dhszhspnhpzdpzdzhszs+jiuqshan","js",0],["鹫峰","dhszhspnhpzdpzdzhszspznhhhs+jiuqfeng","jf",0]])
+W("鹫",[["鹫峰","DHSZHSPNHPZDPZDZHSZSPZNHHHS+jiuqfeng","jf",19],["鹫峰山","DHSZHSPNHPZDPZDZHSZSPZNHHHSSZS+jiuqfengshan","jfs",4],["鹫山","DHSZHSPNHPZDPZDZHSZS+jiuqshan","js",3]])

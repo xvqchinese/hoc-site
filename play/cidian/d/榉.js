@@ -1,1 +1,1 @@
-W("榉",[["榉木","hspnddphpnhhshspn+juvmuq","jm",0],["榉树","hspnddphpnhhshspnznhsd+juvshuq","js",0]])
+W("榉",[["榉树","HSPNDDPHPNHHSHSPNZNHSD+juvshuq","js",5],["榉木","HSPNDDPHPNHHSHSPN+juvmuq","jm",3]])

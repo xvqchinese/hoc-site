@@ -1,1 +1,1 @@
-W("舢",[["舢板","ppzdhdszshspnppzn+shanbanv","sb",0]])
+W("舢",[["舢板","PPZDHDSZSHSPNPPZN+shanbanv","sb",122]])

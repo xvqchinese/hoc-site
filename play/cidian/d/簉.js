@@ -1,1 +1,1 @@
-W("簉",[["簉室","phdphdphshszhdznddzhzdhsh+zaoqshiq","zs",0]])
+W("簉",[["簉室","PHDPHDPHSHSZHDZNDDZHZDHSH+zaoqshiq","zs",1]])

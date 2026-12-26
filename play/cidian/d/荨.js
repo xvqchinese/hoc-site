@@ -1,1 +1,1 @@
-W("荨",[["荨麻疹","hsszhhhsddhphspnhspndhpdhpnppp+xunxmaxzhenv","xmz",0],["荨麻","hsszhhhsddhphspnhspn+xunxmax","xm",0]])
+W("荨",[["荨麻疹","HSSZHHHSDDHPHSPNHSPNDHPDHPNPPP+xunxmaxzhenv","xmz",22],["荨麻","HSSZHHHSDDHPHSPNHSPN+xunxmax","xm",14]])

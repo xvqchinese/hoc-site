@@ -1,1 +1,1 @@
-W("惴",[["惴栗","ddsszshpszsshszsshhspn+zhuiqliq","zl",0],["惴惴不安","ddsszshpszssddsszshpszsshpsnddzzph+zhuiqzhuiqbuqan","zzba",0]])
+W("惴",[["惴惴不安","DDSSZSHPSZSSDDSSZSHPSZSSHPSNDDZZPH+zhuiqzhuiqbuqan","zzba",101],["惴栗","DDSSZSHPSZSSHSZSSHHSPN+zhuiqliq","zl",1]])

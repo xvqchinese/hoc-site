@@ -1,1 +1,1 @@
-W("偭",[["偭规越矩","pshpszsshhhhhpnszpzhshshpnhzzpdphhpnhzhz+mianvguiyueqjuv","mgyj",0],["偭规错矩","pshpszsshhhhhpnszpzphhhzhsshszhhphhpnhzhz+mianvguicuoqjuv","mgcj",0]])
+W("偭",[["偭规越矩","PSHPSZSSHHHHHPNSZPZHSHSHPNHZZPDPHHPNHZHZ+mianvguiyueqjuv","mgyj",3],["偭规错矩","PSHPSZSSHHHHHPNSZPZPHHHZHSSHSZHHPHHPNHZHZ+mianvguicuoqjuv","mgcj",3]])

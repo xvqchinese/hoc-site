@@ -1,1 +1,1 @@
-W("痨",[["痨病","dhpdhhssdzzpdhpdhhszpn+laoxbingq","lb",0]])
+W("痨",[["痨病","DHPDHHSSDZZPDHPDHHSZPN+laoxbingq","lb",68]])

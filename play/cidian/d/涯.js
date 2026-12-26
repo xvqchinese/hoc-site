@@ -1,1 +1,1 @@
-W("涯",[["涯子","ddhhphshhshzsh+yaxzii","yz",0],["涯际","ddhhphshhshzshhspn+yaxjiq","yj",0]])
+W("涯",[["涯子","DDHHPHSHHSHZSH+yaxzii","yz",3],["涯际","DDHHPHSHHSHZSHHSPN+yaxjiq","yj",3]])

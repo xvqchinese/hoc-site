@@ -1,1 +1,1 @@
-W("苌",[["苌弘化碧","hssphznzhzzdpspzhhshpszhhhpszh+changxhongxhuaqbiq","chhb",0],["苌弘碧血","hssphznzhzzdhhshpszhhhpszhpszssh+changxhongxbiqxiev","chbx",0],["苌楚","hssphznhspnhspnzshpn+changxchuv","cc",0]])
+W("苌",[["苌弘化碧","HSSPHZNZHZZDPSPZHHSHPSZHHHPSZH+changxhongxhuaqbiq","chhb",3],["苌弘碧血","HSSPHZNZHZZDHHSHPSZHHHPSZHPSZSSH+changxhongxbiqxiev","chbx",3],["苌楚","HSSPHZNHSPNHSPNZSHPN+changxchuv","cc",1]])

@@ -1,1 +1,1 @@
-W("黧",[["黧黑","phspnpzpszdphshhddddszdphshhdddd+lixhei","lh",0]])
+W("黧",[["黧黑","PHSPNPZPSZDPHSHHDDDDSZDPHSHHDDDD+lixhei","lh",45]])

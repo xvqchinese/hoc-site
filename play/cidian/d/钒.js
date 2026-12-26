@@ -1,1 +1,1 @@
-W("钒",[["钒酸盐","phhhzpzdhszpzhhzdpnpznhshsdszssh+fanxsuanyanx","fsy",0],["钒铁","phhhzpzdphhhzphhpn+fanxtiev","ft",0]])
+W("钒",[["钒酸盐","PHHHZPZDHSZPZHHZDPNPZNHSHSDSZSSH+fanxsuanyanx","fsy",3],["钒铁","PHHHZPZDPHHHZPHHPN+fanxtiev","ft",3]])

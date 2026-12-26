@@ -1,1 +1,1 @@
-W("厘",[["厘米","hpszhhshhdphspn+lixmiv","lm",3894],["厘米波","hpszhhshhdphspnddhzpszn+lixmivbo","lmb",0],["厘定","hpszhhshhddzhshpn+lixdingq","ld",0],["厘正","hpszhhshhhshsh+lixzhengq","lz",0],["厘金","hpszhhshhpnhhsdph+lixjin","lj",0]])
+W("厘",[["厘米","HPSZHHSHHDPHSPN+lixmiv","lm",3894],["厘定","HPSZHHSHHDDZHSHPN+lixdingq","ld",24],["厘米波","HPSZHHSHHDPHSPNDDHZPSZN+lixmivbo","lmb",11],["厘正","HPSZHHSHHHSHSH+lixzhengq","lz",3],["厘金","HPSZHHSHHPNHHSDPH+lixjin","lj",3]])

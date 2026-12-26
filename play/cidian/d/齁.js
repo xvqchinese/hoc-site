@@ -1,1 +1,1 @@
-W("齁",[["齁声","pszhhhszhshhpspzszhhshzshp+housheng","hs",0]])
+W("齁",[["齁声","PSZHHHSZHSHHPSPZSZHHSHZSHP+housheng","hs",1]])

@@ -1,1 +1,1 @@
-W("挞",[["挞伐","hshhpndznpshzpd+taqfax","tf",0]])
+W("挞",[["挞伐","HSHHPNDZNPSHZPD+taqfax","tf",7]])

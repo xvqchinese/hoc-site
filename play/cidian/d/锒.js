@@ -1,1 +1,1 @@
-W("锒",[["锒铛入狱","phhhzdzhhzpnphhhzsdpzhhpnpzpdzhpnd+langxdangruqyuq","ldry",0],["锒铛","phhhzdzhhzpnphhhzsdpzhh+langxdang","ld",0]])
+W("锒",[["锒铛入狱","PHHHZDZHHZPNPHHHZSDPZHHPNPZPDZHPND+langxdangruqyuq","ldry",16],["锒铛","PHHHZDZHHZPNPHHHZSDPZHH+langxdang","ld",4]])

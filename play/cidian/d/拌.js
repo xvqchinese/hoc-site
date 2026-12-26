@@ -1,1 +1,1 @@
-W("拌",[["拌和","hshdphhsphspnszh+banqhuoq","bh",0],["拌嘴","hshdphhsszhshshpzpzpzhhs+banqzuiv","bz",0],["拌种","hshdphhsphspnszhs+banqzhongv","bz",0],["拌蒜","hshdphhshsshhspnhhspn+banqsuanq","bs",0]])
+W("拌",[["拌嘴","HSHDPHHSSZHSHSHPZPZPZHHS+banqzuiv","bz",66],["拌和","HSHDPHHSPHSPNSZH+banqhuoq","bh",13],["拌种","HSHDPHHSPHSPNSZHS+banqzhongv","bz",7],["拌蒜","HSHDPHHSHSSHHSPNHHSPN+banqsuanq","bs",3]])

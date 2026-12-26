@@ -1,1 +1,1 @@
-W("麂",[["麂子","dhpzsshhzpzpzzsh+jivzii","jz",0],["麂皮","dhpzsshhzpzpzzpszn+jivpix","jp",0]])
+W("麂",[["麂皮","DHPZSSHHZPZPZZPSZN+jivpix","jp",16],["麂子","DHPZSSHHZPZPZZSH+jivzii","jz",10]])

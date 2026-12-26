@@ -1,1 +1,1 @@
-W("寅",[["寅吃卯粮","ddzhszhshpnszhphzpzpzsdphspndzhhzpn+yinxchimaovliangx","ycml",0],["寅支卯粮","ddzhszhshpnhsznpzpzsdphspndzhhzpn+yinxzhimaovliangx","yzml",0],["寅时","ddzhszhshpnszhhhsd+yinxshix","ys",0],["寅虎","ddzhszhshpnshzphzpz+yinxhuv","yh",0]])
+W("寅",[["寅时","DDZHSZHSHPNSZHHHSD+yinxshix","ys",14],["寅吃卯粮","DDZHSZHSHPNSZHPHZPZPZSDPHSPNDZHHZPN+yinxchimaovliangx","ycml",6],["寅虎","DDZHSZHSHPNSHZPHZPZ+yinxhuv","yh",4],["寅支卯粮","DDZHSZHSHPNHSZNPZPZSDPHSPNDZHHZPN+yinxzhimaovliangx","yzml",3]])

@@ -1,1 +1,1 @@
-W("呓",[["呓语","szhhsszdzhszhszh+yiqyuv","yy",0]])
+W("呓",[["呓语","SZHHSSZDZHSZHSZH+yiqyuv","yy",30]])

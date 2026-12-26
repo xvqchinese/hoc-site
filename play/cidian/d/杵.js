@@ -1,1 +1,1 @@
-W("杵",[["杵臼之交","hspnphhspshzhhdzndhpnpn+chuvjiuqzhijiao","cjzj",0],["杵臼交","hspnphhspshzhhdhpnpn+chuvjiuqjiao","cjj",0],["杵乐","hspnphhspzspn+chuvleq","cl",0],["杵臼","hspnphhspshzhh+chuvjiuq","cj",0]])
+W("杵",[["杵臼","HSPNPHHSPSHZHH+chuvjiuq","cj",5],["杵臼之交","HSPNPHHSPSHZHHDZNDHPNPN+chuvjiuqzhijiao","cjzj",3],["杵臼交","HSPNPHHSPSHZHHDHPNPN+chuvjiuqjiao","cjj",3],["杵乐","HSPNPHHSPZSPN+chuvleq","cl",1]])

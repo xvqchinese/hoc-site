@@ -1,1 +1,1 @@
-W("贳",[["贳器店","hsshzszpnszhszhhpndszhszhdhpshszh+shiqqiqdianq","sqd",0]])
+W("贳",[["贳器店","HSSHZSZPNSZHSZHHPNDSZHSZHDHPSHSZH+shiqqiqdianq","sqd",1]])

@@ -1,1 +1,1 @@
-W("脐",[["脐带血","pzhhdhpnpshsssdzszspszssh+qixdaiqxueq","qdx",0],["脐带","pzhhdhpnpshsssdzszs+qixdaiq","qd",0],["脐风","pzhhdhpnpspzpn+qixfeng","qf",0]])
+W("脐",[["脐带","PZHHDHPNPSHSSSDZSZS+qixdaiq","qd",43],["脐带血","PZHHDHPNPSHSSSDZSZSPSZSSH+qixdaiqxueq","qdx",2],["脐风","PZHHDHPNPSPZPN+qixfeng","qf",1]])

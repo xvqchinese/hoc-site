@@ -1,1 +1,1 @@
-W("蛔",[["蛔厥","szhshdszszhhhpdphzsppzpn+huixjuex","hj",0],["蛔虫","szhshdszszhhszhshd+huixchongx","hc",0]])
+W("蛔",[["蛔虫","SZHSHDSZSZHHSZHSHD+huixchongx","hc",96],["蛔厥","SZHSHDSZSZHHHPDPHZSPPZPN+huixjuex","hj",3]])

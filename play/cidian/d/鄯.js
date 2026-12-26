@@ -1,1 +1,1 @@
-W("鄯",[["鄯善国","dphhhsdphszhzsdphhhsdphszhszhhshdh+shanqshanqguox","ssg",0],["鄯善","dphhhsdphszhzsdphhhsdphszh+shanqshanq","ss",0]])
+W("鄯",[["鄯善","DPHHHSDPHSZHZSDPHHHSDPHSZH+shanqshanq","ss",76],["鄯善国","DPHHHSDPHSZHZSDPHHHSDPHSZHSZHHSHDH+shanqshanqguox","ssg",3]])

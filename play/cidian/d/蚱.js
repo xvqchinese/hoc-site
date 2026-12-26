@@ -1,1 +1,1 @@
-W("蚱",[["蚱蜢","szhshdphshhszhshdzshszssh+zhaqmengv","zm",0],["蚱蝉","szhshdphshhszhshddpszhhhs+zhaqchanx","zc",0]])
+W("蚱",[["蚱蜢","SZHSHDPHSHHSZHSHDZSHSZSSH+zhaqmengv","zm",13],["蚱蝉","SZHSHDPHSHHSZHSHDDPSZHHHS+zhaqchanx","zc",3]])

@@ -1,1 +1,1 @@
-W("肮",[["肮脏","pzhhdhpzpzhhdhphsh+angzang","az",0]])
+W("肮",[["肮脏","PZHHDHPZPZHHDHPHSH+angzang","az",290]])

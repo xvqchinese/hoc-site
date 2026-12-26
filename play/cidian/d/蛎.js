@@ -1,1 +1,1 @@
-W("蛎",[["蛎黄","szhshdhphzphsshszhshpn+liqhuangx","lh",0]])
+W("蛎",[["蛎黄","SZHSHDHPHZPHSSHSZHSHPN+liqhuangx","lh",3]])

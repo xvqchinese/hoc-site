@@ -1,1 +1,1 @@
-W("哔",[["哔哩啪啦","szhhzpzhsszhszhhshhszhhshpszhhszhhshdhdph+biqlipalaa","blpl",0],["哔哔声","szhhzpzhsszhhzpzhshshzshp+biqbiqsheng","bbs",0],["哔叽","szhhzpzhsszhpz+biqji","bj",0]])
+W("哔",[["哔叽","SZHHZPZHSSZHPZ+biqji","bj",27],["哔哩啪啦","SZHHZPZHSSZHSZHHSHHSZHHSHPSZHHSZHHSHDHDPH+biqlipalaa","blpl",3],["哔哔声","SZHHZPZHSSZHHZPZHSHSHZSHP+biqbiqsheng","bbs",3]])

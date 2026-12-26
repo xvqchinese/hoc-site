@@ -1,1 +1,1 @@
-W("辍",[["辍毫栖牍","hzshznznznzndhszhdzphhzhspnhszpzhpshzhszddhpn+chuoqhaoxqidux","chqd",0],["辍学","hzshznznznznddpdzzsh+chuoqxuex","cx",0],["辍演","hzshznznznznddhddzhszhshpn+chuoqyanv","cy",0],["辍笔","hzshznznznznphdphdphhz+chuoqbiv","cb",0],["辍耕","hzshznznznznhhhspnhhps+chuoqgeng","cg",0]])
+W("辍",[["辍学","HZSHZNZNZNZNDDPDZZSH+chuoqxuex","cx",172],["辍笔","HZSHZNZNZNZNPHDPHDPHHZ+chuoqbiv","cb",5],["辍毫栖牍","HZSHZNZNZNZNDHSZHDZPHHZHSPNHSZPZHPSHZHSZDDHPN+chuoqhaoxqidux","chqd",3],["辍演","HZSHZNZNZNZNDDHDDZHSZHSHPN+chuoqyanv","cy",3],["辍耕","HZSHZNZNZNZNHHHSPNHHPS+chuoqgeng","cg",3]])

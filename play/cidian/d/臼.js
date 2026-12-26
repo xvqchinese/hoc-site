@@ -1,1 +1,1 @@
-W("臼",[["臼头深目","pshzhhddhpnddhdzpnhspnszhhh+jiuqtouxshenmuq","jtsm",0],["臼杵之交","pshzhhhspnphhsdzndhpnpn+jiuqchuvzhijiao","jczj",0],["臼灶生蛙","pshzhhdppnhshphhshszhshdhshhsh+jiuqzaoqshengwa","jzsw",0],["臼杵","pshzhhhspnphhs+jiuqchuv","jc",0],["臼齿","pshzhhshshpnzs+jiuqchiv","jc",0]])
+W("臼",[["臼齿","PSHZHHSHSHPNZS+jiuqchiv","jc",95],["臼头深目","PSHZHHDDHPNDDHDZPNHSPNSZHHH+jiuqtouxshenmuq","jtsm",3],["臼杵之交","PSHZHHHSPNPHHSDZNDHPNPN+jiuqchuvzhijiao","jczj",3],["臼灶生蛙","PSHZHHDPPNHSHPHHSHSZHSHDHSHHSH+jiuqzaoqshengwa","jzsw",3],["臼杵","PSHZHHHSPNPHHS+jiuqchuv","jc",3]])

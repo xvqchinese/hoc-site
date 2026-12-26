@@ -1,1 +1,1 @@
-W("诙",[["诙谐歌曲","dzhpdppndzhzpzpszhhhszhshszhspzpnszhssh+huixiexgequv","hxgq",0],["诙谐曲","dzhpdppndzhzpzpszhhszhssh+huixiexqu","hxq",0],["诙谐","dzhpdppndzhzpzpszhh+huixiex","hx",0]])
+W("诙",[["诙谐","DZHPDPPNDZHZPZPSZHH+huixiex","hx",173],["诙谐歌曲","DZHPDPPNDZHZPZPSZHHHSZHSHSZHSPZPNSZHSSH+huixiexgequv","hxgq",3],["诙谐曲","DZHPDPPNDZHZPZPSZHHSZHSSH+huixiexqu","hxq",3]])

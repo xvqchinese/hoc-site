@@ -1,1 +1,1 @@
-W("嵯",[["嵯峨","szsdphhhphshszsphshzpd+cuoxex","ce",0]])
+W("嵯",[["嵯峨","SZSDPHHHPHSHSZSPHSHZPD+cuoxex","ce",32]])

@@ -1,1 +1,1 @@
-W("苄",[["苄基","hssdhsdhsshhhpnhsh+bianqji","bj",0],["苄胺","hssdhsdpzhhddzzph+bianqanq","ba",0]])
+W("苄",[["苄基","HSSDHSDHSSHHHPNHSH+bianqji","bj",3],["苄胺","HSSDHSDPZHHDDZZPH+bianqanq","ba",2]])

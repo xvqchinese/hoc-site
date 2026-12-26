@@ -1,1 +1,1 @@
-W("衾",[["衾寒枕冷","pndzdhpzpnddzhhsshpnddhspndzpzdhpndzd+qinhanxzhenvlengv","qhzl",0],["衾影无惭","pndzdhpzpnszhhdhszhspnppphhpzddshzshpphs+qinyingvwuxcanx","qywc",0]])
+W("衾",[["衾寒枕冷","PNDZDHPZPNDDZHHSSHPNDDHSPNDZPZDHPNDZD+qinhanxzhenvlengv","qhzl",3],["衾影无惭","PNDZDHPZPNSZHHDHSZHSPNPPPHHPZDDSHZSHPPHS+qinyingvwuxcanx","qywc",3]])

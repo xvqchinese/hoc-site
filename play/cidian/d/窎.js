@@ -1,1 +1,1 @@
-W("窎",[["窎远","ddzpnpzdzhhhpzdzn+diaoqyuanv","dy",0]])
+W("窎",[["窎远","DDZPNPZDZHHHPZDZN+diaoqyuanv","dy",1]])

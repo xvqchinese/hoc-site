@@ -1,1 +1,1 @@
-W("珩",[["珩磨","hhshppshhsdhphspnhspnhpszh+hangxmox","hm",0]])
+W("珩",[["珩磨","HHSHPPSHHSDHPHSPNHSPNHPSZH+hangxmox","hm",8]])

@@ -1,1 +1,1 @@
-W("酵",[["酵子","hszpzhhhshpzshzsh+jiaoqzii","jz",0],["酵母","hszpzhhhshpzshzzdhd+jiaoqmuv","jm",0],["酵粉","hszpzhhhshpzshdphspnpnzp+jiaoqfenv","jf",0],["酵素","hszpzhhhshpzshhhshzzdspn+jiaoqsuq","js",0]])
+W("酵",[["酵母","HSZPZHHHSHPZSHZZDHD+jiaoqmuv","jm",111],["酵素","HSZPZHHHSHPZSHHHSHZZDSPN+jiaoqsuq","js",17],["酵粉","HSZPZHHHSHPZSHDPHSPNPNZP+jiaoqfenv","jf",3],["酵子","HSZPZHHHSHPZSHZSH+jiaoqzii","jz",1]])

@@ -1,1 +1,1 @@
-W("迳",[["迳寄","zdhshdzdddzhpnhszhs+jingqjiq","jj",0],["迳庭","zdhshdzddhpphshzn+jingqtingx","jt",0],["迳自","zdhshdzdpszhhh+jingqziq","jz",0]])
+W("迳",[["迳寄","ZDHSHDZNDDZHPNHSZHS+jingqjiq","jj",3],["迳庭","ZDHSHDZNDHPPHSHZN+jingqtingx","jt",3],["迳自","ZDHSHDZNPSZHHH+jingqziq","jz",3]])

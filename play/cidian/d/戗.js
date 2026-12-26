@@ -1,1 +1,1 @@
-W("戗",[["戗面","pnzzhzpdhpszsshhh+qiangqmianq","qm",0],["戗风","pnzzhzpdpzpn+qiangfeng","qf",0]])
+W("戗",[["戗面","PNZZHZPDHPSZSSHHH+qiangqmianq","qm",1],["戗风","PNZZHZPDPZPN+qiangfeng","qf",1]])

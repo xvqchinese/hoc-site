@@ -1,1 +1,1 @@
-W("乓",[["乓乓","pshshnpshshn+pangpang","pp",0]])
+W("乓",[["乓乓","PSHSHNPSHSHN+pangpang","pp",3]])

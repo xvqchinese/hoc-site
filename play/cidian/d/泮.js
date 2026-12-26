@@ -1,1 +1,1 @@
-W("泮",[["泮林革音","ddhdphhshspnhspnhsshszhhsdhdphszhh+panqlinxgexyin","plgy",0],["泮宫","ddhdphhsddzszhszh+panqgong","pg",0]])
+W("泮",[["泮林革音","DDHDPHHSHSPNHSPNHSSHSZHHSDHDPHSZHH+panqlinxgexyin","plgy",3],["泮宫","DDHDPHHSDDZSZHSZH+panqgong","pg",1]])

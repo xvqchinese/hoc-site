@@ -1,1 +1,1 @@
-W("抿",[["抿嘴笑","hshzhzhzszhshshpzpzpzhhsphdphdphpn+minvzuivxiaoq","mzx",0],["抿住","hshzhzhzpsdhhsh+minvzhuq","mz",0],["抿嘴","hshzhzhzszhshshpzpzpzhhs+minvzuiv","mz",0],["抿子","hshzhzhzzsh+minvzii","mz",0]])
+W("抿",[["抿嘴笑","HSHZHZHZSZHSHSHPZPZPZHHSPHDPHDPHPN+minvzuivxiaoq","mzx",3],["抿住","HSHZHZHZPSDHHSH+minvzhuq","mz",3],["抿嘴","HSHZHZHZSZHSHSHPZPZPZHHS+minvzuiv","mz",3],["抿子","HSHZHZHZZSH+minvzii","mz",3]])

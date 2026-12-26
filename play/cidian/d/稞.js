@@ -1,1 +1,1 @@
-W("稞",[["稞麦","phspnszhhhspnhhshpzn+kemaiq","km",0]])
+W("稞",[["稞麦","PHSPNSZHHHSPNHHSHPZN+kemaiq","km",3]])

@@ -1,1 +1,1 @@
-W("阆",[["阆苑琼楼","dszdzhhzpnhsspzdzzhhshdhszhspnhspndphspnzph+langxyuanqqiongxloux","lyql",0],["阆苑","dszdzhhzpnhsspzdzz+langxyuanq","ly",0]])
+W("阆",[["阆苑","DSZDZHHZPNHSSPZDZZ+langxyuanq","ly",5],["阆苑琼楼","DSZDZHHZPNHSSPZDZZHHSHDHSZHSPNHSPNDPHSPNZPH+langxyuanqqiongxloux","lyql",3]])

@@ -1,1 +1,1 @@
-W("暌",[["暌别","szhhzdppnhhpnszhzpss+kuixbiex","kb",0],["暌离","szhhzdppnhhpndhpnzsszzd+kuixlix","kl",0],["暌违","szhhzdppnhhpnhhzsdzd+kuixweix","kw",0],["暌隔","szhhzdppnhhpnzshszhszdphs+kuixgex","kg",0]])
+W("暌",[["暌违","SZHHZDPPNHHPNHHZSDZN+kuixweix","kw",12],["暌别","SZHHZDPPNHHPNSZHZPSS+kuixbiex","kb",1],["暌离","SZHHZDPPNHHPNDHPNZSSZZD+kuixlix","kl",1],["暌隔","SZHHZDPPNHHPNZSHSZHSZDPHS+kuixgex","kg",1]])

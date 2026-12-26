@@ -1,1 +1,1 @@
-W("佻",[["佻身飞镞","pspdhzpnpszhhhpzpnphhhzdhzpphphhpn+tiaoshenfeizux","tsfz",0],["佻巧","pspdhzpnhshhz+tiaoqiaov","tq",0],["佻薄","pspdhzpnhssddhhszhhsdhsd+tiaobox","tb",0]])
+W("佻",[["佻身飞镞","PSPDHZPNPSZHHHPZPNPHHHZDHZPPHPHHPN+tiaoshenfeizux","tsfz",3],["佻巧","PSPDHZPNHSHHZ+tiaoqiaov","tq",1],["佻薄","PSPDHZPNHSSDDHHSZHHSDHSD+tiaobox","tb",1]])

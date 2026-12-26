@@ -1,1 +1,1 @@
-W("恕",[["恕已及人","zphszhdzddzhzpznpn+shuqyivjixrenx","syjr",0],["恕已及物","zphszhdzddzhzpznphshpzpp+shuqyivjixwuq","syjw",0],["恕罪","zphszhdzddszsshshhhshhh+shuqzuiq","sz",0],["恕道","zphszhdzdddphpszhhhdzn+shuqdaoq","sd",0],["恕邀","zphszhdzddpszhhdhzpphpndzn+shuqyao","sy",0]])
+W("恕",[["恕罪","ZPHSZHDZDDSZSSHSHHHSHHH+shuqzuiq","sz",252],["恕已及人","ZPHSZHDZDDZHZPZNPN+shuqyivjixrenx","syjr",3],["恕已及物","ZPHSZHDZDDZHZPZNPHSHPZPP+shuqyivjixwuq","syjw",3],["恕道","ZPHSZHDZDDDPHPSZHHHDZN+shuqdaoq","sd",3],["恕邀","ZPHSZHDZDDPSZHHDHZPPHPNDZN+shuqyao","sy",3]])

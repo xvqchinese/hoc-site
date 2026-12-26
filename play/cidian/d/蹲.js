@@ -1,1 +1,1 @@
-W("蹲",[["蹲点","szhshshdphszpzhhhsdshszhdddd+dundianv","dd",0],["蹲班","szhshshdphszpzhhhsdhhshdphhsh+dunban","db",0],["蹲膘","szhshshdphszpzhhhsdpzhhhszsshhhspn+dunbiao","db",0],["蹲苗","szhshshdphszpzhhhsdhssszhsh+dunmiaox","dm",0]])
+W("蹲",[["蹲点","SZHSHSHDPHSZPZHHHSDSHSZHDDDD+dundianv","dd",28],["蹲班","SZHSHSHDPHSZPZHHHSDHHSHDPHHSH+dunban","db",3],["蹲苗","SZHSHSHDPHSZPZHHHSDHSSSZHSH+dunmiaox","dm",2],["蹲膘","SZHSHSHDPHSZPZHHHSDPZHHHSZSSHHHSPN+dunbiao","db",1]])

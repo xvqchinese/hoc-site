@@ -1,1 +1,1 @@
-W("铬",[["铬铁矿","phhhzpznszhphhhzphhpnhpszhdhp+geqtievkuangq","gtk",0],["铬镍钢","phhhzpznszhphhhzpszhhhhspnphhhzszpn+geqnieqgang","gng",0],["铬钢","phhhzpznszhphhhzszpn+geqgang","gg",0]])
+W("铬",[["铬铁矿","PHHHZPZNSZHPHHHZPHHPNHPSZHDHP+geqtievkuangq","gtk",86],["铬镍钢","PHHHZPZNSZHPHHHZPSZHHHHSPNPHHHZSZPN+geqnieqgang","gng",3],["铬钢","PHHHZPZNSZHPHHHZSZPN+geqgang","gg",3]])

@@ -1,1 +1,1 @@
-W("笺",[["笺注","phdphdhhzpdddhdhhsh+jianzhuq","jz",0],["笺纸","phdphdhhzpdzzhpzhz+jianzhiv","jz",0],["笺谱","phdphdhhzpddzdphssdphszhh+jianpuv","jp",0]])
+W("笺",[["笺纸","PHDPHDHHZPDZZHPZHZ+jianzhiv","jz",52],["笺注","PHDPHDHHZPDDDHDHHSH+jianzhuq","jz",21],["笺谱","PHDPHDHHZPDDZDPHSSDPHSZHH+jianpuv","jp",3]])

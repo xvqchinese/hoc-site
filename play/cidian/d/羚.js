@@ -1,1 +1,1 @@
-W("羚",[["羚羊挂角","dphhhppndzddphhhshshhshhshpzpzhhs+lingxyangxguaqjiaov","lygj",0],["羚牛","dphhhppndzdphhs+lingxniux","ln",0],["羚羊","dphhhppndzddphhhs+lingxyangx","ly",0]])
+W("羚",[["羚羊","DPHHHPPNDZDDPHHHS+lingxyangx","ly",227],["羚牛","DPHHHPPNDZDPHHS+lingxniux","ln",35],["羚羊挂角","DPHHHPPNDZDDPHHHSHSHHSHHSHPZPZHHS+lingxyangxguaqjiaov","lygj",7]])

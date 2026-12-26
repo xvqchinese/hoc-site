@@ -1,1 +1,1 @@
-W("嘿",[["嘿嘿","szhszdphshhddddszhszdphshhdddd+heihei","hh",965]])
+W("嘿",[["嘿嘿","SZHSZDPHSHHDDDDSZHSZDPHSHHDDDD+heihei","hh",965]])

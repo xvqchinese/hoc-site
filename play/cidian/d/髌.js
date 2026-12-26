@@ -1,1 +1,1 @@
-W("髌",[["髌骨","szzdzszhhddzpshshpnszzdzszhh+binqguv","bg",0]])
+W("髌",[["髌骨","SZZDZSZHHDDZPSHSHPNSZZDZSZHH+binqguv","bg",14]])

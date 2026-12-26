@@ -1,1 +1,1 @@
-W("栈",[["栈房","hspnhhzpddzhpdhzp+zhanqfangx","zf",0],["栈桥","hspnhhzpdhspnphpnps+zhanqqiaox","zq",0],["栈道","hspnhhzpddphpszhhhdzn+zhanqdaoq","zd",0],["栈山航海","hspnhhzpdszsppzdhddhpzddhphzzdhd+zhanqshanhangxhaiv","zshh",0]])
+W("栈",[["栈道","HSPNHHZPDDPHPSZHHHDZN+zhanqdaoq","zd",155],["栈桥","HSPNHHZPDHSPNPHPNPS+zhanqqiaox","zq",37],["栈房","HSPNHHZPDDZHPDHZP+zhanqfangx","zf",14],["栈山航海","HSPNHHZPDSZSPPZDHDDHPZDDHPHZZDHD+zhanqshanhangxhaiv","zshh",3]])

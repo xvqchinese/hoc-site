@@ -1,1 +1,1 @@
-W("醛",[["醛固酮","hszpzhhhsspnhhshszhsszhhhszpzhhszhszh+quanxguqtongx","qgt",0],["醛类","hszpzhhhsspnhhshdphspnhpn+quanxleiq","ql",0],["醛酸","hszpzhhhsspnhhshhszpzhhzdpnpzn+quanxsuan","qs",0]])
+W("醛",[["醛酸","HSZPZHHHSSPNHHSHHSZPZHHZDPNPZN+quanxsuan","qs",17],["醛固酮","HSZPZHHHSSPNHHSHSZHSSZHHHSZPZHHSZHSZH+quanxguqtongx","qgt",3],["醛类","HSZPZHHHSSPNHHSHDPHSPNHPN+quanxleiq","ql",3]])

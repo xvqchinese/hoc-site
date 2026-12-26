@@ -1,1 +1,1 @@
-W("顷",[["顷刻","hzhpszpndhzppdss+qingvkeq","qk",0]])
+W("顷",[["顷刻","HZHPSZPNDHZPPDSS+qingvkeq","qk",224]])

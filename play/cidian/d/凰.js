@@ -1,1 +1,1 @@
-W("凰",[["凰凤","pzpszhhhhshpzzn+huangxfengq","hf",0],["凰牙","pzpszhhhhshhzsp+huangxyax","hy",0],["凰裰","pzpszhhhhshdzspnznznznzn+huangxduo","hd",0]])
+W("凰",[["凰凤","PZPSZHHHHSHPZZN+huangxfengq","hf",3],["凰牙","PZPSZHHHHSHHZSP+huangxyax","hy",3],["凰裰","PZPSZHHHHSHDZSPNZNZNZNZN+huangxduo","hd",3]])

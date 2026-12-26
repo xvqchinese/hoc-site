@@ -1,1 +1,1 @@
-W("毐",[["毐性","hshzzphddsphhsh+aivxingq","ax",0],["毐液","hshzzphddhdhpspzdn+aivyeq","ay",0],["毐辣","hshzzphdhdphhphszhspn+aivlaq","al",0]])
+W("毐",[["毐性","HSHZZPHDDSPHHSH+aivxingq","ax",3],["毐液","HSHZZPHDDHDHPSPZDN+aivyeq","ay",3],["毐辣","HSHZZPHDHDPHHPHSZHSPN+aivlaq","al",3]])

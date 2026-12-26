@@ -1,1 +1,1 @@
-W("庠",[["庠序","dhpdphhhsdhpzdzs+xiangxxuq","xx",0],["庠生","dhpdphhhsphhsh+xiangxsheng","xs",0]])
+W("庠",[["庠序","DHPDPHHHSDHPZDZS+xiangxxuq","xx",7],["庠生","DHPDPHHHSPHHSH+xiangxsheng","xs",1]])

@@ -1,1 +1,1 @@
-W("呢",[["呢喃细语","szhzhppzszhhsszdphhszzhszhshdzhszhszh+nixnanxxiqyuv","nnxy",0],["呢喃","szhzhppzszhhsszdphhs+nixnanx","nn",0],["呢子","szhzhppzzsh+nixzii","nz",0],["呢绒","szhzhppzzzhhhpzpd+nixrongx","nr",0]])
+W("呢",[["呢绒","SZHZHPPZZZHHHPZPD+nixrongx","nr",120],["呢喃","SZHZHPPZSZHHSSZDPHHS+nixnanx","nn",30],["呢子","SZHZHPPZZSH+nixzii","nz",21],["呢喃细语","SZHZHPPZSZHHSSZDPHHSZZHSZHSHDZHSZHSZH+nixnanxxiqyuv","nnxy",3]])

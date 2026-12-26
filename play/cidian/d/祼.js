@@ -1,1 +1,1 @@
-W("祼",[["祼体","dzsdszhhhspnpshspnh+guanqtiv","gt",0]])
+W("祼",[["祼体","DZSDSZHHHSPNPSHSPNH+guanqtiv","gt",3]])

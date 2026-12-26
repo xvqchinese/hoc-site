@@ -1,1 +1,1 @@
-W("芗",[["芗剧","hsszzpzhphsszhss+xiangjuq","xj",0],["芗城","hsszzphshhpzzpd+xiangchengx","xc",0]])
+W("芗",[["芗城","HSSZZPHSHHPZZPD+xiangchengx","xc",8],["芗剧","HSSZZPZHPHSSZHSS+xiangjuq","xj",4]])

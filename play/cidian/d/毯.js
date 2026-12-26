@@ -1,1 +1,1 @@
-W("毯",[["毯子","phhzdppndppnzsh+tanvzii","tz",0]])
+W("毯",[["毯子","PHHZDPPNDPPNZSH+tanvzii","tz",110]])

@@ -1,1 +1,1 @@
-W("婴",[["婴儿","szpnszpnzphpz+yingerx","ye",1604],["婴子桐","szpnszpnzphzshhspnszhszh+yingziitongx","yzt",0],["婴粟子","szpnszpnzphhszsshdphspnzsh+yingsuqzii","ysz",0],["婴孩","szpnszpnzphzshdhzppd+yinghaix","yh",0]])
+W("婴",[["婴儿","SZPNSZPNZPHPZ+yingerx","ye",1604],["婴孩","SZPNSZPNZPHZSHDHZPPD+yinghaix","yh",103],["婴粟子","SZPNSZPNZPHHSZSSHDPHSPNZSH+yingsuqzii","ysz",3],["婴子桐","SZPNSZPNZPHZSHHSPNSZHSZH+yingziitongx","yzt",1]])

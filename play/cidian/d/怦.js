@@ -1,1 +1,1 @@
-W("怦",[["怦然动心","ddshdphspzddhpndddddhhzdzpdzdd+pengranxdongqxin","prdx",0],["怦然心动","ddshdphspzddhpnddddddzddhhzdzp+pengranxxindongq","prxd",0],["怦怦","ddshdphsddshdphs+pengpeng","pp",0],["怦然","ddshdphspzddhpnddddd+pengranx","pr",0]])
+W("怦",[["怦怦","DDSHDPHSDDSHDPHS+pengpeng","pp",416],["怦然心动","DDSHDPHSPZDDHPNDDDDDDZDDHHZDZP+pengranxxindongq","prxd",67],["怦然","DDSHDPHSPZDDHPNDDDDD+pengranx","pr",20],["怦然动心","DDSHDPHSPZDDHPNDDDDDHHZDZPDZDD+pengranxdongqxin","prdx",3]])

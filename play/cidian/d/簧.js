@@ -1,1 +1,1 @@
-W("簧",[["簧风琴","phdphdhsshszhshpnpzpnhhshhhshpndz+huangxfengqinx","hfq",0],["簧片","phdphdhsshszhshpnpshz+huangxpianq","hp",0],["簧管","phdphdhsshszhshpnphdphdddzszhzh+huangxguanv","hg",0]])
+W("簧",[["簧片","PHDPHDHSSHSZHSHPNPSHZ+huangxpianq","hp",18],["簧管","PHDPHDHSSHSZHSHPNPHDPHDDDZSZHZH+huangxguanv","hg",6],["簧风琴","PHDPHDHSSHSZHSHPNPZPNHHSHHHSHPNDZ+huangxfengqinx","hfq",3]])

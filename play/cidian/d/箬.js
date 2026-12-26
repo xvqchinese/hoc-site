@@ -1,1 +1,1 @@
-W("箬",[["箬帽","phdphdhsshpszhszsszhhszhhh+ruoqmaoq","rm",0],["箬竹","phdphdhsshpszhphsphs+ruoqzhux","rz",0],["箬笠","phdphdhsshpszhphdphddhdph+ruoqliq","rl",0]])
+W("箬",[["箬帽","PHDPHDHSSHPSZHSZSSZHHSZHHH+ruoqmaoq","rm",3],["箬竹","PHDPHDHSSHPSZHPHSPHS+ruoqzhux","rz",3],["箬笠","PHDPHDHSSHPSZHPHDPHDDHDPH+ruoqliq","rl",3]])

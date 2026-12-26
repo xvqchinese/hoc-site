@@ -1,1 +1,1 @@
-W("诤",[["诤友","dzpzzhhshpzn+zhengqyouv","zy",0],["诤臣","dzpzzhhshszhsz+zhengqchenx","zc",0],["诤言","dzpzzhhsdhhhszh+zhengqyanx","zy",0],["诤诤","dzpzzhhsdzpzzhhs+zhengqzhengq","zz",0],["诤谏","dzpzzhhsdzhszdphspn+zhengqjianq","zj",0]])
+W("诤",[["诤友","DZPZZHHSHPZN+zhengqyouv","zy",12],["诤臣","DZPZZHHSHSZHSZ+zhengqchenx","zc",8],["诤言","DZPZZHHSDHHHSZH+zhengqyanx","zy",4],["诤诤","DZPZZHHSDZPZZHHS+zhengqzhengq","zz",3],["诤谏","DZPZZHHSDZHSZDPHSPN+zhengqjianq","zj",2]])

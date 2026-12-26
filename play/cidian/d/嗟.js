@@ -1,1 +1,1 @@
-W("嗟",[["嗟悔无及","szhdphhhphshddsphzzdhdhhpzpzn+jiehuivwuxjix","jhwj",0],["嗟来之食","szhdphhhphshhdphspndznpndzhhzpn+jielaixzhishix","jlzs",0],["嗟叹","szhdphhhphshszhzn+jietanq","jt",0],["嗟悔","szhdphhhphshddsphzzdhd+jiehuiv","jh",0]])
+W("嗟",[["嗟叹","SZHDPHHHPHSHSZHZN+jietanq","jt",88],["嗟来之食","SZHDPHHHPHSHHDPHSPNDZNPNDZHHZPN+jielaixzhishix","jlzs",4],["嗟悔无及","SZHDPHHHPHSHDDSPHZZDHDHHPZPZN+jiehuivwuxjix","jhwj",3],["嗟悔","SZHDPHHHPHSHDDSPHZZDHD+jiehuiv","jh",3]])

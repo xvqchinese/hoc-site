@@ -1,1 +1,1 @@
-W("撰",[["撰写","hshzhzzhzhsshpndzhzh+zhuanqxiev","zx",1027],["撰著","hshzhzzhzhsshpnhsshshpszhh+zhuanqzhuq","zz",0],["撰述","hshzhzzhzhsshpnhspnddzd+zhuanqshuq","zs",0]])
+W("撰",[["撰写","HSHZHZZHZHSSHPNDZHZH+zhuanqxiev","zx",1027],["撰述","HSHZHZZHZHSSHPNHSPNDDZN+zhuanqshuq","zs",45],["撰著","HSHZHZZHZHSSHPNHSSHSHPSZHH+zhuanqzhuq","zz",30]])

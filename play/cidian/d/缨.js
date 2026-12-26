@@ -1,1 +1,1 @@
-W("缨",[["缨冠","zzhszpnszpnzphdzhhpzhsd+yingguan","yg",0],["缨子","zzhszpnszpnzphzsh+yingzii","yz",0],["缨帽","zzhszpnszpnzphszsszhhszhhh+yingmaoq","ym",0],["缨穗","zzhszpnszpnzphphspnhszhhshddzdd+yingsuiq","ys",0],["缨簪","zzhszpnszpnzphphdphdhzpzhzpzszhh+yingzan","yz",0]])
+W("缨",[["缨子","ZZHSZPNSZPNZPHZSH+yingzii","yz",14],["缨帽","ZZHSZPNSZPNZPHSZSSZHHSZHHH+yingmaoq","ym",4],["缨冠","ZZHSZPNSZPNZPHDZHHPZHSD+yingguan","yg",3],["缨簪","ZZHSZPNSZPNZPHPHDPHDHZPZHZPZSZHH+yingzan","yz",3],["缨穗","ZZHSZPNSZPNZPHPHSPNHSZHHSHDDZDD+yingsuiq","ys",2]])

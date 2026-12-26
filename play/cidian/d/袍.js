@@ -1,1 +1,1 @@
-W("袍",[["袍笏登场","dzspnpzzhzphdphdpzppzdppnhszhdphhshzpp+paoxhuqdengchangv","phdc",0],["袍罩儿","dzspnpzzhzszsshshszhhhspz+paoxzhaoqerx","pze",0],["袍哥","dzspnpzzhzhszhshszhs+paoxge","pg",0],["袍子","dzspnpzzhzzsh+paoxzii","pz",0],["袍泽","dzspnpzzhzddhznhhs+paoxzex","pz",0]])
+W("袍",[["袍子","DZSPNPZZHZZSH+paoxzii","pz",202],["袍泽","DZSPNPZZHZDDHZNHHS+paoxzex","pz",15],["袍笏登场","DZSPNPZZHZPHDPHDPZPPZDPPNHSZHDPHHSHZPP+paoxhuqdengchangv","phdc",3],["袍罩儿","DZSPNPZZHZSZSSHSHSZHHHSPZ+paoxzhaoqerx","pze",3],["袍哥","DZSPNPZZHZHSZHSHSZHS+paoxge","pg",3]])

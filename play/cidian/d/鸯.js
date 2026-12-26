@@ -1,1 +1,1 @@
-W("鸯",[["鸯侣","szhpnpzdzhpsszhszh+yanglvv","yl",0]])
+W("鸯",[["鸯侣","SZHPNPZDZHPSSZHSZH+yanglvv","yl",3]])

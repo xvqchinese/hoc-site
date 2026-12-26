@@ -1,1 +1,1 @@
-W("蹂",[["蹂躏","szhshshzdzsphspnszhshshhssdszpsdhhhsh+rouxlinq","rl",0]])
+W("蹂",[["蹂躏","SZHSHSHZDZSPHSPNSZHSHSHHSSDSZPSDHHHSH+rouxlinq","rl",424]])

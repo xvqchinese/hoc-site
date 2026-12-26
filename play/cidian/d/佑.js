@@ -1,1 +1,1 @@
-W("佑",[["佑庇","pshpszhdhphzpz+youqbiq","yb",0],["佑德","pshpszhppshsszsshhdzdd+youqdex","yd",0],["佑护","pshpszhhshdzhp+youqhuq","yh",0]])
+W("佑",[["佑庇","PSHPSZHDHPHZPZ+youqbiq","yb",3],["佑德","PSHPSZHPPSHSSZSSHHDZDD+youqdex","yd",3],["佑护","PSHPSZHHSHDZHP+youqhuq","yh",3]])

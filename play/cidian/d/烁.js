@@ -1,1 +1,1 @@
-W("烁",[["烁玉流金","dppnpzspnhhshdddhdhzdpszpnhhsdph+shuoqyuqliuxjin","sylj",0],["烁石流金","dppnpzspnhpszhddhdhzdpszpnhhsdph+shuoqshixliuxjin","sslj",0],["烁烁","dppnpzspndppnpzspn+shuoqshuoq","ss",0]])
+W("烁",[["烁玉流金","DPPNPZSPNHHSHDDDHDHZDPSZPNHHSDPH+shuoqyuqliuxjin","sylj",3],["烁石流金","DPPNPZSPNHPSZHDDHDHZDPSZPNHHSDPH+shuoqshixliuxjin","sslj",3],["烁烁","DPPNPZSPNDPPNPZSPN+shuoqshuoq","ss",3]])

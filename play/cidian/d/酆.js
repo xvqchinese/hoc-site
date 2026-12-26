@@ -1,1 +1,1 @@
-W("酆",[["酆都城","shhhshhhszshszhdphzshshpszhhzshshhpzzpd+fengduchengx","fdc",0],["酆都","shhhshhhszshszhdphzshshpszhhzs+fengdou","fd",0]])
+W("酆",[["酆都城","SHHHSHHHSZSHSZHDPHZSHSHPSZHHZSHSHHPZZPD+fengduchengx","fdc",1],["酆都","SHHHSHHHSZSHSZHDPHZSHSHPSZHHZS+fengdou","fd",1]])

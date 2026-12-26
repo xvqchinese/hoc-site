@@ -1,1 +1,1 @@
-W("醍",[["醍醐灌顶","hszpzhhszhhhshpnhszpzhhhsszhpzhhddhhssszhszhpsdhhhshhshpszpn+tixhuxguanqdingv","thgd",0],["醍醐","hszpzhhszhhhshpnhszpzhhhsszhpzhh+tixhux","th",0]])
+W("醍",[["醍醐","HSZPZHHSZHHHSHPNHSZPZHHHSSZHPZHH+tixhux","th",19],["醍醐灌顶","HSZPZHHSZHHHSHPNHSZPZHHHSSZHPZHHDDHHSSSZHSZHPSDHHHSHHSHPSZPN+tixhuxguanqdingv","thgd",17]])

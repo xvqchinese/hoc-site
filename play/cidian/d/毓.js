@@ -1,1 +1,1 @@
-W("毓",[["毓璜顶","phzzdhddhzdpszhhshhsshszhshpnhshpszpn+yuqhuangxdingv","yhd",0],["毓婷","phzzdhddhzdpszzphdhszhdzhs+yuqtingx","yt",0],["毓秀","phzzdhddhzdpszphspnzp+yuqxiuq","yx",0],["毓子孕孙","phzzdhddhzdpszzshzpzshzshspn+yuqzivyunqsun","yzys",0]])
+W("毓",[["毓璜顶","PHZZDHDDHZDPSZHHSHHSSHSZHSHPNHSHPSZPN+yuqhuangxdingv","yhd",3],["毓婷","PHZZDHDDHZDPSZZPHDHSZHDZHS+yuqtingx","yt",3],["毓秀","PHZZDHDDHZDPSZPHSPNZP+yuqxiuq","yx",3],["毓子孕孙","PHZZDHDDHZDPSZZSHZPZSHZSHSPN+yuqzivyunqsun","yzys",1]])

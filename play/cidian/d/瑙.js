@@ -1,1 +1,1 @@
-W("瑙",[["瑙曼","hhshzzzpszpnhszhhszsshzn+naovmanq","nm",0],["瑙鲁","hhshzzzpszpnhpzszhshhszhh+naovluv","nl",0]])
+W("瑙",[["瑙鲁","HHSHZZZPSZPNHPZSZHSHHSZHH+naovluv","nl",47],["瑙曼","HHSHZZZPSZPNHSZHHSZSSHZN+naovmanq","nm",10]])

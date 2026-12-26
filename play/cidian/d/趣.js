@@ -1,1 +1,1 @@
-W("趣",[["趣事","hshshpnhsshhhznhszhzhhs+quqshiq","qs",0],["趣剧","hshshpnhsshhhznzhphsszhss+quqjuq","qj",0],["趣味","hshshpnhsshhhznszhhhspn+quqweiq","qw",0],["趣闻","hshshpnhsshhhzndszhsshhh+quqwenx","qw",0]])
+W("趣",[["趣味","HSHSHPNHSSHHHZNSZHHHSPN+quqweiq","qw",312],["趣事","HSHSHPNHSSHHHZNHSZHZHHS+quqshiq","qs",56],["趣闻","HSHSHPNHSSHHHZNDSZHSSHHH+quqwenx","qw",49],["趣剧","HSHSHPNHSSHHHZNZHPHSSZHSS+quqjuq","qj",3]])

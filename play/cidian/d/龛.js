@@ -1,1 +1,1 @@
-W("龛",[["龛影","pnhszhhpzpdszhhdhszhspnppp+kanyingv","ky",0]])
+W("龛",[["龛影","PNHSZHHPZPDSZHHDHSZHSPNPPP+kanyingv","ky",1]])

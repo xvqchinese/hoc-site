@@ -1,1 +1,1 @@
-W("涧",[["涧磁村","ddhdszszhhhpszhdphzzdzzdhspnhsd+jianqcixcun","jcc",0],["涧口","ddhdszszhhszh+jianqkouv","jk",0],["涧头","ddhdszszhhddhpn+jianqtoux","jt",0],["涧水","ddhdszszhhszpn+jianqshuiv","js",0],["涧流","ddhdszszhhddhdhzdpsz+jianqliux","jl",0],["涧溪","ddhdszszhhddhpddpzzdhpn+jianqxi","jx",0]])
+W("涧",[["涧口","DDHDSZSZHHSZH+jianqkouv","jk",3],["涧头","DDHDSZSZHHDDHPN+jianqtoux","jt",3],["涧水","DDHDSZSZHHSZPN+jianqshuiv","js",3],["涧流","DDHDSZSZHHDDHDHZDPSZ+jianqliux","jl",3],["涧溪","DDHDSZSZHHDDHPDDPZZDHPN+jianqxi","jx",3],["涧磁村","DDHDSZSZHHHPSZHDPHZZDZZDHSPNHSD+jianqcixcun","jcc",2]])

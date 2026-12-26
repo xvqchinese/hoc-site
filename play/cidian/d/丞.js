@@ -1,1 +1,1 @@
-W("丞",[["丞相","zszpnhhspnszhhh+chengxxiangq","cx",1320]])
+W("丞",[["丞相","ZSZPNHHSPNSZHHH+chengxxiangq","cx",1320]])

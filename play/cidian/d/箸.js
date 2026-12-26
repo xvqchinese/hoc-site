@@ -1,1 +1,1 @@
-W("箸",[["箸长碗短","phdphdhshpszhhphznhpszhddzpzdzzphhpnhszhdph+zhuqchangxwanvduanv","zcwd",0]])
+W("箸",[["箸长碗短","PHDPHDHSHPSZHHPHZNHPSZHDDZPZDZZPHHPNHSZHDPH+zhuqchangxwanvduanv","zcwd",3]])

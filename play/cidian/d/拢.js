@@ -1,1 +1,1 @@
-W("拢",[["拢共","hshhpzpdhsshpn+longvgongq","lg",0],["拢子","hshhpzpdzsh+longvzii","lz",0],["拢岸","hshhpzpdszshphhs+longvanq","la",0],["拢总","hshhpzpddpszhdzdd+longvzongv","lz",0],["拢音","hshhpzpddhdphszhh+longvyin","ly",0]])
+W("拢",[["拢岸","HSHHPZPDSZSHPHHS+longvanq","la",7],["拢共","HSHHPZPDHSSHPN+longvgongq","lg",3],["拢子","HSHHPZPDZSH+longvzii","lz",3],["拢总","HSHHPZPDDPSZHDZDD+longvzongv","lz",3],["拢音","HSHHPZPDDHDPHSZHH+longvyin","ly",1]])

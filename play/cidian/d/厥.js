@@ -1,1 +1,1 @@
-W("厥",[["厥功甚伟","hpdphzsppzpnhshzphsshhhpnzpshhzs+juexgongshenqweiv","jgsw",0],["厥为","hpdphzsppzpndpzd+juexweiq","jw",0],["厥证","hpdphzsppzpndzhshsh+juexzhengq","jz",0]])
+W("厥",[["厥功甚伟","HPDPHZSPPZPNHSHZPHSSHHHPNZPSHHZS+juexgongshenqweiv","jgsw",3],["厥为","HPDPHZSPPZPNDPZD+juexweiq","jw",3],["厥证","HPDPHZSPPZPNDZHSHSH+juexzhengq","jz",3]])

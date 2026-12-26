@@ -1,1 +1,1 @@
-W("跬",[["跬步千里","szhshshhshhshshshsppphsszhhshh+kuivbuqqianliv","kbql",0],["跬步","szhshshhshhshshshspp+kuivbuq","kb",0]])
+W("跬",[["跬步","SZHSHSHHSHHSHSHSHSPP+kuivbuq","kb",4],["跬步千里","SZHSHSHHSHHSHSHSHSPPPHSSZHHSHH+kuivbuqqianliv","kbql",3]])

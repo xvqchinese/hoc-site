@@ -1,1 +1,1 @@
-W("跻",[["跻峰造极","szhshshdhpnpsszspznhhhsphshszhdznhspnpzn+jifengzaoqjix","jfzj",0],["跻身","szhshshdhpnpspszhhhp+jishen","js",0]])
+W("跻",[["跻身","SZHSHSHDHPNPSPSZHHHP+jishen","js",487],["跻峰造极","SZHSHSHDHPNPSSZSPZNHHHSPHSHSZHDZNHSPNPZN+jifengzaoqjix","jfzj",3]])

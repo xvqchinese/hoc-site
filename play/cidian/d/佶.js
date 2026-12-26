@@ -1,1 +1,1 @@
-W("佶",[["佶屈聱牙","pshshszhzhpzsszshhshzpphpnhsshhhhzsp+jixquaoxyax","jqay",0]])
+W("佶",[["佶屈聱牙","PSHSHSZHZHPZSSZSHHSHZPPHPNHSSHHHHZSP+jixquaoxyax","jqay",5]])

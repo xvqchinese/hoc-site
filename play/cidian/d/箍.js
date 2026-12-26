@@ -1,1 +1,1 @@
-W("箍",[["箍匠","phdphdhshhszszhpphsz+gujiangq","gj",0],["箍嘴","phdphdhshhszszszhshshpzpzpzhhs+guzuiv","gz",0],["箍头","phdphdhshhszszddhpn+gutoux","gt",0],["箍眼","phdphdhshhszszszhhhzhhzpn+guyanv","gy",0],["箍紧","phdphdhshhszszssznzzdspn+gujinv","gj",0]])
+W("箍",[["箍匠","PHDPHDHSHHSZSZHPPHSZ+gujiangq","gj",3],["箍头","PHDPHDHSHHSZSZDDHPN+gutoux","gt",3],["箍紧","PHDPHDHSHHSZSZSSZNZZDSPN+gujinv","gj",3],["箍嘴","PHDPHDHSHHSZSZSZHSHSHPZPZPZHHS+guzuiv","gz",1],["箍眼","PHDPHDHSHHSZSZSZHHHZHHZPN+guyanv","gy",1]])

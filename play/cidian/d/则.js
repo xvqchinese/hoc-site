@@ -1,1 +1,1 @@
-W("则",[["则声明","szpnsshshzshpszhhpzhh+zexshengmingx","zsm",0],["则安之","szpnssddzzphdzn+zexanzhi","zaz",0],["则例","szpnsspshpzdss+zexliq","zl",0],["则声","szpnsshshzshp+zexsheng","zs",0],["则徐","szpnssppspnhhspn+zexxux","zx",0],["则甚","szpnsshsshhhpnz+zexshenq","zs",0]])
+W("则",[["则安之","SZPNSSDDZZPHDZN+zexanzhi","zaz",16],["则甚","SZPNSSHSSHHHPNZ+zexshenq","zs",11],["则徐","SZPNSSPPSPNHHSPN+zexxux","zx",9],["则声明","SZPNSSHSHZSHPSZHHPZHH+zexshengmingx","zsm",3],["则例","SZPNSSPSHPZDSS+zexliq","zl",3],["则声","SZPNSSHSHZSHP+zexsheng","zs",1]])

@@ -1,1 +1,1 @@
-W("塄",[["塄坎","hshszsshdhzphshpzpn+lengxkanv","lk",0]])
+W("塄",[["塄坎","HSHSZSSHDHZPHSHPZPN+lengxkanv","lk",1]])

@@ -1,1 +1,1 @@
-W("缮",[["缮甲治兵","zzhdphhhsdphszhszhhsddhzdszhpshshpn+shanqjiavzhiqbing","sjzb",0],["缮修","zzhdphhhsdphszhpsspznppp+shanqxiu","sx",0],["缮写","zzhdphhhsdphszhdzhzh+shanqxiev","sx",0],["缮发","zzhdphhhsdphszhzpznd+shanqfa","sf",0],["缮稿","zzhdphhhsdphszhphspndhszhszszh+shanqgaov","sg",0]])
+W("缮",[["缮写","ZZHDPHHHSDPHSZHDZHZH+shanqxiev","sx",36],["缮甲治兵","ZZHDPHHHSDPHSZHSZHHSDDHZDSZHPSHSHPN+shanqjiavzhiqbing","sjzb",3],["缮修","ZZHDPHHHSDPHSZHPSSPZNPPP+shanqxiu","sx",3],["缮稿","ZZHDPHHHSDPHSZHPHSPNDHSZHSZSZH+shanqgaov","sg",3],["缮发","ZZHDPHHHSDPHSZHZPZND+shanqfa","sf",1]])

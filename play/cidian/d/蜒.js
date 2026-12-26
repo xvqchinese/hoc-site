@@ -1,1 +1,1 @@
-W("蜒",[["蜒蚰","szhshdpshzzdszhshdszhsh+yanxyoux","yy",0]])
+W("蜒",[["蜒蚰","SZHSHDPSHZZNSZHSHDSZHSH+yanxyoux","yy",2]])

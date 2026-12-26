@@ -1,1 +1,1 @@
-W("矛",[["矛盾","zdzsppphsszhhh+maoxdunq","md",5456],["矛盾律","zdzsppphsszhhhppszhhhhs+maoxdunqlvq","mdl",0],["矛头","zdzspddhpn+maoxtoux","mt",0],["矛尖","zdzspspnhpn+maoxjian","mj",0],["矛柄","zdzsphspnhszpn+maoxbingv","mb",0]])
+W("矛",[["矛盾","ZDZSPPPHSSZHHH+maoxdunq","md",5456],["矛头","ZDZSPDDHPN+maoxtoux","mt",394],["矛盾律","ZDZSPPPHSSZHHHPPSZHHHHS+maoxdunqlvq","mdl",28],["矛尖","ZDZSPSPNHPN+maoxjian","mj",3],["矛柄","ZDZSPHSPNHSZPN+maoxbingv","mb",3]])

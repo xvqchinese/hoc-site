@@ -1,1 +1,1 @@
-W("氏",[["氏族","pzhzdhzpphphhpn+shiqzux","sz",1012]])
+W("氏",[["氏族","PZHZDHZPPHPHHPN+shiqzux","sz",1012]])

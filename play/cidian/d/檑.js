@@ -1,1 +1,1 @@
-W("檑",[["檑木","hspnhdzsddddszhshhspn+leixmuq","lm",0]])
+W("檑",[["檑木","HSPNHDZSDDDDSZHSHHSPN+leixmuq","lm",3]])

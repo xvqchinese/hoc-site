@@ -1,1 +1,1 @@
-W("芥",[["芥子气","hsspnpszshphhz+jieqzivqiq","jzq",0],["芥蓝菜","hsspnpshssssphdszsshhsspddphspn+gaiqlanxcaiq","glc",0],["芥子","hsspnpszsh+jieqziv","jz",0],["芥末","hsspnpshhspn+jieqmoq","jm",0],["芥菜","hsspnpshsspddphspn+jieqcaiq","jc",0],["芥蒂","hsspnpshssdhdpdzszs+jieqdiq","jd",0]])
+W("芥",[["芥蒂","HSSPNPSHSSDHDPDZSZS+jieqdiq","jd",58],["芥菜","HSSPNPSHSSPDDPHSPN+jieqcaiq","jc",51],["芥子","HSSPNPSZSH+jieqziv","jz",25],["芥末","HSSPNPSHHSPN+jieqmoq","jm",21],["芥子气","HSSPNPSZSHPHHZ+jieqzivqiq","jzq",13],["芥蓝菜","HSSPNPSHSSSSPHDSZSSHHSSPDDPHSPN+gaiqlanxcaiq","glc",3]])

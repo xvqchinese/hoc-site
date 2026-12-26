@@ -1,1 +1,1 @@
-W("蒽",[["蒽环类","hssszhpnhdzddhhshhpsndphspnhpn+enhuanxleiq","ehl",0],["蒽油","hssszhpnhdzddddhszhsh+enyoux","ey",0],["蒽醌","hssszhpnhdzddhszpzhhszhhhzpz+enkun","ek",0]])
+W("蒽",[["蒽醌","HSSSZHPNHDZDDHSZPZHHSZHHHZPZ+enkun","ek",281],["蒽环类","HSSSZHPNHDZDDHHSHHPSNDPHSPNHPN+enhuanxleiq","ehl",19],["蒽油","HSSSZHPNHDZDDDDHSZHSH+enyoux","ey",2]])

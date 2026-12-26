@@ -1,1 +1,1 @@
-W("僳",[["僳僳","pshszsshdphspnpshszsshdphspn+suqsuq","ss",0]])
+W("僳",[["僳僳","PSHSZSSHDPHSPNPSHSZSSHDPHSPN+suqsuq","ss",1]])

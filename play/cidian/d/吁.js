@@ -1,1 +1,1 @@
-W("吁",[["吁吁","szhhhsszhhhs+xuxu","xx",0],["吁求","szhhhshsdhpnd+yuqqiux","yq",0],["吁请","szhhhsdzhhshszhh+yuqqingv","yq",0],["吁天呼地","szhhhshhpnszhpdphshshzsz+yuqtianhudiq","ythd",0]])
+W("吁",[["吁请","SZHHHSDZHHSHSZHH+yuqqingv","yq",26],["吁吁","SZHHHSSZHHHS+xuxu","xx",3],["吁求","SZHHHSHSDHPND+yuqqiux","yq",3],["吁天呼地","SZHHHSHHPNSZHPDPHSHSHZSZ+yuqtianhudiq","ythd",3]])

@@ -1,1 +1,1 @@
-W("蔬",[["蔬菜","hsszshshdhzdpszhsspddphspn+shucaiq","sc",2085],["蔬菜制品","hsszshshdhzdpszhsspddphspnphhszsssszhszhszh+shucaiqzhiqpinv","sczp",0],["蔬菜业","hsszshshdhzdpszhsspddphspnssdph+shucaiqyeq","scy",0],["蔬菜类","hsszshshdhzdpszhsspddphspndphspnhpn+shucaiqleiq","scl",0]])
+W("蔬",[["蔬菜","HSSZSHSHDHZDPSZHSSPDDPHSPN+shucaiq","sc",2085],["蔬菜制品","HSSZSHSHDHZDPSZHSSPDDPHSPNPHHSZSSSSZHSZHSZH+shucaiqzhiqpinv","sczp",3],["蔬菜类","HSSZSHSHDHZDPSZHSSPDDPHSPNDPHSPNHPN+shucaiqleiq","scl",3],["蔬菜业","HSSZSHSHDHZDPSZHSSPDDPHSPNSSDPH+shucaiqyeq","scy",2]])

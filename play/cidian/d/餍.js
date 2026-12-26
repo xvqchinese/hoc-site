@@ -1,1 +1,1 @@
-W("餍",[["餍足","hphpndpndzhhzpnszhshpn+yanqzux","yz",0]])
+W("餍",[["餍足","HPHPNDPNDZHHZPNSZHSHPN+yanqzux","yz",1]])

@@ -1,1 +1,1 @@
-W("哂",[["哂然","szhhszpzhpzddhpnddddd+shenvranx","sr",0],["哂笑","szhhszpzhphdphdphpn+shenvxiaoq","sx",0],["哂纳","szhhszpzhzzhszpn+shenvnaq","sn",0]])
+W("哂",[["哂笑","SZHHSZPZHPHDPHDPHPN+shenvxiaoq","sx",19],["哂然","SZHHSZPZHPZDDHPNDDDDD+shenvranx","sr",3],["哂纳","SZHHSZPZHZZHSZPN+shenvnaq","sn",3]])

@@ -1,1 +1,1 @@
-W("臀",[["臀围","zhphsshpnpzznszhhszhhzsh+tunxweix","tw",0],["臀尖","zhphsshpnpzznszhhspnhpn+tunxjian","tj",0],["臀疣","zhphsshpnpzznszhhdhpdhhpzd+tunxyoux","ty",0],["臀鳍","zhphsshpnpzznszhhpzszhshhhshppzszhh+tunxqix","tq",0]])
+W("臀",[["臀鳍","ZHPHSSHPNPZZNSZHHPZSZHSHHHSHPPZSZHH+tunxqix","tq",179],["臀尖","ZHPHSSHPNPZZNSZHHSPNHPN+tunxjian","tj",11],["臀围","ZHPHSSHPNPZZNSZHHSZHHZSH+tunxweix","tw",5],["臀疣","ZHPHSSHPNPZZNSZHHDHPDHHPZD+tunxyoux","ty",3]])

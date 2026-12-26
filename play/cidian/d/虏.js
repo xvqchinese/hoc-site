@@ -1,1 +1,1 @@
-W("虏",[["虏掠","shzphzzphshdhszhspn+luvlveq","ll",0],["虏获","shzphzzphsspzphpnd+luvhuoq","lh",0]])
+W("虏",[["虏获","SHZPHZZPHSSPZPHPND+luvhuoq","lh",8],["虏掠","SHZPHZZPHSHDHSZHSPN+luvlveq","ll",3]])

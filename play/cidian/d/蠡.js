@@ -1,1 +1,1 @@
-W("蠡",[["蠡测管窥","zzhpzpppnszhshdszhshdddhszpnssphdphdddzszhzhddzpnhhpnszpz+lixceqguanvkui","lcgk",0],["蠡酌管窥","zzhpzpppnszhshdszhshdhszpzhhpzdphdphdddzszhzhddzpnhhpnszpz+lixzhuoxguanvkui","lzgk",0],["蠡测","zzhpzpppnszhshdszhshdddhszpnss+lixceq","lc",0]])
+W("蠡",[["蠡测管窥","ZZHPZPPPNSZHSHDSZHSHDDDHSZPNSSPHDPHDDDZSZHZHDDZPNHHPNSZPZ+lixceqguanvkui","lcgk",3],["蠡酌管窥","ZZHPZPPPNSZHSHDSZHSHDHSZPZHHPZDPHDPHDDDZSZHZHDDZPNHHPNSZPZ+lixzhuoxguanvkui","lzgk",3],["蠡测","ZZHPZPPPNSZHSHDSZHSHDDDHSZPNSS+lixceq","lc",2]])

@@ -1,1 +1,1 @@
-W("卿",[["卿卿我我","pzpzhhzdzspzpzhhzdzsphshzpdphshzpd+qingqingwovwov","qqww",0],["卿本佳人","pzpzhhzdzshspnhpshshhshpn+qingbenvjiarenx","qbjr",0],["卿卿","pzpzhhzdzspzpzhhzdzs+qingqing","qq",0],["卿士","pzpzhhzdzshsh+qingshiq","qs",0],["卿相","pzpzhhzdzshspnszhhh+qingxiang","qx",0]])
+W("卿",[["卿卿我我","PZPZHHZDZSPZPZHHZDZSPHSHZPDPHSHZPD+qingqingwovwov","qqww",29],["卿卿","PZPZHHZDZSPZPZHHZDZS+qingqing","qq",14],["卿士","PZPZHHZDZSHSH+qingshiq","qs",11],["卿本佳人","PZPZHHZDZSHSPNHPSHSHHSHPN+qingbenvjiarenx","qbjr",3],["卿相","PZPZHHZDZSHSPNSZHHH+qingxiang","qx",3]])

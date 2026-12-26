@@ -1,1 +1,1 @@
-W("栾",[["栾廷玉","dhsspnhspnphshznhhshd+luanxtingxyuq","lty",0],["栾老寨","dhsspnhspnhshppzddzhhsshpnhspn+luanxlaovzhaiq","llz",0],["栾菊杰","dhsspnhspnhsspzdphspnhspndddd+luanxjuxjiex","ljj",0],["栾城","dhsspnhspnhshhpzzpd+luanxchengx","lc",0],["栾川","dhsspnhspnpss+luanxchuan","lc",0]])
+W("栾",[["栾廷玉","DHSSPNHSPNPHSHZNHHSHD+luanxtingxyuq","lty",19],["栾城","DHSSPNHSPNHSHHPZZPD+luanxchengx","lc",19],["栾川","DHSSPNHSPNPSS+luanxchuan","lc",8],["栾老寨","DHSSPNHSPNHSHPPZDDZHHSSHPNHSPN+luanxlaovzhaiq","llz",4],["栾菊杰","DHSSPNHSPNHSSPZDPHSPNHSPNDDDD+luanxjuxjiex","ljj",2]])

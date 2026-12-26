@@ -1,1 +1,1 @@
-W("萜",[["萜烯树脂","hssszsshszhdppnpnhpszshspnznhsdpzhhpzszhh+tiexishuqzhi","txsz",0],["萜烯","hssszsshszhdppnpnhpszs+tiexi","tx",0],["萜类","hssszsshszhdphspnhpn+tieleiq","tl",0]])
+W("萜",[["萜类","HSSSZSSHSZHDPHSPNHPN+tieleiq","tl",11],["萜烯","HSSSZSSHSZHDPPNPNHPSZS+tiexi","tx",8],["萜烯树脂","HSSSZSSHSZHDPPNPNHPSZSHSPNZNHSDPZHHPZSZHH+tiexishuqzhi","txsz",3]])

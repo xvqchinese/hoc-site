@@ -1,1 +1,1 @@
-W("苣",[["苣荬菜","hsshzhzhsszddhpnhsspddphspn+quvmaivcaiq","qmc",0]])
+W("苣",[["苣荬菜","HSSHZHZHSSZDDHPNHSSPDDPHSPN+quvmaivcaiq","qmc",3]])

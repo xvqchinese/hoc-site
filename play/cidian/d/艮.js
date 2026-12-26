@@ -1,1 +1,1 @@
-W("艮",[["艮秋艮新","zhhzpnphspndppnzhhzpndhdphhspnpphs+genvqiugenvxin","gqgx",0],["艮岳","zhhzpnpshshszs+genvyueq","gy",0]])
+W("艮",[["艮岳","ZHHZPNPSHSHSZS+genvyueq","gy",3],["艮秋艮新","ZHHZPNPHSPNDPPNZHHZPNDHDPHHSPNPPHS+genvqiugenvxin","gqgx",2]])

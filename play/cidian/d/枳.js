@@ -1,1 +1,1 @@
-W("枳",[["枳机草","hspnszhpnhspnpzhssszhhhs+zhivjicaov","zjc",0],["枳壳","hspnszhpnhshdzpz+zhivkex","zk",0],["枳实","hspnszhpnddzddhpn+zhivshix","zs",0]])
+W("枳",[["枳实","HSPNSZHPNDDZDDHPN+zhivshix","zs",12],["枳壳","HSPNSZHPNHSHDZPZ+zhivkex","zk",5],["枳机草","HSPNSZHPNHSPNPZHSSSZHHHS+zhivjicaov","zjc",3]])

@@ -1,1 +1,1 @@
-W("艄",[["艄公","ppzdhdsdpszhhpnzd+shaogong","sg",0]])
+W("艄",[["艄公","PPZDHDSDPSZHHPNZD+shaogong","sg",113]])

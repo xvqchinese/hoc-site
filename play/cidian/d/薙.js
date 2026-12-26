@@ -1,1 +1,1 @@
-W("薙",[["薙刀","hssphhpnpsdhhhshzp+tiqdao","td",0]])
+W("薙",[["薙刀","HSSPHHPNPSDHHHSHZP+tiqdao","td",3]])

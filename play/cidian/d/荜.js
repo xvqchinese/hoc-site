@@ -1,1 +1,1 @@
-W("荜",[["荜路蓝缕","hsshzpzhsszhshshpznszhhssssphdszsshzzhdphspnzph+biqluqlanxlvv","blll",0],["荜门圭窦","hsshzpzhsdszhshhshddzpnhszddhpn+biqmenxguidouq","bmgd",0],["荜拨","hsshzpzhshshzpznd+biqbo","bb",0]])
+W("荜",[["荜路蓝缕","HSSHZPZHSSZHSHSHPZNSZHHSSSSPHDSZSSHZZHDPHSPNZPH+biqluqlanxlvv","blll",3],["荜门圭窦","HSSHZPZHSDSZHSHHSHDDZPNHSZDDHPN+biqmenxguidouq","bmgd",1],["荜拨","HSSHZPZHSHSHZPZND+biqbo","bb",1]])

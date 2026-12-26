@@ -1,1 +1,1 @@
-W("搦",[["搦朽磨钝","hshzhzdhzhzdhhspnhzdhphspnhspnhpszhphhhzhzsz+nuoqxiuvmoxdunq","nxmd",0],["搦战","hshzhzdhzhzdhshszhhzpd+nuoqzhanq","nz",0],["搦管","hshzhzdhzhzdhphdphdddzszhzh+nuoqguanv","ng",0]])
+W("搦",[["搦朽磨钝","HSHZHZDHZHZDHHSPNHZDHPHSPNHSPNHPSZHPHHHZHZSZ+nuoqxiuvmoxdunq","nxmd",3],["搦战","HSHZHZDHZHZDHSHSZHHZPD+nuoqzhanq","nz",1],["搦管","HSHZHZDHZHZDHPHDPHDDDZSZHZH+nuoqguanv","ng",1]])

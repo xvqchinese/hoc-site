@@ -1,1 +1,1 @@
-W("缴",[["缴裹儿","zzhpszhhdhzpphpndhszhhhspnpzpnpz+jiaovguoverx","jge",0],["缴械","zzhpszhhdhzpphpnhspnhhpszpd+jiaovxieq","jx",0],["缴纳","zzhpszhhdhzpphpnzzhszpn+jiaovnaq","jn",0],["缴获","zzhpszhhdhzpphpnhsspzphpnd+jiaovhuoq","jh",0],["缴销","zzhpszhhdhzpphpnphhhzsdpszhh+jiaovxiao","jx",0]])
+W("缴",[["缴纳","ZZHPSZHHDHZPPHPNZZHSZPN+jiaovnaq","jn",513],["缴获","ZZHPSZHHDHZPPHPNHSSPZPHPND+jiaovhuoq","jh",232],["缴械","ZZHPSZHHDHZPPHPNHSPNHHPSZPD+jiaovxieq","jx",74],["缴销","ZZHPSZHHDHZPPHPNPHHHZSDPSZHH+jiaovxiao","jx",5],["缴裹儿","ZZHPSZHHDHZPPHPNDHSZHHHSPNPZPNPZ+jiaovguoverx","jge",1]])

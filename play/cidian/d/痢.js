@@ -1,1 +1,1 @@
-W("痢",[["痢疾杆菌","dhpdhphspnssdhpdhphhpnhspnhhshssszphspnh+liqjixganvjun","ljgj",0],["痢特灵","dhpdhphspnssphshhshhsdzhhdppn+liqteqlingx","ltl",0],["痢疾","dhpdhphspnssdhpdhphhpn+liqjix","lj",0]])
+W("痢",[["痢疾","DHPDHPHSPNSSDHPDHPHHPN+liqjix","lj",106],["痢疾杆菌","DHPDHPHSPNSSDHPDHPHHPNHSPNHHSHSSSZPHSPNH+liqjixganvjun","ljgj",3],["痢特灵","DHPDHPHSPNSSPHSHHSHHSDZHHDPPN+liqteqlingx","ltl",3]])

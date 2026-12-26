@@ -1,1 +1,1 @@
-W("犊",[["犊牧采薪","phshhszddhpnphshphpnpddphspnhssdhdphhspnpphs+duxmuqcaivxin","dmcx",0],["犊鼻裈","phshhszddhpnpszhhhszhshhpsdzspndzhzhs+duxbixkun","dbk",0],["犊子","phshhszddhpnzsh+duxzii","dz",0],["犊牛","phshhszddhpnphhs+duxniux","dn",0],["犊鼻","phshhszddhpnpszhhhszhshhps+duxbix","db",0]])
+W("犊",[["犊子","PHSHHSZDDHPNZSH+duxzii","dz",13],["犊牛","PHSHHSZDDHPNPHHS+duxniux","dn",6],["犊牧采薪","PHSHHSZDDHPNPHSHPHPNPDDPHSPNHSSDHDPHHSPNPPHS+duxmuqcaivxin","dmcx",3],["犊鼻","PHSHHSZDDHPNPSZHHHSZHSHHPS+duxbix","db",3],["犊鼻裈","PHSHHSZDDHPNPSZHHHSZHSHHPSDZSPNDZHZHS+duxbixkun","dbk",1]])

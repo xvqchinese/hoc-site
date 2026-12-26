@@ -1,1 +1,1 @@
-W("胪",[["胪列","pzhhshzhphpzdss+luxlieq","ll",0],["胪陈","pzhhshzhpzshzspn+luxchenx","lc",0]])
+W("胪",[["胪列","PZHHSHZHPHPZDSS+luxlieq","ll",1],["胪陈","PZHHSHZHPZSHZSPN+luxchenx","lc",1]])

@@ -1,1 +1,1 @@
-W("翡",[["翡翠水库","shhhshhhzdhzdhzdhzdhdhpnpnhsszpndhphzhs+feivcuiqshuivkuq","fcsk",0],["翡翠岛","shhhshhhzdhzdhzdhzdhdhpnpnhspzdzszs+feivcuiqdaov","fcd",0],["翡翠绿","shhhshhhzdhzdhzdhzdhdhpnpnhszzhzhhsdhpn+feivcuiqlvq","fcl",0],["翡翠","shhhshhhzdhzdhzdhzdhdhpnpnhs+feivcuiq","fc",0]])
+W("翡",[["翡翠","SHHHSHHHZDHZDHZDHZDHDHPNPNHS+feivcuiq","fc",295],["翡翠水库","SHHHSHHHZDHZDHZDHZDHDHPNPNHSSZPNDHPHZHS+feivcuiqshuivkuq","fcsk",3],["翡翠岛","SHHHSHHHZDHZDHZDHZDHDHPNPNHSPZDZSZS+feivcuiqdaov","fcd",3],["翡翠绿","SHHHSHHHZDHZDHZDHZDHDHPNPNHSZZHZHHSDHPN+feivcuiqlvq","fcl",3]])

@@ -1,1 +1,1 @@
-W("媳",[["媳妇","zphpszhhhdzddzphzhh+xixfuq","xf",1871],["媳妇儿","zphpszhhhdzddzphzhhpz+xixfuqerx","xfe",0]])
+W("媳",[["媳妇","ZPHPSZHHHDZDDZPHZHH+xixfuq","xf",1871],["媳妇儿","ZPHPSZHHHDZDDZPHZHHPZ+xixfuqerx","xfe",150]])

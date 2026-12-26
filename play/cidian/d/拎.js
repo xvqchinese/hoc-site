@@ -1,1 +1,1 @@
-W("拎",[["拎包","hshpndzdpzzhz+linbao","lb",0],["拎环","hshpndzdhhshhpsn+linhuanx","lh",0]])
+W("拎",[["拎包","HSHPNDZDPZZHZ+linbao","lb",20],["拎环","HSHPNDZDHHSHHPSN+linhuanx","lh",3]])

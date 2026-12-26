@@ -1,1 +1,1 @@
-W("湛",[["湛清","ddhhsshhhpnzddhhhshszhh+zhanqqing","zq",0],["湛蓝","ddhhsshhhpnzhssssphdszssh+zhanqlanx","zl",0],["湛湛青天","ddhhsshhhpnzddhhsshhhpnzhhshszhhhhpn+zhanqzhanqqingtian","zzqt",0]])
+W("湛",[["湛蓝","DDHHSSHHHPNZHSSSSPHDSZSSH+zhanqlanx","zl",75],["湛湛青天","DDHHSSHHHPNZDDHHSSHHHPNZHHSHSZHHHHPN+zhanqzhanqqingtian","zzqt",3],["湛清","DDHHSSHHHPNZDDHHHSHSZHH+zhanqqing","zq",1]])

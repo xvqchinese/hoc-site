@@ -1,1 +1,1 @@
-W("镯",[["镯子","phhhzszsshpzszhshdzsh+zhuoxzii","zz",0]])
+W("镯",[["镯子","PHHHZSZSSHPZSZHSHDZSH+zhuoxzii","zz",120]])

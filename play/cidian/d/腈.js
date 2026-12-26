@@ -1,1 +1,1 @@
-W("腈",[["腈纶","pzhhhhshszhhzzhpnpz+jinglunx","jl",0]])
+W("腈",[["腈纶","PZHHHHSHSZHHZZHPNPZ+jinglunx","jl",41]])

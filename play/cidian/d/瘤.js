@@ -1,1 +1,1 @@
-W("瘤",[["瘤子","dhpdhpzdzpszhshzsh+liuxzii","lz",0],["瘤牛","dhpdhpzdzpszhshphhs+liuxniux","ln",0],["瘤胃","dhpdhpzdzpszhshszhshszhh+liuxweiq","lw",0]])
+W("瘤",[["瘤子","DHPDHPZDZPSZHSHZSH+liuxzii","lz",53],["瘤胃","DHPDHPZDZPSZHSHSZHSHSZHH+liuxweiq","lw",12],["瘤牛","DHPDHPZDZPSZHSHPHHS+liuxniux","ln",3]])

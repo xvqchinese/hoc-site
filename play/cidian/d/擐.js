@@ -1,1 +1,1 @@
-W("擐",[["擐甲执兵","hshszsshhszhpzpnszhhshshpzdpshshpn+huanqjiavzhixbing","hjzb",0],["擐甲挥戈","hshszsshhszhpzpnszhhshshdzhzhshzpd+huanqjiavhuige","hjhg",0]])
+W("擐",[["擐甲执兵","HSHSZSSHHSZHPZPNSZHHSHSHPZDPSHSHPN+huanqjiavzhixbing","hjzb",3],["擐甲挥戈","HSHSZSSHHSZHPZPNSZHHSHSHDZHZHSHZPD+huanqjiavhuige","hjhg",3]])

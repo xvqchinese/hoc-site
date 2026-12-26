@@ -1,1 +1,1 @@
-W("漩",[["漩涡星云","ddhdhzpphzshpnddhszhszpnszhhphhshhhzd+xuanxwoxingyunx","xwxy",0],["漩流","ddhdhzpphzshpnddhdhzdpsz+xuanxliux","xl",0],["漩涡","ddhdhzpphzshpnddhszhszpn+xuanxwo","xw",0],["漩起","ddhdhzpphzshpnhshshpnzhz+xuanxqiv","xq",0],["漩风","ddhdhzpphzshpnpzpn+xuanxfeng","xf",0]])
+W("漩",[["漩涡","DDHDHZPPHZSHPNDDHSZHSZPN+xuanxwo","xw",181],["漩起","DDHDHZPPHZSHPNHSHSHPNZHZ+xuanxqiv","xq",3],["漩风","DDHDHZPPHZSHPNPZPN+xuanxfeng","xf",3],["漩流","DDHDHZPPHZSHPNDDHDHZDPSZ+xuanxliux","xl",2],["漩涡星云","DDHDHZPPHZSHPNDDHSZHSZPNSZHHPHHSHHHZD+xuanxwoxingyunx","xwxy",1]])

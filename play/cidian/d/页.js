@@ -1,1 +1,1 @@
-W("页",[["页岩","hpszpnszshpszh+yeqyanx","yy",0],["页心","hpszpndzdd+yeqxin","yx",0],["页码","hpszpnhpszhzzh+yeqmav","ym",0]])
+W("页",[["页岩","HPSZPNSZSHPSZH+yeqyanx","yy",181],["页码","HPSZPNHPSZHZZH+yeqmav","ym",11],["页心","HPSZPNDZDD+yeqxin","yx",3]])

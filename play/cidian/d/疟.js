@@ -1,1 +1,1 @@
-W("疟",[["疟原虫","dhpdhhzhhppszhhspnszhshd+nveqyuanxchongx","nyc",0],["疟涤平","dhpdhhzhddhpznhspnhdphs+nveqdixpingx","ndp",0],["疟子","dhpdhhzhzsh+yaoqziv","yz",0],["疟疾","dhpdhhzhdhpdhphhpn+nveqjix","nj",0],["疟蚊","dhpdhhzhszhshddhpn+nveqwenx","nw",0]])
+W("疟",[["疟疾","DHPDHHZHDHPDHPHHPN+nveqjix","nj",172],["疟原虫","DHPDHHZHHPPSZHHSPNSZHSHD+nveqyuanxchongx","nyc",64],["疟蚊","DHPDHHZHSZHSHDDHPN+nveqwenx","nw",5],["疟子","DHPDHHZHZSH+yaoqziv","yz",3],["疟涤平","DHPDHHZHDDHPZNHSPNHDPHS+nveqdixpingx","ndp",1]])

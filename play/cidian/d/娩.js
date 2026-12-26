@@ -1,1 +1,1 @@
-W("娩",[["娩出","zphpzszhpzzsszs+mianvchu","mc",0]])
+W("娩",[["娩出","ZPHPZSZHPZZSSZS+mianvchu","mc",3]])

@@ -1,1 +1,1 @@
-W("勺",[["勺水一脔","pzdszpnhdhsspnszpnpn+shaoxshuivyiluanx","ssyl",0],["勺状软骨","pzddhshpndhzshpzpnszzdzszhh+shaoxzhuangqruanvguv","szrg",0],["勺口儿","pzdszhpz+shaoxkouverx","ske",0],["勺子","pzdzsh+shaoxzii","sz",0]])
+W("勺",[["勺子","PZDZSH+shaoxzii","sz",95],["勺水一脔","PZDSZPNHDHSSPNSZPNPN+shaoxshuivyiluanx","ssyl",3],["勺状软骨","PZDDHSHPNDHZSHPZPNSZZDZSZHH+shaoxzhuangqruanvguv","szrg",3],["勺口儿","PZDSZHPZ+shaoxkouverx","ske",1]])

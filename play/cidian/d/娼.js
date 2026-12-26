@@ -1,1 +1,1 @@
-W("娼",[["娼妓馆","zphszhhszhhzphhsznpzzddzszhzh+changjiqguanv","cjg",0],["娼妇","zphszhhszhhzphzhh+changfuq","cf",0],["娼妓","zphszhhszhhzphhszn+changjiq","cj",0],["娼门","zphszhhszhhdsz+changmenx","cm",0]])
+W("娼",[["娼妓","ZPHSZHHSZHHZPHHSZN+changjiq","cj",113],["娼妇","ZPHSZHHSZHHZPHZHH+changfuq","cf",20],["娼妓馆","ZPHSZHHSZHHZPHHSZNPZZDDZSZHZH+changjiqguanv","cjg",3],["娼门","ZPHSZHHSZHHDSZ+changmenx","cm",1]])

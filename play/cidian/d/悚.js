@@ -1,1 +1,1 @@
-W("悚",[["悚惧","ddshszhspnddsszhhhhpn+songvjuq","sj",0],["悚然","ddshszhspnpzddhpnddddd+songvranx","sr",0]])
+W("悚",[["悚惧","DDSHSZHSPNDDSSZHHHHPN+songvjuq","sj",33],["悚然","DDSHSZHSPNPZDDHPNDDDDD+songvranx","sr",3]])

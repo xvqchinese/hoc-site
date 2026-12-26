@@ -1,1 +1,1 @@
-W("耒",[["耒阳市","hhhspnzsszhhdhszs+leivyangxshiq","lys",0],["耒耜","hhhspnhhhspnszhzh+leivsiq","ls",0],["耒阳","hhhspnzsszhh+leivyangx","ly",0]])
+W("耒",[["耒耜","HHHSPNHHHSPNSZHZH+leivsiq","ls",26],["耒阳","HHHSPNZSSZHH+leivyangx","ly",19],["耒阳市","HHHSPNZSSZHHDHSZS+leivyangxshiq","lys",3]])

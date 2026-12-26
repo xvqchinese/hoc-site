@@ -1,1 +1,1 @@
-W("匈",[["匈奴","pzpnzszphzn+xiongnux","xn",1536],["匈牙利","pzpnzshzspphspnss+xiongyaxliq","xyl",882],["匈牙利人","pzpnzshzspphspnsspn+xiongyaxliqrenx","xylr",0],["匈牙利语","pzpnzshzspphspnssdzhszhszh+xiongyaxliqyuv","xyly",0],["匈奴血","pzpnzszphznpszssh+xiongnuxxueq","xnx",0]])
+W("匈",[["匈奴","PZPNZSZPHZN+xiongnux","xn",1536],["匈牙利","PZPNZSHZSPPHSPNSS+xiongyaxliq","xyl",882],["匈牙利人","PZPNZSHZSPPHSPNSSPN+xiongyaxliqrenx","xylr",40],["匈牙利语","PZPNZSHZSPPHSPNSSDZHSZHSZH+xiongyaxliqyuv","xyly",24],["匈奴血","PZPNZSZPHZNPSZSSH+xiongnuxxueq","xnx",3]])

@@ -1,1 +1,1 @@
-W("抨",[["抨击","hshhdphshhszs+pengji","pj",0],["抨弹","hshhdphszhzdpszhhhs+pengtanx","pt",0]])
+W("抨",[["抨击","HSHHDPHSHHSZS+pengji","pj",463],["抨弹","HSHHDPHSZHZDPSZHHHS+pengtanx","pt",3]])

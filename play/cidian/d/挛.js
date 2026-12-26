@@ -1,1 +1,1 @@
-W("挛",[["挛生","dhsspnphhsphhsh+luanxsheng","ls",0],["挛缩","dhsspnphhszzhddzpshpszhh+luanxsuo","ls",0]])
+W("挛",[["挛缩","DHSSPNPHHSZZHDDZPSHPSZHH+luanxsuo","ls",16],["挛生","DHSSPNPHHSPHHSH+luanxsheng","ls",3]])

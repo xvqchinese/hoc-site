@@ -1,1 +1,1 @@
-W("伺",[["伺瑕导隙","pszhszhhhshzhshhzhznzhzhsdzsspnszhhspn+siqxiaxdaovxiq","sxdx",0],["伺瑕抵隙","pszhszhhhshzhshhzhznhshpzhzdzsspnszhhspn+siqxiaxdivxiq","sxdx",0],["伺候","pszhszhpsszhphhpn+ciqhouq","ch",0],["伺机","pszhszhhspnpz+siqji","sj",0],["伺隙","pszhszhzsspnszhhspn+siqxiq","sx",0]])
+W("伺",[["伺候","PSZHSZHPSSZHPHHPN+ciqhouq","ch",603],["伺机","PSZHSZHHSPNPZ+siqji","sj",162],["伺瑕抵隙","PSZHSZHHHSHZHSHHZHZNHSHPZHZDZSSPNSZHHSPN+siqxiaxdivxiq","sxdx",3],["伺隙","PSZHSZHZSSPNSZHHSPN+siqxiq","sx",3],["伺瑕导隙","PSZHSZHHHSHZHSHHZHZNZHZHSDZSSPNSZHHSPN+siqxiaxdaovxiq","sxdx",1]])

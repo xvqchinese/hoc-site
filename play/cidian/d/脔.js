@@ -1,1 +1,1 @@
-W("脔",[["脔割","dhsspnszpnpnddzhhhsszhss+luanxge","lg",0]])
+W("脔",[["脔割","DHSSPNSZPNPNDDZHHHSSZHSS+luanxge","lg",1]])

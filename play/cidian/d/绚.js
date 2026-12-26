@@ -1,1 +1,1 @@
-W("绚",[["绚丽多姿","zzhpzszhhhszdszdpzdpzddhpzpnzph+xuanqliqduozi","xldz",0],["绚丽多彩","zzhpzszhhhszdszdpzdpzdpddphspnppp+xuanqliqduocaiv","xldc",0],["绚丽","zzhpzszhhhszdszd+xuanqliq","xl",0],["绚烂","zzhpzszhhdppndphhh+xuanqlanq","xl",0]])
+W("绚",[["绚丽","ZZHPZSZHHHSZDSZD+xuanqliq","xl",327],["绚烂","ZZHPZSZHHDPPNDPHHH+xuanqlanq","xl",69],["绚丽多彩","ZZHPZSZHHHSZDSZDPZDPZDPDDPHSPNPPP+xuanqliqduocaiv","xldc",57],["绚丽多姿","ZZHPZSZHHHSZDSZDPZDPZDDHPZPNZPH+xuanqliqduozi","xldz",29]])

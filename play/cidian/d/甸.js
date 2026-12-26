@@ -1,1 +1,1 @@
-W("甸",[["甸子","pzszhshzsh+dianqzii","dz",0]])
+W("甸",[["甸子","PZSZHSHZSH+dianqzii","dz",14]])

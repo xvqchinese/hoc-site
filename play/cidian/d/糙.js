@@ -1,1 +1,1 @@
-W("糙",[["糙米饭","dphspnphshszhdzndphspnpzzppzn+caomivfanq","cmf",0],["糙米","dphspnphshszhdzndphspn+caomiv","cm",0],["糙粮","dphspnphshszhdzndphspndzhhzpn+caoliangx","cl",0],["糙纸","dphspnphshszhdznzzhpzhz+caozhiv","cz",0]])
+W("糙",[["糙米","DPHSPNPHSHSZHDZNDPHSPN+caomiv","cm",27],["糙米饭","DPHSPNPHSHSZHDZNDPHSPNPZZPPZN+caomivfanq","cmf",11],["糙粮","DPHSPNPHSHSZHDZNDPHSPNDZHHZPN+caoliangx","cl",3],["糙纸","DPHSPNPHSHSZHDZNZZHPZHZ+caozhiv","cz",3]])

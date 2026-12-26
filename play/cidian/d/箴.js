@@ -1,1 +1,1 @@
-W("箴",[["箴石","phdphdhphszhzpdhpszh+zhenshix","zs",0],["箴规","phdphdhphszhzpdhhpnszpz+zhengui","zg",0],["箴言","phdphdhphszhzpddhhhszh+zhenyanx","zy",0]])
+W("箴",[["箴言","PHDPHDHPHSZHZPDDHHHSZH+zhenyanx","zy",60],["箴石","PHDPHDHPHSZHZPDHPSZH+zhenshix","zs",3],["箴规","PHDPHDHPHSZHZPDHHPNSZPZ+zhengui","zg",3]])

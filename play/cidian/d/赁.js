@@ -1,1 +1,1 @@
-W("赁",[["赁耳佣目","psphshszpnhsshhhpspzhhsszhhh+linqervyongmuq","leym",0],["赁金","psphshszpnpnhhsdph+linqjin","lj",0]])
+W("赁",[["赁耳佣目","PSPHSHSZPNHSSHHHPSPZHHSSZHHH+linqervyongmuq","leym",3],["赁金","PSPHSHSZPNPNHHSDPH+linqjin","lj",3]])

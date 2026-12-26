@@ -1,1 +1,1 @@
-W("孖",[["孖仔","zshzshpszsh+mazaiv","mz",0]])
+W("孖",[["孖仔","ZSHZSHPSZSH+mazaiv","mz",1]])

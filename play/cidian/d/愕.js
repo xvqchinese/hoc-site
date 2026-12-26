@@ -1,1 +1,1 @@
-W("愕",[["愕然","ddsszhszhhhzpzddhpnddddd+eqranx","er",0],["愕视","ddsszhszhhhzdzsdszpz+eqshiq","es",0]])
+W("愕",[["愕然","DDSSZHSZHHHZPZDDHPNDDDDD+eqranx","er",431],["愕视","DDSSZHSZHHHZDZSDSZPZ+eqshiq","es",3]])

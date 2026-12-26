@@ -1,1 +1,1 @@
-W("芮",[["芮国忠","hssszpnszhhshdhszhsdzdd+ruiqguoxzhong","rgz",0],["芮城西","hssszpnhshhpzzpdhszpzh+ruiqchengxxi","rcx",0],["芮晓武","hssszpnszhhhzphpzhhshshzd+ruiqxiaovwuv","rxw",0],["芮玛丽","hssszpnhhshzzhhszdszd+ruiqmavliq","rml",0],["芮城","hssszpnhshhpzzpd+ruiqchengx","rc",0]])
+W("芮",[["芮城","HSSSZPNHSHHPZZPD+ruiqchengx","rc",14],["芮国忠","HSSSZPNSZHHSHDHSZHSDZDD+ruiqguoxzhong","rgz",6],["芮城西","HSSSZPNHSHHPZZPDHSZPZH+ruiqchengxxi","rcx",6],["芮玛丽","HSSSZPNHHSHZZHHSZDSZD+ruiqmavliq","rml",4],["芮晓武","HSSSZPNSZHHHZPHPZHHSHSHZD+ruiqxiaovwuv","rxw",3]])

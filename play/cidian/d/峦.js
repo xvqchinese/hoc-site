@@ -1,1 +1,1 @@
-W("峦",[["峦嶂","dhsspnszsszsdhdphszhhhs+luanxzhangq","lz",0]])
+W("峦",[["峦嶂","DHSSPNSZSSZSDHDPHSZHHHS+luanxzhangq","lz",1]])

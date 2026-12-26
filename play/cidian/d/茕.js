@@ -1,1 +1,1 @@
-W("茕",[["茕茕孑立","hssdzzhshssdzzhszshdhdph+qiongxqiongxjiexliq","qqjl",0],["茕茕","hssdzzhshssdzzhs+qiongxqiongx","qq",0]])
+W("茕",[["茕茕孑立","HSSDZZHSHSSDZZHSZSHDHDPH+qiongxqiongxjiexliq","qqjl",3],["茕茕","HSSDZZHSHSSDZZHS+qiongxqiongx","qq",1]])

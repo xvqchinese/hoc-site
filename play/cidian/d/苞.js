@@ -1,1 +1,1 @@
-W("苞",[["苞苴竿牍","hsspzzhzhssszhhhphdphdhhspshzhszddhpn+baojugandux","bjgd",0],["苞米","hsspzzhzdphspn+baomiv","bm",0],["苞谷","hsspzzhzpnpnszh+baoguv","bg",0]])
+W("苞",[["苞谷","HSSPZZHZPNPNSZH+baoguv","bg",11],["苞米","HSSPZZHZDPHSPN+baomiv","bm",8],["苞苴竿牍","HSSPZZHZHSSSZHHHPHDPHDHHSPSHZHSZDDHPN+baojugandux","bjgd",3]])

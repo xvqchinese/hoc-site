@@ -1,1 +1,1 @@
-W("垢",[["垢面蓬头","hshpphszhhpszsshhhhsspznhhhsdznddhpn+gouqmianqpengxtoux","gmpt",0],["垢污","hshpphszhddhhhz+gouqwu","gw",0]])
+W("垢",[["垢面蓬头","HSHPPHSZHHPSZSSHHHHSSPZNHHHSDZNDDHPN+gouqmianqpengxtoux","gmpt",3],["垢污","HSHPPHSZHDDHHHZ+gouqwu","gw",3]])

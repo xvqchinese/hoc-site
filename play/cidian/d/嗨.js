@@ -1,1 +1,1 @@
-W("嗨",[["嗨哟","szhddhphzzdhdszhzzhpzd+haiyo","hy",0]])
+W("嗨",[["嗨哟","SZHDDHPHZZDHDSZHZZHPZD+haiyo","hy",8]])

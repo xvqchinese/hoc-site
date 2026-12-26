@@ -1,1 +1,1 @@
-W("豇",[["豇豆","hszhdphhshhszhdph+jiangdouq","jd",0]])
+W("豇",[["豇豆","HSZHDPHHSHHSZHDPH+jiangdouq","jd",36]])

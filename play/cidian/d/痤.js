@@ -1,1 +1,1 @@
-W("痤",[["痤疮","dhpdhpnpnhshdhpdhpnzz+cuoxchuang","cc",0]])
+W("痤",[["痤疮","DHPDHPNPNHSHDHPDHPNZZ+cuoxchuang","cc",41]])

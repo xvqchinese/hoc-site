@@ -1,1 +1,1 @@
-W("挎",[["挎包","hshhpnhhzpzzhz+kuaqbao","kb",0],["挎斗","hshhpnhhzddhs+kuaqdouv","kd",0]])
+W("挎",[["挎包","HSHHPNHHZPZZHZ+kuaqbao","kb",108],["挎斗","HSHHPNHHZDDHS+kuaqdouv","kd",3]])

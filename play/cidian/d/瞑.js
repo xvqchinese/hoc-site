@@ -1,1 +1,1 @@
-W("瞑",[["瞑思苦想","szhhhdzszhhdhpnszhshdzddhsshsszhhspnszhhhdzdd+mingxsikuvxiangv","mskx",0],["瞑目","szhhhdzszhhdhpnszhhh+mingxmuq","mm",0]])
+W("瞑",[["瞑目","SZHHHDZSZHHDHPNSZHHH+mingxmuq","mm",97],["瞑思苦想","SZHHHDZSZHHDHPNSZHSHDZDDHSSHSSZHHSPNSZHHHDZDD+mingxsikuvxiangv","mskx",3]])

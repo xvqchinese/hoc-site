@@ -1,1 +1,1 @@
-W("茜",[["茜草","hsshszpzhhssszhhhs+qianqcaov","qc",0]])
+W("茜",[["茜草","HSSHSZPZHHSSSZHHHS+qianqcaov","qc",22]])

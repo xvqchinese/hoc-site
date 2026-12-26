@@ -1,1 +1,1 @@
-W("娴",[["娴淑","zphdszhspnddhshhspnzn+xianxshu","xs",0],["娴熟","zphdszhspndhszhzshpzddddd+xianxshux","xs",0],["娴雅","zphdszhspnhzsppsdhhhsh+xianxyav","xy",0],["娴静","zphdszhspnhhshszhhpzzhhs+xianxjingq","xj",0]])
+W("娴",[["娴熟","ZPHDSZHSPNDHSZHZSHPZDDDDD+xianxshux","xs",412],["娴静","ZPHDSZHSPNHHSHSZHHPZZHHS+xianxjingq","xj",54],["娴雅","ZPHDSZHSPNHZSPPSDHHHSH+xianxyav","xy",25],["娴淑","ZPHDSZHSPNDDHSHHSPNZN+xianxshu","xs",5]])

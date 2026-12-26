@@ -1,1 +1,1 @@
-W("榔",[["榔头","hspndzhhzdzsddhpn+langxtouu","lt",0],["榔榆","hspndzhhzdzshspnpnhszhhss+langxyux","ly",0],["榔槺","hspndzhhzdzshspndhpzhhszpn+langxkang","lk",0]])
+W("榔",[["榔头","HSPNDZHHZDZSDDHPN+langxtouu","lt",20],["榔榆","HSPNDZHHZDZSHSPNPNHSZHHSS+langxyux","ly",2],["榔槺","HSPNDZHHZDZSHSPNDHPZHHSZPN+langxkang","lk",1]])

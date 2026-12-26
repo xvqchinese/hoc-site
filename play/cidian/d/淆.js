@@ -1,1 +1,1 @@
-W("淆",[["淆乱","ddhpnhpszhhphsszhz+xiaoxluanq","xl",0],["淆惑","ddhpnhpszhhhszhhzpddzdd+xiaoxhuoq","xh",0],["淆杂","ddhpnhpszhhpzhspn+xiaoxzax","xz",0],["淆乱视听","ddhpnhpszhhphsszhzdzsdszpzszhpphs+xiaoxluanqshiqting","xlst",0]])
+W("淆",[["淆乱","DDHPNHPSZHHPHSSZHZ+xiaoxluanq","xl",8],["淆惑","DDHPNHPSZHHHSZHHZPDDZDD+xiaoxhuoq","xh",3],["淆杂","DDHPNHPSZHHPZHSPN+xiaoxzax","xz",3],["淆乱视听","DDHPNHPSZHHPHSSZHZDZSDSZPZSZHPPHS+xiaoxluanqshiqting","xlst",3]])

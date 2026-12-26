@@ -1,1 +1,1 @@
-W("憾",[["憾事","ddshphszhzpddzddhszhzhhs+hanqshiq","hs",0],["憾然","ddshphszhzpddzddpzddhpnddddd+hanqranx","hr",0]])
+W("憾",[["憾事","DDSHPHSZHZPDDZDDHSZHZHHS+hanqshiq","hs",33],["憾然","DDSHPHSZHZPDDZDDPZDDHPNDDDDD+hanqranx","hr",1]])

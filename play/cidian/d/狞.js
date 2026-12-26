@@ -1,1 +1,1 @@
-W("狞",[["狞髯张目","pzpddzhshshhhzdpppszshhzhzphznszhhh+ningxranxzhangmuq","nrzm",0],["狞笑","pzpddzhsphdphdphpn+ningxxiaoq","nx",0],["狞鬼","pzpddzhspszhhpzzd+ningxguiv","ng",0]])
+W("狞",[["狞笑","PZPDDZHSPHDPHDPHPN+ningxxiaoq","nx",102],["狞髯张目","PZPDDZHSHSHHHZDPPPSZSHHZHZPHZNSZHHH+ningxranxzhangmuq","nrzm",3],["狞鬼","PZPDDZHSPSZHHPZZD+ningxguiv","ng",3]])

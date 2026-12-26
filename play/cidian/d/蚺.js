@@ -1,1 +1,1 @@
-W("蚺",[["蚺蛇","szhshdszshhszhshdddzpz+ranxshex","rs",0]])
+W("蚺",[["蚺蛇","SZHSHDSZSHHSZHSHDDDZPZ+ranxshex","rs",1]])

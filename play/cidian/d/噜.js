@@ -1,1 +1,1 @@
-W("噜",[["噜嗦","szhpzszhshhszhhszhhsdzzzdspn+lusuoo","ls",0],["噜苏","szhpzszhshhszhhhsszpdd+lusu","ls",0]])
+W("噜",[["噜苏","SZHPZSZHSHHSZHHHSSZPDD+lusu","ls",6],["噜嗦","SZHPZSZHSHHSZHHSZHHSDZZZDSPN+lusuoo","ls",3]])

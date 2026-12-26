@@ -1,1 +1,1 @@
-W("藓",[["藓苔植物","hsspzszhshhdphhhshsszdszhhspnhsszhhhhphshpzpp+xianvtaixzhixwuq","xtzw",0],["藓类","hsspzszhshhdphhhsdphspnhpn+xianvleiq","xl",0],["藓苔","hsspzszhshhdphhhshsszdszh+xianvtaix","xt",0]])
+W("藓",[["藓苔","HSSPZSZHSHHDPHHHSHSSZDSZH+xianvtaix","xt",4],["藓苔植物","HSSPZSZHSHHDPHHHSHSSZDSZHHSPNHSSZHHHHPHSHPZPP+xianvtaixzhixwuq","xtzw",3],["藓类","HSSPZSZHSHHDPHHHSDPHSPNHPN+xianvleiq","xl",3]])

@@ -1,1 +1,1 @@
-W("靳",[["靳三针","hsshszhhspphshhhphhhzhs+jinqsanzhen","jsz",0],["靳云鹏","hsshszhhspphshhzdpzhhpzhhpzdzh+jinqyunxpengx","jyp",0],["靳德茂","hsshszhhspphsppshsszsshhdzddhsshpzpd+jinqdexmaoq","jdm",0],["靳杖子","hsshszhhspphshspnhpnzsh+jinqzhangqzii","jzz",0]])
+W("靳",[["靳云鹏","HSSHSZHHSPPHSHHZDPZHHPZHHPZDZH+jinqyunxpengx","jyp",11],["靳杖子","HSSHSZHHSPPHSHSPNHPNZSH+jinqzhangqzii","jzz",4],["靳三针","HSSHSZHHSPPHSHHHPHHHZHS+jinqsanzhen","jsz",3],["靳德茂","HSSHSZHHSPPHSPPSHSSZSSHHDZDDHSSHPZPD+jinqdexmaoq","jdm",3]])

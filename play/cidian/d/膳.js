@@ -1,1 +1,1 @@
-W("膳",[["膳堂","pzhhdphhhsdphszhsdpdzszhhsh+shanqtangx","st",0],["膳宿","pzhhdphhhsdphszhddzpshpszhh+shanqsuq","ss",0],["膳羞","pzhhdphhhsdphszhdphhhpzshh+shanqxiu","sx",0],["膳费","pzhhdphhhsdphszhzhzpsszpn+shanqfeiq","sf",0],["膳食","pzhhdphhhsdphszhpndzhhzpn+shanqshix","ss",0]])
+W("膳",[["膳食","PZHHDPHHHSDPHSZHPNDZHHZPN+shanqshix","ss",242],["膳宿","PZHHDPHHHSDPHSZHDDZPSHPSZHH+shanqsuq","ss",10],["膳费","PZHHDPHHHSDPHSZHZHZPSSZPN+shanqfeiq","sf",6],["膳堂","PZHHDPHHHSDPHSZHSDPDZSZHHSH+shanqtangx","st",3],["膳羞","PZHHDPHHHSDPHSZHDPHHHPZSHH+shanqxiu","sx",3]])

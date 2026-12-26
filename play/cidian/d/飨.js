@@ -1,1 +1,1 @@
-W("飨",[["飨客","zzppndzhhzpnddzpznszh+xiangvkeq","xk",0],["飨宴","zzppndzhhzpnddzszhhzph+xiangvyanq","xy",0]])
+W("飨",[["飨客","ZZPPNDZHHZPNDDZPZNSZH+xiangvkeq","xk",11],["飨宴","ZZPPNDZHHZPNDDZSZHHZPH+xiangvyanq","xy",2]])

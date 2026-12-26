@@ -1,1 +1,1 @@
-W("惘",[["惘然若失","ddsszdphdhzpzddhpndddddhsshpszhphhpn+wangvranxruoqshi","wrrs",0],["惘然","ddsszdphdhzpzddhpnddddd+wangvranx","wr",0]])
+W("惘",[["惘然","DDSSZDPHDHZPZDDHPNDDDDD+wangvranx","wr",50],["惘然若失","DDSSZDPHDHZPZDDHPNDDDDDHSSHPSZHPHHPN+wangvranxruoqshi","wrrs",5]])

@@ -1,1 +1,1 @@
-W("玺",[["玺印","pzspnhhshdpzhzs+xivyinq","xy",0]])
+W("玺",[["玺印","PZSPNHHSHDPZHZS+xivyinq","xy",23]])

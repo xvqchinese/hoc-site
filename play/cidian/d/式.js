@@ -1,1 +1,1 @@
-W("式",[["式子","hhshzdzsh+shiqzii","sz",0],["式微","hhshzdppsszshpzphpn+shiqwei","sw",0],["式样","hhshzdhspndphhhs+shiqyangq","sy",0]])
+W("式",[["式样","HHSHZDHSPNDPHHHS+shiqyangq","sy",274],["式微","HHSHZDPPSSZSHPZPHPN+shiqwei","sw",49],["式子","HHSHZDZSH+shiqzii","sz",31]])

@@ -1,1 +1,1 @@
-W("廓",[["廓达大度","dhpnhszhzshzshpndznhpndhphsshzn+kuoqdaxdaqduq","kddd",0],["廓张","dhpnhszhzshzszhzphzn+kuoqzhang","kz",0],["廓清","dhpnhszhzshzsddhhhshszhh+kuoqqing","kq",0],["廓落","dhpnhszhzshzshssddhpznszh+kuoqluoq","kl",0]])
+W("廓",[["廓清","DHPNHSZHZSHZSDDHHHSHSZHH+kuoqqing","kq",33],["廓达大度","DHPNHSZHZSHZSHPNDZNHPNDHPHSSHZN+kuoqdaxdaqduq","kddd",3],["廓张","DHPNHSZHZSHZSZHZPHZN+kuoqzhang","kz",3],["廓落","DHPNHSZHZSHZSHSSDDHPZNSZH+kuoqluoq","kl",3]])

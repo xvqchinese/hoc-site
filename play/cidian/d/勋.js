@@ -1,1 +1,1 @@
-W("勋",[["勋章","szhszpnzpdhdphszhhhs+xunzhang","xz",1004],["勋业","szhszpnzpssdph+xunyeq","xy",0],["勋劳","szhszpnzphssdzzp+xunlaox","xl",0],["勋爵","szhszpnzppddpszsshzhhzdhsd+xunjuex","xj",0],["勋绩","szhszpnzpzzhhhshszpn+xunjiq","xj",0],["勋衔","szhszpnzpppsphhhzhhs+xunxianx","xx",0]])
+W("勋",[["勋章","SZHSZPNZPDHDPHSZHHHS+xunzhang","xz",1004],["勋爵","SZHSZPNZPPDDPSZSSHZHHZDHSD+xunjuex","xj",79],["勋绩","SZHSZPNZPZZHHHSHSZPN+xunjiq","xj",49],["勋业","SZHSZPNZPSSDPH+xunyeq","xy",38],["勋劳","SZHSZPNZPHSSDZZP+xunlaox","xl",4],["勋衔","SZHSZPNZPPPSPHHHZHHS+xunxianx","xx",3]])

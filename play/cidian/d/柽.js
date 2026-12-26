@@ -1,1 +1,1 @@
-W("柽",[["柽柳","hspnznhshhspnpzpzs+chengliuv","cl",0],["柽麻","hspnznhshdhphspnhspn+chengmax","cm",0]])
+W("柽",[["柽柳","HSPNZNHSHHSPNPZPZS+chengliuv","cl",35],["柽麻","HSPNZNHSHDHPHSPNHSPN+chengmax","cm",3]])

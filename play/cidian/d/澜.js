@@ -1,1 +1,1 @@
-W("澜",[["澜倒波随","ddhdszhszdphspnpshzdhshssddhzpsznzshpszhhdzn+lanxdaovbosuix","ldbs",0],["澜沧江","ddhdszhszdphspnddhpnzzddhhsh+lanxcangjiang","lcj",0],["澜沧","ddhdszhszdphspnddhpnzz+lanxcang","lc",0]])
+W("澜",[["澜沧江","DDHDSZHSZDPHSPNDDHPNZZDDHHSH+lanxcangjiang","lcj",162],["澜沧","DDHDSZHSZDPHSPNDDHPNZZ+lanxcang","lc",17],["澜倒波随","DDHDSZHSZDPHSPNPSHZDHSHSSDDHZPSZNZSHPSZHHDZN+lanxdaovbosuix","ldbs",3]])

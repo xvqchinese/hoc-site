@@ -1,1 +1,1 @@
-W("疹",[["疹子","dhpdhpnpppzsh+zhenvzii","zz",0]])
+W("疹",[["疹子","DHPDHPNPPPZSH+zhenvzii","zz",10]])

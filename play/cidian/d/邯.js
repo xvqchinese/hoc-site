@@ -1,1 +1,1 @@
-W("邯",[["邯郸匍匐","hsshhzsdpszhhhszspzhszhhsdpzhszhszhsh+hanxdanpuxfux","hdpf",0],["邯郸学步","hsshhzsdpszhhhszsddpdzzshshshspp+hanxdanxuexbuq","hdxb",0],["邯郸重步","hsshhzsdpszhhhszsphszhhshhshshspp+hanxdanzhongqbuq","hdzb",0],["邯钢","hsshhzsphhhzszpn+hanxgang","hg",0]])
+W("邯",[["邯钢","HSSHHZSPHHHZSZPN+hanxgang","hg",53],["邯郸学步","HSSHHZSDPSZHHHSZSDDPDZZSHSHSHSPP+hanxdanxuexbuq","hdxb",9],["邯郸匍匐","HSSHHZSDPSZHHHSZSPZHSZHHSDPZHSZHSZHSH+hanxdanpuxfux","hdpf",3],["邯郸重步","HSSHHZSDPSZHHHSZSPHSZHHSHHSHSHSPP+hanxdanzhongqbuq","hdzb",3]])

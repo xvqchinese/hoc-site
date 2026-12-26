@@ -1,1 +1,1 @@
-W("泠",[["泠泠","ddhpndzdddhpndzd+lingxlingx","ll",0],["泠然","ddhpndzdpzddhpnddddd+lingxranx","lr",0]])
+W("泠",[["泠然","DDHPNDZDPZDDHPNDDDDD+lingxranx","lr",3],["泠泠","DDHPNDZDDDHPNDZD+lingxlingx","ll",1]])

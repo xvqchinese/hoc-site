@@ -1,1 +1,1 @@
-W("伽",[["伽马射线","pszpszhzzhpszhhhphsdzzhhhzpd+gamavsheqxianq","gmsx",0],["伽倻琴","pszpszhpshsshhhzshhshhhshpndz+gayeqinx","gyq",0],["伽南香","pszpszhhsszdphhsphspnszhh+gananxxiang","gnx",0],["伽蓝","pszpszhhssssphdszssh+qiexlanx","ql",0]])
+W("伽",[["伽蓝","PSZPSZHHSSSSPHDSZSSH+qiexlanx","ql",51],["伽马射线","PSZPSZHZZHPSZHHHPHSDZZHHHZPD+gamavsheqxianq","gmsx",2],["伽倻琴","PSZPSZHPSHSSHHHZSHHSHHHSHPNDZ+gayeqinx","gyq",1],["伽南香","PSZPSZHHSSZDPHHSPHSPNSZHH+gananxxiang","gnx",1]])

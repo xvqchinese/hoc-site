@@ -1,1 +1,1 @@
-W("琢",[["琢磨","hhshhpzppdpndhphspnhspnhpszh+zhuoxmox","zm",900]])
+W("琢",[["琢磨","HHSHHPZPPDPNDHPHSPNHSPNHPSZH+zhuoxmox","zm",900]])

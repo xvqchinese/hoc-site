@@ -1,1 +1,1 @@
-W("俎",[["俎上之肉","pnpnszhhhshhdznszpnpn+zuvshangqzhirouq","zszr",0],["俎上肉","pnpnszhhhshhszpnpn+zuvshangqrouq","zsr",0],["俎樽折冲","pnpnszhhhhspndphszpzhhhsdhshpphsdhszhs+zuvzunzhexchong","zzzc",0]])
+W("俎",[["俎上之肉","PNPNSZHHHSHHDZNSZPNPN+zuvshangqzhirouq","zszr",3],["俎上肉","PNPNSZHHHSHHSZPNPN+zuvshangqrouq","zsr",3],["俎樽折冲","PNPNSZHHHHSPNDPHSZPZHHHSDHSHPPHSDHSZHS+zuvzunzhexchong","zzzc",3]])

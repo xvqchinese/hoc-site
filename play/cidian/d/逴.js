@@ -1,1 +1,1 @@
-W("逴",[["逴俗绝物","shszhhhsdznpspnpnszhzzhpzzshzphshpzpp+chuosuxjuexwuq","csjw",0]])
+W("逴",[["逴俗绝物","SHSZHHHSDZNPSPNPNSZHZZHPZZSHZPHSHPZPP+chuosuxjuexwuq","csjw",3]])

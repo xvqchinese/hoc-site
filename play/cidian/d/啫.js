@@ -1,1 +1,1 @@
-W("啫",[["啫哩","szhhshpszhhszhszhhshh+zhevli","zl",0],["啫喱","szhhshpszhhszhhpszhhshh+zhevlix","zl",0]])
+W("啫",[["啫哩","SZHHSHPSZHHSZHSZHHSHH+zhevli","zl",3],["啫喱","SZHHSHPSZHHSZHHPSZHHSHH+zhevlix","zl",3]])

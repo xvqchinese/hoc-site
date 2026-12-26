@@ -1,1 +1,1 @@
-W("呻",[["呻吟","szhszhhsszhpndz+shenyinx","sy",0],["呻唤","szhszhhsszhpzszhpn+shenhuanq","sh",0],["呻喻","szhszhhsszhpnhszhhss+shenyuq","sy",0]])
+W("呻",[["呻吟","SZHSZHHSSZHPNDZ+shenyinx","sy",756],["呻唤","SZHSZHHSSZHPZSZHPN+shenhuanq","sh",26],["呻喻","SZHSZHHSSZHPNHSZHHSS+shenyuq","sy",3]])

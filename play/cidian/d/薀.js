@@ -1,1 +1,1 @@
-W("薀",[["薀疹","hssddhszpnhszsshdhpdhpnppp+yunqzhenv","yz",0],["薀草","hssddhszpnhszsshhssszhhhs+yunqcaov","yc",0]])
+W("薀",[["薀疹","HSSDDHSZPNHSZSSHDHPDHPNPPP+yunqzhenv","yz",1],["薀草","HSSDDHSZPNHSZSSHHSSSZHHHS+yunqcaov","yc",1]])

@@ -1,1 +1,1 @@
-W("咖",[["咖啡","szhzpszhszhshhhshhh+kafei","kf",1400],["咖啡厅","szhzpszhszhshhhshhhhphs+kafeiting","kft",0],["咖啡碱","szhzpszhszhshhhshhhhpszhhphszhzpd+kafeijianv","kfj",0],["咖啡色","szhzpszhszhshhhshhhpzzshz+kafeiseq","kfs",0],["咖喱","szhzpszhszhhpszhhshh+galix","gl",0]])
+W("咖",[["咖啡","SZHZPSZHSZHSHHHSHHH+kafei","kf",1400],["咖啡厅","SZHZPSZHSZHSHHHSHHHHPHS+kafeiting","kft",55],["咖啡色","SZHZPSZHSZHSHHHSHHHPZZSHZ+kafeiseq","kfs",33],["咖啡碱","SZHZPSZHSZHSHHHSHHHHPSZHHPHSZHZPD+kafeijianv","kfj",16],["咖喱","SZHZPSZHSZHHPSZHHSHH+galix","gl",12]])

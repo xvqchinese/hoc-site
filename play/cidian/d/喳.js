@@ -1,1 +1,1 @@
-W("喳",[["喳喳","szhhspnszhhhszhhspnszhhh+zhazha","zz",0]])
+W("喳",[["喳喳","SZHHSPNSZHHHSZHHSPNSZHHH+zhazha","zz",23]])

@@ -1,1 +1,1 @@
-W("侨",[["侨务","psphpnpspznzp+qiaoxwuq","qw",0],["侨居","psphpnpszhphsszh+qiaoxju","qj",0],["侨民","psphpnpszhzhz+qiaoxminx","qm",0],["侨汇","psphpnpsddhhz+qiaoxhuiq","qh",0],["侨眷","psphpnpsdphhpnszhhh+qiaoxjuanq","qj",0],["侨胞","psphpnpspzhhpzzhz+qiaoxbao","qb",0]])
+W("侨",[["侨眷","PSPHPNPSDPHHPNSZHHH+qiaoxjuanq","qj",308],["侨民","PSPHPNPSZHZHZ+qiaoxminx","qm",188],["侨胞","PSPHPNPSPZHHPZZHZ+qiaoxbao","qb",169],["侨居","PSPHPNPSZHPHSSZH+qiaoxju","qj",137],["侨务","PSPHPNPSPZNZP+qiaoxwuq","qw",50],["侨汇","PSPHPNPSDDHHZ+qiaoxhuiq","qh",25]])

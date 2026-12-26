@@ -1,1 +1,1 @@
-W("氘",[["氘代溶剂","phhzpspshzdddhddzpnpnszhdhpnpsss+daodaiqrongxjiq","ddrj",0],["氘交换","phhzpsdhpnpnhshpzszhpn+daojiaohuanq","djh",0]])
+W("氘",[["氘代溶剂","PHHZPSPSHZDDDHDDZPNPNSZHDHPNPSSS+daodaiqrongxjiq","ddrj",3],["氘交换","PHHZPSDHPNPNHSHPZSZHPN+daojiaohuanq","djh",3]])

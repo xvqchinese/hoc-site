@@ -1,1 +1,1 @@
-W("骐",[["骐骥一毛","zzhhsshhhpnzzhshhpzszhshhsshpnhphhz+qixjiqyimaox","qjym",0],["骐骥过隙","zzhhsshhhpnzzhshhpzszhshhsshpnhsddznzsspnszhhspn+qixjiqguoqxiq","qjgx",0],["骐骥","zzhhsshhhpnzzhshhpzszhshhsshpn+qixjiq","qj",0]])
+W("骐",[["骐骥","ZZHHSSHHHPNZZHSHHPZSZHSHHSSHPN+qixjiq","qj",4],["骐骥一毛","ZZHHSSHHHPNZZHSHHPZSZHSHHSSHPNHPHHZ+qixjiqyimaox","qjym",3],["骐骥过隙","ZZHHSSHHHPNZZHSHHPZSZHSHHSSHPNHSDDZNZSSPNSZHHSPN+qixjiqguoqxiq","qjgx",3]])

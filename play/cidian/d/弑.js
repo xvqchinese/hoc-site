@@ -1,1 +1,1 @@
-W("弑",[["弑君","pnhspnhhshzdzhhpszh+shiqjun","sj",0],["弑父","pnhspnhhshzdpnpn+shiqfuq","sf",0]])
+W("弑",[["弑君","PNHSPNHHSHZDZHHPSZH+shiqjun","sj",30],["弑父","PNHSPNHHSHZDPNPN+shiqfuq","sf",11]])

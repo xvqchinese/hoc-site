@@ -1,1 +1,1 @@
-W("秒",[["秒左右","phspnspnphphshhpszh+miaovzuovyouq","mzy",0],["秒差距","phspnspnpdphhhphshszhshshhzhz+miaovchajuq","mcj",0],["秒表","phspnspnphhshpzpn+miaovbiaov","mb",0],["秒针","phspnspnpphhhzhs+miaovzhen","mz",0],["秒钟","phspnspnpphhhzszhs+miaovzhong","mz",0]])
+W("秒",[["秒钟","PHSPNSPNPPHHHZSZHS+miaovzhong","mz",280],["秒针","PHSPNSPNPPHHHZHS+miaovzhen","mz",16],["秒表","PHSPNSPNPHHSHPZPN+miaovbiaov","mb",15],["秒左右","PHSPNSPNPHPHSHHPSZH+miaovzuovyouq","mzy",3],["秒差距","PHSPNSPNPDPHHHPHSHSZHSHSHHZHZ+miaovchajuq","mcj",1]])

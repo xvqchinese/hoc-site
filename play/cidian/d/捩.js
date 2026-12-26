@@ -1,1 +1,1 @@
-W("捩",[["捩手覆羹","hshdzhphpndphhshszsshppsphszhhpzndphhshdddddphhshhpn+lieqshouvfuqgeng","lsfg",0]])
+W("捩",[["捩手覆羹","HSHDZHPHPNDPHHSHSZSSHPPSPHSZHHPZNDPHHSHDDDDDPHHSHHPN+lieqshouvfuqgeng","lsfg",3]])

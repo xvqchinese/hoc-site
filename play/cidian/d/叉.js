@@ -1,1 +1,1 @@
-W("叉",[["叉子","zndzsh+chazii","cz",0],["叉烧","znddppnhzphpz+chashao","cs",0],["叉腰","zndpzhhhszsshzph+chayao","cy",0],["叉车","zndhzhs+chache","cc",0]])
+W("叉",[["叉腰","ZNDPZHHHSZSSHZPH+chayao","cy",49],["叉车","ZNDHZHS+chache","cc",35],["叉子","ZNDZSH+chazii","cz",31],["叉烧","ZNDDPPNHZPHPZ+chashao","cs",6]])

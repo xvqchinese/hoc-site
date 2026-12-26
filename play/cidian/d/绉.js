@@ -1,1 +1,1 @@
-W("绉",[["绉丝","zzhpzzhhzzzzh+zhouqsi","zs",0],["绉布","zzhpzzhhhpszs+zhouqbuq","zb",0],["绉纱","zzhpzzhhzzhspnp+zhouqsha","zs",0],["绉纹","zzhpzzhhzzhdhpn+zhouqwenx","zw",0]])
+W("绉",[["绉纱","ZZHPZZHHZZHSPNP+zhouqsha","zs",5],["绉纹","ZZHPZZHHZZHDHPN+zhouqwenx","zw",4],["绉丝","ZZHPZZHHZZZZH+zhouqsi","zs",3],["绉布","ZZHPZZHHHPSZS+zhouqbuq","zb",3]])

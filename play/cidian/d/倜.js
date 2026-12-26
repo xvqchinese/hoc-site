@@ -1,1 +1,1 @@
-W("倜",[["倜傥不羁","pspzhshszhpssdpdzszhpzhpsnszsshhsshszhhszzh+tiqtangvbuqji","ttbj",0],["倜傥不群","pspzhshszhpssdpdzszhpzhpsnzhhpszhdphhhs+tiqtangvbuqqunx","ttbq",0],["倜傥","pspzhshszhpssdpdzszhpz+tiqtangv","tt",0],["倜然","pspzhshszhpzddhpnddddd+tiqranx","tr",0]])
+W("倜",[["倜傥","PSPZHSHSZHPSSDPDZSZHPZ+tiqtangv","tt",32],["倜傥不羁","PSPZHSHSZHPSSDPDZSZHPZHPSNSZSSHHSSHSZHHSZZH+tiqtangvbuqji","ttbj",3],["倜傥不群","PSPZHSHSZHPSSDPDZSZHPZHPSNZHHPSZHDPHHHS+tiqtangvbuqqunx","ttbq",3],["倜然","PSPZHSHSZHPZDDHPNDDDDD+tiqranx","tr",1]])

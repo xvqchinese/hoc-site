@@ -1,1 +1,1 @@
-W("饵",[["饵名钓禄","pzzhsshhhpzdszhphhhzpzddzsdzhhsdhpn+ervmingxdiaoqluq","emdl",0],["饵子","pzzhsshhhzsh+ervzii","ez",0],["饵敌","pzzhsshhhphsszhphpn+ervdix","ed",0],["饵料","pzzhsshhhdphspnddhs+ervliaoq","el",0]])
+W("饵",[["饵料","PZZHSSHHHDPHSPNDDHS+ervliaoq","el",132],["饵名钓禄","PZZHSSHHHPZDSZHPHHHZPZDDZSDZHHSDHPN+ervmingxdiaoqluq","emdl",3],["饵敌","PZZHSSHHHPHSSZHPHPN+ervdix","ed",3],["饵子","PZZHSSHHHZSH+ervzii","ez",1]])

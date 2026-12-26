@@ -1,1 +1,1 @@
-W("佣",[["佣工","pspzhhshsh+yonggong","yg",0],["佣金","pspzhhspnhhsdph+yongqjin","yj",0],["佣钱","pspzhhsphhhzhhzpd+yongqqianx","yq",0],["佣中佼佼","pspzhhsszhspsdhpnpnpsdhpnpn+yongqzhongjiaovjiaov","yzjj",0]])
+W("佣",[["佣工","PSPZHHSHSH+yonggong","yg",298],["佣金","PSPZHHSPNHHSDPH+yongqjin","yj",127],["佣钱","PSPZHHSPHHHZHHZPD+yongqqianx","yq",3],["佣中佼佼","PSPZHHSSZHSPSDHPNPNPSDHPNPN+yongqzhongjiaovjiaov","yzjj",3]])

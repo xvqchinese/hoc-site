@@ -1,1 +1,1 @@
-W("岑",[["岑楼齐末","szspndzhspndphspnzphdhpnpshhspn+cenxlouxqixmoq","clqm",0],["岑寂","szspndzddzshhspnzn+cenxjiq","cj",0]])
+W("岑",[["岑寂","SZSPNDZDDZSHHSPNZN+cenxjiq","cj",6],["岑楼齐末","SZSPNDZHSPNDPHSPNZPHDHPNPSHHSPN+cenxlouxqixmoq","clqm",3]])

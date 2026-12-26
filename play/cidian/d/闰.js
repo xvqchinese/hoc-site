@@ -1,1 +1,1 @@
-W("闰",[["闰年","dszhhshphhshs+runqnianx","rn",0],["闰日","dszhhshszhh+runqriq","rr",0],["闰月","dszhhshpzhh+runqyueq","ry",0],["闰秒","dszhhshphspnspnp+runqmiaov","rm",0],["闰阁","dszhhshdszpznszh+runqgex","rg",0],["闰音","dszhhshdhdphszhh+runqyin","ry",0]])
+W("闰",[["闰年","DSZHHSHPHHSHS+runqnianx","rn",41],["闰月","DSZHHSHPZHH+runqyueq","ry",37],["闰日","DSZHHSHSZHH+runqriq","rr",11],["闰秒","DSZHHSHPHSPNSPNP+runqmiaov","rm",3],["闰阁","DSZHHSHDSZPZNSZH+runqgex","rg",3],["闰音","DSZHHSHDHDPHSZHH+runqyin","ry",3]])

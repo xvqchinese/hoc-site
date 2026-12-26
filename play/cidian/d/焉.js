@@ -1,1 +1,1 @@
-W("焉",[["焉知非福","hshshhzddddphhpnszhshhhshhhdzsdhszhszhsh+yanzhifeifux","yzff",0],["焉博","hshshhzddddhshszhhsdhsd+yanbox","yb",0],["焉敢","hshshhzddddzhsshhhphpn+yanganv","yg",0],["焉用","hshshhzddddpzhhs+yanyongq","yy",0],["焉知","hshshhzddddphhpnszh+yanzhi","yz",0]])
+W("焉",[["焉知非福","HSHSHHZDDDDPHHPNSZHSHHHSHHHDZSDHSZHSZHSH+yanzhifeifux","yzff",6],["焉博","HSHSHHZDDDDHSHSZHHSDHSD+yanbox","yb",3],["焉敢","HSHSHHZDDDDZHSSHHHPHPN+yanganv","yg",3],["焉用","HSHSHHZDDDDPZHHS+yanyongq","yy",3],["焉知","HSHSHHZDDDDPHHPNSZH+yanzhi","yz",3]])

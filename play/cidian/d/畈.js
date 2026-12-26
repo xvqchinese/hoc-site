@@ -1,1 +1,1 @@
-W("畈",[["畈中小学","szhshppznszhsspnddpdzzsh+fanqzhongxiaovxuex","fzxx",0],["畈中","szhshppznszhs+fanqzhong","fz",0]])
+W("畈",[["畈中小学","SZHSHPPZNSZHSSPNDDPDZZSH+fanqzhongxiaovxuex","fzxx",1],["畈中","SZHSHPPZNSZHS+fanqzhong","fz",1]])

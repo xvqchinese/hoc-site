@@ -1,1 +1,1 @@
-W("衷",[["衷心希望","dhszhspzpndzddpnhpszsdhzpzhhhhsh+zhongxinxiwangq","zxxw",0],["衷心","dhszhspzpndzdd+zhongxin","zx",0],["衷情","dhszhspzpnddshhshszhh+zhongqingx","zq",0],["衷曲","dhszhspzpnszhssh+zhongqu","zq",0],["衷肠","dhszhspzpnpzhhzpp+zhongchangx","zc",0]])
+W("衷",[["衷心","DHSZHSPZPNDZDD+zhongxin","zx",253],["衷肠","DHSZHSPZPNPZHHZPP+zhongchangx","zc",36],["衷曲","DHSZHSPZPNSZHSSH+zhongqu","zq",35],["衷情","DHSZHSPZPNDDSHHSHSZHH+zhongqingx","zq",18],["衷心希望","DHSZHSPZPNDZDDPNHPSZSDHZPZHHHHSH+zhongxinxiwangq","zxxw",3]])

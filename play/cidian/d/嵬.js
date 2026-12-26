@@ -1,1 +1,1 @@
-W("嵬",[["嵬目鸿耳","szspszhhpzzdszhhhddhhshpzdzhhsshhh+weixmuqhongxerv","wmhe",0],["嵬眼澒耳","szspszhhpzzdszhhhzhhzpnddhhshhpszhhhpnhsshhh+weixyanvhongqerv","wyhe",0],["嵬嵬","szspszhhpzzdszspszhhpzzd+weixweix","ww",0]])
+W("嵬",[["嵬目鸿耳","SZSPSZHHPZZDSZHHHDDHHSHPZDZHHSSHHH+weixmuqhongxerv","wmhe",3],["嵬眼澒耳","SZSPSZHHPZZDSZHHHZHHZPNDDHHSHHPSZHHHPNHSSHHH+weixyanvhongqerv","wyhe",1],["嵬嵬","SZSPSZHHPZZDSZSPSZHHPZZD+weixweix","ww",1]])

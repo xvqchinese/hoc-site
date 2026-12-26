@@ -1,1 +1,1 @@
-W("甥",[["甥舅","phhshszhshzppshzhhszhshzp+shengjiuq","sj",0]])
+W("甥",[["甥舅","PHHSHSZHSHZPPSHZHHSZHSHZP+shengjiuq","sj",3]])

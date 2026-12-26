@@ -1,1 +1,1 @@
-W("茭",[["茭白","hssdhpnpnpszhh+jiaobaix","jb",0]])
+W("茭",[["茭白","HSSDHPNPNPSZHH+jiaobaix","jb",38]])

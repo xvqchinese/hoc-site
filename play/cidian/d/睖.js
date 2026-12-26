@@ -1,1 +1,1 @@
-W("睖",[["睖睁","szhhhhshpnpznszhhhpzzhhs+lengqzheng","lz",0]])
+W("睖",[["睖睁","SZHHHHSHPNPZNSZHHHPZZHHS+lengqzheng","lz",1]])

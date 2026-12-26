@@ -1,1 +1,1 @@
-W("赚",[["赚头","szpndphzhhsspnddhpn+zhuanqtouu","zt",0]])
+W("赚",[["赚头","SZPNDPHZHHSSPNDDHPN+zhuanqtouu","zt",18]])

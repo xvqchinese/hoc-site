@@ -1,1 +1,1 @@
-W("衲",[["衲僧","dzspnszpnpsdpszsdphszhh+naqseng","ns",0],["衲子","dzspnszpnzsh+naqzii","nz",0],["衲衣","dzspnszpndhpzpn+naqyi","ny",0],["衲袄","dzspnszpndzspdphpn+naqaov","na",0]])
+W("衲",[["衲僧","DZSPNSZPNPSDPSZSDPHSZHH+naqseng","ns",3],["衲子","DZSPNSZPNZSH+naqzii","nz",3],["衲衣","DZSPNSZPNDHPZPN+naqyi","ny",3],["衲袄","DZSPNSZPNDZSPDPHPN+naqaov","na",3]])

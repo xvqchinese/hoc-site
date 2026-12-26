@@ -1,1 +1,1 @@
-W("骠",[["骠骑","zzhhszsshhhspnzzhhpnhszhs+piaoqqix","pq",0]])
+W("骠",[["骠骑","ZZHHSZSSHHHSPNZZHHPNHSZHS+piaoqqix","pq",80]])

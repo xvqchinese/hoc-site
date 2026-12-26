@@ -1,1 +1,1 @@
-W("藿",[["藿香","hsshdzsddddpsdhhhshphspnszhh+huoqxiang","hx",0]])
+W("藿",[["藿香","HSSHDZSDDDDPSDHHHSHPHSPNSZHH+huoqxiang","hx",23]])

@@ -1,1 +1,1 @@
-W("孱",[["孱头","zhpzshzshzshddhpn+canqtoux","ct",0],["孱弱","zhpzshzshzshzhzdhzhzdh+chanxruoq","cr",0]])
+W("孱",[["孱弱","ZHPZSHZSHZSHZHZDHZHZDH+chanxruoq","cr",70],["孱头","ZHPZSHZSHZSHDDHPN+canqtoux","ct",3]])

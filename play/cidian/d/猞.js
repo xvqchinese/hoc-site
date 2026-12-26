@@ -1,1 +1,1 @@
-W("猞",[["猞猁","pzppnhhsszhpzpphspnss+sheliq","sl",0]])
+W("猞",[["猞猁","PZPPNHHSSZHPZPPHSPNSS+sheliq","sl",51]])

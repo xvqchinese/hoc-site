@@ -1,1 +1,1 @@
-W("犟",[["犟劲","zhzszhszhshdphhszdhshzp+jiangqjinq","jj",0],["犟嘴","zhzszhszhshdphhsszhshshpzpzpzhhs+jiangqzuiv","jz",0]])
+W("犟",[["犟嘴","ZHZSZHSZHSHDPHHSSZHSHSHPZPZPZHHS+jiangqzuiv","jz",14],["犟劲","ZHZSZHSZHSHDPHHSZDHSHZP+jiangqjinq","jj",4]])

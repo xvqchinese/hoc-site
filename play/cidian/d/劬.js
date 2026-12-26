@@ -1,1 +1,1 @@
-W("劬",[["劬劳之恩","pzszhzphssdzzpdznszhpnhdzdd+quxlaoxzhien","qlze",0],["劬劳顾复","pzszhzphssdzzphpzzhpszpnphszhhpzn+quxlaoxguqfuq","qlgf",0],["劬劳","pzszhzphssdzzp+quxlaox","ql",0]])
+W("劬",[["劬劳","PZSZHZPHSSDZZP+quxlaox","ql",8],["劬劳之恩","PZSZHZPHSSDZZPDZNSZHPNHDZDD+quxlaoxzhien","qlze",3],["劬劳顾复","PZSZHZPHSSDZZPHPZZHPSZPNPHSZHHPZN+quxlaoxguqfuq","qlgf",3]])

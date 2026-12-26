@@ -1,1 +1,1 @@
-W("谲",[["谲怪之谈","dzzdzspszpnszhddsznhshdzndzdppndppn+juexguaiqzhitanx","jgzt",0],["谲而不正","dzzdzspszpnszhhpszsshpsnhshsh+juexerxbuqzhengq","jebz",0],["谲诈","dzzdzspszpnszhdzphshh+juexzhaq","jz",0]])
+W("谲",[["谲怪之谈","DZZDZSPSZPNSZHDDSZNHSHDZNDZDPPNDPPN+juexguaiqzhitanx","jgzt",3],["谲而不正","DZZDZSPSZPNSZHHPSZSSHPSNHSHSH+juexerxbuqzhengq","jebz",3],["谲诈","DZZDZSPSZPNSZHDZPHSHH+juexzhaq","jz",1]])

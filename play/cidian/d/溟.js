@@ -1,1 +1,1 @@
-W("溟",[["溟濛","ddhdzszhhdhpnddhhssdzhpzpppn+mingxmengx","mm",0],["溟茫","ddhdzszhhdhpnhssddhdhz+mingxmangx","mm",0],["溟荚","ddhdzszhhdhpnhsshdphpn+mingxjiax","mj",0]])
+W("溟",[["溟濛","DDHDZSZHHDHPNDDHHSSDZHPZPPPN+mingxmengx","mm",1],["溟茫","DDHDZSZHHDHPNHSSDDHDHZ+mingxmangx","mm",1],["溟荚","DDHDZSZHHDHPNHSSHDPHPN+mingxjiax","mj",1]])

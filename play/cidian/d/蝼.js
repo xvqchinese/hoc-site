@@ -1,1 +1,1 @@
-W("蝼",[["蝼蚁贪生","szhshddphspnzphszhshddpnpndzszpnphhsh+louxyivtansheng","lyts",0],["蝼蚁","szhshddphspnzphszhshddpn+louxyiv","ly",0],["蝼蛄","szhshddphspnzphszhshdhsszh+louxgu","lg",0],["蝼蝈","szhshddphspnzphszhshdszhhshdh+louxguo","lg",0]])
+W("蝼",[["蝼蚁","SZHSHDDPHSPNZPHSZHSHDDPN+louxyiv","ly",45],["蝼蛄","SZHSHDDPHSPNZPHSZHSHDHSSZH+louxgu","lg",31],["蝼蚁贪生","SZHSHDDPHSPNZPHSZHSHDDPNPNDZSZPNPHHSH+louxyivtansheng","lyts",3],["蝼蝈","SZHSHDDPHSPNZPHSZHSHDSZHHSHDH+louxguo","lg",3]])

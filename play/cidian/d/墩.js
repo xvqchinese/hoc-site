@@ -1,1 +1,1 @@
-W("墩",[["墩子","hshdhszhzshphpnzsh+dunzii","dz",0],["墩布","hshdhszhzshphpnhpszs+dunbuq","db",0],["墩距","hshdhszhzshphpnszhshshhzhz+dunjuq","dj",0]])
+W("墩",[["墩子","HSHDHSZHZSHPHPNZSH+dunzii","dz",31],["墩布","HSHDHSZHZSHPHPNHPSZS+dunbuq","db",3],["墩距","HSHDHSZHZSHPHPNSZHSHSHHZHZ+dunjuq","dj",3]])

@@ -1,1 +1,1 @@
-W("摁",[["摁扣儿","hshszhpnhdzddhshszhpz+enqkouqerx","eke",0],["摁钉儿","hshszhpnhdzddphhhzhspz+enqdingerx","ede",0]])
+W("摁",[["摁扣儿","HSHSZHPNHDZDDHSHSZHPZ+enqkouqerx","eke",3],["摁钉儿","HSHSZHPNHDZDDPHHHZHSPZ+enqdingerx","ede",3]])

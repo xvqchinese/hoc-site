@@ -1,1 +1,1 @@
-W("芷",[["芷江县","hssshshddhhshszhhhzd+zhivjiangxianq","zjx",0],["芷江","hssshshddhhsh+zhivjiang","zj",0]])
+W("芷",[["芷江","HSSSHSHDDHHSH+zhivjiang","zj",27],["芷江县","HSSSHSHDDHHSHSZHHHZD+zhivjiangxianq","zjx",1]])

@@ -1,1 +1,1 @@
-W("诫",[["诫勉","dzhhpszpdpzszhpzzp+jieqmianv","jm",0],["诫律","dzhhpszpdppszhhhhs+jieqlvq","jl",0],["诫斥","dzhhpszpdpphsd+jieqchiq","jc",0]])
+W("诫",[["诫勉","DZHHPSZPDPZSZHPZZP+jieqmianv","jm",12],["诫律","DZHHPSZPDPPSZHHHHS+jieqlvq","jl",3],["诫斥","DZHHPSZPDPPHSD+jieqchiq","jc",3]])

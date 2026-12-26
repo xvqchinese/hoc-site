@@ -1,1 +1,1 @@
-W("芭",[["芭蕉扇","hsszshzhsspsdhhhshdddddzhpzdhzdh+bajiaoshanq","bjs",0],["芭蕉芋","hsszshzhsspsdhhhshddddhsshhs+bajiaoyuq","bjy",0],["芭蕾舞","hsszshzhsshdzsddddszhshphhsssshpzdhzs+baleivwuv","blw",0],["芭蕉","hsszshzhsspsdhhhshdddd+bajiao","bj",0]])
+W("芭",[["芭蕉","HSSZSHZHSSPSDHHHSHDDDD+bajiao","bj",139],["芭蕾舞","HSSZSHZHSSHDZSDDDDSZHSHPHHSSSSHPZDHZS+baleivwuv","blw",97],["芭蕉扇","HSSZSHZHSSPSDHHHSHDDDDDZHPZDHZDH+bajiaoshanq","bjs",65],["芭蕉芋","HSSZSHZHSSPSDHHHSHDDDDHSSHHS+bajiaoyuq","bjy",1]])

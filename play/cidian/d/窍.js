@@ -1,1 +1,1 @@
-W("窍",[["窍傅会","ddzpnhshhzpshszhhsdhsdpnhhzd+qiaoqfuqhuiq","qfh",0],["窍附会","ddzpnhshhzzspshsdpnhhzd+qiaoqfuqhuiq","qfh",0],["窍取","ddzpnhshhzhsshhhzn+qiaoqquv","qq",0],["窍门","ddzpnhshhzdsz+qiaoqmenx","qm",0]])
+W("窍",[["窍门","DDZPNHSHHZDSZ+qiaoqmenx","qm",240],["窍取","DDZPNHSHHZHSSHHHZN+qiaoqquv","qq",3],["窍傅会","DDZPNHSHHZPSHSZHHSDHSDPNHHZD+qiaoqfuqhuiq","qfh",1],["窍附会","DDZPNHSHHZZSPSHSDPNHHZD+qiaoqfuqhuiq","qfh",1]])

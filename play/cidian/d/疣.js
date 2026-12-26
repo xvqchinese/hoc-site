@@ -1,1 +1,1 @@
-W("疣",[["疣孢菌素","dhpdhhpzdzshpzzhzhssszphspnhhhshzzdspn+youxbaojunsuq","ybjs",0],["疣状黄瘤","dhpdhhpzddhshpndhsshszhshpndhpdhpzdzpszhsh+youxzhuangqhuangxliux","yzhl",0],["疣鼻天鹅","dhpdhhpzdpszhhhszhshhpshhpnphshzpdpzdzh+youxbixtianex","ybte",0]])
+W("疣",[["疣鼻天鹅","DHPDHHPZDPSZHHHSZHSHHPSHHPNPHSHZPDPZDZH+youxbixtianex","ybte",7],["疣孢菌素","DHPDHHPZDZSHPZZHZHSSSZPHSPNHHHSHZZDSPN+youxbaojunsuq","ybjs",3],["疣状黄瘤","DHPDHHPZDDHSHPNDHSSHSZHSHPNDHPDHPZDZPSZHSH+youxzhuangqhuangxliux","yzhl",3]])

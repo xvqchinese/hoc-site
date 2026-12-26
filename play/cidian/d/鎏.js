@@ -1,1 +1,1 @@
-W("鎏",[["鎏金","ddhdhzdpszpnhhsdphpnhhsdph+liuxjin","lj",0]])
+W("鎏",[["鎏金","DDHDHZDPSZPNHHSDPHPNHHSDPH+liuxjin","lj",46]])

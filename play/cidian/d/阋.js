@@ -1,1 +1,1 @@
-W("阋",[["阋墙御侮","dszpshzhhpzhshhsdphszszhhppsphhshshzspsphzzdhd+xiqqiangxyuqwuv","xqyw",0],["阋墙谇帚","dszpshzhhpzhshhsdphszszhhdzdhpnpnhszhhdzszs+xiqqiangxsuiqzhouv","xqsz",0],["阋墙","dszpshzhhpzhshhsdphszszhh+xiqqiangx","xq",0]])
+W("阋",[["阋墙","DSZPSHZHHPZHSHHSDPHSZSZHH+xiqqiangx","xq",34],["阋墙御侮","DSZPSHZHHPZHSHHSDPHSZSZHHPPSPHHSHSHZSPSPHZZDHD+xiqqiangxyuqwuv","xqyw",3],["阋墙谇帚","DSZPSHZHHPZHSHHSDPHSZSZHHDZDHPNPNHSZHHDZSZS+xiqqiangxsuiqzhouv","xqsz",3]])

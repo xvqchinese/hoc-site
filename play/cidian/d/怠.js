@@ -1,1 +1,1 @@
-W("怠",[["怠惰因循","zdszhdzddddshphshszhhszhpnhppspphsszhhh+daiqduoqyinxunx","ddyx",0],["怠工","zdszhdzddhsh+daiqgong","dg",0],["怠惰","zdszhdzddddshphshszhh+daiqduoq","dd",0],["怠慢","zdszhdzddddsszhhszsshzn+daiqmanq","dm",0]])
+W("怠",[["怠慢","ZDSZHDZDDDDSSZHHSZSSHZN+daiqmanq","dm",368],["怠工","ZDSZHDZDDHSH+daiqgong","dg",30],["怠惰","ZDSZHDZDDDDSHPHSHSZHH+daiqduoq","dd",15],["怠惰因循","ZDSZHDZDDDDSHPHSHSZHHSZHPNHPPSPPHSSZHHH+daiqduoqyinxunx","ddyx",3]])

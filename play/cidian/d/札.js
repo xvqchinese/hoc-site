@@ -1,1 +1,1 @@
-W("札",[["札幌市","hspnzszsszhhsdphpzdhszs+zhaxhuangvshiq","zhs",0],["札幌","hspnzszsszhhsdphpz+zhaxhuangv","zh",0],["札记","hspnzdzzhz+zhaxjiq","zj",0],["札手舞脚","hspnzphhsphhsssshpzdhzspzhhhshzdzs+zhaxshouvwuvjiaov","zswj",0]])
+W("札",[["札记","HSPNZDZZHZ+zhaxjiq","zj",96],["札幌","HSPNZSZSSZHHSDPHPZ+zhaxhuangv","zh",12],["札幌市","HSPNZSZSSZHHSDPHPZDHSZS+zhaxhuangvshiq","zhs",4],["札手舞脚","HSPNZPHHSPHHSSSSHPZDHZSPZHHHSHZDZS+zhaxshouvwuvjiaov","zswj",3]])

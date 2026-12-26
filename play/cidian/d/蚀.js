@@ -1,1 +1,1 @@
-W("蚀",[["蚀刻","pzzszhshddhzppdss+shixkeq","sk",0],["蚀本","pzzszhshdhspnh+shixbenv","sb",0]])
+W("蚀",[["蚀本","PZZSZHSHDHSPNH+shixbenv","sb",25],["蚀刻","PZZSZHSHDDHZPPDSS+shixkeq","sk",11]])

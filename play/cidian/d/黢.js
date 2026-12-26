@@ -1,1 +1,1 @@
-W("黢",[["黢黑","szdphshhddddzdpnpznszdphshhdddd+quhei","qh",0]])
+W("黢",[["黢黑","SZDPHSHHDDDDZDPNPZNSZDPHSHHDDDD+quhei","qh",3]])

@@ -1,1 +1,1 @@
-W("柬",[["柬政府","hszdphspnhshshphpndhppshsd+jianvzhengqfuv","jzf",0],["柬国","hszdphspnszhhshdh+jianvguox","jg",0],["柬帖","hszdphspnszsshszh+jianvtiev","jt",0],["柬请","hszdphspndzhhshszhh+jianvqingv","jq",0]])
+W("柬",[["柬帖","HSZDPHSPNSZSSHSZH+jianvtiev","jt",12],["柬国","HSZDPHSPNSZHHSHDH+jianvguox","jg",3],["柬请","HSZDPHSPNDZHHSHSZHH+jianvqingv","jq",3],["柬政府","HSZDPHSPNHSHSHPHPNDHPPSHSD+jianvzhengqfuv","jzf",2]])

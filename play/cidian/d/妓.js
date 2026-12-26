@@ -1,1 +1,1 @@
-W("妓",[["妓女","zphhsznzph+jiqnvv","jn",0],["妓院","zphhsznzsddzhhpz+jiqyuanq","jy",0],["妓馆","zphhsznpzzddzszhzh+jiqguanv","jg",0]])
+W("妓",[["妓女","ZPHHSZNZPH+jiqnvv","jn",446],["妓院","ZPHHSZNZSDDZHHPZ+jiqyuanq","jy",286],["妓馆","ZPHHSZNPZZDDZSZHZH+jiqguanv","jg",3]])

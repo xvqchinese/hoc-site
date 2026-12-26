@@ -1,1 +1,1 @@
-W("蚬",[["蚬壳","szhshdszpzhshdzpz+xianvkex","xk",0]])
+W("蚬",[["蚬壳","SZHSHDSZPZHSHDZPZ+xianvkex","xk",4]])

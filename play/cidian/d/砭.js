@@ -1,1 +1,1 @@
-W("砭",[["砭庸针俗","hpszhpdzndhpzhhszhhsphhhzhspspnpnszh+bianyongzhensux","byzs",0],["砭灸","hpszhpdznpzndppn+bianjiuv","bj",0],["砭石","hpszhpdznhpszh+bianshix","bs",0],["砭骨","hpszhpdznszzdzszhh+bianguv","bg",0]])
+W("砭",[["砭石","HPSZHPDZNHPSZH+bianshix","bs",14],["砭庸针俗","HPSZHPDZNDHPZHHSZHHSPHHHZHSPSPNPNSZH+bianyongzhensux","byzs",3],["砭灸","HPSZHPDZNPZNDPPN+bianjiuv","bj",3],["砭骨","HPSZHPDZNSZZDZSZHH+bianguv","bg",3]])

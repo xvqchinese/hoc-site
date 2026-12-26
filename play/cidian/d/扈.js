@@ -1,1 +1,1 @@
-W("扈",[["扈三娘","dzhpszhzshzhhhzphdzhhzpn+huqsanniangx","hsn",0],["扈太公","dzhpszhzshzhpndpnzd+huqtaiqgong","htg",0],["扈特人","dzhpszhzshzphshhshhsdpn+huqteqrenx","htr",0],["扈特旗","dzhpszhzshzphshhshhsddhzpphhsshhhpn+huqteqqix","htq",0],["扈从","dzhpszhzshzpnpn+huqcongx","hc",0]])
+W("扈",[["扈从","DZHPSZHZSHZPNPN+huqcongx","hc",66],["扈三娘","DZHPSZHZSHZHHHZPHDZHHZPN+huqsanniangx","hsn",65],["扈特旗","DZHPSZHZSHZPHSHHSHHSDDHZPPHHSSHHHPN+huqteqqix","htq",4],["扈太公","DZHPSZHZSHZHPNDPNZD+huqtaiqgong","htg",3],["扈特人","DZHPSZHZSHZPHSHHSHHSDPN+huqteqrenx","htr",2]])

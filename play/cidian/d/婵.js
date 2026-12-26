@@ -1,1 +1,1 @@
-W("婵",[["婵娟","zphdpszhhhszphszhszhh+chanxjuan","cj",0],["婵媛","zphdpszhhhszphpddphhpzn+chanxyuanx","cy",0]])
+W("婵",[["婵娟","ZPHDPSZHHHSZPHSZHSZHH+chanxjuan","cj",15],["婵媛","ZPHDPSZHHHSZPHPDDPHHPZN+chanxyuanx","cy",1]])

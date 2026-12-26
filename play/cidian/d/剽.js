@@ -1,1 +1,1 @@
-W("剽",[["剽取","hszsshhhspnsshsshhhzn+piaoquv","pq",0],["剽悍","hszsshhhspnssddsszhhhhs+piaohanq","ph",0],["剽窃","hszsshhhspnssddzpnhzzp+piaoqieq","pq",0],["剽袭","hszsshhhspnsshpzpddhpzpn+piaoxix","px",0]])
+W("剽",[["剽悍","HSZSSHHHSPNSSDDSSZHHHHS+piaohanq","ph",97],["剽窃","HSZSSHHHSPNSSDDZPNHZZP+piaoqieq","pq",60],["剽取","HSZSSHHHSPNSSHSSHHHZN+piaoquv","pq",3],["剽袭","HSZSSHHHSPNSSHPZPDDHPZPN+piaoxix","px",3]])

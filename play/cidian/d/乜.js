@@ -1,1 +1,1 @@
-W("乜",[["乜斜缠帐","zzpnhhspnddhszzhdhpszhhshhszsphzn+nieqxiexchanxzhangq","nxcz",0],["乜斜","zzpnhhspnddhs+miexiex","mx",0]])
+W("乜",[["乜斜","ZZPNHHSPNDDHS+miexiex","mx",27],["乜斜缠帐","ZZPNHHSPNDDHSZZHDHPSZHHSHHSZSPHZN+nieqxiexchanxzhangq","nxcz",1]])

@@ -1,1 +1,1 @@
-W("荚",[["荚膜多糖","hsshdphpnpzhhhssszhhhpnpzdpzddphspndhpzhhsszh+jiaxmoxduotangx","jmdt",0],["荚果","hsshdphpnszhhhspn+jiaxguov","jg",0],["荚膜","hsshdphpnpzhhhssszhhhpn+jiaxmox","jm",0]])
+W("荚",[["荚果","HSSHDPHPNSZHHHSPN+jiaxguov","jg",44],["荚膜多糖","HSSHDPHPNPZHHHSSSZHHHPNPZDPZDDPHSPNDHPZHHSSZH+jiaxmoxduotangx","jmdt",3],["荚膜","HSSHDPHPNPZHHHSSSZHHHPN+jiaxmox","jm",3]])

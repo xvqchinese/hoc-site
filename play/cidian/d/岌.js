@@ -1,1 +1,1 @@
-W("岌",[["岌岌可危","szspznszspznhszhspzhpzz+jixjixkevwei","jjkw",0],["岌岌","szspznszspzn+jixjix","jj",0]])
+W("岌",[["岌岌可危","SZSPZNSZSPZNHSZHSPZHPZZ+jixjixkevwei","jjkw",69],["岌岌","SZSPZNSZSPZN+jixjix","jj",3]])

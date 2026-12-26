@@ -1,1 +1,1 @@
-W("苡",[["苡仁","hsszdpnpshh+yivrenx","yr",0],["苡米","hsszdpndphspn+yivmiv","ym",0]])
+W("苡",[["苡仁","HSSZDPNPSHH+yivrenx","yr",1],["苡米","HSSZDPNDPHSPN+yivmiv","ym",1]])

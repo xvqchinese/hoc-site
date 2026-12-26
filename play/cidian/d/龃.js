@@ -1,1 +1,1 @@
-W("龃",[["龃龉不合","shshpnzsszhhhshshpnzshszhszhhpsnpnhszh+juvyuvbuqhex","jybh",0],["龃龉","shshpnzsszhhhshshpnzshszhszh+juvyuv","jy",0]])
+W("龃",[["龃龉","SHSHPNZSSZHHHSHSHPNZSHSZHSZH+juvyuv","jy",42],["龃龉不合","SHSHPNZSSZHHHSHSHPNZSHSZHSZHHPSNPNHSZH+juvyuvbuqhex","jybh",3]])

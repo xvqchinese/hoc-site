@@ -1,1 +1,1 @@
-W("揪",[["揪辫子","hshphspndppndhdphhpzzhdhdphhszsh+jiubianqzii","jbz",0],["揪心","hshphspndppndzdd+jiuxin","jx",0],["揪揪","hshphspndppnhshphspndppn+jiujiu","jj",0],["揪痧","hshphspndppndhpdhddhspnp+jiusha","js",0]])
+W("揪",[["揪心","HSHPHSPNDPPNDZDD+jiuxin","jx",69],["揪痧","HSHPHSPNDPPNDHPDHDDHSPNP+jiusha","js",3],["揪辫子","HSHPHSPNDPPNDHDPHHPZZHDHDPHHSZSH+jiubianqzii","jbz",2],["揪揪","HSHPHSPNDPPNHSHPHSPNDPPN+jiujiu","jj",1]])

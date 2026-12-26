@@ -1,1 +1,1 @@
-W("霰",[["霰弹","hdzsddddhsshszhhphpnzhzdpszhhhs+xianqdanq","xd",0]])
+W("霰",[["霰弹","HDZSDDDDHSSHSZHHPHPNZHZDPSZHHHS+xianqdanq","xd",55]])

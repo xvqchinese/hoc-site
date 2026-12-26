@@ -1,1 +1,1 @@
-W("痲",[["痲子","dhpdhhspnhspnzsh+maxzii","mz",0],["痲类","dhpdhhspnhspndphspnhpn+maxleiq","ml",0],["痲脸","dhpdhhspnhspnpzhhpnhddph+maxlianv","ml",0],["痲衣","dhpdhhspnhspndhpzpn+maxyi","my",0]])
+W("痲",[["痲子","DHPDHHSPNHSPNZSH+maxzii","mz",3],["痲类","DHPDHHSPNHSPNDPHSPNHPN+maxleiq","ml",3],["痲脸","DHPDHHSPNHSPNPZHHPNHDDPH+maxlianv","ml",3],["痲衣","DHPDHHSPNHSPNDHPZPN+maxyi","my",3]])

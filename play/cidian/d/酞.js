@@ -1,1 +1,1 @@
-W("酞",[["酞酸酯","hszpzhhhpndhszpzhhzdpnpznhszpzhhpzszhh+taiqsuanzhiv","tsz",0],["酞菁","hszpzhhhpndhsshhshszhh+taiqjing","tj",0]])
+W("酞",[["酞菁","HSZPZHHHPNDHSSHHSHSZHH+taiqjing","tj",9],["酞酸酯","HSZPZHHHPNDHSZPZHHZDPNPZNHSZPZHHPZSZHH+taiqsuanzhiv","tsz",2]])

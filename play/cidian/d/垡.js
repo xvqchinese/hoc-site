@@ -1,1 +1,1 @@
-W("垡",[["垡头","pshzpdhshddhpn+faxtoux","ft",0],["垡子","pshzpdhshzsh+faxzii","fz",0]])
+W("垡",[["垡头","PSHZPDHSHDDHPN+faxtoux","ft",6],["垡子","PSHZPDHSHZSH+faxzii","fz",1]])

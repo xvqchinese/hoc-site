@@ -1,1 +1,1 @@
-W("俾",[["俾夜作昼","pspszhhphsdhpspzdnpsphshhzhpnszhhh+bivyeqzuoqzhouq","byzz",0],["俾昼作夜","pspszhhphszhpnszhhhpsphshhdhpspzdn+bivzhouqzuoqyeq","bzzy",0]])
+W("俾",[["俾夜作昼","PSPSZHHPHSDHPSPZDNPSPHSHHZHPNSZHHH+bivyeqzuoqzhouq","byzz",3],["俾昼作夜","PSPSZHHPHSZHPNSZHHHPSPHSHHDHPSPZDN+bivzhouqzuoqyeq","bzzy",3]])

@@ -1,1 +1,1 @@
-W("也",[["也许","zszdzphhs+yevxuv","yx",6846],["也罢","zszszsshhshzd+yevbaq","yb",0]])
+W("也",[["也许","ZSZDZPHHS+yevxuv","yx",6846],["也罢","ZSZSZSSHHSHZD+yevbaq","yb",708]])

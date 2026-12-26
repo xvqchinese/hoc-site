@@ -1,1 +1,1 @@
-W("疼",[["疼痛","dhpdhpzndddhpdhzdszhhs+tengxtongq","tt",1834],["疼人","dhpdhpznddpn+tengxrenx","tr",0],["疼惜","dhpdhpznddddshsshszhh+tengxxi","tx",0],["疼爱","dhpdhpznddpddpdzhpzn+tengxaiq","ta",0],["疼疼","dhpdhpzndddhpdhpzndd+tengxtengx","tt",0]])
+W("疼",[["疼痛","DHPDHPZNDDDHPDHZDSZHHS+tengxtongq","tt",1834],["疼爱","DHPDHPZNDDPDDPDZHPZN+tengxaiq","ta",163],["疼惜","DHPDHPZNDDDDSHSSHSZHH+tengxxi","tx",23],["疼人","DHPDHPZNDDPN+tengxrenx","tr",3],["疼疼","DHPDHPZNDDDHPDHPZNDD+tengxtengx","tt",3]])

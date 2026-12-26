@@ -1,1 +1,1 @@
-W("劄",[["劄子","phdphdpnhszhsszsh+zhazii","zz",0],["劄记","phdphdpnhszhssdzzhz+zhajiq","zj",0]])
+W("劄",[["劄记","PHDPHDPNHSZHSSDZZHZ+zhajiq","zj",3],["劄子","PHDPHDPNHSZHSSZSH+zhazii","zz",1]])

@@ -1,1 +1,1 @@
-W("砻",[["砻市","hpzpdhpszhdhszs+longxshiq","ls",0],["砻糠","hpzpdhpszhdphspndhpzhhsdhpn+longxkang","lk",0]])
+W("砻",[["砻糠","HPZPDHPSZHDPHSPNDHPZHHSDHPN+longxkang","lk",3],["砻市","HPZPDHPSZHDHSZS+longxshiq","ls",2]])

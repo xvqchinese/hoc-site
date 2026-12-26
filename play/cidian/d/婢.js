@@ -1,1 +1,1 @@
-W("婢",[["婢作夫人","zphpszhhphspsphshhhhpnpn+biqzuoqfurenx","bzfr",0],["婢膝奴颜","zphpszhhphspzhhhspnpnsdhpnzphzndhdphpppphpszpn+biqxinuxyanx","bxny",0],["婢仆","zphpszhhphspssd+biqpu","bp",0],["婢女","zphpszhhphszph+biqnvv","bn",0],["婢子","zphpszhhphszsh+biqzii","bz",0]])
+W("婢",[["婢女","ZPHPSZHHPHSZPH+biqnvv","bn",110],["婢作夫人","ZPHPSZHHPHSPSPHSHHHHPNPN+biqzuoqfurenx","bzfr",3],["婢膝奴颜","ZPHPSZHHPHSPZHHHSPNPNSDHPNZPHZNDHDPHPPPPHPSZPN+biqxinuxyanx","bxny",3],["婢仆","ZPHPSZHHPHSPSSD+biqpu","bp",3],["婢子","ZPHPSZHHPHSZSH+biqzii","bz",3]])

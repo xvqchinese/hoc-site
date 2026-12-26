@@ -1,1 +1,1 @@
-W("怄",[["怄气","ddshpnzphhz+ouqqiq","oq",0]])
+W("怄",[["怄气","DDSHPNZPHHZ+ouqqiq","oq",45]])

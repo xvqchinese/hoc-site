@@ -1,1 +1,1 @@
-W("栀",[["栀子花","hspnpphzzzshhsspspz+zhiziihua","zzh",0],["栀子","hspnpphzzzsh+zhizii","zz",0]])
+W("栀",[["栀子","HSPNPPHZZZSH+zhizii","zz",40],["栀子花","HSPNPPHZZZSHHSSPSPZ+zhiziihua","zzh",14]])

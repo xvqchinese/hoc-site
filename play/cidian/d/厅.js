@@ -1,1 +1,1 @@
-W("厅",[["厅事","hphshszhzhhs+tingshiq","ts",0],["厅堂","hphssdpdzszhhsh+tingtangx","tt",0],["厅子","hphszsh+tingzii","tz",0],["厅局","hphszhpzszh+tingjux","tj",0],["厅房","hphsdzhpdhzp+tingfangx","tf",0],["厅里","hphsszhhshh+tingliv","tl",0]])
+W("厅",[["厅堂","HPHSSDPDZSZHHSH+tingtangx","tt",364],["厅里","HPHSSZHHSHH+tingliv","tl",122],["厅房","HPHSDZHPDHZP+tingfangx","tf",44],["厅局","HPHSZHPZSZH+tingjux","tj",6],["厅事","HPHSHSZHZHHS+tingshiq","ts",3],["厅子","HPHSZSH+tingzii","tz",3]])

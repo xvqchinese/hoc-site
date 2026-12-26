@@ -20,14 +20,13 @@
 <a href="../../cha/index.html" data-t="nav_cha">查一查</a>
 <a href="../../da/index.html" class="keep" data-t="nav_da">打一打</a>
 <a href="../../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
-<a href="../../zidian/index.html" data-t="nav_dic">鼎氏词典</a>
-<a href="../../ji/index.html" data-t="nav_ji">往上走</a>
-<a href="../../tie/index.html" data-t="nav_tie">字帖</a>
+<a href="../../ji/index.html" data-t="nav_ji">变色龙</a>
 <a href="../../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
 <a href="../../me/index.html" class="nav-me" data-t="nav_me">我</a>
 <div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
 </nav></div></header>
 <main id="app">
+<div class="backbar"><a href="../../index.html" onclick="if(window.history.length>1){window.history.back();return false;}">← <span data-l="zh">返回</span><span data-l="en">Back</span><span data-l="jp">戻る</span></a></div>
 <div class="wrap">
 <div class="crumb"><a href="../../index.html" data-t="nav_home">首页</a><span>/</span><b>钏</b></div>
 <div class="zhead">
@@ -63,14 +62,14 @@
 <div class="zblock"><h3 data-t="zi_samepy">同一个音</h3><div class="tags"><a class="tag" href="../串/index.html">串</a></div>
 <div class="hint-line"><span data-t="zi_py">鼎氏拼音</span> <b>chuanq</b> —— <span data-t="zi_samepy_d">读音相同的字。</span></div></div>
 
-<div class="zblock"><h3>练这个字</h3>
-<div class="tags"><a class="chip" href="../../tie/index.html?z=钏">做成字帖 · 打印出来练</a></div>
-<div class="hint-line">田字格 / 米字格，一按就出 A4 纸。</div></div>
+<div class="zblock"><h3>练这个字 · 分享这个字</h3>
+<div class="tags"><a class="chip" href="../../tie/index.html?z=钏">做成字帖 · 打印出来练</a><button class="chip" type="button" data-share="1" data-z="钏" data-py="chuanq" data-code="PHHHZPSS" data-def="" data-word="" onclick="hocShareZi(this)">生成字卡 · 发出去</button></div>
+<div class="hint-line">田字格 / 米字格，一按就出 A4 纸；字卡带拼音、笔母码、释义，长按就能存图。</div></div>
 
 <div class="zblock"><h3 data-t="zi_star">我的星星</h3>
 <div class="stars" id="mystars" data-z="钏">☆☆☆☆☆</div>
 <div class="hint-line" data-t="zi_star_d">在「打一打」里认对这个字，就会亮一颗星。</div></div>
-</div><script>window.HZKAI={"w":226.0,"h":226.0,"sk":["1","2","6","8","7","3","5","4"],"d":["M19.0 120.5Q3.0 133.0 1.5 130.5Q0.0 128.0 13.0 114.5Q26.0 101.0 41.5 77.0Q57.0 53.0 67.0 31.0Q77.0 9.0 74.5 6.5Q72.0 4.0 74.0 2.0Q76.0 0.0 84.0 4.0Q92.0 8.0 93.5 11.5Q95.0 15.0 81.5 38.0Q68.0 61.0 51.5 84.5Q35.0 108.0 19.0 120.5Z","M66.0 59.0L66.0 49.0Q85.0 49.0 97.0 44.5Q109.0 40.0 114.0 41.5Q119.0 43.0 119.0 46.5Q119.0 50.0 106.0 54.5Q93.0 59.0 66.0 59.0Z","M103.0 209.5Q101.0 208.0 112.5 192.0Q124.0 176.0 130.5 152.0Q137.0 128.0 138.0 100.0Q139.0 72.0 138.0 60.0Q137.0 48.0 134.5 47.0Q132.0 46.0 132.5 42.5Q133.0 39.0 141.5 41.5Q150.0 44.0 151.5 46.0Q153.0 48.0 153.0 56.0Q153.0 64.0 152.0 88.0Q151.0 112.0 147.5 134.0Q144.0 156.0 135.5 173.5Q127.0 191.0 116.0 201.0Q105.0 211.0 103.0 209.5Z","M205.5 11.0Q202.0 7.0 205.0 6.0Q208.0 5.0 212.5 7.0Q217.0 9.0 221.5 12.5Q226.0 16.0 226.0 18.5Q226.0 21.0 224.5 29.0Q223.0 37.0 223.0 122.5Q223.0 208.0 220.5 217.0Q218.0 226.0 216.0 225.5Q214.0 225.0 210.5 214.5Q207.0 204.0 207.0 200.5Q207.0 197.0 209.0 172.5Q211.0 148.0 211.0 113.5Q211.0 79.0 210.0 47.0Q209.0 15.0 205.5 11.0Z","M173.0 62.5Q171.0 60.0 171.5 58.0Q172.0 56.0 175.0 56.0Q178.0 56.0 184.0 60.0Q190.0 64.0 188.5 73.5Q187.0 83.0 187.0 113.0Q187.0 143.0 186.5 157.5Q186.0 172.0 183.5 172.5Q181.0 173.0 176.5 164.0Q172.0 155.0 172.0 153.0Q172.0 151.0 173.5 142.0Q175.0 133.0 175.0 99.0Q175.0 65.0 173.0 62.5Z","M39.0 99.0L39.0 89.0Q55.0 88.0 72.5 83.0Q90.0 78.0 96.5 78.0Q103.0 78.0 107.0 79.5Q111.0 81.0 111.0 84.0Q111.0 87.0 84.5 93.0Q58.0 99.0 39.0 99.0Z","M66.0 93.0Q82.0 101.0 82.0 104.5Q82.0 108.0 79.0 138.0Q76.0 168.0 78.5 170.0Q81.0 172.0 97.5 162.0Q114.0 152.0 115.0 155.0Q116.0 158.0 97.0 173.0Q78.0 188.0 74.5 193.0Q71.0 198.0 68.5 198.0Q66.0 198.0 61.0 193.0Q56.0 188.0 56.0 185.0Q56.0 182.0 60.0 178.0Q64.0 174.0 66.0 148.5Q68.0 123.0 67.0 112.0Q66.0 101.0 66.0 93.0Z","M26.0 133.0Q101.0 114.0 107.5 116.0Q114.0 118.0 114.0 121.0Q114.0 124.0 82.5 131.5Q51.0 139.0 41.0 139.5Q31.0 140.0 26.0 133.0Z"]};</script>
+</div><script>window.HZKAI={"w":226.0,"h":226.0,"sk":["1","2","6","8","7","3","5","4"],"d":["M19.0 120.5Q3.0 133.0 1.5 130.5Q0.0 128.0 13.0 114.5Q26.0 101.0 41.5 77.0Q57.0 53.0 67.0 31.0Q77.0 9.0 74.5 6.5Q72.0 4.0 74.0 2.0Q76.0 0.0 84.0 4.0Q92.0 8.0 93.5 11.5Q95.0 15.0 81.5 38.0Q68.0 61.0 51.5 84.5Q35.0 108.0 19.0 120.5Z","M66.0 59.0L66.0 49.0Q85.0 49.0 97.0 44.5Q109.0 40.0 114.0 41.5Q119.0 43.0 119.0 46.5Q119.0 50.0 106.0 54.5Q93.0 59.0 66.0 59.0Z","M103.0 209.5Q101.0 208.0 112.5 192.0Q124.0 176.0 130.5 152.0Q137.0 128.0 138.0 100.0Q139.0 72.0 138.0 60.0Q137.0 48.0 134.5 47.0Q132.0 46.0 132.5 42.5Q133.0 39.0 141.5 41.5Q150.0 44.0 151.5 46.0Q153.0 48.0 153.0 56.0Q153.0 64.0 152.0 88.0Q151.0 112.0 147.5 134.0Q144.0 156.0 135.5 173.5Q127.0 191.0 116.0 201.0Q105.0 211.0 103.0 209.5Z","M205.5 11.0Q202.0 7.0 205.0 6.0Q208.0 5.0 212.5 7.0Q217.0 9.0 221.5 12.5Q226.0 16.0 226.0 18.5Q226.0 21.0 224.5 29.0Q223.0 37.0 223.0 122.5Q223.0 208.0 220.5 217.0Q218.0 226.0 216.0 225.5Q214.0 225.0 210.5 214.5Q207.0 204.0 207.0 200.5Q207.0 197.0 209.0 172.5Q211.0 148.0 211.0 113.5Q211.0 79.0 210.0 47.0Q209.0 15.0 205.5 11.0Z","M173.0 62.5Q171.0 60.0 171.5 58.0Q172.0 56.0 175.0 56.0Q178.0 56.0 184.0 60.0Q190.0 64.0 188.5 73.5Q187.0 83.0 187.0 113.0Q187.0 143.0 186.5 157.5Q186.0 172.0 183.5 172.5Q181.0 173.0 176.5 164.0Q172.0 155.0 172.0 153.0Q172.0 151.0 173.5 142.0Q175.0 133.0 175.0 99.0Q175.0 65.0 173.0 62.5Z","M39.0 99.0L39.0 89.0Q55.0 88.0 72.5 83.0Q90.0 78.0 96.5 78.0Q103.0 78.0 107.0 79.5Q111.0 81.0 111.0 84.0Q111.0 87.0 84.5 93.0Q58.0 99.0 39.0 99.0Z","M66.0 93.0Q82.0 101.0 82.0 104.5Q82.0 108.0 79.0 138.0Q76.0 168.0 78.5 170.0Q81.0 172.0 97.5 162.0Q114.0 152.0 115.0 155.0Q116.0 158.0 97.0 173.0Q78.0 188.0 74.5 193.0Q71.0 198.0 68.5 198.0Q66.0 198.0 61.0 193.0Q56.0 188.0 56.0 185.0Q56.0 182.0 60.0 178.0Q64.0 174.0 66.0 148.5Q68.0 123.0 67.0 112.0Q66.0 101.0 66.0 93.0Z","M26.0 133.0Q101.0 114.0 107.5 116.0Q114.0 118.0 114.0 121.0Q114.0 124.0 82.5 131.5Q51.0 139.0 41.0 139.5Q31.0 140.0 26.0 133.0Z"]};</script><script src="../../assets/share.js?v=20261220d"></script>
 <div class="lockbar"><b>这一步往上是买的</b><span>笔顺一笔一笔放、释义、常用词、星星进度，都在墙这边。¥128 一次买断，九条轨道第 2 步往上全打开。</span><a class="btn solid" href="../../vip/index.html">去开通</a></div>
 </div>
 </main>
@@ -80,14 +79,14 @@
 <div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
 <div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
 <a href="../../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../../cha/index.html" data-t="f_l1">查一查</a><br><a href="../../da/index.html" data-t="f_l4">打一打</a><br>
-<a href="../../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../../tie/index.html">字帖</a></div></div>
+<a href="../../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../../tie/index.html">字帖</a><br><a href="../../zidian/index.html" data-t="f_l6">鼎氏词典</a><br><a href="../../xue/index.html" data-t="f_l7">识字卡</a></div></div>
 <div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
-<a href="../../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../../ji/index.html" data-t="f_l5">往上走</a><br>
+<a href="../../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../../ji/index.html" data-t="f_l5">变色龙</a><br>
 Hand of Chinese</div></div>
 </div>
 <div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
 </div></footer><div class="toast" id="toast"></div>
 <script src="../../assets/saylist.js"></script>
-<script src="../../assets/app.js?v=20261219i"></script>
+<script src="../../assets/app.js?v=20261224c"></script>
 </body>
 </html>

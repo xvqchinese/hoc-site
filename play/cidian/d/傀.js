@@ -1,1 +1,1 @@
-W("傀",[["傀儡戏","pspszhhpzzdpsszhshszhshszhshznhzpd+kuivleivxiq","klx",0],["傀儡","pspszhhpzzdpsszhshszhshszhsh+kuivleiv","kl",0]])
+W("傀",[["傀儡","PSPSZHHPZZDPSSZHSHSZHSHSZHSH+kuivleiv","kl",551],["傀儡戏","PSPSZHHPZZDPSSZHSHSZHSHSZHSHZNHZPD+kuivleivxiq","klx",13]])

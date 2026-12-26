@@ -1,1 +1,1 @@
-W("徘",[["徘徊歧路","ppsshhhshhhppsszszhhshshhsznszhshshpznszh+paixhuaixqixluq","phql",0],["徘徊","ppsshhhshhhppsszszhh+paixhuaix","ph",0]])
+W("徘",[["徘徊","PPSSHHHSHHHPPSSZSZHH+paixhuaix","ph",597],["徘徊歧路","PPSSHHHSHHHPPSSZSZHHSHSHHSZNSZHSHSHPZNSZH+paixhuaixqixluq","phql",3]])

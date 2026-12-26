@@ -1,1 +1,1 @@
-W("歆",[["歆慕","dhdphszhhpzpnhssszhhhpnsddd+xinmuq","xm",0],["歆羡","dhdphszhhpzpndphhshdhpzpn+xinxianq","xx",0]])
+W("歆",[["歆羡","DHDPHSZHHPZPNDPHHSHDHPZPN+xinxianq","xx",3],["歆慕","DHDPHSZHHPZPNHSSSZHHHPNSDDD+xinmuq","xm",1]])

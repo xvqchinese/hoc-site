@@ -1,1 +1,1 @@
-W("桢",[["桢干","hspnshszpnhhs+zhenganq","zg",0]])
+W("桢",[["桢干","HSPNSHSZPNHHS+zhenganq","zg",1]])

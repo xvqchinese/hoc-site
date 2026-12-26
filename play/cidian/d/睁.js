@@ -1,1 +1,1 @@
-W("睁",[["睁眼瞎子","szhhhpzzhhsszhhhzhhzpnszhhhddzhhhsszhzsh+zhengyanvxiazii","zyxz",0],["睁开","szhhhpzzhhshhps+zhengkai","zk",0],["睁目","szhhhpzzhhsszhhh+zhengmuq","zm",0],["睁起","szhhhpzzhhshshshpnzhz+zhengqiv","zq",0]])
+W("睁",[["睁开","SZHHHPZZHHSHHPS+zhengkai","zk",3],["睁目","SZHHHPZZHHSSZHHH+zhengmuq","zm",3],["睁起","SZHHHPZZHHSHSHSHPNZHZ+zhengqiv","zq",3],["睁眼瞎子","SZHHHPZZHHSSZHHHZHHZPNSZHHHDDZHHHSSZHZSH+zhengyanvxiazii","zyxz",2]])

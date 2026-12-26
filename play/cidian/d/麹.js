@@ -1,1 +1,1 @@
-W("麹",[["麹义","hhshpzdpzdphspndpn+quyiq","qy",0]])
+W("麹",[["麹义","HHSHPZDPZDPHSPNDPN+quyiq","qy",3]])

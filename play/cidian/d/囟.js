@@ -1,1 +1,1 @@
-W("囟",[["囟门","pszpnhdsz+xinqmenx","xm",0]])
+W("囟",[["囟门","PSZPNHDSZ+xinqmenx","xm",9]])

@@ -1,1 +1,1 @@
-W("氩",[["氩弧焊","phhzhssdphzhzppzdndppnszhhhhs+yaqhuxhanq","yhh",0]])
+W("氩",[["氩弧焊","PHHZHSSDPHZHZPPZDNDPPNSZHHHHS+yaqhuxhanq","yhh",3]])

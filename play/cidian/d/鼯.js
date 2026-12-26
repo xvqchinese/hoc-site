@@ -1,1 +1,1 @@
-W("鼯",[["鼯鼠","pshzhhzddzddzhszhszhpshzhhzddzddz+wuxshuv","ws",0]])
+W("鼯",[["鼯鼠","PSHZHHZDDZDDZHSZHSZHPSHZHHZDDZDDZ+wuxshuv","ws",15]])

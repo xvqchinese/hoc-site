@@ -1,1 +1,1 @@
-W("酊",[["酊剂","hszpzhhhsdhpnpsss+dingjiq","dj",0]])
+W("酊",[["酊剂","HSZPZHHHSDHPNPSSS+dingjiq","dj",5]])

@@ -1,1 +1,1 @@
-W("鲣",[["鲣鱼","pzszhshhssznhshpzszhshh+jianyux","jy",0],["鲣鸟","pzszhshhssznhshpzdzh+jianniaov","jn",0]])
+W("鲣",[["鲣鸟","PZSZHSHHSSZNHSHPZDZH+jianniaov","jn",19],["鲣鱼","PZSZHSHHSSZNHSHPZSZHSHH+jianyux","jy",3]])

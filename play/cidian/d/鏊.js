@@ -1,1 +1,1 @@
-W("鏊",[["鏊子","hhshzpphpnpnhhsdphzsh+aoqzii","az",0]])
+W("鏊",[["鏊子","HHSHZPPHPNPNHHSDPHZSH+aoqzii","az",24]])

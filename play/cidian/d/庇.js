@@ -1,1 +1,1 @@
-W("庇",[["庇护所","dhphzpzhshdzhpppzhpphs+biqhuqsuov","bhs",0],["庇护权","dhphzpzhshdzhphspnzn+biqhuqquanx","bhq",0],["庇佑","dhphzpzpshpszh+biqyouq","by",0],["庇护","dhphzpzhshdzhp+biqhuq","bh",0],["庇荫","dhphzpzhsszspzhh+biqyinq","by",0]])
+W("庇",[["庇护","DHPHZPZHSHDZHP+biqhuq","bh",376],["庇佑","DHPHZPZPSHPSZH+biqyouq","by",26],["庇荫","DHPHZPZHSSZSPZHH+biqyinq","by",23],["庇护所","DHPHZPZHSHDZHPPPZHPPHS+biqhuqsuov","bhs",9],["庇护权","DHPHZPZHSHDZHPHSPNZN+biqhuqquanx","bhq",5]])

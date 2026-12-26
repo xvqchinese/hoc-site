@@ -1,1 +1,1 @@
-W("堰",[["堰塞湖","hshhszhhzphzddzhhsshpnhshddhhsszhpzhh+yanqseqhux","ysh",0],["堰体","hshhszhhzphzpshspnh+yanqtiv","yt",0],["堰口","hshhszhhzphzszh+yanqkouv","yk",0],["堰围","hshhszhhzphzszhhzsh+yanqweix","yw",0]])
+W("堰",[["堰口","HSHHSZHHZPHZSZH+yanqkouv","yk",264],["堰塞湖","HSHHSZHHZPHZDDZHHSSHPNHSHDDHHSSZHPZHH+yanqseqhux","ysh",32],["堰体","HSHHSZHHZPHZPSHSPNH+yanqtiv","yt",3],["堰围","HSHHSZHHZPHZSZHHZSH+yanqweix","yw",3]])

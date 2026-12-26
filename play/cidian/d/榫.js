@@ -1,1 +1,1 @@
-W("榫",[["榫槽机","hspnpsdhhhshhshspnhszhsshszhhhspnpz+sunvcaoxji","scj",0],["榫卯","hspnpsdhhhshhspzpzs+sunvmaov","sm",0],["榫头","hspnpsdhhhshhsddhpn+sunvtouu","st",0],["榫子","hspnpsdhhhshhszsh+sunvzii","sz",0],["榫眼","hspnpsdhhhshhsszhhhzhhzpn+sunvyanv","sy",0]])
+W("榫",[["榫卯","HSPNPSDHHHSHHSPZPZS+sunvmaov","sm",13],["榫头","HSPNPSDHHHSHHSDDHPN+sunvtouu","st",11],["榫子","HSPNPSDHHHSHHSZSH+sunvzii","sz",3],["榫眼","HSPNPSDHHHSHHSSZHHHZHHZPN+sunvyanv","sy",3],["榫槽机","HSPNPSDHHHSHHSHSPNHSZHSSHSZHHHSPNPZ+sunvcaoxji","scj",2]])

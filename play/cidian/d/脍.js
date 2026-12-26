@@ -1,1 +1,1 @@
-W("脍",[["脍炙人口","pzhhpnhhzdpzdddppnpnszh+kuaiqzhiqrenxkouv","kzrk",0],["脍炙","pzhhpnhhzdpzdddppn+kuaiqzhiq","kz",0],["脍饭","pzhhpnhhzdpzzppzn+kuaiqfanq","kf",0]])
+W("脍",[["脍炙人口","PZHHPNHHZDPZDDDPPNPNSZH+kuaiqzhiqrenxkouv","kzrk",89],["脍炙","PZHHPNHHZDPZDDDPPN+kuaiqzhiq","kz",3],["脍饭","PZHHPNHHZDPZZPPZN+kuaiqfanq","kf",3]])

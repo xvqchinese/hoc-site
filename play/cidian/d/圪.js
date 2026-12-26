@@ -1,1 +1,1 @@
-W("圪",[["圪囊","hshphzhszhsdzszhszhhhsshpzpn+genangx","gn",0],["圪垯","hshphzhshhpndzn+gedaa","gd",0],["圪塔","hshphzhshhsspnhszh+getav","gt",0],["圪节","hshphzhsszs+gejiex","gj",0],["圪蹴","hshphzszhshshdhszhspnhpzd+gecuq","gc",0],["圪针","hshphzphhhzhs+gezhen","gz",0]])
+W("圪",[["圪节","HSHPHZHSSZS+gejiex","gj",336],["圪塔","HSHPHZHSHHSSPNHSZH+getav","gt",36],["圪囊","HSHPHZHSZHSDZSZHSZHHHSSHPZPN+genangx","gn",1],["圪垯","HSHPHZHSHHPNDZN+gedaa","gd",1],["圪蹴","HSHPHZSZHSHSHDHSZHSPNHPZD+gecuq","gc",1],["圪针","HSHPHZPHHHZHS+gezhen","gz",1]])

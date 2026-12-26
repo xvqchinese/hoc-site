@@ -1,1 +1,1 @@
-W("胫",[["胫大于股","pzhhzdhshhpnhhspzhhpzzn+jingqdaqyuxguv","jdyg",0],["胫骨","pzhhzdhshszzdzszhh+jingqguv","jg",0]])
+W("胫",[["胫骨","PZHHZDHSHSZZDZSZHH+jingqguv","jg",45],["胫大于股","PZHHZDHSHHPNHHSPZHHPZZN+jingqdaqyuxguv","jdyg",3]])

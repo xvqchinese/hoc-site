@@ -1,1 +1,1 @@
-W("赡",[["赡养人","szpnpzhppndhhhszhdphhhpnpspn+shanqyangvrenx","syr",0],["赡养","szpnpzhppndhhhszhdphhhpnps+shanqyangv","sy",0],["赡望","szpnpzhppndhhhszhdhzpzhhhhsh+shanqwangq","sw",0]])
+W("赡",[["赡养","SZPNPZHPPNDHHHSZHDPHHHPNPS+shanqyangv","sy",89],["赡养人","SZPNPZHPPNDHHHSZHDPHHHPNPSPN+shanqyangvrenx","syr",3],["赡望","SZPNPZHPPNDHHHSZHDHZPZHHHHSH+shanqwangq","sw",3]])

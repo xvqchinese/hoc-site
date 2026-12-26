@@ -1,1 +1,1 @@
-W("滇",[["滇剧","ddhhsszhhhhpnzhphsszhss+dianjuq","dj",0],["滇红","ddhhsszhhhhpnzzhhsh+dianhongx","dh",0]])
+W("滇",[["滇红","DDHHSSZHHHHPNZZHHSH+dianhongx","dh",30],["滇剧","DDHHSSZHHHHPNZHPHSSZHSS+dianjuq","dj",10]])

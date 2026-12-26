@@ -1,1 +1,1 @@
-W("柄",[["柄子","hspnhszpnzsh+bingvzii","bz",0],["柄政","hspnhszpnhshshphpn+bingvzhengq","bz",0],["柄竹","hspnhszpnphsphs+bingvzhux","bz",0]])
+W("柄",[["柄政","HSPNHSZPNHSHSHPHPN+bingvzhengq","bz",3],["柄竹","HSPNHSZPNPHSPHS+bingvzhux","bz",3],["柄子","HSPNHSZPNZSH+bingvzii","bz",1]])

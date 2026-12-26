@@ -1,1 +1,1 @@
-W("暄",[["暄腾","szhhddzhszhhhpzhhdphhpnzzh+xuantengx","xt",0]])
+W("暄",[["暄腾","SZHHDDZHSZHHHPZHHDPHHPNZZH+xuantengx","xt",1]])

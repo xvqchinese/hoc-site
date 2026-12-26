@@ -1,1 +1,1 @@
-W("缚",[["缚鸡之力","zzhhszhhsdhsdznpzdzhdznzp+fuqjizhiliq","fjzl",0],["缚起来","zzhhszhhsdhsdhshshpnzhzhdphspn+fuqqivlaix","fql",0],["缚住","zzhhszhhsdhsdpsdhhsh+fuqzhuq","fz",0],["缚成","zzhhszhhsdhsdhpzzpd+fuqchengx","fc",0],["缚紧","zzhhszhhsdhsdssznzzdspn+fuqjinv","fj",0]])
+W("缚",[["缚鸡之力","ZZHHSZHHSDHSDZNPZDZHDZNZP+fuqjizhiliq","fjzl",47],["缚起来","ZZHHSZHHSDHSDHSHSHPNZHZHDPHSPN+fuqqivlaix","fql",3],["缚住","ZZHHSZHHSDHSDPSDHHSH+fuqzhuq","fz",3],["缚成","ZZHHSZHHSDHSDHPZZPD+fuqchengx","fc",3],["缚紧","ZZHHSZHHSDHSDSSZNZZDSPN+fuqjinv","fj",3]])

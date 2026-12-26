@@ -1,1 +1,1 @@
-W("瘐",[["瘐死","dhpdhpshzhhpnhpzdpz+yuvsiv","ys",0],["瘐毙","dhpdhpshzhhpnhzpzhpzdpz+yuvbiq","yb",0]])
+W("瘐",[["瘐死","DHPDHPSHZHHPNHPZDPZ+yuvsiv","ys",1],["瘐毙","DHPDHPSHZHHPNHZPZHPZDPZ+yuvbiq","yb",1]])

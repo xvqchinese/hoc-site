@@ -1,1 +1,1 @@
-W("螃",[["螃蟹壳","szhshddhdpdzdhzppzpzhhszpphhsszhshdhshdzpz+pangxxieqkex","pxk",0],["螃蟹肉","szhshddhdpdzdhzppzpzhhszpphhsszhshdszpnpn+pangxxieqrouq","pxr",0],["螃蟹","szhshddhdpdzdhzppzpzhhszpphhsszhshd+pangxxieq","px",0]])
+W("螃",[["螃蟹","SZHSHDDHDPDZDHZPPZPZHHSZPPHHSSZHSHD+pangxxieq","px",185],["螃蟹壳","SZHSHDDHDPDZDHZPPZPZHHSZPPHHSSZHSHDHSHDZPZ+pangxxieqkex","pxk",3],["螃蟹肉","SZHSHDDHDPDZDHZPPZPZHHSZPPHHSSZHSHDSZPNPN+pangxxieqrouq","pxr",3]])

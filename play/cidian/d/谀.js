@@ -1,1 +1,1 @@
-W("谀",[["谀词","dzpshzhhpndzzhszh+yuxcix","yc",0],["谀辞","dzpshzhhpnphsszhdhdphhs+yuxcix","yc",0]])
+W("谀",[["谀词","DZPSHZHHPNDZZHSZH+yuxcix","yc",3],["谀辞","DZPSHZHHPNPHSSZHDHDPHHS+yuxcix","yc",3]])

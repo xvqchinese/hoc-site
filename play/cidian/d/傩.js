@@ -1,1 +1,1 @@
-W("傩",[["傩神","psznpsdhhhshdzsdszhhs+nuoxshenx","ns",0]])
+W("傩",[["傩神","PSZNPSDHHHSHDZSDSZHHS+nuoxshenx","ns",3]])

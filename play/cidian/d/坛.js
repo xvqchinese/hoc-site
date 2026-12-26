@@ -1,1 +1,1 @@
-W("坛",[["坛坛罐罐","hshhhzdhshhhzdphhszshssszhszhpsdhhhshphhszshssszhszhpsdhhhsh+tanxtanxguanqguanq","ttgg",0],["坛子","hshhhzdzsh+tanxzii","tz",0]])
+W("坛",[["坛子","HSHHHZDZSH+tanxzii","tz",117],["坛坛罐罐","HSHHHZDHSHHHZDPHHSZSHSSSZHSZHPSDHHHSHPHHSZSHSSSZHSZHPSDHHHSH+tanxtanxguanqguanq","ttgg",14]])

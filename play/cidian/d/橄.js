@@ -1,1 +1,1 @@
-W("橄",[["橄榄枝","hspnzhsshhhphpnhspnssphdszpzhspnhszn+ganvlanvzhi","glz",0],["橄榄石","hspnzhsshhhphpnhspnssphdszpzhpszh+ganvlanvshix","gls",0],["橄榄绿","hspnzhsshhhphpnhspnssphdszpzzzhzhhsdhpn+ganvlanvlvq","gll",0],["橄榄","hspnzhsshhhphpnhspnssphdszpz+ganvlanv","gl",0]])
+W("橄",[["橄榄","HSPNZHSSHHHPHPNHSPNSSPHDSZPZ+ganvlanv","gl",180],["橄榄石","HSPNZHSSHHHPHPNHSPNSSPHDSZPZHPSZH+ganvlanvshix","gls",59],["橄榄枝","HSPNZHSSHHHPHPNHSPNSSPHDSZPZHSPNHSZN+ganvlanvzhi","glz",37],["橄榄绿","HSPNZHSSHHHPHPNHSPNSSPHDSZPZZZHZHHSDHPN+ganvlanvlvq","gll",19]])

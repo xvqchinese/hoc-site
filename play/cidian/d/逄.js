@@ -1,1 +1,1 @@
-W("逄",[["逄先知","pznhzsdznphshpzphhpnszh+pangxxianzhi","pxz",0]])
+W("逄",[["逄先知","PZNHZSDZNPHSHPZPHHPNSZH+pangxxianzhi","pxz",3]])

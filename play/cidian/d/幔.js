@@ -1,1 +1,1 @@
-W("幔",[["幔子","szsszhhszsshznzsh+manqzii","mz",0],["幔帐","szsszhhszsshznszsphzn+manqzhangq","mz",0],["幔账","szsszhhszsshznszpnphzn+manqzhangq","mz",0]])
+W("幔",[["幔帐","SZSSZHHSZSSHZNSZSPHZN+manqzhangq","mz",5],["幔子","SZSSZHHSZSSHZNZSH+manqzii","mz",3],["幔账","SZSSZHHSZSSHZNSZPNPHZN+manqzhangq","mz",1]])

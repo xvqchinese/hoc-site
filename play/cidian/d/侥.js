@@ -1,1 +1,1 @@
-W("侥",[["侥幸","pshzphpzhshdphhs+jiaovxingq","jx",0]])
+W("侥",[["侥幸","PSHZPHPZHSHDPHHS+jiaovxingq","jx",657]])

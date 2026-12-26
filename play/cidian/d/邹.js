@@ -1,1 +1,1 @@
-W("邹",[["邹衍谈天","pzzhhzsppsddhhhsdzdppndppnhhpn+zouyanvtanxtian","zytt",0],["邹缨齐紫","pzzhhzszzhszpnszpnzphdhpnpsshshpzzzdspn+zouyingqixziv","zyqz",0]])
+W("邹",[["邹衍谈天","PZZHHZSPPSDDHHHSDZDPPNDPPNHHPN+zouyanvtanxtian","zytt",3],["邹缨齐紫","PZZHHZSZZHSZPNSZPNZPHDHPNPSSHSHPZZZDSPN+zouyingqixziv","zyqz",3]])

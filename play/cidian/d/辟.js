@@ -1,1 +1,1 @@
-W("辟",[["辟易","zhpszhdhdphhsszhhpzpp+piqyiq","py",0],["辟谣","zhpszhdhdphhsdzpddpphhszs+piqyaox","py",0],["辟谷","zhpszhdhdphhspnpnszh+biqguv","bg",0],["辟邪","zhpszhdhdphhshzspzs+biqxiex","bx",0]])
+W("辟",[["辟邪","ZHPSZHDHDPHHSHZSPZS+biqxiex","bx",371],["辟谣","ZHPSZHDHDPHHSDZPDDPPHHSZS+piqyaox","py",75],["辟谷","ZHPSZHDHDPHHSPNPNSZH+biqguv","bg",21],["辟易","ZHPSZHDHDPHHSSZHHPZPP+piqyiq","py",1]])

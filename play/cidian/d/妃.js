@@ -1,1 +1,1 @@
-W("妃",[["妃嫔","zphzhzzphddzpshshpn+feipinx","fp",0],["妃子","zphzhzzsh+feiziv","fz",0],["妃色","zphzhzpzzshz+feiseq","fs",0]])
+W("妃",[["妃嫔","ZPHZHZZPHDDZPSHSHPN+feipinx","fp",191],["妃子","ZPHZHZZSH+feiziv","fz",170],["妃色","ZPHZHZPZZSHZ+feiseq","fs",3]])

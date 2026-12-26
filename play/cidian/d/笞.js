@@ -1,1 +1,1 @@
-W("笞",[["笞杖","phdphdzdszhhspnhpn+chizhangq","cz",0],["笞辱","phdphdzdszhhphhzpnhsd+chiruv","cr",0]])
+W("笞",[["笞杖","PHDPHDZDSZHHSPNHPN+chizhangq","cz",3],["笞辱","PHDPHDZDSZHHPHHZPNHSD+chiruv","cr",3]])

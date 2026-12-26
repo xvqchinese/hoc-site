@@ -1,1 +1,1 @@
-W("卬",[["卬首信眉","pzzsdphpszhhhpsdhhhszhzshpszhhh+angxshouvshenmeix","assm",0],["卬头阔步","pzzsddhpndszddhphsszhshshspp+angxtouxkuoqbuq","atkb",0]])
+W("卬",[["卬首信眉","PZZSDPHPSZHHHPSDHHHSZHZSHPSZHHH+angxshouvshenmeix","assm",3],["卬头阔步","PZZSDDHPNDSZDDHPHSSZHSHSHSPP+angxtouxkuoqbuq","atkb",3]])

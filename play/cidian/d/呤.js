@@ -1,1 +1,1 @@
-W("呤",[["呤呤","szhpndzdszhpndzd+lingqlingq","ll",0]])
+W("呤",[["呤呤","SZHPNDZDSZHPNDZD+lingqlingq","ll",3]])

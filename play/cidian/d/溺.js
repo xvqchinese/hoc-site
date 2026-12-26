@@ -1,1 +1,1 @@
-W("溺",[["溺心灭质","ddhzhzdhzhzdhdzddhdppnpphsszpn+niqxinmieqzhiq","nxmz",0],["溺婴","ddhzhzdhzhzdhszpnszpnzph+niqying","ny",0],["溺水","ddhzhzdhzhzdhszpn+niqshuiv","ns",0],["溺爱","ddhzhzdhzhzdhpddpdzhpzn+niqaiq","na",0]])
+W("溺",[["溺爱","DDHZHZDHZHZDHPDDPDZHPZN+niqaiq","na",81],["溺水","DDHZHZDHZHZDHSZPN+niqshuiv","ns",66],["溺婴","DDHZHZDHZHZDHSZPNSZPNZPH+niqying","ny",4],["溺心灭质","DDHZHZDHZHZDHDZDDHDPPNPPHSSZPN+niqxinmieqzhiq","nxmz",3]])

@@ -1,1 +1,1 @@
-W("拇",[["拇指腕掌","hshzzdhdhshpzszhhpzhhddzpzdzzsdpdzszhphhs+muvzhivwanqzhangv","mzwz",0],["拇印","hshzzdhdpzhzs+muvyinq","my",0],["拇战","hshzzdhdshszhhzpd+muvzhanq","mz",0],["拇指","hshzzdhdhshpzszhh+muvzhiv","mz",0],["拇趾","hshzzdhdszhshshshsh+muvzhiv","mz",0]])
+W("拇",[["拇指","HSHZZDHDHSHPZSZHH+muvzhiv","mz",439],["拇趾","HSHZZDHDSZHSHSHSHSH+muvzhiv","mz",6],["拇指腕掌","HSHZZDHDHSHPZSZHHPZHHDDZPZDZZSDPDZSZHPHHS+muvzhivwanqzhangv","mzwz",3],["拇印","HSHZZDHDPZHZS+muvyinq","my",3],["拇战","HSHZZDHDSHSZHHZPD+muvzhanq","mz",3]])

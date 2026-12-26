@@ -1,1 +1,1 @@
-W("蟋",[["蟋蟀草","szhshdpdphspndzddszhshddhzzddhpnhshssszhhhs+xishuaiqcaov","xsc",0],["蟋蟀","szhshdpdphspndzddszhshddhzzddhpnhs+xishuaiq","xs",0]])
+W("蟋",[["蟋蟀","SZHSHDPDPHSPNDZDDSZHSHDDHZZDDHPNHS+xishuaiq","xs",225],["蟋蟀草","SZHSHDPDPHSPNDZDDSZHSHDDHZZDDHPNHSHSSSZHHHS+xishuaiqcaov","xsc",3]])

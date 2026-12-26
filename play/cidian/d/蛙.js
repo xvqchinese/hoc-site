@@ -1,1 +1,1 @@
-W("蛙",[["蛙蟆胜负","szhshdhshhshszhshdhssszhhhpnpzhhphhshpzszpn+wamaxshengqfuq","wmsf",0],["蛙鸣蝉噪","szhshdhshhshszhpzdzhszhshddpszhhhsszhszhszhszhhspn+wamingxchanxzaoq","wmcz",0],["蛙泳","szhshdhshhshddhdzzpn+wayongv","wy",0]])
+W("蛙",[["蛙泳","SZHSHDHSHHSHDDHDZZPN+wayongv","wy",49],["蛙蟆胜负","SZHSHDHSHHSHSZHSHDHSSSZHHHPNPZHHPHHSHPZSZPN+wamaxshengqfuq","wmsf",3],["蛙鸣蝉噪","SZHSHDHSHHSHSZHPZDZHSZHSHDDPSZHHHSSZHSZHSZHSZHHSPN+wamingxchanxzaoq","wmcz",3]])

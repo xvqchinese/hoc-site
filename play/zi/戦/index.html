@@ -20,14 +20,13 @@
 <a href="../../cha/index.html" data-t="nav_cha">查一查</a>
 <a href="../../da/index.html" class="keep" data-t="nav_da">打一打</a>
 <a href="../../cai/index.html" class="keep" data-t="nav_cai">猜一猜</a>
-<a href="../../zidian/index.html" data-t="nav_dic">鼎氏词典</a>
-<a href="../../ji/index.html" data-t="nav_ji">往上走</a>
-<a href="../../tie/index.html" data-t="nav_tie">字帖</a>
+<a href="../../ji/index.html" data-t="nav_ji">变色龙</a>
 <a href="../../vip/index.html" class="nav-btn" style="border-color:var(--red);color:var(--red)" data-t="nav_vip">开通</a>
 <a href="../../me/index.html" class="nav-me" data-t="nav_me">我</a>
 <div class="langsw"><a data-l="zh" onclick="setLang('zh')">中</a><a data-l="en" onclick="setLang('en')">EN</a><a data-l="jp" onclick="setLang('jp')">日</a></div>
 </nav></div></header>
 <main id="app">
+<div class="backbar"><a href="../../index.html" onclick="if(window.history.length>1){window.history.back();return false;}">← <span data-l="zh">返回</span><span data-l="en">Back</span><span data-l="jp">戻る</span></a></div>
 <div class="wrap">
 <div class="crumb"><a href="../../index.html" data-t="nav_home">首页</a><span>/</span><b>戦</b></div>
 <div class="zhead">
@@ -64,14 +63,14 @@
 <div class="zblock"><h3 data-t="zi_samepy">同一个音</h3><div class="tags"><span class="dim" data-t="zi_only">就它一个</span></div>
 <div class="hint-line"><span data-t="zi_py">鼎氏拼音</span> <b>sen/ikusa/tatakau</b> —— <span data-t="zi_samepy_d">读音相同的字。</span></div></div>
 
-<div class="zblock"><h3>练这个字</h3>
-<div class="tags"><a class="chip" href="../../tie/index.html?z=戦">做成字帖 · 打印出来练</a></div>
-<div class="hint-line">田字格 / 米字格，一按就出 A4 纸。</div></div>
+<div class="zblock"><h3>练这个字 · 分享这个字</h3>
+<div class="tags"><a class="chip" href="../../tie/index.html?z=戦">做成字帖 · 打印出来练</a><button class="chip" type="button" data-share="1" data-z="戦" data-py="sen/ikusa/tatakau" data-code="DDPSZHHHSHZPD" data-def="" data-word="" onclick="hocShareZi(this)">生成字卡 · 发出去</button></div>
+<div class="hint-line">田字格 / 米字格，一按就出 A4 纸；字卡带拼音、笔母码、释义，长按就能存图。</div></div>
 
 <div class="zblock"><h3 data-t="zi_star">我的星星</h3>
 <div class="stars" id="mystars" data-z="戦">☆☆☆☆☆</div>
 <div class="hint-line" data-t="zi_star_d">在「打一打」里认对这个字，就会亮一颗星。</div></div>
-</div><script>window.HZJP={"w":109,"h":109,"d":["M13.75,22.62c3.43,3.2,6.5,8,7.6,10.41","M25.88,18c2.75,2.38,6.5,8.25,7.85,12.52","M50.23,16.12c0.14,1.5-0.36,2.75-0.8,3.58c-1.73,3.29-4.56,7.17-6.44,9.54","M16.83,39.2c0.8,0.42,1.57,1.61,1.79,2.51c1.38,5.67,2.32,11.32,3.1,17.41c0.16,1.27,0.32,2.5,0.48,3.67","M18.91,40.11c8.04-1.37,20.55-3.18,26.95-4.04c3.41-0.46,4.86,0.38,4.5,3.96c-0.4,3.96-1.61,10.96-2.43,15.36c-0.35,1.88-0.62,3.29-0.72,3.78","M21.8,50.1c2.58-0.35,21.32-3.6,26.55-3.93","M22.84,60.36c7.47-1.39,15.5-2.4,23.68-3.25","M13.42,73.48c1.25,0.45,3.54,0.64,4.79,0.45c8.92-1.31,18.17-3.94,29.75-5.38c2.06-0.26,3.34-0.03,4.38,0.2","M33.31,39.75c0.89,1.29,1.28,2.66,1.19,4.12c0,9.91-0.02,33.72-0.02,45.86c0,3.02-0.1,4.51-0.1,6.26","M55,43.46c1.02,0.3,2.89,0.42,3.89,0.3c7.81-0.95,18.61-4.51,25.03-6.24c1.6-0.43,2.71-0.39,3.55-0.24","M63.06,14.25c1.34,1.72,1.94,2.19,2.17,5.89c1.9,30.36,10.65,59.11,26.41,71.39c5.05,3.93,4.26,0.74,3.6-6.87","M84.49,47.33c-0.03,1.64-0.4,3.18-1.1,4.61C79.41,60.98,70.84,75.1,53,86.5","M76.12,18c3.15,2.31,8.19,7.59,9.66,11.56"]};</script>
+</div><script>window.HZJP={"w":109,"h":109,"d":["M13.75,22.62c3.43,3.2,6.5,8,7.6,10.41","M25.88,18c2.75,2.38,6.5,8.25,7.85,12.52","M50.23,16.12c0.14,1.5-0.36,2.75-0.8,3.58c-1.73,3.29-4.56,7.17-6.44,9.54","M16.83,39.2c0.8,0.42,1.57,1.61,1.79,2.51c1.38,5.67,2.32,11.32,3.1,17.41c0.16,1.27,0.32,2.5,0.48,3.67","M18.91,40.11c8.04-1.37,20.55-3.18,26.95-4.04c3.41-0.46,4.86,0.38,4.5,3.96c-0.4,3.96-1.61,10.96-2.43,15.36c-0.35,1.88-0.62,3.29-0.72,3.78","M21.8,50.1c2.58-0.35,21.32-3.6,26.55-3.93","M22.84,60.36c7.47-1.39,15.5-2.4,23.68-3.25","M13.42,73.48c1.25,0.45,3.54,0.64,4.79,0.45c8.92-1.31,18.17-3.94,29.75-5.38c2.06-0.26,3.34-0.03,4.38,0.2","M33.31,39.75c0.89,1.29,1.28,2.66,1.19,4.12c0,9.91-0.02,33.72-0.02,45.86c0,3.02-0.1,4.51-0.1,6.26","M55,43.46c1.02,0.3,2.89,0.42,3.89,0.3c7.81-0.95,18.61-4.51,25.03-6.24c1.6-0.43,2.71-0.39,3.55-0.24","M63.06,14.25c1.34,1.72,1.94,2.19,2.17,5.89c1.9,30.36,10.65,59.11,26.41,71.39c5.05,3.93,4.26,0.74,3.6-6.87","M84.49,47.33c-0.03,1.64-0.4,3.18-1.1,4.61C79.41,60.98,70.84,75.1,53,86.5","M76.12,18c3.15,2.31,8.19,7.59,9.66,11.56"]};</script><script src="../../assets/share.js?v=20261220d"></script>
 <div class="lockbar"><b>这一步往上是买的</b><span>笔顺一笔一笔放、释义、常用词、星星进度，都在墙这边。¥128 一次买断，九条轨道第 2 步往上全打开。</span><a class="btn solid" href="../../vip/index.html">去开通</a></div>
 </div>
 </main>
@@ -81,14 +80,14 @@
 <div class="f-s" data-t="f_slogan">一个字一个码，一个码一个音。<br>不联想，不凑候选。</div></div>
 <div><div class="f-t" data-t="f_tools">工具</div><div class="f-s">
 <a href="../../chai/index.html" data-t="f_l2">拆一拆</a><br><a href="../../cha/index.html" data-t="f_l1">查一查</a><br><a href="../../da/index.html" data-t="f_l4">打一打</a><br>
-<a href="../../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../../tie/index.html">字帖</a></div></div>
+<a href="../../cai/index.html" data-t="f_l0">猜一猜</a><br><a href="../../tie/index.html">字帖</a><br><a href="../../zidian/index.html" data-t="f_l6">鼎氏词典</a><br><a href="../../xue/index.html" data-t="f_l7">识字卡</a></div></div>
 <div><div class="f-t" data-t="f_more">继续</div><div class="f-s">
-<a href="../../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../../ji/index.html" data-t="f_l5">往上走</a><br>
+<a href="../../cidian/index.html" data-t="f_l3">一词一码表</a><br><a href="../../ji/index.html" data-t="f_l5">变色龙</a><br>
 Hand of Chinese</div></div>
 </div>
 <div class="f-bot"><span>© 2026 鼎氏</span><span>汉字先生 · Hand of Chinese</span></div>
 </div></footer><div class="toast" id="toast"></div>
 <script src="../../assets/saylist.js"></script>
-<script src="../../assets/app.js?v=20261219i"></script>
+<script src="../../assets/app.js?v=20261224c"></script>
 </body>
 </html>

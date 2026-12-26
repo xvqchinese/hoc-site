@@ -1,1 +1,1 @@
-W("赳",[["赳赳武夫","hshshpnzshshshpnzshhshshzdhhpn+jiujiuwuvfu","jjwf",0],["赳赳","hshshpnzshshshpnzs+jiujiu","jj",0]])
+W("赳",[["赳赳武夫","HSHSHPNZSHSHSHPNZSHHSHSHZDHHPN+jiujiuwuvfu","jjwf",3],["赳赳","HSHSHPNZSHSHSHPNZS+jiujiu","jj",3]])

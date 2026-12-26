@@ -1,1 +1,1 @@
-W("吭",[["吭哧","szhdhpzszhhshpspn+kengchi","kc",0],["吭声","szhdhpzhshzshp+kengsheng","ks",0],["吭气","szhdhpzphhz+kengqiq","kq",0]])
+W("吭",[["吭声","SZHDHPZHSHZSHP+kengsheng","ks",382],["吭哧","SZHDHPZSZHHSHPSPN+kengchi","kc",47],["吭气","SZHDHPZPHHZ+kengqiq","kq",16]])

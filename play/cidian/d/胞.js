@@ -1,1 +1,1 @@
-W("胞",[["胞子","pzhhpzzhzzsh+baozii","bz",0],["胞波","pzhhpzzhzddhzpszn+baobo","bb",0],["胞衣","pzhhpzzhzdhpzpn+baoyi","by",0]])
+W("胞",[["胞衣","PZHHPZZHZDHPZPN+baoyi","by",16],["胞波","PZHHPZZHZDDHZPSZN+baobo","bb",3],["胞子","PZHHPZZHZZSH+baozii","bz",1]])

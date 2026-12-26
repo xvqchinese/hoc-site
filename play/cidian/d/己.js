@@ -1,1 +1,1 @@
-W("己",[["己溺己饥","zhzddhzhzdhzhzdhzhzpzzpz+jivniqjivji","jnjj",0],["己饥己溺","zhzpzzpzzhzddhzhzdhzhzdh+jivjijivniq","jjjn",0],["己任","zhzpsphsh+jivrenq","jr",0],["己方","zhzdhzp+jivfang","jf",0],["己见","zhzszpz+jivjianq","jj",0]])
+W("己",[["己方","ZHZDHZP+jivfang","jf",234],["己任","ZHZPSPHSH+jivrenq","jr",134],["己见","ZHZSZPZ+jivjianq","jj",42],["己溺己饥","ZHZDDHZHZDHZHZDHZHZPZZPZ+jivniqjivji","jnjj",3],["己饥己溺","ZHZPZZPZZHZDDHZHZDHZHZDH+jivjijivniq","jjjn",1]])

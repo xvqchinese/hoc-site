@@ -1,1 +1,1 @@
-W("俦",[["俦侣","pshhhphsdpsszhszh+chouxlvv","cl",0],["俦类","pshhhphsddphspnhpn+chouxleiq","cl",0]])
+W("俦",[["俦侣","PSHHHPHSDPSSZHSZH+chouxlvv","cl",1],["俦类","PSHHHPHSDDPHSPNHPN+chouxleiq","cl",1]])

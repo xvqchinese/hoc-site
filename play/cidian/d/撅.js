@@ -1,1 +1,1 @@
-W("撅",[["撅坑撅堑","hshhpdphzsppzpnhshdhpzhshhpdphzsppzpnhzshpphshsh+juexkengjuexqianq","jkjq",0],["撅天扑地","hshhpdphzsppzpnhhpnhshsdhshzsz+juetianpudiq","jtpd",0]])
+W("撅",[["撅天扑地","HSHHPDPHZSPPZPNHHPNHSHSDHSHZSZ+juetianpudiq","jtpd",3],["撅坑撅堑","HSHHPDPHZSPPZPNHSHDHPZHSHHPDPHZSPPZPNHZSHPPHSHSH+juexkengjuexqianq","jkjq",1]])

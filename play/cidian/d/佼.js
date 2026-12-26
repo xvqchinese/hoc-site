@@ -1,1 +1,1 @@
-W("佼",[["佼佼者","psdhpnpnpsdhpnpnhshpszhh+jiaovjiaovzhev","jjz",0],["佼佼","psdhpnpnpsdhpnpn+jiaovjiaov","jj",0]])
+W("佼",[["佼佼者","PSDHPNPNPSDHPNPNHSHPSZHH+jiaovjiaovzhev","jjz",127],["佼佼","PSDHPNPNPSDHPNPN+jiaovjiaov","jj",3]])

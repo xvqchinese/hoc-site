@@ -1,1 +1,1 @@
-W("榻",[["榻榻米","hspnszhhzdhzdhhspnszhhzdhzdhdphspn+taqtaqmiv","ttm",0],["榻板","hspnszhhzdhzdhhspnppzn+taqbanv","tb",0],["榻车","hspnszhhzdhzdhhzhs+taqche","tc",0]])
+W("榻",[["榻榻米","HSPNSZHHZDHZDHHSPNSZHHZDHZDHDPHSPN+taqtaqmiv","ttm",11],["榻板","HSPNSZHHZDHZDHHSPNPPZN+taqbanv","tb",3],["榻车","HSPNSZHHZDHZDHHZHS+taqche","tc",1]])

@@ -1,1 +1,1 @@
-W("颀",[["颀伟","pphshpszpnpshhzs+qixweiv","qw",0],["颀长","pphshpszpnphzn+qixchangx","qc",0]])
+W("颀",[["颀长","PPHSHPSZPNPHZN+qixchangx","qc",33],["颀伟","PPHSHPSZPNPSHHZS+qixweiv","qw",1]])

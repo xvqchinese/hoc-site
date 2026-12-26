@@ -1,1 +1,1 @@
-W("锭",[["锭子油","phhhzddzhshpnzshddhszhsh+dingqziiyoux","dzy",0],["锭剂","phhhzddzhshpndhpnpsss+dingqjiq","dj",0],["锭子","phhhzddzhshpnzsh+dingqzii","dz",0]])
+W("锭",[["锭子","PHHHZDDZHSHPNZSH+dingqzii","dz",33],["锭子油","PHHHZDDZHSHPNZSHDDHSZHSH+dingqziiyoux","dzy",3],["锭剂","PHHHZDDZHSHPNDHPNPSSS+dingqjiq","dj",3]])

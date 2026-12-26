@@ -1,1 +1,1 @@
-W("籼",[["籼稻","dphspnszsphspnpddppshzhh+xiandaoq","xd",0],["籼米","dphspnszsdphspn+xianmiv","xm",0]])
+W("籼",[["籼稻","DPHSPNSZSPHSPNPDDPPSHZHH+xiandaoq","xd",21],["籼米","DPHSPNSZSDPHSPN+xianmiv","xm",9]])

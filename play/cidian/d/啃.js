@@ -1,1 +1,1 @@
-W("啃",[["啃青","szhshshszhhhhshszhh+kenvqing","kq",0]])
+W("啃",[["啃青","SZHSHSHSZHHHHSHSZHH+kenvqing","kq",3]])

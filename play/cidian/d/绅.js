@@ -1,1 +1,1 @@
-W("绅",[["绅士协定","zzhszhhshshhszpddddzhshpn+shenshiqxiexdingq","ssxd",0],["绅商","zzhszhhsdhdpszpnszh+shenshang","ss",0],["绅士","zzhszhhshsh+shenshiq","ss",0],["绅宦","zzhszhhsddzhszhsz+shenhuanq","sh",0],["绅耆","zzhszhhshshppzszhh+shenqix","sq",0]])
+W("绅",[["绅士","ZZHSZHHSHSH+shenshiq","ss",296],["绅士协定","ZZHSZHHSHSHHSZPDDDDZHSHPN+shenshiqxiexdingq","ssxd",3],["绅商","ZZHSZHHSDHDPSZPNSZH+shenshang","ss",3],["绅宦","ZZHSZHHSDDZHSZHSZ+shenhuanq","sh",3],["绅耆","ZZHSZHHSHSHPPZSZHH+shenqix","sq",1]])

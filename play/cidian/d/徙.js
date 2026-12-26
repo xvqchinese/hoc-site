@@ -1,1 +1,1 @@
-W("徙",[["徙善远罪","ppsshshshpndphhhsdphszhhhpzdznszsshshhhshhh+xivshanqyuanvzuiq","xsyz",0],["徙宅忘妻","ppsshshshpnddzphzdhzdzddhzhhszph+xivzhaixwangqqi","xzwq",0],["徙薪曲突","ppsshshshpnhssdhdphhspnpphsszhsshddzpnhpnd+xivxinqutu","xxqt",0],["徙倚","ppsshshshpnpshpnhszhs+xivyiv","xy",0]])
+W("徙",[["徙善远罪","PPSSHSHSHPNDPHHHSDPHSZHHHPZDZNSZSSHSHHHSHHH+xivshanqyuanvzuiq","xsyz",3],["徙宅忘妻","PPSSHSHSHPNDDZPHZDHZDZDDHZHHSZPH+xivzhaixwangqqi","xzwq",3],["徙薪曲突","PPSSHSHSHPNHSSDHDPHHSPNPPHSSZHSSHDDZPNHPND+xivxinqutu","xxqt",3],["徙倚","PPSSHSHSHPNPSHPNHSZHS+xivyiv","xy",3]])

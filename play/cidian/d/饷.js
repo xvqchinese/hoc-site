@@ -1,1 +1,1 @@
-W("饷",[["饷客","pzzpszszhddzpznszh+xiangvkeq","xk",0],["饷银","pzzpszszhphhhzzhhzpn+xiangvyinx","xy",0],["饷馈","pzzpszszhpzzszhshszpn+xiangvkuiq","xk",0]])
+W("饷",[["饷银","PZZPSZSZHPHHHZZHHZPN+xiangvyinx","xy",65],["饷客","PZZPSZSZHDDZPZNSZH+xiangvkeq","xk",3],["饷馈","PZZPSZSZHPZZSZHSHSZPN+xiangvkuiq","xk",1]])

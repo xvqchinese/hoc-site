@@ -1,1 +1,1 @@
-W("咝",[["咝咝声","szhzzzzhszhzzzzhhshzshp+sisisheng","sss",0],["咝咝","szhzzzzhszhzzzzh+sisi","ss",0]])
+W("咝",[["咝咝声","SZHZZZZHSZHZZZZHHSHZSHP+sisisheng","sss",5],["咝咝","SZHZZZZHSZHZZZZH+sisi","ss",3]])

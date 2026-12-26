@@ -1,1 +1,1 @@
-W("署",[["署名","szsshhshpszhhpzdszh+shuvmingx","sm",0],["署理","szsshhshpszhhhhshszhhshh+shuvliv","sl",0]])
+W("署",[["署名","SZSSHHSHPSZHHPZDSZH+shuvmingx","sm",255],["署理","SZSSHHSHPSZHHHHSHSZHHSHH+shuvliv","sl",37]])

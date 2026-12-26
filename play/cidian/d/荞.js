@@ -1,1 +1,1 @@
-W("荞",[["荞麦","hssphpnpshhshpzn+qiaoxmaiq","qm",0]])
+W("荞",[["荞麦","HSSPHPNPSHHSHPZN+qiaoxmaiq","qm",169]])

@@ -1,1 +1,1 @@
-W("钞",[["钞录","phhhzspnpzhhsdhpn+chaoluq","cl",0],["钞本","phhhzspnphspnh+chaobenv","cb",0],["钞票","phhhzspnphszsshhhspn+chaopiaoq","cp",0]])
+W("钞",[["钞票","PHHHZSPNPHSZSSHHHSPN+chaopiaoq","cp",313],["钞录","PHHHZSPNPZHHSDHPN+chaoluq","cl",3],["钞本","PHHHZSPNPHSPNH+chaobenv","cb",3]])

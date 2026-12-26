@@ -1,1 +1,1 @@
-W("垓",[["垓心","hshdhzppddzdd+gaixin","gx",0]])
+W("垓",[["垓心","HSHDHZPPDDZDD+gaixin","gx",1]])

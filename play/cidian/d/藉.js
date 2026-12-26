@@ -1,1 +1,1 @@
-W("藉",[["藉草枕块","hsshhhspnhsshszhhhssszhhhshspndzpzhshzhpn+jieqcaovzhenvkuaiq","jczk",0]])
+W("藉",[["藉草枕块","HSSHHHSPNHSSHSZHHHSSSZHHHSHSPNDZPZHSHZHPN+jieqcaovzhenvkuaiq","jczk",1]])

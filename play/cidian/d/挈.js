@@ -1,1 +1,1 @@
-W("挈",[["挈瓶之智","hhhszpphhsdphhpshzzddznphhpnszhszhh+qieqpingxzhizhiq","qpzz",0],["挈瓶之知","hhhszpphhsdphhpshzzddznphhpnszh+qieqpingxzhizhiq","qpzz",0],["挈领提纲","hhhszpphhspndzdhpszpnhshszhhhshpnzzhszpn+qieqlingvtixgang","qltg",0],["挈带","hhhszpphhshsssdzszs+qieqdaiq","qd",0]])
+W("挈",[["挈瓶之智","HHHSZPPHHSDPHHPSHZZDDZNPHHPNSZHSZHH+qieqpingxzhizhiq","qpzz",3],["挈瓶之知","HHHSZPPHHSDPHHPSHZZDDZNPHHPNSZH+qieqpingxzhizhiq","qpzz",3],["挈领提纲","HHHSZPPHHSPNDZDHPSZPNHSHSZHHHSHPNZZHSZPN+qieqlingvtixgang","qltg",1],["挈带","HHHSZPPHHSHSSSDZSZS+qieqdaiq","qd",1]])

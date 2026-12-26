@@ -1,1 +1,1 @@
-W("蒿",[["蒿子秆儿","hssdhszhszszhzshphspnhhspz+haoziiganverx","hzge",0],["蒿目时艰","hssdhszhszszhszhhhszhhhsdznzhhzpn+haomuqshixjian","hmsj",0],["蒿子","hssdhszhszszhzsh+haozii","hz",0]])
+W("蒿",[["蒿子","HSSDHSZHSZSZHZSH+haozii","hz",8],["蒿子秆儿","HSSDHSZHSZSZHZSHPHSPNHHSPZ+haoziiganverx","hzge",3],["蒿目时艰","HSSDHSZHSZSZHSZHHHSZHHHSDZNZHHZPN+haomuqshixjian","hmsj",3]])

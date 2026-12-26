@@ -1,1 +1,1 @@
-W("逮",[["逮捕","zhhsdhpndznhshhszhhsd+daiqbuv","db",1395]])
+W("逮",[["逮捕","ZHHSDHPNDZNHSHHSZHHSD+daiqbuv","db",1395]])

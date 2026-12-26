@@ -1,1 +1,1 @@
-W("涌",[["涌现","ddhzdszhhshhshszpz+yongvxianq","yx",1514],["涌流","ddhzdszhhsddhdhzdpsz+yongvliux","yl",0]])
+W("涌",[["涌现","DDHZDSZHHSHHSHSZPZ+yongvxianq","yx",1514],["涌流","DDHZDSZHHSDDHDHZDPSZ+yongvliux","yl",46]])

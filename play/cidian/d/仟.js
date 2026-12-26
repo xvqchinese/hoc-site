@@ -1,1 +1,1 @@
-W("仟",[["仟克","psphshsszhpz+qiankeq","qk",0]])
+W("仟",[["仟克","PSPHSHSSZHPZ+qiankeq","qk",3]])

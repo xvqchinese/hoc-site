@@ -1,1 +1,1 @@
-W("裾",[["裾马襟牛","dzspnzhphsszhzzhdzspnhspnhspnhhspnphhs+jumavjinniux","jmjn",0]])
+W("裾",[["裾马襟牛","DZSPNZHPHSSZHZZHDZSPNHSPNHSPNHHSPNPHHS+jumavjinniux","jmjn",3]])

@@ -1,1 +1,1 @@
-W("罹",[["罹厄","szsshddspsdhhhshhpzz+lixeq","le",0],["罹患","szsshddspsdhhhshszhszhsdzdd+lixhuanq","lh",0],["罹灾","szsshddspsdhhhshddzdppn+lixzai","lz",0],["罹祸","szsshddspsdhhhshdzsdszhszpn+lixhuoq","lh",0],["罹难","szsshddspsdhhhshznpsdhhhsh+lixnanq","ln",0]])
+W("罹",[["罹患","SZSSHDDSPSDHHHSHSZHSZHSDZDD+lixhuanq","lh",54],["罹难","SZSSHDDSPSDHHHSHZNPSDHHHSH+lixnanq","ln",18],["罹厄","SZSSHDDSPSDHHHSHHPZZ+lixeq","le",3],["罹灾","SZSSHDDSPSDHHHSHDDZDPPN+lixzai","lz",3],["罹祸","SZSSHDDSPSDHHHSHDZSDSZHSZPN+lixhuoq","lh",3]])

@@ -1,1 +1,1 @@
-W("掬",[["掬水","hshpzdphspnszpn+jushuiv","js",0],["掬诚","hshpzdphspndzhpzzpd+juchengx","jc",0]])
+W("掬",[["掬水","HSHPZDPHSPNSZPN+jushuiv","js",3],["掬诚","HSHPZDPHSPNDZHPZZPD+juchengx","jc",3]])

@@ -1,1 +1,1 @@
-W("稗",[["稗官小说","phspnpszhhphsddzszhzhspndzdpszhpz+baiqguanxiaovshuo","bgxs",0],["稗官野史","phspnpszhhphsddzszhzhszhhshhzdzsszhpn+baiqguanyevshiv","bgys",0],["稗史","phspnpszhhphsszhpn+baiqshiv","bs",0],["稗子","phspnpszhhphszsh+baiqzii","bz",0],["稗官","phspnpszhhphsddzszhzh+baiqguan","bg",0]])
+W("稗",[["稗子","PHSPNPSZHHPHSZSH+baiqzii","bz",12],["稗官小说","PHSPNPSZHHPHSDDZSZHZHSPNDZDPSZHPZ+baiqguanxiaovshuo","bgxs",3],["稗官野史","PHSPNPSZHHPHSDDZSZHZHSZHHSHHZDZSSZHPN+baiqguanyevshiv","bgys",3],["稗史","PHSPNPSZHHPHSSZHPN+baiqshiv","bs",3],["稗官","PHSPNPSZHHPHSDDZSZHZH+baiqguan","bg",3]])

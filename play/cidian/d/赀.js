@@ -1,1 +1,1 @@
-W("赀",[["赀财","shshpzszpnszpnhsp+zicaix","zc",0]])
+W("赀",[["赀财","SHSHPZSZPNSZPNHSP+zicaix","zc",3]])

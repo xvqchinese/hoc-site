@@ -1,1 +1,1 @@
-W("衮",[["衮衮诸公","dhpnzdpzpndhpnzdpzpndzhshpszhhpnzd+gunvgunvzhugong","ggzg",0],["衮州","dhpnzdpzpndpdsds+gunvzhou","gz",0],["衮服","dhpnzdpzpnpzhhzszn+gunvfux","gf",0],["衮衮","dhpnzdpzpndhpnzdpzpn+gunvgunv","gg",0]])
+W("衮",[["衮衮诸公","DHPNZDPZPNDHPNZDPZPNDZHSHPSZHHPNZD+gunvgunvzhugong","ggzg",6],["衮衮","DHPNZDPZPNDHPNZDPZPN+gunvgunv","gg",3],["衮州","DHPNZDPZPNDPDSDS+gunvzhou","gz",2],["衮服","DHPNZDPZPNPZHHZSZN+gunvfux","gf",1]])

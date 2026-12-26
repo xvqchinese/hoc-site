@@ -1,1 +1,1 @@
-W("舜",[["舜日尧天","pddpdzpzdhzsszhhhzphpzhhpn+shunqriqyaoxtian","sryt",0],["舜日尧年","pddpdzpzdhzsszhhhzphpzphhshs+shunqriqyaoxnianx","sryn",0],["舜天","pddpdzpzdhzshhpn+shunqtian","st",0],["舜尧","pddpdzpzdhzshzphpz+shunqyaox","sy",0],["舜帝","pddpdzpzdhzsdhdpdzszs+shunqdiq","sd",0]])
+W("舜",[["舜天","PDDPDZPZDHZSHHPN+shunqtian","st",111],["舜帝","PDDPDZPZDHZSDHDPDZSZS+shunqdiq","sd",8],["舜日尧天","PDDPDZPZDHZSSZHHHZPHPZHHPN+shunqriqyaoxtian","sryt",3],["舜日尧年","PDDPDZPZDHZSSZHHHZPHPZPHHSHS+shunqriqyaoxnianx","sryn",3],["舜尧","PDDPDZPZDHZSHZPHPZ+shunqyaox","sy",2]])

@@ -1,1 +1,1 @@
-W("苜",[["苜蓿","hssszhhhhssddzpshpszhh+muqxuu","mx",0]])
+W("苜",[["苜蓿","HSSSZHHHHSSDDZPSHPSZHH+muqxuu","mx",75]])

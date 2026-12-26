@@ -1,3 +1,5 @@
+function jget(k,d){var L=LS();try{var v=L&&L.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function jset(k,v){var L=LS();try{if(!L)return;L.setItem(k,JSON.stringify(v))}catch(e){}}
 /* 汉字先生 网页版（无依赖） */
 var BIMU={H:"横",S:"竖",P:"撇",D:"点",N:"捺",Z:"折"};
 /* ---- 声音：字出声，笔母也出声 ---- */
@@ -271,6 +273,263 @@ function starAdd(z){var s=starsGet();s[z]=Math.min(5,(s[z]||0)+1);starsSave(s);r
 function starStr(n){n=n||0;var s="";for(var i=0;i<5;i++)s+=(i<n?"★":"☆");return s;}
 function paintStars(){var el=document.getElementById("mystars");if(!el)return;
   el.textContent=starStr(starsGet()[el.dataset.z]||0);}
+/* ---- 变色龙：一天一色，与变色龙页共用同一本账 ---- */
+// ===== 账号同步：一个号，几台机器一本账 =====
+var HOCAPI="";   /* 走同域反代 /api/，不跨域，省掉一堆麻烦 */
+var HOCVER="20261224c";
+function hocTk(){var L=LS();try{return (L&&L.getItem("hoc.tk"))||""}catch(e){return ""}}
+function hocSetTk(t){var L=LS();try{if(!L)return;if(t)L.setItem("hoc.tk",t);else L.removeItem("hoc.tk")}catch(e){}}
+function hocApi(path,opt,cb){
+  opt=opt||{};
+  var tk=hocTk(),x=new XMLHttpRequest();
+  var u=HOCAPI+path+(tk?((path.indexOf("?")<0?"?":"&")+"token="+encodeURIComponent(tk)):"");
+  try{x.open(opt.method||"GET",u,true);x.setRequestHeader("Content-Type","application/json");if(tk)x.setRequestHeader("X-HOC-Token",tk);}catch(e){if(cb)cb(0,null);return}
+  x.onload=function(){var d=null;try{d=JSON.parse(x.responseText)}catch(e){}if(cb)cb(x.status,d)};
+  x.onerror=function(){if(cb)cb(0,null)};
+  try{x.send(opt.body?JSON.stringify(opt.body):null)}catch(e){if(cb)cb(0,null)}
+}
+function hocBanner(t,ok){
+  var b=document.getElementById("hocmsg");if(!b)return;
+  b.textContent=t;b.style.color=ok?"#1C6B45":"#B33";
+}
+function chamMerge(days,td){
+  var m=chamAll(),d=chamToday(),n=0,i,z,a,add;
+  for(z in days){
+    a=m[z]||[];add=days[z]||[];
+    for(i=0;i<add.length;i++)if(a.indexOf(add[i])<0){a.push(add[i]);n++}
+    m[z]=a;
+  }
+  if(n)chamSave(m);
+  var cc=chamCh();
+  for(z in td){
+    var e=cc[z];
+    if(!e||e.d!==d)e={d:d};
+    if(td[z].p)e.p=1;
+    if(td[z].b)e.b=1;
+    cc[z]=e;
+  }
+  chSet("hoc.chamCh",cc);
+  return n;
+}
+function chamPushToday(){
+  if(!hocTk())return;
+  var m=chamCh(),items=[],z;
+  for(z in m)items.push({zi:z,p:m[z].p?1:0,b:m[z].b?1:0,day:m[z].d});
+  if(items.length)hocApi("/api/cham",{method:"POST",body:{items:items}},function(){});
+}
+function chamPushOne(z,f){
+  if(!hocTk()||!z)return;
+  var o={zi:z};o[f]=1;
+  hocApi("/api/cham",{method:"POST",body:o},function(){});
+}
+function chamSync(cb){
+  if(!hocTk()){if(cb)cb(false,"没有令牌");return}
+  hocApi("/api/cham",{},function(st,d){
+    if(st===401){hocSetTk("");if(cb)cb(false,"令牌被服务器拒了(401)");return}
+    if(st!==200||!d||!d.ok){if(cb)cb(false,"拉取失败 HTTP "+st+(d&&d.msg?(" "+d.msg):""));return}
+    chamMerge(d.days||{},d.today||{});
+    chamPushToday();
+    if(typeof repaint==="function")try{repaint()}catch(e){}
+    if(typeof chamPaint==="function"&&window.QZ)try{chamPaint(QZ)}catch(e){}
+    if(cb)cb(true,d);
+  });
+}
+function hocAfterLogin(d){
+  hocSetTk(d.token);
+  hocBanner("登录成功（UID "+(d.uid||"?")+"），正在同步…",true);
+  chamSync(function(ok,dd,why){
+    if(ok){var n=0;for(var z in (dd.days||{}))n++;hocBanner("同步好了，这台机器记了 "+n+" 个字",true);
+      if(typeof repaint==="function")try{repaint()}catch(e){}}
+    else hocBanner("登录了，但同步没成功："+(why||"未知"),false);
+    hocBarRefresh();hocLine();
+  });
+}
+function hocLoginPanel(){
+  if(document.getElementById("hocp")){document.getElementById("hocp").style.display="block";return}
+  var tabOn="flex:1;text-align:center;padding:7px 0;font-size:13px;cursor:pointer;background:#C8102E;color:#fff";
+  var tabOff="flex:1;text-align:center;padding:7px 0;font-size:13px;cursor:pointer;background:#fff;color:#9A8C77";
+  var p=document.createElement("div");
+  p.id="hocp";
+  p.style.cssText="position:fixed;right:14px;bottom:56px;z-index:10000;width:288px;background:#fff;border:1px solid #E0D6C8;border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.16);padding:16px;font:13px/1.6 -apple-system,'PingFang SC',sans-serif;color:#241F1A";
+  p.innerHTML=
+   '<div style="font-size:14px;font-weight:600;margin-bottom:2px">账号同步</div>'+
+   '<div style="color:#9A8C77;font-size:12px;margin-bottom:9px">登一个号，几台机器一本账</div>'+
+   '<div style="display:flex;border:1px solid #E0D6C8;border-radius:8px;overflow:hidden;margin-bottom:10px">'+
+     '<div id="hoctabp" style="'+tabOn+'">手机号</div>'+
+     '<div id="hoctabe" style="'+tabOff+'">邮箱</div>'+
+   '</div>'+
+   '<div id="hocphone">'+
+     '<div style="background:#F2F8F4;border:1px dashed #A8CBB6;color:#1C6B45;font-size:11.5px;line-height:1.5;padding:7px 9px;border-radius:7px;margin-bottom:10px">验证码会发到你手机的短信里。60 秒内只能发一条，没收到就等一分钟再点「取码」。</div>'+
+     '<input id="hocph" placeholder="手机号" inputmode="numeric" style="width:100%;padding:9px 11px;border:1px solid #DDD3C4;border-radius:8px;font-size:15px;margin-bottom:8px;box-sizing:border-box">'+
+     '<div style="display:flex;gap:6px;margin-bottom:10px">'+
+       '<input id="hocc" placeholder="验证码" inputmode="numeric" style="flex:1;padding:9px 11px;border:1px solid #DDD3C4;border-radius:8px;font-size:15px;box-sizing:border-box">'+
+       '<button id="hocsend" style="flex:none;padding:0 12px;border:1px solid #C8102E;background:#fff;color:#C8102E;border-radius:8px;font-size:13px;cursor:pointer">取码</button>'+
+     '</div>'+
+     '<button id="hocgo" style="width:100%;padding:10px;border:0;background:#C8102E;color:#fff;border-radius:8px;font-size:15px;cursor:pointer">登录并同步</button>'+
+   '</div>'+
+   '<div id="hocemail" style="display:none">'+
+     '<div style="background:#F2F8F4;border:1px dashed #A8CBB6;color:#1C6B45;font-size:11.5px;line-height:1.5;padding:7px 9px;border-radius:7px;margin-bottom:10px">没有中国手机号也能用。填邮箱加密码就行，不用等验证邮件。</div>'+
+     '<input id="hocem" placeholder="邮箱" inputmode="email" autocomplete="email" style="width:100%;padding:9px 11px;border:1px solid #DDD3C4;border-radius:8px;font-size:15px;margin-bottom:8px;box-sizing:border-box">'+
+     '<input id="hocpw" placeholder="密码（至少 6 位）" type="password" style="width:100%;padding:9px 11px;border:1px solid #DDD3C4;border-radius:8px;font-size:15px;margin-bottom:10px;box-sizing:border-box">'+
+     '<div style="display:flex;gap:6px">'+
+       '<button id="hocelogin" style="flex:1;padding:10px;border:0;background:#C8102E;color:#fff;border-radius:8px;font-size:15px;cursor:pointer">登录并同步</button>'+
+       '<button id="hocegireg" style="flex:none;padding:0 12px;border:1px solid #C8102E;background:#fff;color:#C8102E;border-radius:8px;font-size:13px;cursor:pointer">注册</button>'+
+     '</div>'+
+   '</div>'+
+   '<div id="hocmsg" style="font-size:12px;color:#9A8C77;margin-top:9px;min-height:16px"></div>'+
+   '<div style="margin-top:6px;display:flex;justify-content:space-between;align-items:center">'+
+     '<span style="font-size:10.5px;color:#C4BAA9">v'+HOCVER+' · 令牌'+(hocTk()?'有':'无')+'</span>'+
+     '<a id="hocout" href="javascript:;" style="font-size:12px;color:#9A8C77;display:none">退出登录</a></div>';
+  document.body.appendChild(p);
+  (function(){
+    var _p=document.getElementById("hocph"),_c=document.getElementById("hocc");
+    function onlyNum(el,max){el.addEventListener("input",function(){var v=(this.value||"").replace(/[^0-9]/g,"");if(max)v=v.slice(0,max);if(v!==this.value)this.value=v;});}
+    if(_p){onlyNum(_p,11);_p.addEventListener("keydown",function(e){if(e.key==="Enter"||e.keyCode===13){e.preventDefault();document.getElementById("hocsend").click();}});}
+    if(_c){onlyNum(_c,6);_c.addEventListener("keydown",function(e){if(e.key==="Enter"||e.keyCode===13){e.preventDefault();document.getElementById("hocgo").click();}});}
+  })();
+  document.getElementById("hoctabp").onclick=function(){
+    document.getElementById("hocphone").style.display="";
+    document.getElementById("hocemail").style.display="none";
+    this.style.cssText=tabOn;
+    document.getElementById("hoctabe").style.cssText=tabOff;
+  };
+  document.getElementById("hoctabe").onclick=function(){
+    document.getElementById("hocphone").style.display="none";
+    document.getElementById("hocemail").style.display="";
+    this.style.cssText=tabOn;
+    document.getElementById("hoctabp").style.cssText=tabOff;
+  };
+  document.getElementById("hocsend").onclick=function(){
+    var ph=(document.getElementById("hocph").value||"").trim();
+    if(!/^1\d{10}$/.test(ph)){hocBanner("手机号不对",false);return}
+    hocBanner("取码中…",true);
+    hocApi("/api/sms/send",{method:"POST",body:{phone:ph}},function(st,d){
+      if(!st){hocBanner("连不上服务器，检查网络",false);return}
+      if(d&&d.ok&&d.dev_code){
+        document.getElementById("hocc").value=d.dev_code;
+        hocBanner("码已填好："+d.dev_code+"，点“登录并同步”",true);
+      }else if(d&&d.ok){
+        hocBanner("短信已发出，看看手机",true);
+      }else{
+        hocBanner((d&&d.msg)||("取码失败("+st+")"),false);
+      }
+    });
+  };
+  document.getElementById("hocgo").onclick=function(){
+    var ph=(document.getElementById("hocph").value||"").trim();
+    var cd=(document.getElementById("hocc").value||"").replace(/[^0-9]/g,"");
+    if(!ph||!cd){hocBanner("手机号和验证码都要填",false);return}
+    hocBanner("登录中…",true);
+    hocApi("/api/login",{method:"POST",body:{phone:ph,code:cd}},function(st,d){
+      if(d&&d.ok&&d.token){hocAfterLogin(d);}
+      else hocBanner((d&&d.msg)||("登录失败"+(st?("（"+st+"）"):"，连不上服务器")),false);
+    });
+  };
+  document.getElementById("hocelogin").onclick=function(){
+    var em=(document.getElementById("hocem").value||"").trim();
+    var pw=(document.getElementById("hocpw").value||"");
+    if(!em||!pw){hocBanner("邮箱和密码都要填",false);return}
+    hocBanner("登录中…",true);
+    hocApi("/api/login/email",{method:"POST",body:{email:em,password:pw}},function(st,d){
+      if(d&&d.ok&&d.token){hocAfterLogin(d);}
+      else hocBanner((d&&d.msg)||("登录失败"+(st?("（"+st+"）"):"，连不上服务器")),false);
+    });
+  };
+  document.getElementById("hocegireg").onclick=function(){
+    var em=(document.getElementById("hocem").value||"").trim();
+    var pw=(document.getElementById("hocpw").value||"");
+    if(!em||!pw){hocBanner("邮箱和密码都要填",false);return}
+    if(pw.length<6){hocBanner("密码至少 6 位",false);return}
+    hocBanner("注册中…",true);
+    hocApi("/api/register/email",{method:"POST",body:{email:em,password:pw}},function(st,d){
+      if(d&&d.ok&&d.token){hocAfterLogin(d);}
+      else hocBanner((d&&d.msg)||("注册失败"+(st?("（"+st+"）"):"，连不上服务器")),false);
+    });
+  };
+  document.getElementById("hocout").onclick=function(){
+    hocSetTk("");hocBanner("已退出，本机数据还在",true);
+    document.getElementById("hocout").style.display="none";
+    hocBarRefresh();hocLine();
+  };
+  if(hocTk())document.getElementById("hocout").style.display="inline";
+}
+function hocBarRefresh(){
+  var b=document.getElementById("hocbarBtn");if(!b)return;
+  b.textContent=hocTk()?"☁ 账号已同步":"☁ 登录同步";
+  b.style.background=hocTk()?"#1C6B45":"#C8102E";
+}
+function hocLine(){
+  /* 页面上明写一行，别让人找按钮 */
+  var old=document.getElementById("hocline");
+  if(old)old.parentNode.removeChild(old);
+  var st=document.querySelector(".chst");
+  if(!st)return;
+  var tk=hocTk();
+  var d=document.createElement("div");
+  d.id="hocline";
+  d.style.cssText="margin:6px 0 14px;font-size:13px;color:"+(tk?"#1C6B45":"#8B3A2E");
+  if(tk){
+    d.innerHTML='☁ 已登录，颜色跟着账号走　<a href="javascript:;" onclick="hocLoginPanel()" style="color:#9A8C77;text-decoration:underline">账号</a>';
+  }else{
+    d.innerHTML='⚠ 颜色只存在这台电脑里　<a href="javascript:;" onclick="hocLoginPanel()" style="color:#C8102E;text-decoration:underline;font-weight:600">点这儿登录，换机器不丢</a>';
+  }
+  st.parentNode.insertBefore(d, st.nextSibling);
+}
+function hocBar(){
+  if(document.getElementById("hocbar"))return;
+  var d=document.createElement("div");
+  d.id="hocbar";
+  d.style.cssText="position:fixed;right:14px;bottom:14px;z-index:9999";
+  var b=document.createElement("button");
+  b.id="hocbarBtn";
+  b.style.cssText="padding:9px 15px;border:0;border-radius:22px;color:#fff;font:13px/1 -apple-system,'PingFang SC',sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18)";
+  b.onclick=function(){hocLoginPanel()};
+  d.appendChild(b);document.body.appendChild(d);
+  hocBarRefresh();
+  if(typeof hocLine==="function")hocLine();
+  if(hocTk())chamSync(function(){});
+}
+/* 只在变色龙和打一打两页挂这个按钮 */
+(function(){
+  if(document.getElementById("hocbar"))return;
+  var p=location.pathname;
+  if(p.indexOf("/ji/")<0&&p.indexOf("/da/")<0)return;
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",hocBar);
+  else hocBar();
+})();
+
+var CHCOL=[null,'#C8102E','#FF7A00','#FFC400','#00C853','#00BCD4','#1565FF','#A21CFF'];
+var CHCN =[null,'赤','橙','黄','绿','青','蓝','紫'];
+function chamAll(){var L=LS();if(!L)return {};try{return JSON.parse(L.getItem("hoc.cham")||"{}")}catch(e){return {}}}
+function chamSave(m){var L=LS();if(!L)return;try{L.setItem("hoc.cham",JSON.stringify(m))}catch(e){}}
+function chamToday(){var d=new Date();
+  return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+function chamCnt(z){var a=chamAll()[z];return a&&a.length?a.length:0;}
+function chamBump(z){
+  var m=chamAll(),d=chamToday(),a=m[z]||[];
+  if(a.indexOf(d)>=0)return a.length;        // 今天已经升过，不重复
+  a.push(d);m[z]=a;chamSave(m);
+  return a.length;
+}
+function chamColor(n){if(n>=10)return '#C00000';return n>0?CHCOL[Math.min(n,7)]:'#bbb';}
+function chamWord(n){if(n>=10)return '落印';if(n<=0)return '';if(n>=7)return '紫 · 打透';return CHCN[n]+' · '+n+' 遍';}
+// 今天的两条道：拼音 p、笔画 b。两条都走过才算这一天打了一遍（升一色）
+function chGet(k,d){var L=LS();if(!L)return d;try{var v=L.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function chSet(k,v){var L=LS();if(!L)return;try{L.setItem(k,JSON.stringify(v))}catch(e){}}
+function chamCh(){
+  var m=chGet("hoc.chamCh",{}),d=chamToday(),ch=false;
+  for(var z in m){if(m[z].d!==d){delete m[z];ch=true}}
+  if(ch)chSet("hoc.chamCh",m);
+  return m;
+}
+function chamMark(z,f){
+  if(!z)return 0;
+  var m=chamCh(),e=m[z]||{d:chamToday()};
+  e.d=chamToday();e[f]=1;m[z]=e;chSet("hoc.chamCh",m);
+  if(e.p&&e.b)return chamBump(z);   // 拼音打过 + 笔画打过，才算一遍
+  return chamCnt(z);
+}
+function chamState(z){var e=chamCh()[z];return {p:!!(e&&e.p),b:!!(e&&e.b)}}
 /* ---- 查一查 ---- */
 var chaQ="",chaTr="ALL";
 function chaScore(r,q){if(!q)return 9;var qq=q.trim();if(!qq)return 9;
@@ -440,11 +699,33 @@ function showOne(r){
     '</div><div class="c">'+(BIMU[b]||"")+'</div></div>';}).join("");
   out.innerHTML='<div class="typer"><div class="zi">'+r[0]+'</div><div class="info">'+
     '<div class="py">'+(r[3]||'')+'</div><div class="meta">'+(r[4]||'')+' · '+r[1]+' 画 · '+(r[8]||'')+'</div>'+
+    '<div class="chamt" id="chamt" style="margin-top:6px;font-size:13px;color:#666"></div>'+
     '<div class="strokes" id="ts" style="margin-top:16px">'+cells+'</div>'+
     '<div class="stroke-caption" id="tcap">'+(r[5]||'')+'</div>'+
     '<div class="btns"><button class="btn solid" onclick="starThis(\''+r[0]+'\')">认得了，给颗星</button>'+
+    '<a class="btn" href="'+BASE()+'xue/index.html">回墙</a>'+
     '<a class="btn" href="'+BASE()+'zi/'+encodeURIComponent(r[0])+'/index.html">看这个字</a></div></div></div>';
-  QZ=r[0];}
+  // 进来看一下不算打过：显示这道字现在两条道各走没走、已经几色
+  QZ=r[0];chamPaint(r[0]);}
+function chamLSOK(){try{localStorage.setItem("__hoc_t","1");localStorage.removeItem("__hoc_t");return true}catch(e){return false}}
+function chamPaint(z){
+  z=z||QZ;if(!z)return;
+  var ct=document.getElementById("chamt");if(!ct)return;
+  if(!chamLSOK()){
+    ct.innerHTML='<span style="color:#c0392b;font-weight:700">⚠ 这个浏览器不让存进度（本地存储被禁）</span>';
+    return;}
+  var cn=chamCnt(z), cs9=chamState(z);
+  var tip='';
+  if(cs9.p&&cs9.b){tip='<span style="color:#c0392b;font-weight:700">　✓ 已变色</span>';}
+  else if(cs9.p||cs9.b){tip='<span style="color:#e8892b;font-weight:700">　再补'+(cs9.p?'笔画':'拼音')+'一遍就变色</span>';}
+  else{tip='<span style="color:#999">　拼音一遍＋笔画一遍 = 一遍</span>';}
+  ct.innerHTML='<i style="display:inline-block;width:10px;height:10px;border-radius:2px;'+
+    'background:'+chamColor(cn)+';margin-right:6px;vertical-align:-1px"></i>'+
+    '<b style="font-size:15px">'+z+'</b>　变色龙 '+(chamWord(cn)||'还没上色')+'　'+
+    '<span style="color:'+(cs9.p?'#2b8f8a':'#bbb')+'">拼音'+(cs9.p?'✓':'·')+'</span> '+
+    '<span style="color:'+(cs9.b?'#2b8f8a':'#bbb')+'">笔画'+(cs9.b?'✓':'·')+'</span>'+tip;
+  if(z===QZ){var zi=document.querySelector('.typer .zi');if(zi)zi.style.color=chamColor(cn);}
+}
 var COMBO=0,COMBEST=0;
 function comboPaint(){var e=document.getElementById("combo");if(e)e.textContent="连击 ×"+COMBO;}
 function comboAdd(n){COMBO+=n;if(COMBO>COMBEST)COMBEST=COMBO;comboPaint();
@@ -601,7 +882,15 @@ function placeBar(){
   bar.style.top=(rc.bottom+window.scrollY+8)+"px";
 }
 var ICAND_ALL=[],PG=0,PER=12;
-function setCands(arr){ICAND_ALL=arr||[];PG=0;ICANDS=ICAND_ALL.slice(0,PER);paintCands();}
+function setCands(arr){
+  arr=arr||[];
+  // 正在学哪个字，候选第一位就放哪个字：打 ding 出来的第一个必是「丁」，不会点到同音的别的字
+  if(window.QZ){
+    for(var qi=0;qi<arr.length;qi++){
+      if(arr[qi][1]===QZ){if(qi>0){var t=arr.splice(qi,1)[0];arr.unshift(t);}break;}
+    }
+  }
+  ICAND_ALL=arr;PG=0;ICANDS=ICAND_ALL.slice(0,PER);paintCands();}
 function setPage(d){var n=Math.max(1,Math.ceil(ICAND_ALL.length/PER));
   PG=(PG+d+n)%n;ICANDS=ICAND_ALL.slice(PG*PER,PG*PER+PER);paintCands();}
 function paintCands(){
@@ -650,7 +939,7 @@ function imeUpdate(){
   }
   setCands(out);
 }
-var MODE="py",BSI=null;
+var MODE="bs",BSI=null;
 function bsIdx(){if(BSI)return BSI;var m={};langRows().forEach(function(r){
   var c=(r[2]||"").toUpperCase();
   if(c)(m[c]=m[c]||[]).push(r);});BSI=m;return m;}
@@ -660,9 +949,9 @@ function setMode(m){
   document.getElementById("m_bs").className=(m==="bs"?"on":"");
   document.getElementById("keysPy").style.display=(m==="py"?"grid":"none");
   document.getElementById("keysBs").style.display=(m==="bs"?"grid":"none");
-  document.getElementById("swhint").textContent=(m==="py"
-    ?"点下面的键最稳；用电脑键盘打字，先把电脑的中文输入法切成英文。逗号句号问号叹号照常敲，出来就是中文标点。候选多了按 - = 翻页"
-    :"一笔一笔按：横、竖、撇、点、捺、折。按几笔就出几个字，笔数越对越准；连着按几笔也能出词。候选多了按 - = 翻页");
+  document.getElementById("swhint").innerHTML=(m==="py"
+    ?'<b style="color:#c0392b;font-size:15px">现在用的是【拼音键盘】</b>　点下面的键最稳；用电脑键盘打字，先把电脑的中文输入法切成英文。候选多了按 - = 翻页'
+    :'<b style="color:#c0392b;font-size:15px">现在用的是【笔画键盘】</b>　一笔一笔按：横、竖、撇、点、捺、折。按几笔就出几个字，连着按几笔也能出词。候选多了按 - = 翻页');
   if(IME_ON)edEl().focus();
 }
 function bsUpdate(){
@@ -675,6 +964,13 @@ function bsUpdate(){
   pre.sort(function(x,y){return (x[2].length-y[2].length)||((RK[x[0]]||99)-(RK[y[0]]||99));});
   var out=ex.map(function(r){return ["字",r[0],r[1]+" 笔",0];})
           .concat(pre.map(function(r){return ["字",r[0],r[1]+" 笔",0];}));
+  /* 纯笔母串：代表笔形（一丨丿丶乀㇕）排第一，打一笔就看见这一笔本身 */
+  if(/^[HSPDNZ]+$/.test(BUF)){
+    var BREP={H:"一",S:"丨",P:"丿",D:"丶",N:"乀",Z:"㇕"};
+    var rep=BUF.split("").map(function(x){return BREP[x]||x;}).join("");
+    out=out.filter(function(r){return r[1]!==rep;});
+    out.unshift(["字",rep,rep.length+" 笔",0]);
+  }
   if(out.length>40)out=out.slice(0,40);
   setCands(out);
   var sb=BUF;
@@ -693,18 +989,21 @@ function imeKey(c){
   BUF+=c;
   if(MODE==="bs"){
     if(!COMP)compOpen();
-    COMP.textContent=BUF.split("").map(function(x){return ({H:"一",S:"丨",P:"丿",D:"丶",N:"㇏",Z:"乙"})[x]||x;}).join("");
+    COMP.textContent=BUF.split("").map(function(x){return ({H:"一",S:"丨",P:"丿",D:"丶",N:"㇏",Z:"㇕"})[x]||x;}).join("");
     if(!caretInEd()){var s2=window.getSelection();s2.removeAllRanges();
       var r2=document.createRange();r2.setStart(COMP.firstChild||COMP,1);r2.collapse(true);s2.addRange(r2);}
     bsUpdate();
-  }else imeUpdate();
+  }
+  else imeUpdate();
+  /* 笔母录音：按 H/S/P/D/N/Z 就念出来（横/竖/撇/点/捺/折） */
+  if(MODE==="bs"&&BIWAV[c]&&typeof playBi==="function")playBi(c);
 }
 function imeBack(){
   if(!BUF){compClose();return false;}
   BUF=BUF.slice(0,-1);
   if(!BUF){compClose();ICANDS=[];return true;}
   if(MODE==="bs"){
-    COMP.textContent=BUF.split("").map(function(x){return ({H:"一",S:"丨",P:"丿",D:"丶",N:"㇏",Z:"乙"})[x]||x;}).join("");
+    COMP.textContent=BUF.split("").map(function(x){return ({H:"一",S:"丨",P:"丿",D:"丶",N:"㇏",Z:"㇕"})[x]||x;}).join("");
     bsUpdate();
   }else imeUpdate();
   return true;
@@ -721,7 +1020,20 @@ function imePick(i){
   COMP.parentNode.removeChild(COMP);COMP=null;BUF="";ICANDS=[];
   var bar=document.getElementById("candbar");if(bar)bar.style.display="none";
   comboAdd(it[1].length);
-  if(it[1].length===1){var n=starAdd(it[1]);paintNum();toast("「"+it[1]+"」"+starStr(n)+"  "+n+"/5 · 连击 ×"+COMBO);}
+  // 变色龙：拼音打＝拼音道，笔画打＝笔画道；两样都打过这个字才升一色
+  var cn=0;
+  for(var q=0;q<it[1].length;q++){
+    var ch1=it[1].charAt(q);
+    if(/[\u4e00-\u9fff]/.test(ch1))cn=chamMark(ch1,MODE==="bs"?"b":"p");
+  }
+  if(it[1].length===1){
+    if(typeof sayZi==="function")sayZi(it[1]);
+    var n=starAdd(it[1]);paintNum();
+    var cs8=chamState(it[1]);
+    if(typeof chamPaint==="function"&&document.getElementById("chamt"))chamPaint(it[1]);
+    toast("「"+it[1]+"」"+(cs8.p?"拼音✓":"拼音·")+" "+(cs8.b?"笔画✓":"笔画·")+"　"+
+      (cs8.p&&cs8.b?("变色 · "+chamWord(chamCnt(it[1]))):"两样都打过才升一色")+" · 连击 ×"+COMBO);
+  }
   else{toast("「"+it[1]+"」上屏了 · 连击 ×"+COMBO);}
 }
 function toggleIme(){
@@ -853,14 +1165,15 @@ document.addEventListener("DOMContentLoaded",function(){
   if(document.getElementById("rl"))chaInit();
   if(document.getElementById("cz")){var q=new URLSearchParams(location.search);
     if(q.get("z")){var el=document.getElementById("cz");el.value=q.get("z");chaiInput(el.value);}}
-  if(document.getElementById("tp")){var q2=new URLSearchParams(location.search);
-    if(q2.get("z")){initMap();var r=DMAP[q2.get("z")];if(r)showOne(r);}}
+  if(document.getElementById("tp")||document.getElementById("tout")){var q2=new URLSearchParams(location.search);
+    if(q2.get("z")){initMap();var r=DMAP[q2.get("z")];if(r){showOne(r);setMode("bs");
+      var tt=document.getElementById("tout");if(tt)setTimeout(function(){tt.scrollIntoView({block:"center",behavior:"smooth"})},260);}}}
   if(document.getElementById("caiBox"))caiNew();
   if(document.getElementById("ed")){var e=document.getElementById("ed");
     e.addEventListener("click",function(){if(BUF&&COMP)placeBar();});
     window.addEventListener("scroll",function(){if(BUF)placeBar();},true);}
 });
-var I18N = {"nav_cai": {"en": "Guess", "jp": "当てる"}, "nav_cha": {"en": "Look up", "jp": "検索"}, "nav_chai": {"en": "Break down", "jp": "分解"}, "nav_dic": {"en": "Dictionary", "jp": "辞書"}, "nav_da": {"en": "Type", "jp": "タイピング"}, "nav_ji": {"en": "Up we go", "jp": "上へ"}, "nav_home": {"en": "Home", "jp": "ホーム"}, "nav_vip": {"en": "Pricing", "jp": "購入"}, "nav_me": {"en": "Me", "jp": "私"}, "me_e": {"en": "ME", "jp": "私"}, "me_h": {"en": "Mine", "jp": "私の"}, "me_p": {"en": "No sign-up needed. Your stars and what you have unlocked stay on this computer for now.", "jp": "登録はいりません。星と開通した級は、今はこのパソコンに残ります。"}, "me_lv": {"en": "Unlocked", "jp": "開通"}, "me_star": {"en": "My stars", "jp": "星"}, "me_zi": {"en": "Characters learned", "jp": "覚えた字"}, "me_code_h": {"en": "Enter a code", "jp": "開通コードを入れる"}, "me_code_btn": {"en": "Apply", "jp": "入れる"}, "me_code_d": {"en": "Buy in Pricing, and the code arrives by email and WeChat. One code, one computer, yours for good.", "jp": "購入で買うと、コードがメールと WeChat に届きます。ひとつのコード、ひとつのパソコン、ずっと使えます。"}, "me_login_h": {"en": "Sign in", "jp": "ログイン"}, "me_login_d": {"en": "Sign-in is not open yet — the site has no server yet. Once hosting is approved, sign in with phone or email and your levels follow you across computers.", "jp": "ログインはまだです。サイトにまだサーバーがありません。開通したら、電話番号かメールで入れます。"}, "f_brand": {"en": "Hand of Chinese · Learning characters online", "jp": "漢字先生・オンライン識字"}, "f_slogan": {"en": "One character, one code. One code, one sound.<br>No association guessing, no padded candidates.", "jp": "一字に一コード、一コードに一音。<br>連想しない、候補を水増ししない。"}, "f_l0": {"en": "Guess", "jp": "当てる"}, "f_l1": {"en": "Look up", "jp": "検索"}, "f_l2": {"en": "Break down", "jp": "分解"}, "f_l3": {"en": "Dictionary", "jp": "辞書"}, "f_l4": {"en": "Type", "jp": "タイピング"}, "f_l5": {"en": "Up we go", "jp": "上へ"}, "f_tools": {"en": "Tools", "jp": "ツール"}, "f_more": {"en": "More", "jp": "つづき"}, "hero_kicker": {"en": "HAND OF CHINESE · WEB EDITION", "jp": "HAND OF CHINESE · ウェブ版"}, "hero_h1": {"en": "The same Hand of Chinese,<br>open the page and <em>play</em>", "jp": "同じ漢字先生、<br>ブラウザですぐ<em>遊べる</em>"}, "hero_lede": {"en": "Take a character apart: break it down, look it up, type it back. Play a little and it sticks — nothing to install.", "jp": "漢字は分解して覚える。分解する、調べる、打つ。少し遊べば身につく。インストール不要。"}, "hero_ph": {"en": "Character, pinyin, stroke code or word", "jp": "漢字・拼音・筆母コード・語"}, "hero_btn": {"en": "Go", "jp": "検索"}, "hero_try": {"en": "Try", "jp": "試す"}, "cardzi_py": {"en": "Dingshi pinyin", "jp": "鼎氏拼音"}, "cardzi_code": {"en": "Stroke code", "jp": "筆母コード"}, "sec_tr_e": {"en": "ONE ROAD", "jp": "ひとつの道"}, "sec_tr_h": {"en": "Nine steps, one at a time", "jp": "九つの歩み、一歩ずつ"}, "sec_tr_p": {"en": "The number is how many characters sit on that step. Open one and they are all there.", "jp": "数字はその段の字数。ひらけば全部の字が並びます。"}, "sec_bm_e": {"en": "SIX STROKE UNITS", "jp": "六つの筆母"}, "sec_bm_h": {"en": "Six stroke units spell every Chinese character", "jp": "六つの筆母で、すべての漢字を綴る"}, "sec_bm_r": {"en": "Rule of thumb: dot and press stay apart · 撇 and 捺 come in pairs · 竖钩 counts as 竖 · 提 counts as 横", "jp": "口诀：点と捺は分ける・撇と捺は対で・縦鉤は縦・提は横"}, "sec_tool_e": {"en": "FIVE WAYS TO PLAY", "jp": "五つの遊び方"}, "sec_tool_h": {"en": "Break down, look up, type, guess, read", "jp": "分解する・調べる・打つ・当てる・読む"}, "tool_cha": {"en": "Look up", "jp": "検索"}, "tool_cha_d": {"en": "Reverse search by character, pinyin or stroke code", "jp": "字・拼音・筆母コードで逆引き"}, "tool_chai": {"en": "Break down", "jp": "分解"}, "tool_chai_d": {"en": "Split a character into stroke units and see the order", "jp": "一字を筆母に分けて筆順を見る"}, "tool_dic": {"en": "Word Code Index", "jp": "語コード表"}, "tool_dic_d": {"en": "Hand of Chinese Word Code Index — 169,000 entries", "jp": "漢字先生・語コード表 169,000 項目"}, "tool_da": {"en": "Type", "jp": "タイピング"}, "trn_hsk": {"en": "Just starting Chinese", "jp": "中国語を始めたばかり"}, "trd_hsk": {"en": "From the most common characters upward, one step at a time — no need to memorise a dictionary.", "jp": "よく使う字から一歩ずつ。辞書を丸暗記しなくていい。"}, "trn_cn": {"en": "The Chinese way", "jp": "中国のみち"}, "trd_cn": {"en": "Follow the textbooks, one volume at a time. Reading and writing counted apart.", "jp": "教科書を一冊ずつ。読む字と書く字は別に数える。"}, "trn_jp": {"en": "Japanese friends", "jp": "日本の友だち"}, "trd_jp": {"en": "The characters Japanese children meet growing up — reading and writing counted apart.", "jp": "日本の子が育つ中で出会う漢字。読みと書きは別に数える。"}, "trn_ko": {"en": "Korean friends", "jp": "韓国の友だち"}, "trd_ko": {"en": "Three years of middle school, three of high school — three hundred a year, 1,800 in all.", "jp": "中学三年、高校三年、年に三百字、合わせて千八百字。"}, "trn_tw": {"en": "Taiwan friends", "jp": "台湾の友だち"}, "trd_tw": {"en": "Taiwan's common characters, step by step.", "jp": "台湾の常用字を一歩ずつ。"}, "trn_sg": {"en": "Singapore friends", "jp": "シンガポールの友だち"}, "trd_sg": {"en": "Six years of primary school, the character count climbing a bit each year.", "jp": "小学校六年で、覚える字が少しずつ増えていく。"}, "trn_hk": {"en": "Hong Kong friends", "jp": "香港の友だち"}, "trd_hk": {"en": "Primary 1 to 6 in Hong Kong, one step at a time, written in traditional characters.", "jp": "香港の小学一年から六年まで、一段ずつ上がる。字は繁体字。"}, "trn_mo": {"en": "Macao friends", "jp": "マカオの友だち"}, "trd_mo": {"en": "Six years of primary school in Macao, three thousand common characters, written in traditional characters.", "jp": "マカオの小学六年で、常用漢字三千字。字は繁体字。"}, "trn_my": {"en": "Malaysian friends", "jp": "マレーシアの友だち"}, "trd_my": {"en": "Chinese primary schools in Malaysia, year one to six, following the textbooks.", "jp": "マレーシアの華文小学校、一年から六年まで、教科書どおりに。"}, "ji_e": {"en": "LEVELS", "jp": "級"}, "ji_h": {"en": "One track, nine levels", "jp": "一つのコース、九つの級"}, "ji_p": {"en": "Open any level to see every character in it.", "jp": "級をひらくと、その級の字がすべて並びます。"}, "tool_cai": {"en": "Guess", "jp": "当てる"}, "tool_cai_d": {"en": "See a character, guess how it sounds", "jp": "字を見て音を当てる"}, "cai_e": {"en": "GUESS", "jp": "当てる"}, "cai_h": {"en": "Look at it — how does it sound?", "jp": "この字、どう読む？"}, "cai_p": {"en": "Right answer lights a star. Wrong costs nothing.", "jp": "当たれば星がひとつ。外しても減りません。"}, "cai_hint": {"en": "Pick one — no penalty.", "jp": "ひとつ選んで。外しても減りません。"}, "cai_new": {"en": "Another one", "jp": "もう一問"}, "tool_da_d": {"en": "Type pinyin, get the character, earn stars", "jp": "拼音を打って字を出し、星をもらう"}, "tb_cn": {"en": "Chinese", "jp": "中国語"}, "tb_jp": {"en": "Japanese", "jp": "日本語"}, "zi_code": {"en": "Stroke code", "jp": "筆母コード"}, "zi_py": {"en": "Dingshi pinyin", "jp": "鼎氏拼音"}, "zi_std": {"en": "Standard pinyin", "jp": "標準拼音"}, "zi_strokes": {"en": "Strokes", "jp": "画数"}, "zi_units": {"en": "Stroke units", "jp": "筆母数"}, "zi_tracks": {"en": "Tracks", "jp": "コース"}, "zi_bd": {"en": "Stroke units", "jp": "筆母の分解"}, "zi_bd_hint": {"en": "Tap a unit to see its place.", "jp": "ひとつ押すと順番が見えます。"}, "zi_play": {"en": "Play one by one", "jp": "一画ずつ再生"}, "zi_type": {"en": "Type this character", "jp": "この字を打つ"}, "zi_def": {"en": "Meaning", "jp": "意味"}, "zi_words": {"en": "Common words", "jp": "よく使う語"}, "zi_in": {"en": "Which tracks", "jp": "どのコース"}, "zi_tgrid": {"en": "Which step on each road", "jp": "それぞれ何歩目"}, "zi_goto": {"en": "See this level", "jp": "この級を見る"}, "zi_samecode": {"en": "Same stroke code", "jp": "同じ筆母コード"}, "zi_samecode_d": {"en": "written exactly the same way.", "jp": "書き方がまったく同じ字。"}, "zi_samepy": {"en": "Same sound", "jp": "同じ音"}, "zi_samepy_d": {"en": "same pronunciation.", "jp": "読みが同じ字。"}, "zi_only": {"en": "Only this one", "jp": "これだけ"}, "zi_star": {"en": "My stars", "jp": "わたしの星"}, "zi_star_d": {"en": "Type it right in Type and a star lights up.", "jp": "「タイピング」で正しく打つと星がひとつ。"}, "zi_bm_h": {"en": "horizontal", "jp": "横"}, "zi_bm_s": {"en": "vertical", "jp": "縦"}, "zi_bm_p": {"en": "left-falling", "jp": "左はらい"}, "zi_bm_d": {"en": "dot", "jp": "点"}, "zi_bm_n": {"en": "right-falling", "jp": "右はらい"}, "zi_bm_z": {"en": "turn", "jp": "折れ"}};
+var I18N = {"nav_cai": {"en": "Guess", "jp": "当てる"}, "nav_cha": {"en": "Look up", "jp": "検索"}, "nav_chai": {"en": "Break down", "jp": "分解"}, "nav_dic": {"en": "Dictionary", "jp": "辞書"}, "nav_da": {"en": "Type", "jp": "タイピング"}, "nav_ji": {"en": "Chameleon", "jp": "カメレオン"}, "nav_xue": {"en": "Literacy card", "jp": "識字カード"}, "nav_home": {"en": "Home", "jp": "ホーム"}, "nav_vip": {"en": "Pricing", "jp": "購入"}, "nav_me": {"en": "Me", "jp": "私"}, "me_e": {"en": "ME", "jp": "私"}, "me_h": {"en": "Mine", "jp": "私の"}, "me_p": {"en": "No sign-up needed. Your stars and what you have unlocked stay on this computer for now.", "jp": "登録はいりません。星と開通した級は、今はこのパソコンに残ります。"}, "me_lv": {"en": "Unlocked", "jp": "開通"}, "me_star": {"en": "My stars", "jp": "星"}, "me_zi": {"en": "Characters learned", "jp": "覚えた字"}, "me_code_h": {"en": "Enter a code", "jp": "開通コードを入れる"}, "me_code_btn": {"en": "Apply", "jp": "入れる"}, "me_code_d": {"en": "Buy in Pricing, and the code arrives by email and WeChat. One code, one computer, yours for good.", "jp": "購入で買うと、コードがメールと WeChat に届きます。ひとつのコード、ひとつのパソコン、ずっと使えます。"}, "me_login_h": {"en": "Sign in", "jp": "ログイン"}, "me_login_d": {"en": "Sign-in is not open yet — the site has no server yet. Once hosting is approved, sign in with phone or email and your levels follow you across computers.", "jp": "ログインはまだです。サイトにまだサーバーがありません。開通したら、電話番号かメールで入れます。"}, "f_brand": {"en": "Hand of Chinese · Learning characters online", "jp": "漢字先生・オンライン識字"}, "f_slogan": {"en": "One character, one code. One code, one sound.<br>No association guessing, no padded candidates.", "jp": "一字に一コード、一コードに一音。<br>連想しない、候補を水増ししない。"}, "f_l0": {"en": "Guess", "jp": "当てる"}, "f_l1": {"en": "Look up", "jp": "検索"}, "f_l2": {"en": "Break down", "jp": "分解"}, "f_l3": {"en": "Dictionary", "jp": "辞書"}, "f_l4": {"en": "Type", "jp": "タイピング"}, "f_l5": {"en": "Chameleon", "jp": "カメレオン"}, "f_l6": {"en": "Dictionary", "jp": "辞書"}, "f_l7": {"en": "Literacy card", "jp": "識字カード"}, "f_tools": {"en": "Tools", "jp": "ツール"}, "f_more": {"en": "More", "jp": "つづき"}, "hero_kicker": {"en": "HAND OF CHINESE · WEB EDITION", "jp": "HAND OF CHINESE · ウェブ版"}, "hero_h1": {"en": "The same Hand of Chinese,<br>open the page and <em>play</em>", "jp": "同じ漢字先生、<br>ブラウザですぐ<em>遊べる</em>"}, "hero_lede": {"en": "Take a character apart: break it down, look it up, type it back. Play a little and it sticks — nothing to install.", "jp": "漢字は分解して覚える。分解する、調べる、打つ。少し遊べば身につく。インストール不要。"}, "hero_ph": {"en": "Character, pinyin, stroke code or word", "jp": "漢字・拼音・筆母コード・語"}, "hero_btn": {"en": "Go", "jp": "検索"}, "hero_try": {"en": "Try", "jp": "試す"}, "cardzi_py": {"en": "Dingshi pinyin", "jp": "鼎氏拼音"}, "cardzi_code": {"en": "Stroke code", "jp": "筆母コード"}, "sec_tr_e": {"en": "ONE ROAD", "jp": "ひとつの道"}, "sec_tr_h": {"en": "Nine steps, one at a time", "jp": "九つの歩み、一歩ずつ"}, "sec_tr_p": {"en": "The number is how many characters sit on that step. Open one and they are all there.", "jp": "数字はその段の字数。ひらけば全部の字が並びます。"}, "sec_bm_e": {"en": "SIX STROKE UNITS", "jp": "六つの筆母"}, "sec_bm_h": {"en": "Six stroke units spell every Chinese character", "jp": "六つの筆母で、すべての漢字を綴る"}, "sec_bm_r": {"en": "Rule of thumb: dot and press stay apart · 撇 and 捺 come in pairs · 竖钩 counts as 竖 · 提 counts as 横", "jp": "口诀：点と捺は分ける・撇と捺は対で・縦鉤は縦・提は横"}, "sec_tool_e": {"en": "FIVE WAYS TO PLAY", "jp": "五つの遊び方"}, "sec_tool_h": {"en": "Break down, look up, type, guess, read", "jp": "分解する・調べる・打つ・当てる・読む"}, "tool_cha": {"en": "Look up", "jp": "検索"}, "tool_cha_d": {"en": "Reverse search by character, pinyin or stroke code", "jp": "字・拼音・筆母コードで逆引き"}, "tool_chai": {"en": "Break down", "jp": "分解"}, "tool_chai_d": {"en": "Split a character into stroke units and see the order", "jp": "一字を筆母に分けて筆順を見る"}, "tool_dic": {"en": "Word Code Index", "jp": "語コード表"}, "tool_dic_d": {"en": "Hand of Chinese Word Code Index — 169,000 entries", "jp": "漢字先生・語コード表 169,000 項目"}, "tool_da": {"en": "Type", "jp": "タイピング"}, "trn_hsk": {"en": "Just starting Chinese", "jp": "中国語を始めたばかり"}, "trd_hsk": {"en": "From the most common characters upward, one step at a time — no need to memorise a dictionary.", "jp": "よく使う字から一歩ずつ。辞書を丸暗記しなくていい。"}, "trn_cn": {"en": "The Chinese way", "jp": "中国のみち"}, "trd_cn": {"en": "Follow the textbooks, one volume at a time. Reading and writing counted apart.", "jp": "教科書を一冊ずつ。読む字と書く字は別に数える。"}, "trn_jp": {"en": "Japanese friends", "jp": "日本の友だち"}, "trd_jp": {"en": "The characters Japanese children meet growing up — reading and writing counted apart.", "jp": "日本の子が育つ中で出会う漢字。読みと書きは別に数える。"}, "trn_ko": {"en": "Korean friends", "jp": "韓国の友だち"}, "trd_ko": {"en": "Three years of middle school, three of high school — three hundred a year, 1,800 in all.", "jp": "中学三年、高校三年、年に三百字、合わせて千八百字。"}, "trn_tw": {"en": "Taiwan friends", "jp": "台湾の友だち"}, "trd_tw": {"en": "Taiwan's common characters, step by step.", "jp": "台湾の常用字を一歩ずつ。"}, "trn_sg": {"en": "Singapore friends", "jp": "シンガポールの友だち"}, "trd_sg": {"en": "Six years of primary school, the character count climbing a bit each year.", "jp": "小学校六年で、覚える字が少しずつ増えていく。"}, "trn_hk": {"en": "Hong Kong friends", "jp": "香港の友だち"}, "trd_hk": {"en": "Primary 1 to 6 in Hong Kong, one step at a time, written in traditional characters.", "jp": "香港の小学一年から六年まで、一段ずつ上がる。字は繁体字。"}, "trn_mo": {"en": "Macao friends", "jp": "マカオの友だち"}, "trd_mo": {"en": "Six years of primary school in Macao, three thousand common characters, written in traditional characters.", "jp": "マカオの小学六年で、常用漢字三千字。字は繁体字。"}, "trn_my": {"en": "Malaysian friends", "jp": "マレーシアの友だち"}, "trd_my": {"en": "Chinese primary schools in Malaysia, year one to six, following the textbooks.", "jp": "マレーシアの華文小学校、一年から六年まで、教科書どおりに。"}, "ji_e": {"en": "CHAMELEON", "jp": "カメレオン"}, "ji_h": {"en": "Nine roads, one step at a time", "jp": "九つの道、一歩ずつ"}, "ji_p": {"en": "Open any level to see every character in it.", "jp": "級をひらくと、その級の字がすべて並びます。"}, "tool_cai": {"en": "Guess", "jp": "当てる"}, "tool_cai_d": {"en": "See a character, guess how it sounds", "jp": "字を見て音を当てる"}, "cai_e": {"en": "GUESS", "jp": "当てる"}, "cai_h": {"en": "Look at this character — how is it read?", "jp": "この字、何と読む？"}, "cai_p": {"en": "Right answer lights a star. Wrong costs nothing.", "jp": "当たれば星がひとつ。外しても減りません。"}, "cai_hint": {"en": "Pick one — no penalty.", "jp": "ひとつ選んで。外しても減りません。"}, "cai_new": {"en": "Another one", "jp": "もう一問"}, "tool_da_d": {"en": "Type pinyin, get the character, earn stars", "jp": "拼音を打って字を出し、星をもらう"}, "tb_cn": {"en": "Chinese", "jp": "中国語"}, "tb_jp": {"en": "Japanese", "jp": "日本語"}, "zi_code": {"en": "Stroke code", "jp": "筆母コード"}, "zi_py": {"en": "Dingshi pinyin", "jp": "鼎氏拼音"}, "zi_std": {"en": "Standard pinyin", "jp": "標準拼音"}, "zi_strokes": {"en": "Strokes", "jp": "画数"}, "zi_units": {"en": "Stroke units", "jp": "筆母数"}, "zi_tracks": {"en": "Tracks", "jp": "コース"}, "zi_bd": {"en": "Stroke units", "jp": "筆母の分解"}, "zi_bd_hint": {"en": "Tap a unit to see its place.", "jp": "ひとつ押すと順番が見えます。"}, "zi_play": {"en": "Play one by one", "jp": "一画ずつ再生"}, "zi_type": {"en": "Type this character", "jp": "この字を打つ"}, "zi_def": {"en": "Meaning", "jp": "意味"}, "zi_words": {"en": "Common words", "jp": "よく使う語"}, "zi_in": {"en": "Which tracks", "jp": "どのコース"}, "zi_tgrid": {"en": "Which step on each road", "jp": "それぞれ何歩目"}, "zi_goto": {"en": "See this level", "jp": "この級を見る"}, "zi_samecode": {"en": "Same stroke code", "jp": "同じ筆母コード"}, "zi_samecode_d": {"en": "written exactly the same way.", "jp": "書き方がまったく同じ字。"}, "zi_samepy": {"en": "Same sound", "jp": "同じ音"}, "zi_samepy_d": {"en": "same pronunciation.", "jp": "読みが同じ字。"}, "zi_only": {"en": "Only this one", "jp": "これだけ"}, "zi_star": {"en": "My stars", "jp": "わたしの星"}, "zi_star_d": {"en": "Type it right in Type and a star lights up.", "jp": "「タイピング」で正しく打つと星がひとつ。"}, "zi_bm_h": {"en": "horizontal", "jp": "横"}, "zi_bm_s": {"en": "vertical", "jp": "縦"}, "zi_bm_p": {"en": "left-falling", "jp": "左はらい"}, "zi_bm_d": {"en": "dot", "jp": "点"}, "zi_bm_n": {"en": "right-falling", "jp": "右はらい"}, "zi_bm_z": {"en": "turn", "jp": "折れ"}};
 var LK = "hoc.lang";
 function langGet(){try{return localStorage.getItem(LK)||"zh"}catch(e){return "zh"}}
 function setLang(l){try{localStorage.setItem(LK,l)}catch(e){}applyLang(l);
@@ -878,8 +1191,9 @@ function applyLang(l){
     var po=I18N[pe.getAttribute("data-tp")], pz=pe.getAttribute("data-zhp");
     pe.setAttribute("placeholder",(l!=="zh"&&po&&po[l])?po[l]:pz);}
   var TRACK_OF={zh:"cn",en:"hsk",jp:"jp"}, want=TRACK_OF[l]||"cn";
+  var allT=(location.pathname.indexOf("/ji/")>=0);
   var ts=document.querySelectorAll("[data-track]");
-  for(var t=0;t<ts.length;t++){ts[t].style.display=(ts[t].getAttribute("data-track")===want)?"":"none";}
+  for(var t=0;t<ts.length;t++){ts[t].style.display=(allT||ts[t].getAttribute("data-track")===want)?"":"none";}
   var ls=document.querySelectorAll(".langsw a");
   for(var k=0;k<ls.length;k++){ls[k].className=(ls[k].getAttribute("data-l")===l)?"on":"";}
   var ds=document.querySelectorAll("[data-l]:not(.def)");

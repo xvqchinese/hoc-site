@@ -1,1 +1,1 @@
-W("罘",[["罘罳","szsshhpsnszsshszhshdzdd+fuxsi","fs",0]])
+W("罘",[["罘罳","SZSSHHPSNSZSSHSZHSHDZDD+fuxsi","fs",1]])

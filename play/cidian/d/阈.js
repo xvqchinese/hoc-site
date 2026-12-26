@@ -1,1 +1,1 @@
-W("阈",[["阈值电流","dszhszhhzpdpshsszhhhhszhhzddhdhzdpsz+yuqzhixdianqliux","yzdl",0],["阈限人口","dszhszhhzpdzszhhzpnpnszh+yuqxianqrenxkouv","yxrk",0],["阈值","dszhszhhzpdpshsszhhhh+yuqzhix","yz",0],["阈限","dszhszhhzpdzszhhzpn+yuqxianq","yx",0]])
+W("阈",[["阈限","DSZHSZHHZPDZSZHHZPN+yuqxianq","yx",56],["阈值","DSZHSZHHZPDPSHSSZHHHH+yuqzhix","yz",14],["阈值电流","DSZHSZHHZPDPSHSSZHHHHSZHHZDDHDHZDPSZ+yuqzhixdianqliux","yzdl",3],["阈限人口","DSZHSZHHZPDZSZHHZPNPNSZH+yuqxianqrenxkouv","yxrk",3]])

@@ -1,1 +1,1 @@
-W("壹",[["壹败涂地","hshdzhszhdphszpnphpnddhpnhhspnhshzsz+yibaiqtuxdiq","ybtd",0],["壹倡三叹","hshdzhszhdphpsszhhszhhhhhszhzn+yichangqsantanq","ycst",0]])
+W("壹",[["壹败涂地","HSHDZHSZHDPHSZPNPHPNDDHPNHHSPNHSHZSZ+yibaiqtuxdiq","ybtd",3],["壹倡三叹","HSHDZHSZHDPHPSSZHHSZHHHHHSZHZN+yichangqsantanq","ycst",3]])

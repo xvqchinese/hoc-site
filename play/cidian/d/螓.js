@@ -1,1 +1,1 @@
-W("螓",[["螓首蛾眉","szhshdpndhpnzsszzddphpszhhhszhshdphshzpdzshpszhhh+qinxshouvexmeix","qsem",0]])
+W("螓",[["螓首蛾眉","SZHSHDPNDHPNZSSZZDDPHPSZHHHSZHSHDPHSHZPDZSHPSZHHH+qinxshouvexmeix","qsem",3]])

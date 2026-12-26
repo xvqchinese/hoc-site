@@ -1,1 +1,1 @@
-W("嫠",[["嫠不恤纬","hhspnphpnhpzphhpsnddspszsshzzhhhzs+lixbuqxuqweiv","lbxw",0],["嫠妇","hhspnphpnhpzphzphzhh+lixfuq","lf",0]])
+W("嫠",[["嫠不恤纬","HHSPNPHPNHPZPHHPSNDDSPSZSSHZZHHHZS+lixbuqxuqweiv","lbxw",3],["嫠妇","HHSPNPHPNHPZPHZPHZHH+lixfuq","lf",1]])

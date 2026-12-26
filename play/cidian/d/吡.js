@@ -1,1 +1,1 @@
-W("吡",[["吡咯","szhhzpzszhpznszh+bivge","bg",0],["吡啶","szhhzpzszhddzhshpn+bivdingq","bd",0]])
+W("吡",[["吡啶","SZHHZPZSZHDDZHSHPN+bivdingq","bd",63],["吡咯","SZHHZPZSZHPZNSZH+bivge","bg",25]])

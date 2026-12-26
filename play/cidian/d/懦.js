@@ -1,1 +1,1 @@
-W("懦",[["懦词怪说","ddshdzsddddhpszssdzzhszhddsznhshdzdpszhpz+nuoqcixguaiqshuo","ncgs",0],["懦夫","ddshdzsddddhpszsshhpn+nuoqfu","nf",0],["懦弱","ddshdzsddddhpszsszhzdhzhzdh+nuoqruoq","nr",0],["懦怯","ddshdzsddddhpszssddshshzd+nuoqqieq","nq",0]])
+W("懦",[["懦弱","DDSHDZSDDDDHPSZSSZHZDHZHZDH+nuoqruoq","nr",168],["懦夫","DDSHDZSDDDDHPSZSSHHPN+nuoqfu","nf",96],["懦怯","DDSHDZSDDDDHPSZSSDDSHSHZD+nuoqqieq","nq",18],["懦词怪说","DDSHDZSDDDDHPSZSSDZZHSZHDDSZNHSHDZDPSZHPZ+nuoqcixguaiqshuo","ncgs",3]])

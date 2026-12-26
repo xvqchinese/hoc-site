@@ -1,1 +1,1 @@
-W("昊",[["昊天不吊","szhhhhpnhhpnhpsnszhszs+haoqtianbuqdiaoq","htbd",0],["昊天罔极","szhhhhpnhhpnszdphdhzhspnpzn+haoqtianwangvjix","htwj",0],["昊天","szhhhhpnhhpn+haoqtian","ht",0]])
+W("昊",[["昊天","SZHHHHPNHHPN+haoqtian","ht",24],["昊天罔极","SZHHHHPNHHPNSZDPHDHZHSPNPZN+haoqtianwangvjix","htwj",3],["昊天不吊","SZHHHHPNHHPNHPSNSZHSZS+haoqtianbuqdiaoq","htbd",1]])

@@ -1,1 +1,1 @@
-W("汁",[["汁水","ddhhsszpn+zhishuiv","zs",0],["汁液","ddhhsddhdhpspzdn+zhiyeq","zy",0]])
+W("汁",[["汁液","DDHHSDDHDHPSPZDN+zhiyeq","zy",101],["汁水","DDHHSSZPN+zhishuiv","zs",36]])

@@ -1,1 +1,1 @@
-W("粥",[["粥少僧多","zhzdphspnzhzspnppsdpszsdphszhhpzdpzd+zhoushaovsengduo","zssd",0],["粥粥无能","zhzdphspnzhzzhzdphspnzhzhhpzzdszhhpzpz+zhouzhouwuxnengx","zzwn",0]])
+W("粥",[["粥粥无能","ZHZDPHSPNZHZZHZDPHSPNZHZHHPZZDSZHHPZPZ+zhouzhouwuxnengx","zzwn",3],["粥少僧多","ZHZDPHSPNZHZSPNPPSDPSZSDPHSZHHPZDPZD+zhoushaovsengduo","zssd",2]])

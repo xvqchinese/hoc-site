@@ -1,1 +1,1 @@
-W("讖",[["讖纬","dhhhszhpnpnhshhhshhhhzpdzzhhhzs+chenqweiv","cw",0],["讖语","dhhhszhpnpnhshhhshhhhzpddzhszhszh+chenqyuv","cy",0]])
+W("讖",[["讖纬","DHHHSZHPNPNHSHHHSHHHHZPDZZHHHZS+chenqweiv","cw",1],["讖语","DHHHSZHPNPNHSHHHSHHHHZPDDZHSZHSZH+chenqyuv","cy",1]])

@@ -1,1 +1,1 @@
-W("吲",[["吲哚","szhzhzsszhpzhspn+yinvduov","yd",0]])
+W("吲",[["吲哚","SZHZHZSSZHPZHSPN+yinvduov","yd",41]])

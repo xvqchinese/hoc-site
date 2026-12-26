@@ -1,1 +1,1 @@
-W("挢",[["挢揉造作","hshphpnpnhshzdzsphspnphshszhdznpsphshh+jiaovrouxzaoqzuoq","jrzz",0],["挢枉过正","hshphpnpnhspnhhshhsddznhshsh+jiaovwangvguoqzhengq","jwgz",0]])
+W("挢",[["挢揉造作","HSHPHPNPNHSHZDZSPHSPNPHSHSZHDZNPSPHSHH+jiaovrouxzaoqzuoq","jrzz",3],["挢枉过正","HSHPHPNPNHSPNHHSHHSDDZNHSHSH+jiaovwangvguoqzhengq","jwgz",3]])

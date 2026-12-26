@@ -1,1 +1,1 @@
-W("仄",[["仄仄","hppnhppn+zeqzeq","zz",0],["仄声","hppnhshzshp+zeqsheng","zs",0],["仄韵","hppndhdphszhhpzdh+zeqyunq","zy",0]])
+W("仄",[["仄声","HPPNHSHZSHP+zeqsheng","zs",12],["仄仄","HPPNHPPN+zeqzeq","zz",3],["仄韵","HPPNDHDPHSZHHPZDH+zeqyunq","zy",3]])

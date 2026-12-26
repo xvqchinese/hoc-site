@@ -1,1 +1,1 @@
-W("霓",[["霓虹灯","hdzsddddpshzhhpzszhshdhshdppnhs+nixhongxdeng","nhd",0],["霓裳","hdzsddddpshzhhpzsdpdzszhdhpzpn+nixchangx","nc",0]])
+W("霓",[["霓虹灯","HDZSDDDDPSHZHHPZSZHSHDHSHDPPNHS+nixhongxdeng","nhd",93],["霓裳","HDZSDDDDPSHZHHPZSDPDZSZHDHPZPN+nixchangx","nc",35]])

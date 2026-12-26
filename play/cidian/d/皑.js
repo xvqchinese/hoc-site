@@ -1,1 +1,1 @@
-W("皑",[["皑皑","pszhhszszhzpszhhszszhz+aixaix","aa",0]])
+W("皑",[["皑皑","PSZHHSZSZHZPSZHHSZSZHZ+aixaix","aa",39]])

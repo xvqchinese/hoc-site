@@ -1,1 +1,1 @@
-W("犄",[["犄角","phshhpnhszhspzpzhhs+jijiaov","jj",0]])
+W("犄",[["犄角","PHSHHPNHSZHSPZPZHHS+jijiaov","jj",76]])

@@ -1,1 +1,1 @@
-W("懿",[["懿德","hshdzhszhdphdhpzpndzddppshsszsshhdzdd+yiqdex","yd",0],["懿旨","hshdzhszhdphdhpzpndzddpzszhh+yiqzhiv","yz",0],["懿范","hshdzhszhdphdhpzpndzddhssddhzz+yiqfanq","yf",0]])
+W("懿",[["懿旨","HSHDZHSZHDPHDHPZPNDZDDPZSZHH+yiqzhiv","yz",126],["懿德","HSHDZHSZHDPHDHPZPNDZDDPPSHSSZSSHHDZDD+yiqdex","yd",7],["懿范","HSHDZHSZHDPHDHPZPNDZDDHSSDDHZZ+yiqfanq","yf",3]])

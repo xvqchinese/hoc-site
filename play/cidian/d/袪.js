@@ -1,1 +1,1 @@
-W("袪",[["袪风油","dzspnhshzdpzpnddhszhsh+qufengyoux","qfy",0],["袪暑","dzspnhshzdszhhhshpszhh+qushuv","qs",0],["袪风","dzspnhshzdpzpn+qufeng","qf",0]])
+W("袪",[["袪风油","DZSPNHSHZDPZPNDDHSZHSH+qufengyoux","qfy",3],["袪暑","DZSPNHSHZDSZHHHSHPSZHH+qushuv","qs",3],["袪风","DZSPNHSHZDPZPN+qufeng","qf",3]])

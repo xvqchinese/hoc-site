@@ -1,1 +1,1 @@
-W("堇",[["堇色","hsshszhhhshpzzshz+jinvseq","js",0],["堇菜","hsshszhhhshhsspddphspn+jinvcaiq","jc",0]])
+W("堇",[["堇菜","HSSHSZHHHSHHSSPDDPHSPN+jinvcaiq","jc",7],["堇色","HSSHSZHHHSHPZZSHZ+jinvseq","js",3]])

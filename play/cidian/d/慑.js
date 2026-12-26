@@ -1,1 +1,1 @@
-W("慑",[["慑息","ddshsshhhznznpszhhhdzdd+sheqxi","sx",0],["慑慑","ddshsshhhznznddshsshhhznzn+sheqsheq","ss",0],["慑服","ddshsshhhznznpzhhzszn+sheqfux","sf",0],["慑伏","ddshsshhhznznpshpnd+sheqfux","sf",0]])
+W("慑",[["慑服","DDSHSSHHHZNZNPZHHZSZN+sheqfux","sf",26],["慑息","DDSHSSHHHZNZNPSZHHHDZDD+sheqxi","sx",3],["慑慑","DDSHSSHHHZNZNDDSHSSHHHZNZN+sheqsheq","ss",1],["慑伏","DDSHSSHHHZNZNPSHPND+sheqfux","sf",1]])

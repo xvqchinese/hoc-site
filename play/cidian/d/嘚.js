@@ -1,1 +1,1 @@
-W("嘚",[["嘚啵","szhppsszhhhhsdszhddhzpszn+debo","db",0],["嘚嘚","szhppsszhhhhsdszhppsszhhhhsd+dede","dd",0]])
+W("嘚",[["嘚啵","SZHPPSSZHHHHSDSZHDDHZPSZN+debo","db",1],["嘚嘚","SZHPPSSZHHHHSDSZHPPSSZHHHHSD+dede","dd",1]])

@@ -1,1 +1,1 @@
-W("咱",[["咱们","szhpszhhhpsdsz+zanxmen","zm",14946],["咱家","szhpszhhhddzhpzpppn+zaxjia","zj",0]])
+W("咱",[["咱们","SZHPSZHHHPSDSZ+zanxmen","zm",14946],["咱家","SZHPSZHHHDDZHPZPPPN+zaxjia","zj",211]])

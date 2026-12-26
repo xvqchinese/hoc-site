@@ -1,1 +1,1 @@
-W("蜃",[["蜃楼海市","hphhzpnszhshdhspndphspnzphddhphzzdhddhszs+shenqlouxhaivshiq","slhs",0],["蜃景","hphhzpnszhshdszhhdhszhspn+shenqjingv","sj",0]])
+W("蜃",[["蜃景","HPHHZPNSZHSHDSZHHDHSZHSPN+shenqjingv","sj",9],["蜃楼海市","HPHHZPNSZHSHDHSPNDPHSPNZPHDDHPHZZDHDDHSZS+shenqlouxhaivshiq","slhs",3]])

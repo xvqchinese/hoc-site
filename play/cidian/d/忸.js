@@ -1,1 +1,1 @@
-W("忸",[["忸怩不安","ddszshhddszhppzhpsnddzzph+niuvnixbuqan","nnba",0],["忸怩作态","ddszshhddszhppzpsphshhhpnddzdd+niuvnixzuoqtaiq","nnzt",0],["忸怩好","ddszshhddszhppzzphzsh+niuvnixhaov","nnh",0],["忸怩","ddszshhddszhppz+niuvnix","nn",0]])
+W("忸",[["忸怩","DDSZSHHDDSZHPPZ+niuvnix","nn",99],["忸怩作态","DDSZSHHDDSZHPPZPSPHSHHHPNDDZDD+niuvnixzuoqtaiq","nnzt",19],["忸怩不安","DDSZSHHDDSZHPPZHPSNDDZZPH+niuvnixbuqan","nnba",3],["忸怩好","DDSZSHHDDSZHPPZZPHZSH+niuvnixhaov","nnh",3]])

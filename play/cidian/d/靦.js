@@ -1,1 +1,1 @@
-W("靦",[["靦颜事仇","hpszsshhhszhhhpzdhdphpppphpszpnhszhzhhspspz+tianvyanxshiqchoux","tysc",0],["靦颜人世","hpszsshhhszhhhpzdhdphpppphpszpnpnhsshz+tianvyanxrenxshiq","tyrs",0]])
+W("靦",[["靦颜事仇","HPSZSSHHHSZHHHPZDHDPHPPPPHPSZPNHSZHZHHSPSPZ+tianvyanxshiqchoux","tysc",3],["靦颜人世","HPSZSSHHHSZHHHPZDHDPHPPPPHPSZPNPNHSSHZ+tianvyanxrenxshiq","tyrs",3]])

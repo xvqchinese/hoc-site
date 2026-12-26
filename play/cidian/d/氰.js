@@ -1,1 +1,1 @@
-W("氰",[["氰戊菊酯","phhzhhshszhhhpzpdhsspzdphspnhszpzhhpzszhh+qingxwuqjuxzhiv","qwjz",0],["氰酸盐","phhzhhshszhhhszpzhhzdpnpznhshsdszssh+qingxsuanyanx","qsy",0],["氰酸酯","phhzhhshszhhhszpzhhzdpnpznhszpzhhpzszhh+qingxsuanzhiv","qsz",0],["氰酸","phhzhhshszhhhszpzhhzdpnpzn+qingxsuan","qs",0]])
+W("氰",[["氰酸","PHHZHHSHSZHHHSZPZHHZDPNPZN+qingxsuan","qs",10],["氰戊菊酯","PHHZHHSHSZHHHPZPDHSSPZDPHSPNHSZPZHHPZSZHH+qingxwuqjuxzhiv","qwjz",4],["氰酸盐","PHHZHHSHSZHHHSZPZHHZDPNPZNHSHSDSZSSH+qingxsuanyanx","qsy",3],["氰酸酯","PHHZHHSHSZHHHSZPZHHZDPNPZNHSZPZHHPZSZHH+qingxsuanzhiv","qsz",3]])

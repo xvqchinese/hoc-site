@@ -1,1 +1,1 @@
-W("苹",[["苹果","hsshdphsszhhhspn+pingxguov","pg",1334],["苹果绿","hsshdphsszhhhspnzzhzhhsdhpn+pingxguovlvq","pgl",0]])
+W("苹",[["苹果","HSSHDPHSSZHHHSPN+pingxguov","pg",1334],["苹果绿","HSSHDPHSSZHHHSPNZZHZHHSDHPN+pingxguovlvq","pgl",10]])

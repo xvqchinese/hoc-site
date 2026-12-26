@@ -1,1 +1,1 @@
-W("桎",[["桎梏","hspnhzdhshhspnphshszh+zhiqguq","zg",0]])
+W("桎",[["桎梏","HSPNHZDHSHHSPNPHSHSZH+zhiqguq","zg",50]])

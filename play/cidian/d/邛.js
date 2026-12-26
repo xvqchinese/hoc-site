@@ -1,1 +1,1 @@
-W("邛",[["邛崃山","hshzsszshdphspnszs+qiongxlaixshan","qls",0],["邛崃市","hshzsszshdphspndhszs+qiongxlaixshiq","qls",0],["邛崃","hshzsszshdphspn+qiongxlaix","ql",0],["邛海","hshzsddhphzzdhd+qiongxhaiv","qh",0]])
+W("邛",[["邛崃","HSHZSSZSHDPHSPN+qiongxlaix","ql",22],["邛崃山","HSHZSSZSHDPHSPNSZS+qiongxlaixshan","qls",20],["邛海","HSHZSDDHPHZZDHD+qiongxhaiv","qh",16],["邛崃市","HSHZSSZSHDPHSPNDHSZS+qiongxlaixshiq","qls",4]])

@@ -1,1 +1,1 @@
-W("怵",[["怵目惊心","ddshspndszhhhddsdhszhspndzdd+chuqmuqjingxin","cmjx",0],["怵场","ddshspndhshzpp+chuqchangv","cc",0],["怵头","ddshspndddhpn+chuqtoux","ct",0],["怵惕","ddshspndddsszhhpzpp+chuqtiq","ct",0]])
+W("怵",[["怵目惊心","DDSHSPNDSZHHHDDSDHSZHSPNDZDD+chuqmuqjingxin","cmjx",5],["怵场","DDSHSPNDHSHZPP+chuqchangv","cc",3],["怵头","DDSHSPNDDDHPN+chuqtoux","ct",3],["怵惕","DDSHSPNDDDSSZHHPZPP+chuqtiq","ct",3]])

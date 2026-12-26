@@ -1,1 +1,1 @@
-W("迻",[["迻录","pzdpzddznzhhsdhpn+yixluq","yl",0],["迻译","pzdpzddzndzznhhs+yixyiq","yy",0]])
+W("迻",[["迻译","PZDPZDDZNDZZNHHS+yixyiq","yy",3],["迻录","PZDPZDDZNZHHSDHPN+yixluq","yl",1]])

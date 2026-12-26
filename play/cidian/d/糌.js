@@ -1,1 +1,1 @@
-W("糌",[["糌粑","dphspnpznsdszhhdphspnzshz+zanba","zb",0]])
+W("糌",[["糌粑","DPHSPNPZNSDSZHHDPHSPNZSHZ+zanba","zb",27]])

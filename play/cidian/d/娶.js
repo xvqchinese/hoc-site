@@ -1,1 +1,1 @@
-W("娶",[["娶妻生子","hsshhhznzphhzhhszphphhshzsh+quvqishengzii","qqsz",0],["娶媳妇","hsshhhznzphzphpszhhhdzddzphzhh+quvxixfuq","qxf",0],["娶亲","hsshhhznzphdhdphhspn+quvqin","qq",0],["娶妻","hsshhhznzphhzhhszph+quvqi","qq",0]])
+W("娶",[["娶妻","HSSHHHZNZPHHZHHSZPH+quvqi","qq",131],["娶亲","HSSHHHZNZPHDHDPHHSPN+quvqin","qq",91],["娶妻生子","HSSHHHZNZPHHZHHSZPHPHHSHZSH+quvqishengzii","qqsz",3],["娶媳妇","HSSHHHZNZPHZPHPSZHHHDZDDZPHZHH+quvxixfuq","qxf",3]])

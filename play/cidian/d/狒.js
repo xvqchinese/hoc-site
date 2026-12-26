@@ -1,1 +1,1 @@
-W("狒",[["狒狒","pzpzhzpspzpzhzps+feiqfeiq","ff",0]])
+W("狒",[["狒狒","PZPZHZPSPZPZHZPS+feiqfeiq","ff",32]])

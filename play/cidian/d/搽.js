@@ -1,1 +1,1 @@
-W("搽",[["搽脂抹粉","hshhsspnhspnpzhhpzszhhhshhhspndphspnpnzp+chaxzhimovfenv","czmf",0],["搽粉","hshhsspnhspndphspnpnzp+chaxfenv","cf",0]])
+W("搽",[["搽脂抹粉","HSHHSSPNHSPNPZHHPZSZHHHSHHHSPNDPHSPNPNZP+chaxzhimovfenv","czmf",4],["搽粉","HSHHSSPNHSPNDPHSPNPNZP+chaxfenv","cf",3]])

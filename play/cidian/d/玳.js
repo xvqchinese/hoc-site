@@ -1,1 +1,1 @@
-W("玳",[["玳玳花","hhshpshzdhhshpshzdhsspspz+daiqdaiqhua","ddh",0],["玳瑁","hhshpshzdhhshszhhszhhh+daiqmaoq","dm",0]])
+W("玳",[["玳瑁","HHSHPSHZDHHSHSZHHSZHHH+daiqmaoq","dm",75],["玳玳花","HHSHPSHZDHHSHPSHZDHSSPSPZ+daiqdaiqhua","ddh",4]])

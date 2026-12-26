@@ -1,1 +1,1 @@
-W("绫",[["绫罗绸缎","zzhhshpnpznszsshpzdzzhpzhshszhzzhpshhhpzzn+lingxluoxchouxduanq","llcd",0],["绫子","zzhhshpnpznzsh+lingxzii","lz",0],["绫绢","zzhhshpnpznzzhszhszhh+lingxjuanq","lj",0],["绫罗","zzhhshpnpznszsshpzd+lingxluox","ll",0]])
+W("绫",[["绫罗","ZZHHSHPNPZNSZSSHPZD+lingxluox","ll",58],["绫子","ZZHHSHPNPZNZSH+lingxzii","lz",13],["绫罗绸缎","ZZHHSHPNPZNSZSSHPZDZZHPZHSHSZHZZHPSHHHPZZN+lingxluoxchouxduanq","llcd",3],["绫绢","ZZHHSHPNPZNZZHSZHSZHH+lingxjuanq","lj",3]])

@@ -1,1 +1,1 @@
-W("刈",[["刈稻","pnssphspnpddppshzhh+yiqdaoq","yd",0]])
+W("刈",[["刈稻","PNSSPHSPNPDDPPSHZHH+yiqdaoq","yd",3]])

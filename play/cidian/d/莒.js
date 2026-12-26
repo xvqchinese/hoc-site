@@ -1,1 +1,1 @@
-W("莒",[["莒光周","hssszhszhsdphpzpzhshszh+juvguangzhou","jgz",0],["莒光日","hssszhszhsdphpzszhh+juvguangriq","jgr",0],["莒光","hssszhszhsdphpz+juvguang","jg",0],["莒城","hssszhszhhshhpzzpd+juvchengx","jc",0]])
+W("莒",[["莒光周","HSSSZHSZHSDPHPZPZHSHSZH+juvguangzhou","jgz",3],["莒光日","HSSSZHSZHSDPHPZSZHH+juvguangriq","jgr",3],["莒光","HSSSZHSZHSDPHPZ+juvguang","jg",3],["莒城","HSSSZHSZHHSHHPZZPD+juvchengx","jc",3]])

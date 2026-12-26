@@ -1,1 +1,1 @@
-W("牲",[["牲口棚","phshphhshszhhspnpzhhpzhh+shengkouvpengx","skp",0],["牲口","phshphhshszh+shengkouv","sk",0],["牲犊","phshphhshphshhszddhpn+shengdux","sd",0],["牲畜","phshphhshdhzzdszhsh+shengchuq","sc",0],["牲礼","phshphhshdzsdz+shengliv","sl",0],["牲粉","phshphhshdphspnpnzp+shengfenv","sf",0]])
+W("牲",[["牲畜","PHSHPHHSHDHZZDSZHSH+shengchuq","sc",717],["牲口","PHSHPHHSHSZH+shengkouv","sk",479],["牲口棚","PHSHPHHSHSZHHSPNPZHHPZHH+shengkouvpengx","skp",17],["牲犊","PHSHPHHSHPHSHHSZDDHPN+shengdux","sd",3],["牲礼","PHSHPHHSHDZSDZ+shengliv","sl",3],["牲粉","PHSHPHHSHDPHSPNPNZP+shengfenv","sf",3]])

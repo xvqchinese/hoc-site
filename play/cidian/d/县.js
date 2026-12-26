@@ -1,1 +1,1 @@
-W("县",[["县城","szhhhzdhshhpzzpd+xianqchengx","xc",1500],["县份","szhhhzdpspnzp+xianqfenq","xf",0],["县志","szhhhzdhshdzdd+xianqzhiq","xz",0],["县治","szhhhzdddhzdszh+xianqzhiq","xz",0]])
+W("县",[["县城","SZHHHZDHSHHPZZPD+xianqchengx","xc",1500],["县份","SZHHHZDPSPNZP+xianqfenq","xf",60],["县志","SZHHHZDHSHDZDD+xianqzhiq","xz",52],["县治","SZHHHZDDDHZDSZH+xianqzhiq","xz",3]])

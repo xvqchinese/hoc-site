@@ -1,1 +1,1 @@
-W("姥",[["姥姥","zphhshppzzphhshppz+laovlaoo","ll",0],["姥爷","zphhshppzpnpnzs+laovyex","ly",0]])
+W("姥",[["姥姥","ZPHHSHPPZZPHHSHPPZ+laovlaoo","ll",240],["姥爷","ZPHHSHPPZPNPNZS+laovyex","ly",50]])

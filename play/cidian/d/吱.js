@@ -1,1 +1,1 @@
-W("吱",[["吱声","szhhsznhshzshp+zhisheng","zs",0],["吱哩哇啦","szhhsznszhszhhshhszhhshhshszhhshdhdph+zhiliwala","zlwl",0]])
+W("吱",[["吱声","SZHHSZNHSHZSHP+zhisheng","zs",140],["吱哩哇啦","SZHHSZNSZHSZHHSHHSZHHSHHSHSZHHSHDHDPH+zhiliwala","zlwl",3]])

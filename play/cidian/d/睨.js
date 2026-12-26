@@ -1,1 +1,1 @@
-W("睨",[["睨视","szhhhpshzhhpzdzsdszpz+niqshiq","ns",0]])
+W("睨",[["睨视","SZHHHPSHZHHPZDZSDSZPZ+niqshiq","ns",3]])

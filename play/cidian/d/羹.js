@@ -1,1 +1,1 @@
-W("羹",[["羹藜含糗","dphhshdddddphhshhpnhssphspnpzppnsdhpnpndzszhdphspnpszhhhhpnd+genglixhanxqiuv","glhq",0],["羹匙","dphhshdddddphhshhpnszhhhshpnpz+gengchix","gc",0]])
+W("羹",[["羹匙","DPHHSHDDDDDPHHSHHPNSZHHHSHPNPZ+gengchix","gc",10],["羹藜含糗","DPHHSHDDDDDPHHSHHPNHSSPHSPNPZPPNSDHPNPNDZSZHDPHSPNPSZHHHHPND+genglixhanxqiuv","glhq",1]])

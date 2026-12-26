@@ -1,1 +1,1 @@
-W("嘀",[["嘀里嘟噜","szhdhdpszhsszhszhhshhszhhshpszhhzsszhpzszhshhszhh+dixlivdulu","dldl",0],["嘀咕","szhdhdpszhsszhszhhsszh+dixgu","dg",0],["嘀嗒","szhdhdpszhsszhszhhsspnhszh+dida","dd",0]])
+W("嘀",[["嘀咕","SZHDHDPSZHSSZHSZHHSSZH+dixgu","dg",253],["嘀嗒","SZHDHDPSZHSSZHSZHHSSPNHSZH+dida","dd",26],["嘀里嘟噜","SZHDHDPSZHSSZHSZHHSHHSZHHSHPSZHHZSSZHPZSZHSHHSZHH+dixlivdulu","dldl",3]])

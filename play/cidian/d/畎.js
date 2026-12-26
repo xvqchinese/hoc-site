@@ -1,1 +1,1 @@
-W("畎",[["畎亩","szhshhpnddhszhsh+quanvmuv","qm",0]])
+W("畎",[["畎亩","SZHSHHPNDDHSZHSH+quanvmuv","qm",1]])

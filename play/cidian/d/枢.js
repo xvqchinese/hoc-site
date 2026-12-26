@@ -1,1 +1,1 @@
-W("枢",[["枢纽","hspnhpnzzzhzshh+shuniuv","sn",1496],["枢机主教","hspnhpnzhspnpzdhhshhshpzshphpn+shujizhuvjiaoq","sjzj",0],["枢机","hspnhpnzhspnpz+shuji","sj",0],["枢要","hspnhpnzhszsshzph+shuyaoq","sy",0]])
+W("枢",[["枢纽","HSPNHPNZZZHZSHH+shuniuv","sn",1496],["枢机","HSPNHPNZHSPNPZ+shuji","sj",23],["枢机主教","HSPNHPNZHSPNPZDHHSHHSHPZSHPHPN+shujizhuvjiaoq","sjzj",19],["枢要","HSPNHPNZHSZSSHZPH+shuyaoq","sy",10]])

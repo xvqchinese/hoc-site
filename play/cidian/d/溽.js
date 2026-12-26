@@ -1,1 +1,1 @@
-W("溽",[["溽暑","ddhhphhzpnhsdszhhhshpszhh+ruqshuv","rs",0],["溽热","ddhhphhzpnhsdhshpzddddd+ruqreq","rr",0]])
+W("溽",[["溽暑","DDHHPHHZPNHSDSZHHHSHPSZHH+ruqshuv","rs",9],["溽热","DDHHPHHZPNHSDHSHPZDDDDD+ruqreq","rr",4]])

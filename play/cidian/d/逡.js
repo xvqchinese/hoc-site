@@ -1,1 +1,1 @@
-W("逡",[["逡巡","zdpnpzndznzzzdzn+qunxunx","qx",0]])
+W("逡",[["逡巡","ZDPNPZNDZNZZZDZN+qunxunx","qx",23]])

@@ -1,1 +1,1 @@
-W("楸",[["楸子","hspnphspndppnzsh+qiuzii","qz",0],["楸树","hspnphspndppnhspnznhsd+qiushuq","qs",0]])
+W("楸",[["楸树","HSPNPHSPNDPPNHSPNZNHSD+qiushuq","qs",7],["楸子","HSPNPHSPNDPPNZSH+qiuzii","qz",3]])

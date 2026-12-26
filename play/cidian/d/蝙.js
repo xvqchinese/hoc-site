@@ -1,1 +1,1 @@
-W("蝙",[["蝙蝠衫","szhshddzhpszhssszhshdhszhszhshdzspnppp+bianfuxshan","bfs",0],["蝙蝠","szhshddzhpszhssszhshdhszhszhsh+bianfux","bf",0]])
+W("蝙",[["蝙蝠","SZHSHDDZHPSZHSSSZHSHDHSZHSZHSH+bianfux","bf",314],["蝙蝠衫","SZHSHDDZHPSZHSSSZHSHDHSZHSZHSHDZSPNPPP+bianfuxshan","bfs",3]])

@@ -1,1 +1,1 @@
-W("袜",[["袜套","dzspnhhspnhpnhshhhzd+waqtaoq","wt",0],["袜子","dzspnhhspnzsh+waqzii","wz",0],["袜筒","dzspnhhspnphdphdszhszh+waqtongv","wt",0],["袜船","dzspnhhspnppzdhdpzszh+waqchuanx","wc",0]])
+W("袜",[["袜子","DZSPNHHSPNZSH+waqzii","wz",304],["袜套","DZSPNHHSPNHPNHSHHHZD+waqtaoq","wt",10],["袜筒","DZSPNHHSPNPHDPHDSZHSZH+waqtongv","wt",3],["袜船","DZSPNHHSPNPPZDHDPZSZH+waqchuanx","wc",1]])

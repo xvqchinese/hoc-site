@@ -1,1 +1,1 @@
-W("痿",[["痿证","dhpdhphspnzphdzhshsh+weivzhengq","wz",0]])
+W("痿",[["痿证","DHPDHPHSPNZPHDZHSHSH+weivzhengq","wz",9]])

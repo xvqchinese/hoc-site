@@ -1,1 +1,1 @@
-W("渣",[["渣子","ddhhspnszhhhzsh+zhazii","zz",0],["渣打","ddhhspnszhhhhshhs+zhadav","zd",0],["渣油","ddhhspnszhhhddhszhsh+zhayoux","zy",0],["渣滓","ddhhspnszhhhddhddzdhdphhs+zhaziv","zz",0]])
+W("渣",[["渣滓","DDHHSPNSZHHHDDHDDZDHDPHHS+zhaziv","zz",37],["渣子","DDHHSPNSZHHHZSH+zhazii","zz",30],["渣油","DDHHSPNSZHHHDDHSZHSH+zhayoux","zy",23],["渣打","DDHHSPNSZHHHHSHHS+zhadav","zd",10]])

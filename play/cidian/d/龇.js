@@ -1,1 +1,1 @@
-W("龇",[["龇牙咧嘴","shshpnzsshshpzhzspszhhpzdssszhshshpzpzpzhhs+ziyaxlievzuiv","zylz",0],["龇牙裂嘴","shshpnzsshshpzhzsphpzdssdhpzpnszhshshpzpzpzhhs+ziyaxlieqzuiv","zylz",0],["龇牙","shshpnzsshshpzhzsp+ziyax","zy",0]])
+W("龇",[["龇牙咧嘴","SHSHPNZSSHSHPZHZSPSZHHPZDSSSZHSHSHPZPZPZHHS+ziyaxlievzuiv","zylz",36],["龇牙裂嘴","SHSHPNZSSHSHPZHZSPHPZDSSDHPZPNSZHSHSHPZPZPZHHS+ziyaxlieqzuiv","zylz",3],["龇牙","SHSHPNZSSHSHPZHZSP+ziyax","zy",3]])

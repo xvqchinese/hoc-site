@@ -1,1 +1,1 @@
-W("脯",[["脯子","pzhhhszhhsdzsh+puxzii","pz",0]])
+W("脯",[["脯子","PZHHHSZHHSDZSH+puxzii","pz",1]])

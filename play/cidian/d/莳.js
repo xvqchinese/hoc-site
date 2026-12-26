@@ -1,1 +1,1 @@
-W("莳",[["莳秧","hssszhhhsdphspnszhpn+shixyang","sy",0],["莳萝","hssszhhhsdhssszsshpzd+shixluox","sl",0]])
+W("莳",[["莳秧","HSSSZHHHSDPHSPNSZHPN+shixyang","sy",3],["莳萝","HSSSZHHHSDHSSSZSSHPZD+shixluox","sl",3]])

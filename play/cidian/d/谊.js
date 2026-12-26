@@ -1,1 +1,1 @@
-W("谊",[["谊不敢辞","dzddzszhhhhpsnzhsshhhphpnphsszhdhdphhs+yiqbuqganvcix","ybgc",0],["谊不容辞","dzddzszhhhhpsnddzpnpnszhphsszhdhdphhs+yiqbuqrongxcix","ybrc",0],["谊切苔岑","dzddzszhhhhzzphsszdszhszspndz+yiqqieqtaixcenx","yqtc",0]])
+W("谊",[["谊不敢辞","DZDDZSZHHHHPSNZHSSHHHPHPNPHSSZHDHDPHHS+yiqbuqganvcix","ybgc",3],["谊不容辞","DZDDZSZHHHHPSNDDZPNPNSZHPHSSZHDHDPHHS+yiqbuqrongxcix","ybrc",3],["谊切苔岑","DZDDZSZHHHHZZPHSSZDSZHSZSPNDZ+yiqqieqtaixcenx","yqtc",3]])

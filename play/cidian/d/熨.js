@@ -1,1 +1,1 @@
-W("熨",[["熨斗","zhphhspnhsddppnddhs+yunqdouv","yd",0],["熨贴","zhphhspnhsddppnszpnshszh+yunqtie","yt",0]])
+W("熨",[["熨斗","ZHPHHSPNHSDDPPNDDHS+yunqdouv","yd",30],["熨贴","ZHPHHSPNHSDDPPNSZPNSHSZH+yunqtie","yt",1]])

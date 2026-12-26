@@ -1,1 +1,1 @@
-W("噼",[["噼噼啪啪","szhzhpszhdhdphhsszhzhpszhdhdphhsszhhshpszhhszhhshpszhh+pipipapa","pppp",0],["噼里啪啦","szhzhpszhdhdphhsszhhshhszhhshpszhhszhhshdhdph+pilivpala","plpl",0],["噼啪","szhzhpszhdhdphhsszhhshpszhh+pipa","pp",0]])
+W("噼",[["噼噼啪啪","SZHZHPSZHDHDPHHSSZHZHPSZHDHDPHHSSZHHSHPSZHHSZHHSHPSZHH+pipipapa","pppp",38],["噼里啪啦","SZHZHPSZHDHDPHHSSZHHSHHSZHHSHPSZHHSZHHSHDHDPH+pilivpala","plpl",38],["噼啪","SZHZHPSZHDHDPHHSSZHHSHPSZHH+pipa","pp",35]])

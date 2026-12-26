@@ -1,1 +1,1 @@
-W("辫",[["辫状河","dhdphhpzzhdhdphhsdhshpndddhhszhs+bianqzhuangqhex","bzh",0],["辫子","dhdphhpzzhdhdphhszsh+bianqzii","bz",0]])
+W("辫",[["辫子","DHDPHHPZZHDHDPHHSZSH+bianqzii","bz",419],["辫状河","DHDPHHPZZHDHDPHHSDHSHPNDDDHHSZHS+bianqzhuangqhex","bzh",3]])

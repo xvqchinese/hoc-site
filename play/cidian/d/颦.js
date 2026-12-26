@@ -1,1 +1,1 @@
-W("颦",[["颦眉","shshspphpszpnpszhhphszshpszhhh+pinxmeix","pm",0],["颦蹙","shshspphpszpnpszhhphshpshhspnzpnszhshpn+pinxcuq","pc",0]])
+W("颦",[["颦眉","SHSHSPPHPSZPNPSZHHPHSZSHPSZHHH+pinxmeix","pm",3],["颦蹙","SHSHSPPHPSZPNPSZHHPHSHPSHHSPNZPNSZHSHPN+pinxcuq","pc",1]])

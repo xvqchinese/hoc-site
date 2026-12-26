@@ -1,1 +1,1 @@
-W("蕉",[["蕉农","hsspsdhhhshdddddzpzpn+jiaonongx","jn",0],["蕉萃","hsspsdhhhshddddhssdhpnpnhs+jiaocuiq","jc",0],["蕉藕","hsspsdhhhshddddhsshhhspnszhhszshd+jiaoouv","jo",0]])
+W("蕉",[["蕉农","HSSPSDHHHSHDDDDDZPZPN+jiaonongx","jn",3],["蕉萃","HSSPSDHHHSHDDDDHSSDHPNPNHS+jiaocuiq","jc",1],["蕉藕","HSSPSDHHHSHDDDDHSSHHHSPNSZHHSZSHD+jiaoouv","jo",1]])

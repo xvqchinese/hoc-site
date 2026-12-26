@@ -1,1 +1,1 @@
-W("嵩",[["嵩生岳降","szsdhszhszszhphhshpshshszszspznhzs+songshengyueqjiangq","ssyj",0],["嵩山","szsdhszhszszhszs+songshan","ss",0],["嵩明","szsdhszhszszhszhhpzhh+songmingx","sm",0]])
+W("嵩",[["嵩山","SZSDHSZHSZSZHSZS+songshan","ss",666],["嵩明","SZSDHSZHSZSZHSZHHPZHH+songmingx","sm",3],["嵩生岳降","SZSDHSZHSZSZHPHHSHPSHSHSZSZSPZNHZS+songshengyueqjiangq","ssyj",1]])

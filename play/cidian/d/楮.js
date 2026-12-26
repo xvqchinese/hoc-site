@@ -1,1 +1,1 @@
-W("楮",[["楮墨","hspnhshpszhhszdphshhddddhsh+chuvmoq","cm",0]])
+W("楮",[["楮墨","HSPNHSHPSZHHSZDPHSHHDDDDHSH+chuvmoq","cm",1]])

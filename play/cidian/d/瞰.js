@@ -1,1 +1,1 @@
-W("瞰",[["瞰瑕伺隙","szhhhzhsshhhphpnhhshzhshhzhznpszhszhzsspnszhhspn+kanqxiaxsiqxiq","kxsx",0]])
+W("瞰",[["瞰瑕伺隙","SZHHHZHSSHHHPHPNHHSHZHSHHZHZNPSZHSZHZSSPNSZHHSPN+kanqxiaxsiqxiq","kxsx",3]])

@@ -1,1 +1,1 @@
-W("斲",[["斲轮老手","szhszhhzzhshpphshzshpnpzhshppzphhs+zhuoxlunxlaovshouv","zlls",0]])
+W("斲",[["斲轮老手","SZHSZHHZZHSHPPHSHZSHPNPZHSHPPZPHHS+zhuoxlunxlaovshouv","zlls",3]])

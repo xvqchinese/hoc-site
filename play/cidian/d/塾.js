@@ -1,1 +1,1 @@
-W("塾",[["塾师","dhszhzshpzdhshsphszs+shuxshi","ss",0]])
+W("塾",[["塾师","DHSZHZSHPZDHSHSPHSZS+shuxshi","ss",21]])

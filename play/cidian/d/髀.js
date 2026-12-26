@@ -1,1 +1,1 @@
-W("髀",[["髀肉复生","szzdzszhhpszhhphsszpnpnphszhhpznphhsh+biqrouqfuqsheng","brfs",0],["髀里肉生","szzdzszhhpszhhphsszhhshhszpnpnphhsh+biqlivrouqsheng","blrs",0],["髀骨","szzdzszhhpszhhphsszzdzszhh+biqguv","bg",0]])
+W("髀",[["髀肉复生","SZZDZSZHHPSZHHPHSSZPNPNPHSZHHPZNPHHSH+biqrouqfuqsheng","brfs",5],["髀里肉生","SZZDZSZHHPSZHHPHSSZHHSHHSZPNPNPHHSH+biqlivrouqsheng","blrs",3],["髀骨","SZZDZSZHHPSZHHPHSSZZDZSZHH+biqguv","bg",3]])

@@ -1,1 +1,1 @@
-W("哇",[["哇哇","szhhshhshszhhshhsh+wawa","ww",0],["哇啦","szhhshhshszhhshdhdph+wala","wl",0],["哇喇","szhhshhshszhhszhspnss+waalav","wl",0]])
+W("哇",[["哇哇","SZHHSHHSHSZHHSHHSH+wawa","ww",270],["哇啦","SZHHSHHSHSZHHSHDHDPH+wala","wl",71],["哇喇","SZHHSHHSHSZHHSZHSPNSS+waalav","wl",2]])

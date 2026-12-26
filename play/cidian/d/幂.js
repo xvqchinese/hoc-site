@@ -1,1 +1,1 @@
-W("幂",[["幂律流体","dzszhhhpnszsppszhhhhsddhdhzdpszpshspnh+miqlvqliuxtiv","mllt",0],["幂幺根","dzszhhhpnszszzdhspnzhhzpn+miqyaogen","myg",0],["幂等律","dzszhhhpnszsphdphdhshhsdppszhhhhs+miqdengvlvq","mdl",0]])
+W("幂",[["幂律流体","DZSZHHHPNSZSPPSZHHHHSDDHDHZDPSZPSHSPNH+miqlvqliuxtiv","mllt",3],["幂幺根","DZSZHHHPNSZSZZDHSPNZHHZPN+miqyaogen","myg",3],["幂等律","DZSZHHHPNSZSPHDPHDHSHHSDPPSZHHHHS+miqdengvlvq","mdl",3]])

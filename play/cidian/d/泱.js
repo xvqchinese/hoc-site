@@ -1,1 +1,1 @@
-W("泱",[["泱泱","ddhszhpnddhszhpn+yangyang","yy",0],["泱泱大风","ddhszhpnddhszhpnhpnpzpn+yangyangdaqfeng","yydf",0]])
+W("泱",[["泱泱","DDHSZHPNDDHSZHPN+yangyang","yy",13],["泱泱大风","DDHSZHPNDDHSZHPNHPNPZPN+yangyangdaqfeng","yydf",3]])

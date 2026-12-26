@@ -1,1 +1,1 @@
-W("怊",[["怊怅","ddszpszhddsphzd+chaochangq","cc",0]])
+W("怊",[["怊怅","DDSZPSZHDDSPHZD+chaochangq","cc",1]])

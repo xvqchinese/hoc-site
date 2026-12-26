@@ -1,1 +1,1 @@
-W("蛹",[["蛹卧","szhshdzdszhhshszhszsd+yongvwoq","yw",0]])
+W("蛹",[["蛹卧","SZHSHDZDSZHHSHSZHSZSD+yongvwoq","yw",3]])

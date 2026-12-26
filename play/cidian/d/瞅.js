@@ -1,1 +1,1 @@
-W("瞅",[["瞅筹","szhhhphspndppnphdphdhhhphsd+chouvchoux","cc",0],["瞅见","szhhhphspndppnszpz+chouvjianq","cj",0]])
+W("瞅",[["瞅见","SZHHHPHSPNDPPNSZPZ+chouvjianq","cj",89],["瞅筹","SZHHHPHSPNDPPNPHDPHDHHHPHSD+chouvchoux","cc",3]])

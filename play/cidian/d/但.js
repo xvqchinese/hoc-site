@@ -1,1 +1,1 @@
-W("但",[["但是","psszhhhszhhhshpn+danqshiq","ds",28055],["但书","psszhhhzzsd+danqshu","ds",0],["但凡","psszhhhpzd+danqfanx","df",0]])
+W("但",[["但是","PSSZHHHSZHHHSHPN+danqshiq","ds",28055],["但凡","PSSZHHHPZD+danqfanx","df",221],["但书","PSSZHHHZZSD+danqshu","ds",1]])

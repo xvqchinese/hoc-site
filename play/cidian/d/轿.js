@@ -1,1 +1,1 @@
-W("轿",[["轿厢","hzshphpnpshphspnszhhh+jiaoqxiang","jx",0],["轿子","hzshphpnpszsh+jiaoqzii","jz",0],["轿椅","hzshphpnpshspnhpnhszhs+jiaoqyiv","jy",0],["轿车","hzshphpnpshzhs+jiaoqche","jc",0],["轿门","hzshphpnpsdsz+jiaoqmenx","jm",0]])
+W("轿",[["轿子","HZSHPHPNPSZSH+jiaoqzii","jz",593],["轿车","HZSHPHPNPSHZHS+jiaoqche","jc",521],["轿厢","HZSHPHPNPSHPHSPNSZHHH+jiaoqxiang","jx",4],["轿椅","HZSHPHPNPSHSPNHPNHSZHS+jiaoqyiv","jy",3],["轿门","HZSHPHPNPSDSZ+jiaoqmenx","jm",3]])

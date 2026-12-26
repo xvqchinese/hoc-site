@@ -1,1 +1,1 @@
-W("跐",[["跐溜","szhshshshshpzddhpzdzpszhsh+ciliu","cl",0]])
+W("跐",[["跐溜","SZHSHSHSHSHPZDDHPZDZPSZHSH+ciliu","cl",1]])

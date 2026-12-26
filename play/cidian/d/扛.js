@@ -1,1 +1,1 @@
-W("扛",[["扛大个儿","hshhshhpnpnspz+kangxdaqgeqerx","kdge",0],["扛鼎抃牛","hshhshszhhhzhpshszhshdhsdphhs+gangdingvbianqniux","gdbn",0],["扛鼎拔山","hshhshszhhhzhpshszhshhpzndszs+gangdingvbaxshan","gdbs",0],["扛长工","hshhshphznhsh+kangxchangxgong","kcg",0],["扛活","hshhshddhphsszh+kangxhuox","kh",0]])
+W("扛",[["扛长工","HSHHSHPHZNHSH+kangxchangxgong","kcg",6],["扛鼎抃牛","HSHHSHSZHHHZHPSHSZHSHDHSDPHHS+gangdingvbianqniux","gdbn",3],["扛鼎拔山","HSHHSHSZHHHZHPSHSZHSHHPZNDSZS+gangdingvbaxshan","gdbs",3],["扛活","HSHHSHDDHPHSSZH+kangxhuox","kh",3],["扛大个儿","HSHHSHHPNPNSPZ+kangxdaqgeqerx","kdge",1]])

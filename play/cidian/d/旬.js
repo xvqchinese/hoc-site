@@ -1,1 +1,1 @@
-W("旬",[["旬刊","pzszhhhhsss+xunxkan","xk",0],["旬日","pzszhhszhh+xunxriq","xr",0],["旬输月送","pzszhhhzshpnhszhhsspzhhdphhpndzn+xunxshuyueqsongq","xsys",0]])
+W("旬",[["旬刊","PZSZHHHHSSS+xunxkan","xk",14],["旬日","PZSZHHSZHH+xunxriq","xr",3],["旬输月送","PZSZHHHZSHPNHSZHHSSPZHHDPHHPNDZN+xunxshuyueqsongq","xsys",3]])

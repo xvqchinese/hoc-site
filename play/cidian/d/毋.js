@@ -1,1 +1,1 @@
-W("毋",[["毋望之祸","zzphdhzpzhhhhshdzndzsdszhszpn+wuxwangqzhihuoq","wwzh",0],["毋望之福","zzphdhzpzhhhhshdzndzsdhszhszhsh+wuxwangqzhifux","wwzf",0],["毋翼而飞","zzphzdhzdhszhshhsshpnhpszsszpn+wuxyiqerxfei","wyef",0],["毋宁","zzphddzhs+wuxningq","wn",0],["毋庸","zzphdhpzhhszhhs+wuxyong","wy",0]])
+W("毋",[["毋宁","ZZPHDDZHS+wuxningq","wn",316],["毋庸","ZZPHDHPZHHSZHHS+wuxyong","wy",15],["毋望之祸","ZZPHDHZPZHHHHSHDZNDZSDSZHSZPN+wuxwangqzhihuoq","wwzh",3],["毋望之福","ZZPHDHZPZHHHHSHDZNDZSDHSZHSZHSH+wuxwangqzhifux","wwzf",3],["毋翼而飞","ZZPHZDHZDHSZHSHHSSHPNHPSZSSZPN+wuxyiqerxfei","wyef",3]])

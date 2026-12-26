@@ -1,1 +1,1 @@
-W("茗",[["茗茶","hsspzdszhhsspnhspn+mingxchax","mc",0]])
+W("茗",[["茗茶","HSSPZDSZHHSSPNHSPN+mingxchax","mc",3]])

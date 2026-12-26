@@ -1,1 +1,1 @@
-W("鸥",[["鸥水相依","hpnzpzdzhszpnhspnszhhhpsdhpzpn+oushuivxiangyi","osxy",0],["鸥波萍迹","hpnzpzdzhddhzpsznhssddhhdphsdhpspndzn+oubopingxjiq","obpj",0],["鸥鹭忘机","hpnzpzdzhszhshshpznszhpzdzhdhzdzddhspnpz+ouluqwangqji","olwj",0]])
+W("鸥",[["鸥水相依","HPNZPZDZHSZPNHSPNSZHHHPSDHPZPN+oushuivxiangyi","osxy",3],["鸥波萍迹","HPNZPZDZHDDHZPSZNHSSDDHHDPHSDHPSPNDZN+oubopingxjiq","obpj",3],["鸥鹭忘机","HPNZPZDZHSZHSHSHPZNSZHPZDZHDHZDZDDHSPNPZ+ouluqwangqji","olwj",3]])

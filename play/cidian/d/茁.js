@@ -1,1 +1,1 @@
-W("茁",[["茁壮","hsszsszsdhshsh+zhuoxzhuangq","zz",0],["茁实","hsszsszsddzddhpn+zhuoxshix","zs",0],["茁长","hsszsszsphzn+zhuoxzhangv","zz",0],["茁壮成长","hsszsszsdhshshhpzzpdphzn+zhuoxzhuangqchengxzhangv","zzcz",0]])
+W("茁",[["茁壮","HSSZSSZSDHSHSH+zhuoxzhuangq","zz",57],["茁壮成长","HSSZSSZSDHSHSHHPZZPDPHZN+zhuoxzhuangqchengxzhangv","zzcz",28],["茁实","HSSZSSZSDDZDDHPN+zhuoxshix","zs",3],["茁长","HSSZSSZSPHZN+zhuoxzhangv","zz",3]])

@@ -1,1 +1,1 @@
-W("犍",[["犍牛","phshzhhhhsznphhs+jianniux","jn",0]])
+W("犍",[["犍牛","PHSHZHHHHSZNPHHS+jianniux","jn",13]])

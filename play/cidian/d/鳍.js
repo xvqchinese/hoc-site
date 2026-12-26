@@ -1,1 +1,1 @@
-W("鳍",[["鳍足目","pzszhshhhshppzszhhszhshpnszhhh+qixzuxmuq","qzm",0],["鳍线","pzszhshhhshppzszhhzzhhhzpd+qixxianq","qx",0]])
+W("鳍",[["鳍线","PZSZHSHHHSHPPZSZHHZZHHHZPD+qixxianq","qx",3],["鳍足目","PZSZHSHHHSHPPZSZHHSZHSHPNSZHHH+qixzuxmuq","qzm",1]])

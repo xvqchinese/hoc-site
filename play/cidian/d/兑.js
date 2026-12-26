@@ -1,1 +1,1 @@
-W("兑",[["兑换","dpszhpzhshpzszhpn+duiqhuanq","dh",1409],["兑换券","dpszhpzhshpzszhpndphhpnzp+duiqhuanqquanq","dhq",0],["兑付","dpszhpzpshsd+duiqfuq","df",0],["兑奖","dpszhpzdhspzdhpn+duiqjiangv","dj",0],["兑现","dpszhpzhhshszpz+duiqxianq","dx",0]])
+W("兑",[["兑换","DPSZHPZHSHPZSZHPN+duiqhuanq","dh",1409],["兑现","DPSZHPZHHSHSZPZ+duiqxianq","dx",259],["兑付","DPSZHPZPSHSD+duiqfuq","df",54],["兑奖","DPSZHPZDHSPZDHPN+duiqjiangv","dj",15],["兑换券","DPSZHPZHSHPZSZHPNDPHHPNZP+duiqhuanqquanq","dhq",13]])

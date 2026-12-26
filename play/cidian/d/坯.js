@@ -1,1 +1,1 @@
-W("坯",[["坯子","hshhpsnhzsh+pizii","pz",0],["坯布","hshhpsnhhpszs+pibuq","pb",0],["坯料","hshhpsnhdphspnddhs+piliaoq","pl",0],["坯胎","hshhpsnhpzhhzdszh+pitai","pt",0]])
+W("坯",[["坯子","HSHHPSNHZSH+pizii","pz",30],["坯料","HSHHPSNHDPHSPNDDHS+piliaoq","pl",24],["坯布","HSHHPSNHHPSZS+pibuq","pb",10],["坯胎","HSHHPSNHPZHHZDSZH+pitai","pt",3]])

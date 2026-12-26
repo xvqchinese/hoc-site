@@ -1,1 +1,1 @@
-W("羝",[["羝羊触藩","dphhhppzhzddphhhspzpzhhsszhshdhssddhpdphspnszhsh+diyangxchuqfan","dycf",0]])
+W("羝",[["羝羊触藩","DPHHHPPZHZDDPHHHSPZPZHHSSZHSHDHSSDDHPDPHSPNSZHSH+diyangxchuqfan","dycf",2]])

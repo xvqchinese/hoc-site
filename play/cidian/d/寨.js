@@ -1,1 +1,1 @@
-W("寨",[["寨主","ddzhhsshpnhspndhhsh+zhaiqzhuv","zz",0],["寨外","ddzhhsshpnhspnpzdsd+zhaiqwaiq","zw",0],["寨子","ddzhhsshpnhspnzsh+zhaiqzii","zz",0],["寨里","ddzhhsshpnhspnszhhshh+zhaiqliv","zl",0],["寨门","ddzhhsshpnhspndsz+zhaiqmenx","zm",0]])
+W("寨",[["寨主","DDZHHSSHPNHSPNDHHSH+zhaiqzhuv","zz",234],["寨里","DDZHHSSHPNHSPNSZHHSHH+zhaiqliv","zl",163],["寨子","DDZHHSSHPNHSPNZSH+zhaiqzii","zz",114],["寨外","DDZHHSSHPNHSPNPZDSD+zhaiqwaiq","zw",3],["寨门","DDZHHSSHPNHSPNDSZ+zhaiqmenx","zm",3]])

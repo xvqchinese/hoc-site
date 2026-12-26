@@ -1,1 +1,1 @@
-W("枋",[["枋子","hspndhzpzsh+fangzii","fz",0]])
+W("枋",[["枋子","HSPNDHZPZSH+fangzii","fz",1]])

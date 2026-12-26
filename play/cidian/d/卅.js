@@ -1,1 +1,1 @@
-W("卅",[["卅一日","hpsshszhh+saqyiriq","syr",0],["卅三","hpsshhh+saqsan","ss",0],["卅日","hpssszhh+saqriq","sr",0]])
+W("卅",[["卅三","HPSSHHH+saqsan","ss",3],["卅一日","HPSSHSZHH+saqyiriq","syr",2],["卅日","HPSSSZHH+saqriq","sr",2]])

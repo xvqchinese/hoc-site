@@ -1,1 +1,1 @@
-W("铡",[["铡刀","phhhzszpnsszp+zhaxdao","zd",0],["铡门","phhhzszpnssdsz+zhaxmenx","zm",0]])
+W("铡",[["铡刀","PHHHZSZPNSSZP+zhaxdao","zd",49],["铡门","PHHHZSZPNSSDSZ+zhaxmenx","zm",3]])

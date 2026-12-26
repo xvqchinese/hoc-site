@@ -1,1 +1,1 @@
-W("氙",[["氙弧灯","phhzszszhzppzdndppnhs+xianhuxdeng","xhd",0],["氙灯","phhzszsdppnhs+xiandeng","xd",0]])
+W("氙",[["氙灯","PHHZSZSDPPNHS+xiandeng","xd",17],["氙弧灯","PHHZSZSZHZPPZDNDPPNHS+xianhuxdeng","xhd",2]])

@@ -1,1 +1,1 @@
-W("惫",[["惫倦","pznszhshdzddpsdphhpnzz+beiqjuanq","bj",0]])
+W("惫",[["惫倦","PZNSZHSHDZDDPSDPHHPNZZ+beiqjuanq","bj",1]])

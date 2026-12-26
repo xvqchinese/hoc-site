@@ -1,1 +1,1 @@
-W("砝",[["砝码","hpszhhshzdhpszhzzh+faxmav","fm",0]])
+W("砝",[["砝码","HPSZHHSHZDHPSZHZZH+faxmav","fm",121]])

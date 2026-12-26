@@ -1,1 +1,1 @@
-W("逊",[["逊志时敏","zshspndznhshdzddszhhhsdphzzdhdphpn+xunqzhiqshixminv","xzsm",0],["逊克","zshspndznhsszhpz+xunqkeq","xk",0],["逊尼","zshspndznzhppz+xunqnix","xn",0],["逊色","zshspndznpzzshz+xunqseq","xs",0],["逊谢","zshspndzndzpszhhhphsd+xunqxieq","xx",0]])
+W("逊",[["逊色","ZSHSPNDZNPZZSHZ+xunqseq","xs",187],["逊克","ZSHSPNDZNHSSZHPZ+xunqkeq","xk",10],["逊志时敏","ZSHSPNDZNHSHDZDDSZHHHSDPHZZDHDPHPN+xunqzhiqshixminv","xzsm",3],["逊尼","ZSHSPNDZNZHPPZ+xunqnix","xn",3],["逊谢","ZSHSPNDZNDZPSZHHHPHSD+xunqxieq","xx",3]])

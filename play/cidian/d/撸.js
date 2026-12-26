@@ -1,1 +1,1 @@
-W("撸",[["撸子","hshpzszhshhszhhzsh+luzii","lz",0]])
+W("撸",[["撸子","HSHPZSZHSHHSZHHZSH+luzii","lz",3]])

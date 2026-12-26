@@ -1,1 +1,1 @@
-W("榕",[["榕城","hspnddzpnpnszhhshhpzzpd+rongxchengx","rc",0],["榕树","hspnddzpnpnszhhspnznhsd+rongxshuq","rs",0],["榕江","hspnddzpnpnszhddhhsh+rongxjiang","rj",0]])
+W("榕",[["榕树","HSPNDDZPNPNSZHHSPNZNHSD+rongxshuq","rs",84],["榕江","HSPNDDZPNPNSZHDDHHSH+rongxjiang","rj",11],["榕城","HSPNDDZPNPNSZHHSHHPZZPD+rongxchengx","rc",10]])

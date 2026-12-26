@@ -1,1 +1,1 @@
-W("狰",[["狰狞面目","pzppzzhhspzpddzhshpszsshhhszhhh+zhengningxmianqmuq","znmm",0],["狰狞","pzppzzhhspzpddzhs+zhengningx","zn",0]])
+W("狰",[["狰狞","PZPPZZHHSPZPDDZHS+zhengningx","zn",197],["狰狞面目","PZPPZZHHSPZPDDZHSHPSZSSHHHSZHHH+zhengningxmianqmuq","znmm",7]])

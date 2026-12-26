@@ -1,1 +1,1 @@
-W("艾",[["艾窝窝","hsspnddzpnszhszpnddzpnszhszpn+aiqwowo","aww",0],["艾子","hsspnzsh+aiqzii","az",0],["艾绒","hsspnzzhhhpzpd+aiqrongx","ar",0],["艾虎","hsspnshzphzpz+aiqhuv","ah",0]])
+W("艾",[["艾绒","HSSPNZZHHHPZPD+aiqrongx","ar",19],["艾窝窝","HSSPNDDZPNSZHSZPNDDZPNSZHSZPN+aiqwowo","aww",4],["艾子","HSSPNZSH+aiqzii","az",3],["艾虎","HSSPNSHZPHZPZ+aiqhuv","ah",1]])

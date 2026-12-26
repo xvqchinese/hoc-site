@@ -1,1 +1,1 @@
-W("鸷",[["鸷鸟","hshpzdpzdzhpzdzh+zhiqniaov","zn",0],["鸷狠狼戾","hshpzdpzdzhpzpzhhzpnpzpdzhhzpndzhphpnd+zhiqhenvlangxliq","zhll",0],["鸷击狼噬","hshpzdpzdzhhhszspzpdzhhzpnszhphdphdhspnpnh+zhiqjilangxshiq","zjls",0]])
+W("鸷",[["鸷鸟","HSHPZDPZDZHPZDZH+zhiqniaov","zn",3],["鸷狠狼戾","HSHPZDPZDZHPZPZHHZPNPZPDZHHZPNDZHPHPND+zhiqhenvlangxliq","zhll",1],["鸷击狼噬","HSHPZDPZDZHHHSZSPZPDZHHZPNSZHPHDPHDHSPNPNH+zhiqjilangxshiq","zjls",1]])

@@ -1,1 +1,1 @@
-W("矸",[["矸子","hpszhhhszsh+ganzii","gz",0],["矸石","hpszhhhshpszh+ganshix","gs",0]])
+W("矸",[["矸石","HPSZHHHSHPSZH+ganshix","gs",35],["矸子","HPSZHHHSZSH+ganzii","gz",1]])

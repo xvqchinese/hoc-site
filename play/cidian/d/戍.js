@@ -1,1 +1,1 @@
-W("戍",[["戍守边疆","hpdzpdddzhsdzpdznzhzhshhszhshhszhshh+shuqshouvbianjiang","ssbj",0],["戍边人","hpdzpdzpdznpn+shuqbianrenx","sbr",0],["戍卫","hpdzpdzsh+shuqweiq","sw",0],["戍守","hpdzpdddzhsd+shuqshouv","ss",0],["戍边","hpdzpdzpdzn+shuqbian","sb",0]])
+W("戍",[["戍边","HPDZPDZPDZN+shuqbian","sb",71],["戍守","HPDZPDDDZHSD+shuqshouv","ss",60],["戍守边疆","HPDZPDDDZHSDZPDZNZHZHSHHSZHSHHSZHSHH+shuqshouvbianjiang","ssbj",3],["戍卫","HPDZPDZSH+shuqweiq","sw",3],["戍边人","HPDZPDZPDZNPN+shuqbianrenx","sbr",2]])

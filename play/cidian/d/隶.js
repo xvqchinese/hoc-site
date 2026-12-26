@@ -1,1 +1,1 @@
-W("隶",[["隶属","zhhsdhpnzhppszhszshd+liqshuv","ls",1110],["隶书","zhhsdhpnzzsd+liqshu","ls",0],["隶卒","zhhsdhpndhpnpnhs+liqzux","lz",0],["隶变","zhhsdhpndhsspnzn+liqbianq","lb",0],["隶字","zhhsdhpnddzzsh+liqziq","lz",0]])
+W("隶",[["隶属","ZHHSDHPNZHPPSZHSZSHD+liqshuv","ls",1110],["隶书","ZHHSDHPNZZSD+liqshu","ls",118],["隶卒","ZHHSDHPNDHPNPNHS+liqzux","lz",3],["隶字","ZHHSDHPNDDZZSH+liqziq","lz",2],["隶变","ZHHSDHPNDHSSPNZN+liqbianq","lb",1]])

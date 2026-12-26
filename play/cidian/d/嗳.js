@@ -1,1 +1,1 @@
-W("嗳",[["嗳声叹气","szhpddpdzhpznhshzshpszhznphhz+aiqshengtanqqiq","astq",0],["嗳气","szhpddpdzhpznphhz+aiqqiq","aq",0],["嗳酸","szhpddpdzhpznhszpzhhzdpnpzn+aivsuan","as",0]])
+W("嗳",[["嗳气","SZHPDDPDZHPZNPHHZ+aiqqiq","aq",20],["嗳声叹气","SZHPDDPDZHPZNHSHZSHPSZHZNPHHZ+aiqshengtanqqiq","astq",3],["嗳酸","SZHPDDPDZHPZNHSZPZHHZDPNPZN+aivsuan","as",3]])

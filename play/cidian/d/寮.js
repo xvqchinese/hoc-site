@@ -1,1 +1,1 @@
-W("寮",[["寮房","ddzhpndpszhhspndzhpdhzp+liaoxfangx","lf",0]])
+W("寮",[["寮房","DDZHPNDPSZHHSPNDZHPDHZP+liaoxfangx","lf",1]])

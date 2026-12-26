@@ -1,1 +1,1 @@
-W("赓",[["赓续","dhpzhhpnszpnzzhhszddhpn+gengxuq","gx",0]])
+W("赓",[["赓续","DHPZHHPNSZPNZZHHSZDDHPN+gengxuq","gx",1]])

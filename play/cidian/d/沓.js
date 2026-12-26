@@ -1,1 +1,1 @@
-W("沓",[["沓冈复岭","szpnszhhszpnphszhhpznszspndzd+taqgangfuqlingv","tgfl",0],["沓来踵至","szpnszhhhdphspnszhshshphszhhshhhzdhsh+taqlaixzhongvzhiq","tlzz",0],["沓子","szpnszhhzsh+taqziv","tz",0]])
+W("沓",[["沓冈复岭","SZPNSZHHSZPNPHSZHHPZNSZSPNDZD+taqgangfuqlingv","tgfl",3],["沓来踵至","SZPNSZHHHDPHSPNSZHSHSHPHSZHHSHHHZDHSH+taqlaixzhongvzhiq","tlzz",3],["沓子","SZPNSZHHZSH+taqziv","tz",1]])

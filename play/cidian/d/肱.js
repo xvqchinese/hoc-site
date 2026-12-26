@@ -1,1 +1,1 @@
-W("肱",[["肱股","pzhhhpzdpzhhpzzn+gongguv","gg",0],["肱骨","pzhhhpzdszzdzszhh+gongguv","gg",0]])
+W("肱",[["肱骨","PZHHHPZDSZZDZSZHH+gongguv","gg",13],["肱股","PZHHHPZDPZHHPZZN+gongguv","gg",3]])

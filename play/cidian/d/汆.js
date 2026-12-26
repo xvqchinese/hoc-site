@@ -1,1 +1,1 @@
-W("汆",[["汆子","pnszpnzsh+cuanzii","cz",0]])
+W("汆",[["汆子","PNSZPNZSH+cuanzii","cz",1]])

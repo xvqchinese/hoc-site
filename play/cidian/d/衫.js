@@ -1,1 +1,1 @@
-W("衫",[["衫林溪","dzspnppphspnhspnddhpddpzzdhpn+shanlinxxi","slx",0],["衫林","dzspnppphspnhspn+shanlinx","sl",0],["衫衣","dzspnpppdhpzpn+shanyi","sy",0],["衫袖","dzspnpppdzspnszhsh+shanxiuq","sx",0],["衫裤","dzspnpppdzspndhphzhs+shankuq","sk",0]])
+W("衫",[["衫裤","DZSPNPPPDZSPNDHPHZHS+shankuq","sk",20],["衫林溪","DZSPNPPPHSPNHSPNDDHPDDPZZDHPN+shanlinxxi","slx",3],["衫林","DZSPNPPPHSPNHSPN+shanlinx","sl",3],["衫衣","DZSPNPPPDHPZPN+shanyi","sy",3],["衫袖","DZSPNPPPDZSPNSZHSH+shanxiuq","sx",3]])

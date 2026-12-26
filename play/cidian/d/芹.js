@@ -1,1 +1,1 @@
-W("芹",[["芹菜","hsspphshsspddphspn+qinxcaiq","qc",0]])
+W("芹",[["芹菜","HSSPPHSHSSPDDPHSPN+qinxcaiq","qc",97]])

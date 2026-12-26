@@ -1,1 +1,1 @@
-W("咻",[["咻咻","szhpshspnszhpshspn+xiuxiu","xx",0]])
+W("咻",[["咻咻","SZHPSHSPNSZHPSHSPN+xiuxiu","xx",1]])

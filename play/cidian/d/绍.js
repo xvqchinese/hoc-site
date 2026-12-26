@@ -1,1 +1,1 @@
-W("绍",[["绍兴酒","zzhzpszhddphpnddhhszpzhh+shaoqxingjiuv","sxj",0],["绍介","zzhzpszhpnps+shaoqjieq","sj",0],["绍剧","zzhzpszhzhphsszhss+shaoqjuq","sj",0]])
+W("绍",[["绍兴酒","ZZHZPSZHDDPHPNDDHHSZPZHH+shaoqxingjiuv","sxj",18],["绍剧","ZZHZPSZHZHPHSSZHSS+shaoqjuq","sj",4],["绍介","ZZHZPSZHPNPS+shaoqjieq","sj",3]])

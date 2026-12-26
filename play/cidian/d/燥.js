@@ -1,1 +1,1 @@
-W("燥",[["燥热","dppnszhszhszhhspnhshpzddddd+zaoqreq","zr",0]])
+W("燥",[["燥热","DPPNSZHSZHSZHHSPNHSHPZDDDDD+zaoqreq","zr",96]])

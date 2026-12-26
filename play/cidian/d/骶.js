@@ -1,1 +1,1 @@
-W("骶",[["骶骨","szzdzszhhpzhzdszzdzszhh+divguv","dg",0]])
+W("骶",[["骶骨","SZZDZSZHHPZHZDSZZDZSZHH+divguv","dg",8]])

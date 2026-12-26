@@ -1,1 +1,1 @@
-W("疵",[["疵品","dhpdhshshpzszhszhszh+cipinv","cp",0],["疵点","dhpdhshshpzshszhdddd+cidianv","cd",0],["疵瑕","dhpdhshshpzhhshzhshhzhzn+cixiax","cx",0],["疵议","dhpdhshshpzdzdpn+ciyiq","cy",0]])
+W("疵",[["疵点","DHPDHSHSHPZSHSZHDDDD+cidianv","cd",10],["疵品","DHPDHSHSHPZSZHSZHSZH+cipinv","cp",3],["疵瑕","DHPDHSHSHPZHHSHZHSHHZHZN+cixiax","cx",3],["疵议","DHPDHSHSHPZDZDPN+ciyiq","cy",3]])

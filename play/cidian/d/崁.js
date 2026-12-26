@@ -1,1 +1,1 @@
-W("崁",[["崁顶","szshshpzpnhshpszpn+kanqdingv","kd",0]])
+W("崁",[["崁顶","SZSHSHPZPNHSHPSZPN+kanqdingv","kd",3]])

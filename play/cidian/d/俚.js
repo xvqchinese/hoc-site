@@ -1,1 +1,1 @@
-W("俚",[["俚俗","psszhhshhpspnpnszh+livsux","ls",0],["俚医","psszhhshhhphhpnz+livyi","ly",0],["俚曲","psszhhshhszhssh+livquv","lq",0],["俚歌","psszhhshhhszhshszhspzpn+livge","lg",0],["俚语","psszhhshhdzhszhszh+livyuv","ly",0],["俚谚","psszhhshhdzdhdphpppp+livyanq","ly",0]])
+W("俚",[["俚俗","PSSZHHSHHPSPNPNSZH+livsux","ls",102],["俚语","PSSZHHSHHDZHSZHSZH+livyuv","ly",48],["俚歌","PSSZHHSHHHSZHSHSZHSPZPN+livge","lg",18],["俚曲","PSSZHHSHHSZHSSH+livquv","lq",11],["俚医","PSSZHHSHHHPHHPNZ+livyi","ly",3],["俚谚","PSSZHHSHHDZDHDPHPPPP+livyanq","ly",3]])

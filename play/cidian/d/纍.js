@@ -1,1 +1,1 @@
-W("纍",[["纍囚","szhshszhshszhshzzdspnszpnh+leixqiux","lq",0],["纍纍","szhshszhshszhshzzdspnszhshszhshszhshzzdspn+leixleix","ll",0]])
+W("纍",[["纍囚","SZHSHSZHSHSZHSHZZDSPNSZPNH+leixqiux","lq",3],["纍纍","SZHSHSZHSHSZHSHZZDSPNSZHSHSZHSHSZHSHZZDSPN+leixleix","ll",3]])

@@ -1,1 +1,1 @@
-W("囡",[["囡囡","szzphhszzphh+nannan","nn",0]])
+W("囡",[["囡囡","SZZPHHSZZPHH+nannan","nn",1]])

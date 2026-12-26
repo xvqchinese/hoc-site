@@ -1,1 +1,1 @@
-W("狠",[["狠心辣手","pzpzhhzpndzdddhdphhphszhspnphhs+henvxinlaqshouv","hxls",0],["狠命","pzpzhhzpnpnhszhzs+henvmingq","hm",0],["狠心","pzpzhhzpndzdd+henvxin","hx",0],["狠毒","pzpzhhzpnhhshzzdhd+henvdux","hd",0]])
+W("狠",[["狠毒","PZPZHHZPNHHSHZZDHD+henvdux","hd",246],["狠心","PZPZHHZPNDZDD+henvxin","hx",217],["狠命","PZPZHHZPNPNHSZHZS+henvmingq","hm",69],["狠心辣手","PZPZHHZPNDZDDDHDPHHPHSZHSPNPHHS+henvxinlaqshouv","hxls",3]])

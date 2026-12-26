@@ -1,1 +1,1 @@
-W("缂",[["缂丝","zzhhsshszhhszzzzh+keqsi","ks",0]])
+W("缂",[["缂丝","ZZHHSSHSZHHSZZZZH+keqsi","ks",36]])

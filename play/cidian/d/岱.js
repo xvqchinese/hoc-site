@@ -1,1 +1,1 @@
-W("岱",[["岱宗","pshzdszsddzhhspn+daiqzong","dz",0],["岱山","pshzdszsszs+daiqshan","ds",0],["岱岳","pshzdszspshshszs+daiqyueq","dy",0],["岱庙","pshzdszsdhpszhsh+daiqmiaoq","dm",0],["岱海","pshzdszsddhphzzdhd+daiqhaiv","dh",0],["岱顶","pshzdszshshpszpn+daiqdingv","dd",0]])
+W("岱",[["岱山","PSHZDSZSSZS+daiqshan","ds",18],["岱宗","PSHZDSZSDDZHHSPN+daiqzong","dz",15],["岱庙","PSHZDSZSDHPSZHSH+daiqmiaoq","dm",9],["岱海","PSHZDSZSDDHPHZZDHD+daiqhaiv","dh",9],["岱岳","PSHZDSZSPSHSHSZS+daiqyueq","dy",3],["岱顶","PSHZDSZSHSHPSZPN+daiqdingv","dd",2]])

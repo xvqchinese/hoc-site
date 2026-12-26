@@ -1,1 +1,1 @@
-W("蘑",[["蘑菇云","hssdhphspnhspnhpszhhsszphhsszhhhzd+moxguyunx","mgy",0],["蘑菇状","hssdhphspnhspnhpszhhsszphhsszhdhshpnd+moxguzhuangq","mgz",0],["蘑菇石","hssdhphspnhspnhpszhhsszphhsszhhpszh+moxgushix","mgs",0],["蘑菇","hssdhphspnhspnhpszhhsszphhsszh+moxgu","mg",0]])
+W("蘑",[["蘑菇","HSSDHPHSPNHSPNHPSZHHSSZPHHSSZH+moxgu","mg",620],["蘑菇云","HSSDHPHSPNHSPNHPSZHHSSZPHHSSZHHHZD+moxguyunx","mgy",33],["蘑菇状","HSSDHPHSPNHSPNHPSZHHSSZPHHSSZHDHSHPND+moxguzhuangq","mgz",7],["蘑菇石","HSSDHPHSPNHSPNHPSZHHSSZPHHSSZHHPSZH+moxgushix","mgs",3]])

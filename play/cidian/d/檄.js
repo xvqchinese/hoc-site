@@ -1,1 +1,1 @@
-W("檄",[["檄书","hspnpszhhdhzpphpnzzsd+xixshu","xs",0],["檄文","hspnpszhhdhzpphpndhpn+xixwenx","xw",0]])
+W("檄",[["檄文","HSPNPSZHHDHZPPHPNDHPN+xixwenx","xw",140],["檄书","HSPNPSZHHDHZPPHPNZZSD+xixshu","xs",3]])

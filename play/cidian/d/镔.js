@@ -1,1 +1,1 @@
-W("镔",[["镔铁","phhhzddzpshshpnphhhzphhpn+bintiev","bt",0]])
+W("镔",[["镔铁","PHHHZDDZPSHSHPNPHHHZPHHPN+bintiev","bt",67]])

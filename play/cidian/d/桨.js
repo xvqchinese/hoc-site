@@ -1,1 +1,1 @@
-W("桨",[["桨声","dhspzdhspnhshzshp+jiangvsheng","js",0],["桨手","dhspzdhspnphhs+jiangvshouv","js",0],["桨板","dhspzdhspnhspnppzn+jiangvbanv","jb",0],["桨架","dhspzdhspnzpszhhspn+jiangvjiaq","jj",0],["桨橹","dhspzdhspnhspnpzszhshhszhh+jiangvluv","jl",0],["桨片","dhspzdhspnpshz+jiangvpianq","jp",0]])
+W("桨",[["桨声","DHSPZDHSPNHSHZSHP+jiangvsheng","js",17],["桨手","DHSPZDHSPNPHHS+jiangvshouv","js",3],["桨板","DHSPZDHSPNHSPNPPZN+jiangvbanv","jb",3],["桨架","DHSPZDHSPNZPSZHHSPN+jiangvjiaq","jj",3],["桨橹","DHSPZDHSPNHSPNPZSZHSHHSZHH+jiangvluv","jl",3],["桨片","DHSPZDHSPNPSHZ+jiangvpianq","jp",3]])

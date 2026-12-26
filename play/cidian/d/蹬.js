@@ -1,1 +1,1 @@
-W("蹬",[["蹬腿","szhshshzdppnhszhdphpzhhzhhzpndzn+dengtuiv","dt",0],["蹬踏","szhshshzdppnhszhdphszhshshszpnszhh+dengtaq","dt",0],["蹬蹬","szhshshzdppnhszhdphszhshshzdppnhszhdph+dengdeng","dd",0]])
+W("蹬",[["蹬腿","SZHSHSHZDPPNHSZHDPHPZHHZHHZPNDZN+dengtuiv","dt",16],["蹬踏","SZHSHSHZDPPNHSZHDPHSZHSHSHSZPNSZHH+dengtaq","dt",6],["蹬蹬","SZHSHSHZDPPNHSZHDPHSZHSHSHZDPPNHSZHDPH+dengdeng","dd",3]])

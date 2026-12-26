@@ -1,1 +1,1 @@
-W("筏",[["筏基","phdphdpshzpdhsshhhpnhsh+faxji","fj",0],["筏头","phdphdpshzpdddhpn+faxtoux","ft",0],["筏子","phdphdpshzpdzsh+faxzii","fz",0],["筏运","phdphdpshzpdhhzddzn+faxyunq","fy",0]])
+W("筏",[["筏子","PHDPHDPSHZPDZSH+faxzii","fz",106],["筏头","PHDPHDPSHZPDDDHPN+faxtoux","ft",3],["筏运","PHDPHDPSHZPDHHZDDZN+faxyunq","fy",3],["筏基","PHDPHDPSHZPDHSSHHHPNHSH+faxji","fj",2]])

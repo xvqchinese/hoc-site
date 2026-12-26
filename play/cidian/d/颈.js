@@ -1,1 +1,1 @@
-W("颈",[["颈椎","zdhshhpszpnhspnpsdhhhsh+jingvchuix","jc",0],["颈联","zdhshhpszpnhsshhhdphhpn+jingvlianx","jl",0],["颈项","zdhshhpszpnhshhpszpn+jingvxiangq","jx",0]])
+W("颈",[["颈椎","ZDHSHHPSZPNHSPNPSDHHHSH+jingvchuix","jc",175],["颈项","ZDHSHHPSZPNHSHHPSZPN+jingvxiangq","jx",71],["颈联","ZDHSHHPSZPNHSSHHHDPHHPN+jingvlianx","jl",1]])

@@ -1,1 +1,1 @@
-W("羔",[["羔羊皮","dphhshdddddphhhszpszn+gaoyangxpix","gyp",0],["羔子","dphhshddddzsh+gaozii","gz",0],["羔皮","dphhshddddzpszn+gaopix","gp",0],["羔羊","dphhshdddddphhhs+gaoyangx","gy",0],["羔裘","dphhshddddhsdhpnddhpzpn+gaoqiux","gq",0],["羔雁","dphhshddddhppspsdhhhsh+gaoyanq","gy",0]])
+W("羔",[["羔羊","DPHHSHDDDDDPHHHS+gaoyangx","gy",83],["羔子","DPHHSHDDDDZSH+gaozii","gz",67],["羔羊皮","DPHHSHDDDDDPHHHSZPSZN+gaoyangxpix","gyp",6],["羔皮","DPHHSHDDDDZPSZN+gaopix","gp",3],["羔裘","DPHHSHDDDDHSDHPNDDHPZPN+gaoqiux","gq",3],["羔雁","DPHHSHDDDDHPPSPSDHHHSH+gaoyanq","gy",3]])

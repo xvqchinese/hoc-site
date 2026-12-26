@@ -1,1 +1,1 @@
-W("煲",[["煲机","psszhhspndppnhspnpz+baoji","bj",0]])
+W("煲",[["煲机","PSSZHHSPNDPPNHSPNPZ+baoji","bj",3]])

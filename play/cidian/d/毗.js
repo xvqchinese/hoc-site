@@ -1,1 +1,1 @@
-W("毗",[["毗连","szhshhzpzhzhsdzn+pixlianx","pl",0],["毗邻","szhshhzpzpndzdzs+pixlinx","pl",0]])
+W("毗",[["毗邻","SZHSHHZPZPNDZDZS+pixlinx","pl",362],["毗连","SZHSHHZPZHZHSDZN+pixlianx","pl",95]])

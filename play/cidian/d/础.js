@@ -1,1 +1,1 @@
-W("础",[["础泣而雨","hpszhzsszsddhdhdphhpszsshszsdddd+chuvqiqerxyuv","cqey",0],["础润知雨","hpszhzsszsddhdszhhshphhpnszhhszsdddd+chuvrunqzhiyuv","crzy",0],["础润而雨","hpszhzsszsddhdszhhshhpszsshszsdddd+chuvrunqerxyuv","crey",0],["础石","hpszhzsszshpszh+chuvshix","cs",0]])
+W("础",[["础泣而雨","HPSZHZSSZSDDHDHDPHHPSZSSHSZSDDDD+chuvqiqerxyuv","cqey",3],["础润知雨","HPSZHZSSZSDDHDSZHHSHPHHPNSZHHSZSDDDD+chuvrunqzhiyuv","crzy",3],["础润而雨","HPSZHZSSZSDDHDSZHHSHHPSZSSHSZSDDDD+chuvrunqerxyuv","crey",3],["础石","HPSZHZSSZSHPSZH+chuvshix","cs",3]])

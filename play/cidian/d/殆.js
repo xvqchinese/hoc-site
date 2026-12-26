@@ -1,1 +1,1 @@
-W("殆",[["殆无孑遗","hpzdzdszhhhpzzshszhshszpndzn+daiqwuxjiexyix","dwjy",0],["殆无虚日","hpzdzdszhhhpzshzphzssdphszhh+daiqwuxxuriq","dwxr",0],["殆及","hpzdzdszhpzn+daiqjix","dj",0],["殆尽","hpzdzdszhzhpndd+daiqjinq","dj",0]])
+W("殆",[["殆尽","HPZDZDSZHZHPNDD+daiqjinq","dj",269],["殆无孑遗","HPZDZDSZHHHPZZSHSZHSHSZPNDZN+daiqwuxjiexyix","dwjy",3],["殆无虚日","HPZDZDSZHHHPZSHZPHZSSDPHSZHH+daiqwuxxuriq","dwxr",3],["殆及","HPZDZDSZHPZN+daiqjix","dj",3]])

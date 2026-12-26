@@ -1,1 +1,1 @@
-W("腠",[["腠理","pzhhhhhpnhhpnhhshszhhshh+couqliv","cl",0]])
+W("腠",[["腠理","PZHHHHHPNHHPNHHSHSZHHSHH+couqliv","cl",21]])

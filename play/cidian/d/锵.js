@@ -1,1 +1,1 @@
-W("锵",[["锵金铿玉","phhhzdhspzdhsdpnhhsdphphhhzssznhshhhshd+qiangjinkengyuq","qjky",0],["锵金鸣玉","phhhzdhspzdhsdpnhhsdphszhpzdzhhhshd+qiangjinmingxyuq","qjmy",0],["锵锵","phhhzdhspzdhsdphhhzdhspzdhsd+qiangqiang","qq",0]])
+W("锵",[["锵金铿玉","PHHHZDHSPZDHSDPNHHSDPHPHHHZSSZNHSHHHSHD+qiangjinkengyuq","qjky",3],["锵金鸣玉","PHHHZDHSPZDHSDPNHHSDPHSZHPZDZHHHSHD+qiangjinmingxyuq","qjmy",3],["锵锵","PHHHZDHSPZDHSDPHHHZDHSPZDHSD+qiangqiang","qq",3]])

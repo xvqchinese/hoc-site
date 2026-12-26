@@ -1,1 +1,1 @@
-W("邳",[["邳州市","hpsnhzsdpdsdsdhszs+pizhoushiq","pzs",0],["邳州","hpsnhzsdpdsds+pizhou","pz",0],["邳苍","hpsnhzshsspnzz+picang","pc",0]])
+W("邳",[["邳州","HPSNHZSDPDSDS+pizhou","pz",15],["邳苍","HPSNHZSHSSPNZZ+picang","pc",7],["邳州市","HPSNHZSDPDSDSDHSZS+pizhoushiq","pzs",4]])

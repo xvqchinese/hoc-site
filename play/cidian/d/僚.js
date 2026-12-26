@@ -1,1 +1,1 @@
-W("僚",[["僚佐","pshpndpszhhspnpshphsh+liaoxzuov","lz",0],["僚友","pshpndpszhhspnhpzn+liaoxyouv","ly",0],["僚属","pshpndpszhhspnzhppszhszshd+liaoxshuv","ls",0],["僚机","pshpndpszhhspnhspnpz+liaoxji","lj",0]])
+W("僚",[["僚属","PSHPNDPSZHHSPNZHPPSZHSZSHD+liaoxshuv","ls",94],["僚机","PSHPNDPSZHHSPNHSPNPZ+liaoxji","lj",22],["僚友","PSHPNDPSZHHSPNHPZN+liaoxyouv","ly",10],["僚佐","PSHPNDPSZHHSPNPSHPHSH+liaoxzuov","lz",8]])

@@ -1,1 +1,1 @@
-W("柑",[["柑子","hspnhsshhzsh+ganzii","gz",0],["柑橘","hspnhsshhhspnzdzspszpnszh+ganjux","gj",0]])
+W("柑",[["柑橘","HSPNHSSHHHSPNZDZSPSZPNSZH+ganjux","gj",433],["柑子","HSPNHSSHHZSH+ganzii","gz",7]])

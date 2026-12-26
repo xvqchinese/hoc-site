@@ -1,1 +1,1 @@
-W("嘱",[["嘱咐","szhzhppszhszshdszhpshsd+zhuvfuq","zf",999],["嘱托","szhzhppszhszshdhshphz+zhuvtuo","zt",0],["嘱目","szhzhppszhszshdszhhh+zhuvmuq","zm",0]])
+W("嘱",[["嘱咐","SZHZHPPSZHSZSHDSZHPSHSD+zhuvfuq","zf",999],["嘱托","SZHZHPPSZHSZSHDHSHPHZ+zhuvtuo","zt",133],["嘱目","SZHZHPPSZHSZSHDSZHHH+zhuvmuq","zm",3]])

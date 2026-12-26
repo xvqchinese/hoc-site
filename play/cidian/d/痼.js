@@ -1,1 +1,1 @@
-W("痼",[["痼习","dhpdhszhsszhhzdh+guqxix","gx",0],["痼疾","dhpdhszhsszhhdhpdhphhpn+guqjix","gj",0],["痼癖","dhpdhszhsszhhdhpdhzhpszhdhdphhs+guqpiv","gp",0]])
+W("痼",[["痼疾","DHPDHSZHSSZHHDHPDHPHHPN+guqjix","gj",42],["痼习","DHPDHSZHSSZHHZDH+guqxix","gx",3],["痼癖","DHPDHSZHSSZHHDHPDHZHPSZHDHDPHHS+guqpiv","gp",3]])

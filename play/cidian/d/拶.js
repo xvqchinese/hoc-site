@@ -1,1 +1,1 @@
-W("拶",[["拶子","hshzzzpzdzsh+zanvzii","zz",0],["拶指","hshzzzpzdhshpzszhh+zanvzhiv","zz",0]])
+W("拶",[["拶子","HSHZZZPZDZSH+zanvzii","zz",1],["拶指","HSHZZZPZDHSHPZSZHH+zanvzhiv","zz",1]])

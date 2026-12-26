@@ -1,1 +1,1 @@
-W("桩",[["桩子","hspndhphshzsh+zhuangzii","zz",0]])
+W("桩",[["桩子","HSPNDHPHSHZSH+zhuangzii","zz",3]])

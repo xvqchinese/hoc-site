@@ -1,1 +1,1 @@
-W("痧",[["痧子","dhpdhddhspnpzsh+shazii","sz",0]])
+W("痧",[["痧子","DHPDHDDHSPNPZSH+shazii","sz",1]])

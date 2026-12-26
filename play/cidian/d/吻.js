@@ -1,1 +1,1 @@
-W("吻",[["吻兽","szhpzppdpszhshhszh+wenvshouq","ws",0],["吻合","szhpzpppnhszh+wenvhex","wh",0]])
+W("吻",[["吻合","SZHPZPPPNHSZH+wenvhex","wh",311],["吻兽","SZHPZPPDPSZHSHHSZH+wenvshouq","ws",1]])

@@ -1,1 +1,1 @@
-W("俵",[["俵分","pshhshpzpnpnzp+biaoqfen","bf",0]])
+W("俵",[["俵分","PSHHSHPZPNPNZP+biaoqfen","bf",1]])

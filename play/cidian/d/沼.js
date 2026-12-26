@@ -1,1 +1,1 @@
-W("沼",[["沼泽","ddhzpszhddhznhhs+zhaovzex","zz",1077],["沼气","ddhzpszhphhz+zhaovqiq","zq",0],["沼液","ddhzpszhddhdhpspzdn+zhaovyeq","zy",0],["沼田","ddhzpszhszhsh+zhaovtianx","zt",0]])
+W("沼",[["沼泽","DDHZPSZHDDHZNHHS+zhaovzex","zz",1077],["沼气","DDHZPSZHPHHZ+zhaovqiq","zq",100],["沼液","DDHZPSZHDDHDHPSPZDN+zhaovyeq","zy",3],["沼田","DDHZPSZHSZHSH+zhaovtianx","zt",2]])

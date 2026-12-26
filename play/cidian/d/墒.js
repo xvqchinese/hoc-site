@@ -1,1 +1,1 @@
-W("墒",[["墒情","hshdhdpszpnszhddshhshszhh+shangqingx","sq",0]])
+W("墒",[["墒情","HSHDHDPSZPNSZHDDSHHSHSZHH+shangqingx","sq",7]])

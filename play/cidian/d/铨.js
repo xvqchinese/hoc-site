@@ -1,1 +1,1 @@
-W("铨",[["铨叙","phhhzpnhhshpnhhspnzn+quanxxuq","qx",0],["铨擢","phhhzpnhhshhshzdhzdhpsdhhhsh+quanxzhuox","qz",0],["铨考","phhhzpnhhshhshphz+quanxkaov","qk",0],["铨衡","phhhzpnhhshppspzszhshhpnhhs+quanxhengx","qh",0]])
+W("铨",[["铨叙","PHHHZPNHHSHPNHHSPNZN+quanxxuq","qx",14],["铨擢","PHHHZPNHHSHHSHZDHZDHPSDHHHSH+quanxzhuox","qz",3],["铨考","PHHHZPNHHSHHSHPHZ+quanxkaov","qk",3],["铨衡","PHHHZPNHHSHPPSPZSZHSHHPNHHS+quanxhengx","qh",3]])

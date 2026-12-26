@@ -1,1 +1,1 @@
-W("漭",[["漭漭","ddhhsshpndhpsddhhsshpndhps+mangvmangv","mm",0]])
+W("漭",[["漭漭","DDHHSSHPNDHPSDDHHSSHPNDHPS+mangvmangv","mm",1]])

@@ -1,1 +1,1 @@
-W("溏",[["溏便","ddhdhpzhhsszhpshszhhpn+tangxbianq","tb",0],["溏心","ddhdhpzhhsszhdzdd+tangxxin","tx",0]])
+W("溏",[["溏便","DDHDHPZHHSSZHPSHSZHHPN+tangxbianq","tb",1],["溏心","DDHDHPZHHSSZHDZDD+tangxxin","tx",1]])

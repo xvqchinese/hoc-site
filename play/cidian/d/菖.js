@@ -1,1 +1,1 @@
-W("菖",[["菖蒲","hssszhhszhhhssddhhszhhsd+changpux","cp",0]])
+W("菖",[["菖蒲","HSSSZHHSZHHHSSDDHHSZHHSD+changpux","cp",29]])

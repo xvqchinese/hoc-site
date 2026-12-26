@@ -1,1 +1,1 @@
-W("譬",[["譬喻","zhpszhdhdphhsdhhhszhszhpnhszhhss+piqyuq","py",0],["譬如","zhpszhdhdphhsdhhhszhzphszh+piqrux","pr",0],["譬方","zhpszhdhdphhsdhhhszhdhzp+piqfang","pf",0]])
+W("譬",[["譬如","ZHPSZHDHDPHHSDHHHSZHZPHSZH+piqrux","pr",780],["譬喻","ZHPSZHDHDPHHSDHHHSZHSZHPNHSZHHSS+piqyuq","py",73],["譬方","ZHPSZHDHDPHHSDHHHSZHDHZP+piqfang","pf",1]])

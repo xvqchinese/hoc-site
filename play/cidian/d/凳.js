@@ -1,1 +1,1 @@
-W("凳",[["凳子","zdppnhszhdphpzzsh+dengqzii","dz",0]])
+W("凳",[["凳子","ZDPPNHSZHDPHPZZSH+dengqzii","dz",352]])

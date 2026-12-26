@@ -1,1 +1,1 @@
-W("队",[["队伍","zspnpshszh+duiqwuv","dw",7420],["队列","zspnhpzdss+duiqlieq","dl",0],["队日","zspnszhh+duiqriq","dr",0],["队礼","zspndzsdz+duiqliv","dl",0]])
+W("队",[["队伍","ZSPNPSHSZH+duiqwuv","dw",7420],["队列","ZSPNHPZDSS+duiqlieq","dl",180],["队日","ZSPNSZHH+duiqriq","dr",3],["队礼","ZSPNDZSDZ+duiqliv","dl",3]])

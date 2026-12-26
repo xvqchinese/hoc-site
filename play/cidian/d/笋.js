@@ -1,1 +1,1 @@
-W("笋",[["笋瓜","phdphdzhhpppzdn+sunvgua","sg",0],["笋鸡","phdphdzhhpznpzdzh+sunvji","sj",0]])
+W("笋",[["笋瓜","PHDPHDZHHPPPZDN+sunvgua","sg",11],["笋鸡","PHDPHDZHHPZNPZDZH+sunvji","sj",3]])

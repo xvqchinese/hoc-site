@@ -1,1 +1,1 @@
-W("褫",[["褫夺","dzspnppshzphzpzhpnhsd+chivduox","cd",0],["褫革","dzspnppshzphzpzhsshszhhs+chivgex","cg",0]])
+W("褫",[["褫夺","DZSPNPPSHZPHZPZHPNHSD+chivduox","cd",41],["褫革","DZSPNPPSHZPHZPZHSSHSZHHS+chivgex","cg",1]])

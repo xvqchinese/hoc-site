@@ -1,1 +1,1 @@
-W("哐",[["哐啷","szhhhhshzszhdzhhzdzs+kuanglang","kl",0],["哐当","szhhhhshzsdpzhh+kuangdang","kd",0]])
+W("哐",[["哐啷","SZHHHHSHZSZHDZHHZDZS+kuanglang","kl",24],["哐当","SZHHHHSHZSDPZHH+kuangdang","kd",14]])

@@ -1,1 +1,1 @@
-W("摽",[["摽梅之年","hshhszsshhhspnhspnphzzdhddznphhshs+biaoqmeixzhinianx","bmzn",0],["摽劲儿","hshhszsshhhspnzdhshzppz+biaojinqerx","bje",0],["摽榜","hshhszsshhhspnhspndhdpdzdhzp+biaobangv","bb",0]])
+W("摽",[["摽梅之年","HSHHSZSSHHHSPNHSPNPHZZDHDDZNPHHSHS+biaoqmeixzhinianx","bmzn",3],["摽劲儿","HSHHSZSSHHHSPNZDHSHZPPZ+biaojinqerx","bje",1],["摽榜","HSHHSZSSHHHSPNHSPNDHDPDZDHZP+biaobangv","bb",1]])

@@ -1,1 +1,1 @@
-W("俳",[["俳优","psshhhshhhpshpzd+paixyou","py",0],["俳句","psshhhshhhpzszh+paixjuq","pj",0],["俳谐","psshhhshhhdzhzpzpszhh+paixxiex","px",0]])
+W("俳",[["俳句","PSSHHHSHHHPZSZH+paixjuq","pj",18],["俳优","PSSHHHSHHHPSHPZD+paixyou","py",14],["俳谐","PSSHHHSHHHDZHZPZPSZHH+paixxiex","px",1]])

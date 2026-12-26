@@ -1,1 +1,1 @@
-W("尕",[["尕玛多吉","zpspnhhshzzhpzdpzdhshszh+gavmavduojix","gmdj",0],["尕海","zpspnddhphzzdhd+gavhaiv","gh",0],["尕玛","zpspnhhshzzh+gavmav","gm",0]])
+W("尕",[["尕玛","ZPSPNHHSHZZH+gavmav","gm",3],["尕玛多吉","ZPSPNHHSHZZHPZDPZDHSHSZH+gavmavduojix","gmdj",2],["尕海","ZPSPNDDHPHZZDHD+gavhaiv","gh",2]])

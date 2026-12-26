@@ -1,1 +1,1 @@
-W("砧",[["砧墩","hpszhshszhhshdhszhzshphpn+zhendun","zd",0],["砧子","hpszhshszhzsh+zhenzii","zz",0],["砧木","hpszhshszhhspn+zhenmuq","zm",0],["砧杵","hpszhshszhhspnphhs+zhenchuv","zc",0],["砧板","hpszhshszhhspnppzn+zhenbanv","zb",0],["砧骨","hpszhshszhszzdzszhh+zhenguv","zg",0]])
+W("砧",[["砧木","HPSZHSHSZHHSPN+zhenmuq","zm",38],["砧板","HPSZHSHSZHHSPNPPZN+zhenbanv","zb",30],["砧子","HPSZHSHSZHZSH+zhenzii","zz",15],["砧墩","HPSZHSHSZHHSHDHSZHZSHPHPN+zhendun","zd",3],["砧杵","HPSZHSHSZHHSPNPHHS+zhenchuv","zc",3],["砧骨","HPSZHSHSZHSZZDZSZHH+zhenguv","zg",3]])

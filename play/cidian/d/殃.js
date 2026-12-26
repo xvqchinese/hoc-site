@@ -1,1 +1,1 @@
-W("殃",[["殃及池鱼","hpzdszhpnpznddhzszpzszhshh+yangjixchixyux","yjcy",0],["殃及","hpzdszhpnpzn+yangjix","yj",0]])
+W("殃",[["殃及","HPZDSZHPNPZN+yangjix","yj",54],["殃及池鱼","HPZDSZHPNPZNDDHZSZPZSZHSHH+yangjixchixyux","yjcy",5]])

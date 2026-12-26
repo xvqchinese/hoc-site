@@ -1,1 +1,1 @@
-W("谠",[["谠言嘉论","dzsdpdzszhpzdhhhszhhshszhdphzpszhdzpnpz+dangvyanxjialunq","dyjl",0],["谠言直声","dzsdpdzszhpzdhhhszhhsszhhhhhshzshp+dangvyanxzhixsheng","dyzs",0],["谠论侃侃","dzsdpdzszhpzdzpnpzpsszhpszpsszhpsz+dangvlunqkanvkanv","dlkk",0]])
+W("谠",[["谠言嘉论","DZSDPDZSZHPZDHHHSZHHSHSZHDPHZPSZHDZPNPZ+dangvyanxjialunq","dyjl",3],["谠言直声","DZSDPDZSZHPZDHHHSZHHSSZHHHHHSHZSHP+dangvyanxzhixsheng","dyzs",3],["谠论侃侃","DZSDPDZSZHPZDZPNPZPSSZHPSZPSSZHPSZ+dangvlunqkanvkanv","dlkk",3]])

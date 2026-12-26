@@ -1,1 +1,1 @@
-W("寰",[["寰宇","ddzszsshhszhpzpnddzhhs+huanxyuv","hy",0],["寰球","ddzszsshhszhpzpnhhshhsdhpnd+huanxqiux","hq",0]])
+W("寰",[["寰宇","DDZSZSSHHSZHPZPNDDZHHS+huanxyuv","hy",44],["寰球","DDZSZSSHHSZHPZPNHHSHHSDHPND+huanxqiux","hq",9]])

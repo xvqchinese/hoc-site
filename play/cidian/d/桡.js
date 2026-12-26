@@ -1,1 +1,1 @@
-W("桡",[["桡动脉","hspnhzphpzhhzdzppzhhdzzpn+raoxdongqmaiq","rdm",0],["桡骨","hspnhzphpzszzdzszhh+raoxguv","rg",0]])
+W("桡",[["桡骨","HSPNHZPHPZSZZDZSZHH+raoxguv","rg",12],["桡动脉","HSPNHZPHPZHHZDZPPZHHDZZPN+raoxdongqmaiq","rdm",2]])

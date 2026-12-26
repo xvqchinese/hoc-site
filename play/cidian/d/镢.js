@@ -1,1 +1,1 @@
-W("镢",[["镢头","phhhzhpnphzsppzpnddhpn+juextoux","jt",0]])
+W("镢",[["镢头","PHHHZHPNPHZSPPZPNDDHPN+juextoux","jt",67]])

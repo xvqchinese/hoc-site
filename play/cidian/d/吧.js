@@ -1,1 +1,1 @@
-W("吧",[["吧哒","szhzshzszhhpndzn+baadax","bd",0],["吧唧","szhzshzszhzhhzdzs+baji","bj",0],["吧嗒","szhzshzszhhsspnhszh+bada","bd",0],["吧女","szhzshzzph+banvv","bn",0]])
+W("吧",[["吧嗒","SZHZSHZSZHHSSPNHSZH+bada","bd",53],["吧唧","SZHZSHZSZHZHHZDZS+baji","bj",11],["吧哒","SZHZSHZSZHHPNDZN+baadax","bd",2],["吧女","SZHZSHZZPH+banvv","bn",1]])

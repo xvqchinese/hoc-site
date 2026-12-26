@@ -1,1 +1,1 @@
-W("狩",[["狩岳巡方","pzpddzhsdpshshszszzzdzndhzp+shouqyueqxunxfang","syxf",0],["狩猎","pzpddzhsdpzphsshszhh+shouqlieq","sl",0],["狩野","pzpddzhsdszhhshhzdzs+shouqyev","sy",0]])
+W("狩",[["狩猎","PZPDDZHSDPZPHSSHSZHH+shouqlieq","sl",632],["狩野","PZPDDZHSDSZHHSHHZDZS+shouqyev","sy",18],["狩岳巡方","PZPDDZHSDPSHSHSZSZZZDZNDHZP+shouqyueqxunxfang","syxf",3]])

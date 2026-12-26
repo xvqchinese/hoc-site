@@ -1,1 +1,1 @@
-W("觊",[["觊觎","szszhzszpzpnhszhhssszpz+jiqyux","jy",0]])
+W("觊",[["觊觎","SZSZHZSZPZPNHSZHHSSSZPZ+jiqyux","jy",166]])

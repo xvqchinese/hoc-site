@@ -1,1 +1,1 @@
-W("岭",[["岭上","szspndzdshh+lingvshangq","ls",0],["岭东","szspndzdhzspn+lingvdong","ld",0],["岭北","szspndzdshhpz+lingvbeiv","lb",0],["岭南","szspndzdhsszdphhs+lingvnanx","ln",0],["岭头","szspndzdddhpn+lingvtoux","lt",0],["岭子","szspndzdzsh+lingvzii","lz",0]])
+W("岭",[["岭子","SZSPNDZDZSH+lingvzii","lz",518],["岭南","SZSPNDZDHSSZDPHHS+lingvnanx","ln",343],["岭上","SZSPNDZDSHH+lingvshangq","ls",67],["岭头","SZSPNDZDDDHPN+lingvtoux","lt",15],["岭东","SZSPNDZDHZSPN+lingvdong","ld",3],["岭北","SZSPNDZDSHHPZ+lingvbeiv","lb",3]])

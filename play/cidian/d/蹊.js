@@ -1,1 +1,1 @@
-W("蹊",[["蹊田夺牛","szhshshpddpzzdhpnszhshhpnhsdphhs+qitianxduoxniux","qtdn",0],["蹊径","szhshshpddpzzdhpnppszdhsh+qijingq","qj",0],["蹊跷","szhshshpddpzzdhpnszhshshhzphpz+qiqiao","qq",0]])
+W("蹊",[["蹊跷","SZHSHSHPDDPZZDHPNSZHSHSHHZPHPZ+qiqiao","qq",256],["蹊径","SZHSHSHPDDPZZDHPNPPSZDHSH+qijingq","qj",30],["蹊田夺牛","SZHSHSHPDDPZZDHPNSZHSHHPNHSDPHHS+qitianxduoxniux","qtdn",3]])

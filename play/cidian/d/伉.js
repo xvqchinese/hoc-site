@@ -1,1 +1,1 @@
-W("伉",[["伉俪情深","psdhpzpshszdszdddshhshszhhddhdzpnhspn+kangqliqqingxshen","klqs",0],["伉俪","psdhpzpshszdszd+kangqliq","kl",0]])
+W("伉",[["伉俪","PSDHPZPSHSZDSZD+kangqliq","kl",40],["伉俪情深","PSDHPZPSHSZDSZDDDSHHSHSZHHDDHDZPNHSPN+kangqliqqingxshen","klqs",3]])

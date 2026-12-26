@@ -1,1 +1,1 @@
-W("忖",[["忖度","ddshsddhphsshzn+cunvduox","cd",0],["忖摸","ddshsdhshhssszhhhpn+cunvmo","cm",0],["忖道","ddshsddphpszhhhdzn+cunvdaoq","cd",0],["忖量","ddshsdszhhhszhhshh+cunvliangq","cl",0]])
+W("忖",[["忖度","DDSHSDDHPHSSHZN+cunvduox","cd",19],["忖量","DDSHSDSZHHHSZHHSHH+cunvliangq","cl",4],["忖道","DDSHSDDPHPSZHHHDZN+cunvdaoq","cd",3],["忖摸","DDSHSDHSHHSSSZHHHPN+cunvmo","cm",1]])

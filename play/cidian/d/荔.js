@@ -1,1 +1,1 @@
-W("荔",[["荔浦","hsszpzpzpddhhszhhsd+liqpuv","lp",0],["荔湾","hsszpzpzpddhdhsspnzhz+liqwan","lw",0]])
+W("荔",[["荔湾","HSSZPZPZPDDHDHSSPNZHZ+liqwan","lw",6],["荔浦","HSSZPZPZPDDHHSZHHSD+liqpuv","lp",3]])

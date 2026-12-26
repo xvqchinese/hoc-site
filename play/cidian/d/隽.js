@@ -1,1 +1,1 @@
-W("隽",[["隽永","psdhhhshzpdzzpn+juanqyongv","jy",0],["隽语","psdhhhshzpdzhszhszh+juanqyuv","jy",0]])
+W("隽",[["隽永","PSDHHHSHZPDZZPN+juanqyongv","jy",49],["隽语","PSDHHHSHZPDZHSZHSZH+juanqyuv","jy",1]])

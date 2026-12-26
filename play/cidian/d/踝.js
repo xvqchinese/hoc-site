@@ -1,1 +1,1 @@
-W("踝",[["踝子骨","szhshshszhhhspnzshszzdzszhh+huaixziiguv","hzg",0],["踝骨","szhshshszhhhspnszzdzszhh+huaixguv","hg",0]])
+W("踝",[["踝骨","SZHSHSHSZHHHSPNSZZDZSZHH+huaixguv","hg",9],["踝子骨","SZHSHSHSZHHHSPNZSHSZZDZSZHH+huaixziiguv","hzg",3]])

@@ -1,1 +1,1 @@
-W("躯",[["躯体虐待","pszhhhphpnzpshspnhshzphzhzhppshshhsd+qutivnveqdaiq","qtnd",0],["躯体","pszhhhphpnzpshspnh+qutiv","qt",0],["躯壳","pszhhhphpnzhshdzpz+quqiaoq","qq",0],["躯干","pszhhhphpnzhhs+quganq","qg",0],["躯骸","pszhhhphpnzszzdzszhhdhzppd+quhaix","qh",0]])
+W("躯",[["躯体","PSZHHHPHPNZPSHSPNH+qutiv","qt",750],["躯干","PSZHHHPHPNZHHS+quganq","qg",204],["躯壳","PSZHHHPHPNZHSHDZPZ+quqiaoq","qq",59],["躯体虐待","PSZHHHPHPNZPSHSPNHSHZPHZHZHPPSHSHHSD+qutivnveqdaiq","qtnd",3],["躯骸","PSZHHHPHPNZSZZDZSZHHDHZPPD+quhaix","qh",3]])

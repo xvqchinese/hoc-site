@@ -1,1 +1,1 @@
-W("蚜",[["蚜虫","szhshdhzspszhshd+yaxchongx","yc",0]])
+W("蚜",[["蚜虫","SZHSHDHZSPSZHSHD+yaxchongx","yc",80]])

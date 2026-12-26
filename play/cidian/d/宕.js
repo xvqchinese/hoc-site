@@ -1,1 +1,1 @@
-W("宕",[["宕昌","ddzhpszhszhhszhh+dangqchang","dc",0],["宕机","ddzhpszhhspnpz+dangqji","dj",0]])
+W("宕",[["宕机","DDZHPSZHHSPNPZ+dangqji","dj",3],["宕昌","DDZHPSZHSZHHSZHH+dangqchang","dc",2]])

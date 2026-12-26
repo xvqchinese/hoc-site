@@ -1,1 +1,1 @@
-W("亓",[["亓瑜萍","hhpshhshpnhszhhsshssddhhdphs+qixyuxpingx","qyp",0],["亓诗教","hhpsdzhshhsdhshpzshphpn+qixshijiaoq","qsj",0]])
+W("亓",[["亓诗教","HHPSDZHSHHSDHSHPZSHPHPN+qixshijiaoq","qsj",4],["亓瑜萍","HHPSHHSHPNHSZHHSSHSSDDHHDPHS+qixyuxpingx","qyp",2]])

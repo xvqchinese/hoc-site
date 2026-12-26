@@ -1,1 +1,1 @@
-W("拮",[["拮据","hshhshszhhshzhphsszh+jiexju","jj",0]])
+W("拮",[["拮据","HSHHSHSZHHSHZHPHSSZH+jiexju","jj",85]])

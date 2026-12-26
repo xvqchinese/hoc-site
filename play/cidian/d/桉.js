@@ -1,1 +1,1 @@
-W("桉",[["桉树林","hspnddzzphhspnznhsdhspnhspn+anshuqlinx","asl",0],["桉树","hspnddzzphhspnznhsd+anshuq","as",0],["桉油","hspnddzzphddhszhsh+anyoux","ay",0]])
+W("桉",[["桉树","HSPNDDZZPHHSPNZNHSD+anshuq","as",46],["桉油","HSPNDDZZPHDDHSZHSH+anyoux","ay",3],["桉树林","HSPNDDZZPHHSPNZNHSDHSPNHSPN+anshuqlinx","asl",2]])

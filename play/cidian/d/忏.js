@@ -1,1 +1,1 @@
-W("忏",[["忏悔书","ddsphsddsphzzdhdzzsd+chanqhuivshu","chs",0],["忏悔录","ddsphsddsphzzdhdzhhsdhpn+chanqhuivluq","chl",0],["忏悔者","ddsphsddsphzzdhdhshpszhh+chanqhuivzhev","chz",0],["忏悔","ddsphsddsphzzdhd+chanqhuiv","ch",0]])
+W("忏",[["忏悔","DDSPHSDDSPHZZDHD+chanqhuiv","ch",227],["忏悔录","DDSPHSDDSPHZZDHDZHHSDHPN+chanqhuivluq","chl",10],["忏悔书","DDSPHSDDSPHZZDHDZZSD+chanqhuivshu","chs",3],["忏悔者","DDSPHSDDSPHZZDHDHSHPSZHH+chanqhuivzhev","chz",2]])

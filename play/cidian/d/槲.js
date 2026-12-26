@@ -1,1 +1,1 @@
-W("槲",[["槲寄生","hspnpzpzhhsddhsddzhpnhszhsphhsh+huxjiqsheng","hjs",0],["槲栎","hspnpzpzhhsddhshspnpzspn+huxliq","hl",0]])
+W("槲",[["槲寄生","HSPNPZPZHHSDDHSDDZHPNHSZHSPHHSH+huxjiqsheng","hjs",13],["槲栎","HSPNPZPZHHSDDHSHSPNPZSPN+huxliq","hl",9]])

@@ -1,1 +1,1 @@
-W("楠",[["楠溪江","hspnhsszdphhsddhpddpzzdhpnddhhsh+nanxxijiang","nxj",0],["楠木","hspnhsszdphhshspn+nanxmuq","nm",0],["楠梓","hspnhsszdphhshspndhdphhs+nanxziv","nz",0],["楠竹","hspnhsszdphhsphsphs+nanxzhux","nz",0]])
+W("楠",[["楠木","HSPNHSSZDPHHSHSPN+nanxmuq","nm",486],["楠竹","HSPNHSSZDPHHSPHSPHS+nanxzhux","nz",282],["楠溪江","HSPNHSSZDPHHSDDHPDDPZZDHPNDDHHSH+nanxxijiang","nxj",3],["楠梓","HSPNHSSZDPHHSHSPNDHDPHHS+nanxziv","nz",3]])

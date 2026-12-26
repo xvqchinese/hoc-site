@@ -1,1 +1,1 @@
-W("彷",[["彷徨","ppsdhzpppspszhhhhsh+pangxhuangx","ph",0]])
+W("彷",[["彷徨","PPSDHZPPPSPSZHHHHSH+pangxhuangx","ph",147]])

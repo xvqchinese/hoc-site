@@ -1,1 +1,1 @@
-W("恸",[["恸哭","ddshhzdzpszhszhhpnd+tongqku","tk",0]])
+W("恸",[["恸哭","DDSHHZDZPSZHSZHHPND+tongqku","tk",33]])

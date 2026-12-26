@@ -1,1 +1,1 @@
-W("蹶",[["蹶子","szhshshhpdphzsppzpnzsh+juexzii","jz",0]])
+W("蹶",[["蹶子","SZHSHSHHPDPHZSPPZPNZSH+juexzii","jz",3]])

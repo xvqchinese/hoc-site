@@ -1,1 +1,1 @@
-W("橛",[["橛守成规","hspnhpnphzsppzpnddzhsdhpzzpdhhpnszpz+juexshouvchengxgui","jscg",0],["橛子","hspnhpnphzsppzpnzsh+juexzii","jz",0]])
+W("橛",[["橛子","HSPNHPNPHZSPPZPNZSH+juexzii","jz",10],["橛守成规","HSPNHPNPHZSPPZPNDDZHSDHPZZPDHHPNSZPZ+juexshouvchengxgui","jscg",3]])

@@ -1,1 +1,1 @@
-W("膘",[["膘肥体壮","pzhhhszsshhhspnpzhhzshzpshspnhdhshsh+biaofeixtivzhuangq","bftz",0],["膘情","pzhhhszsshhhspnddshhshszhh+biaoqingx","bq",0]])
+W("膘",[["膘肥体壮","PZHHHSZSSHHHSPNPZHHZSHZPSHSPNHDHSHSH+biaofeixtivzhuangq","bftz",10],["膘情","PZHHHSZSSHHHSPNDDSHHSHSZHH+biaoqingx","bq",3]])

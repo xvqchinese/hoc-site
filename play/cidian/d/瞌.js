@@ -1,1 +1,1 @@
-W("瞌",[["瞌睡虫","szhhhhshzdszsshszhhhphshsshhszhshd+keshuiqchongx","ksc",0],["瞌睡","szhhhhshzdszsshszhhhphshsshh+keshuiq","ks",0]])
+W("瞌",[["瞌睡","SZHHHHSHZDSZSSHSZHHHPHSHSSHH+keshuiq","ks",152],["瞌睡虫","SZHHHHSHZDSZSSHSZHHHPHSHSSHHSZHSHD+keshuiqchongx","ksc",10]])

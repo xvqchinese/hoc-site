@@ -1,1 +1,1 @@
-W("掣",[["掣襟露肘","phhszsssphhsdzspnhspnhspnhhspnhdzsddddszhshshpznszhpzhhhsd+cheqjinluqzhouv","cjlz",0],["掣电","phhszsssphhsszhhz+cheqdianq","cd",0],["掣肘","phhszsssphhspzhhhsd+cheqzhouv","cz",0]])
+W("掣",[["掣肘","PHHSZSSSPHHSPZHHHSD+cheqzhouv","cz",110],["掣襟露肘","PHHSZSSSPHHSDZSPNHSPNHSPNHHSPNHDZSDDDDSZHSHSHPZNSZHPZHHHSD+cheqjinluqzhouv","cjlz",3],["掣电","PHHSZSSSPHHSSZHHZ+cheqdianq","cd",3]])

@@ -1,1 +1,1 @@
-W("蝎",[["蝎子草","szhshdszhhpzpnzzshhssszhhhs+xieziicaov","xzc",0],["蝎子","szhshdszhhpzpnzzsh+xiezii","xz",0],["蝎虎","szhshdszhhpzpnzshzphzpz+xiehuv","xh",0],["蝎蝎螫螫","szhshdszhhpzpnzszhshdszhhpzpnzhshpspnphpnszhshdhshpspnphpnszhshd+xiexiezhezhe","xxzz",0]])
+W("蝎",[["蝎子","SZHSHDSZHHPZPNZZSH+xiezii","xz",193],["蝎虎","SZHSHDSZHHPZPNZSHZPHZPZ+xiehuv","xh",18],["蝎子草","SZHSHDSZHHPZPNZZSHHSSSZHHHS+xieziicaov","xzc",2],["蝎蝎螫螫","SZHSHDSZHHPZPNZSZHSHDSZHHPZPNZHSHPSPNPHPNSZHSHDHSHPSPNPHPNSZHSHD+xiexiezhezhe","xxzz",1]])

@@ -1,1 +1,1 @@
-W("俶",[["俶尔","psshhspnznpzspn+chuqerv","ce",0]])
+W("俶",[["俶尔","PSSHHSPNZNPZSPN+chuqerv","ce",1]])

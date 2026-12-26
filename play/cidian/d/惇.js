@@ -1,1 +1,1 @@
-W("惇",[["惇厚","ddsdhszhzshhpszhhzsh+dunhouq","dh",0],["惇惇","ddsdhszhzshddsdhszhzsh+dundun","dd",0],["惇睦","ddsdhszhzshszhhhhshpnhsh+dunmuq","dm",0],["惇笃","ddsdhszhzshphdphdzzh+dunduv","dd",0],["惇诲","ddsdhszhzshdzphzzdhd+dunhuiq","dh",0]])
+W("惇",[["惇厚","DDSDHSZHZSHHPSZHHZSH+dunhouq","dh",3],["惇惇","DDSDHSZHZSHDDSDHSZHZSH+dundun","dd",3],["惇睦","DDSDHSZHZSHSZHHHHSHPNHSH+dunmuq","dm",3],["惇笃","DDSDHSZHZSHPHDPHDZZH+dunduv","dd",3],["惇诲","DDSDHSZHZSHDZPHZZDHD+dunhuiq","dh",3]])

@@ -1,1 +1,1 @@
-W("绠",[["绠短汲深","zzhhszhhpnphhpnhszhdphddhpznddhdzpnhspn+gengvduanvjixshen","gdjs",0],["绠短绝泉","zzhhszhhpnphhpnhszhdphzzhpzzshzpszhhszpn+gengvduanvjuexquanx","gdjq",0]])
+W("绠",[["绠短汲深","ZZHHSZHHPNPHHPNHSZHDPHDDHPZNDDHDZPNHSPN+gengvduanvjixshen","gdjs",3],["绠短绝泉","ZZHHSZHHPNPHHPNHSZHDPHZZHPZZSHZPSZHHSZPN+gengvduanvjuexquanx","gdjq",3]])

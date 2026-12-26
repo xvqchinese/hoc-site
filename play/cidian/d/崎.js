@@ -1,1 +1,1 @@
-W("崎",[["崎嵚历落","szshpnhszhsszsphhhzpzpnhpzphssddhpznszh+qixqinliqluoq","qqll",0],["崎岖","szshpnhszhsszshpnz+qixqu","qq",0]])
+W("崎",[["崎岖","SZSHPNHSZHSSZSHPNZ+qixqu","qq",264],["崎嵚历落","SZSHPNHSZHSSZSPHHHZPZPNHPZPHSSDDHPZNSZH+qixqinliqluoq","qqll",3]])

@@ -1,1 +1,1 @@
-W("芡",[["芡实","hsspzpnddzddhpn+qianqshix","qs",0],["芡粉","hsspzpndphspnpnzp+qianqfenv","qf",0]])
+W("芡",[["芡实","HSSPZPNDDZDDHPN+qianqshix","qs",22],["芡粉","HSSPZPNDPHSPNPNZP+qianqfenv","qf",3]])

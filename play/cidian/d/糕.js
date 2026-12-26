@@ -1,1 +1,1 @@
-W("糕",[["糕饼店","dphspndphhshddddpzzdphhpsdhpshszh+gaobingvdianq","gbd",0],["糕饼类","dphspndphhshddddpzzdphhpsdphspnhpn+gaobingvleiq","gbl",0],["糕干","dphspndphhshddddhhs+gaogan","gg",0],["糕点","dphspndphhshddddshszhdddd+gaodianv","gd",0],["糕饼","dphspndphhshddddpzzdphhps+gaobingv","gb",0]])
+W("糕",[["糕点","DPHSPNDPHHSHDDDDSHSZHDDDD+gaodianv","gd",148],["糕饼","DPHSPNDPHHSHDDDDPZZDPHHPS+gaobingv","gb",56],["糕饼店","DPHSPNDPHHSHDDDDPZZDPHHPSDHPSHSZH+gaobingvdianq","gbd",3],["糕饼类","DPHSPNDPHHSHDDDDPZZDPHHPSDPHSPNHPN+gaobingvleiq","gbl",3],["糕干","DPHSPNDPHHSHDDDDHHS+gaogan","gg",3]])

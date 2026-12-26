@@ -1,1 +1,1 @@
-W("斡",[["斡旋","hsszhhhspnddhsdhzpphzshpn+woqxuanx","wx",0]])
+W("斡",[["斡旋","HSSZHHHSPNDDHSDHZPPHZSHPN+woqxuanx","wx",118]])

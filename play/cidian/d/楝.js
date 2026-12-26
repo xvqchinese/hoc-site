@@ -1,1 +1,1 @@
-W("楝",[["楝树","hspnhszdphspnhspnznhsd+lianqshuq","ls",0]])
+W("楝",[["楝树","HSPNHSZDPHSPNHSPNZNHSD+lianqshuq","ls",7]])

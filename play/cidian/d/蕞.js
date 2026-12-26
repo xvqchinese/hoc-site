@@ -1,1 +1,1 @@
-W("蕞",[["蕞尔","hssszhhhsshhhznpzspn+zuiqerv","ze",0]])
+W("蕞",[["蕞尔","HSSSZHHHSSHHHZNPZSPN+zuiqerv","ze",1]])

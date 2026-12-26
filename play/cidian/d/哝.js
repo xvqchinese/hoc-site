@@ -1,1 +1,1 @@
-W("哝",[["哝哝","szhdzpzpnszhdzpzpn+nongxnongx","nn",0]])
+W("哝",[["哝哝","SZHDZPZPNSZHDZPZPN+nongxnongx","nn",1]])

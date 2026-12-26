@@ -1,1 +1,1 @@
-W("娄",[["娄底市","dphspnzphdhppzhzddhszs+louxdivshiq","lds",0],["娄星区","dphspnzphszhhphhshhpnz+louxxingqu","lxq",0],["娄子","dphspnzphzsh+louxzii","lz",0],["娄底","dphspnzphdhppzhzd+louxdiv","ld",0],["娄星","dphspnzphszhhphhsh+louxxing","lx",0]])
+W("娄",[["娄底","DPHSPNZPHDHPPZHZD+louxdiv","ld",51],["娄子","DPHSPNZPHZSH+louxzii","lz",21],["娄底市","DPHSPNZPHDHPPZHZDDHSZS+louxdivshiq","lds",12],["娄星区","DPHSPNZPHSZHHPHHSHHPNZ+louxxingqu","lxq",3],["娄星","DPHSPNZPHSZHHPHHSH+louxxing","lx",1]])

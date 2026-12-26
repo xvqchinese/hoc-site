@@ -1,1 +1,1 @@
-W("盼",[["盼头","szhhhpnzpddhpn+panqtouu","pt",0],["盼望","szhhhpnzpdhzpzhhhhsh+panqwangq","pw",0]])
+W("盼",[["盼望","SZHHHPNZPDHZPZHHHHSH+panqwangq","pw",698],["盼头","SZHHHPNZPDDHPN+panqtouu","pt",37]])

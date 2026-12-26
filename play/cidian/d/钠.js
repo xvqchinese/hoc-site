@@ -1,1 +1,1 @@
-W("钠",[["钠溶液","phhhzszpnddhddzpnpnszhddhdhpspzdn+naqrongxyeq","nry",0],["钠玻璃","phhhzszpnhhshzpsznhhshdhpnzsszzd+naqbolix","nbl",0],["钠灯","phhhzszpndppnhs+naqdeng","nd",0],["钠盐","phhhzszpnhshsdszssh+naqyanx","ny",0]])
+W("钠",[["钠灯","PHHHZSZPNDPPNHS+naqdeng","nd",91],["钠盐","PHHHZSZPNHSHSDSZSSH+naqyanx","ny",67],["钠玻璃","PHHHZSZPNHHSHZPSZNHHSHDHPNZSSZZD+naqbolix","nbl",3],["钠溶液","PHHHZSZPNDDHDDZPNPNSZHDDHDHPSPZDN+naqrongxyeq","nry",2]])

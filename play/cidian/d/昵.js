@@ -1,1 +1,1 @@
-W("昵",[["昵称","szhhzhppzphspnpzspn+niqcheng","nc",0]])
+W("昵",[["昵称","SZHHZHPPZPHSPNPZSPN+niqcheng","nc",38]])

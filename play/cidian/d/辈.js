@@ -1,1 +1,1 @@
-W("辈",[["辈数儿","shhhshhhhzhsdphspnzphphpnpz+beiqshuqerx","bse",0],["辈出","shhhshhhhzhszsszs+beiqchu","bc",0],["辈分","shhhshhhhzhspnzp+beiqfen","bf",0],["辈子","shhhshhhhzhszsh+beiqzii","bz",0],["辈行","shhhshhhhzhsppshhs+beiqxingx","bx",0]])
+W("辈",[["辈出","SHHHSHHHHZHSZSSZS+beiqchu","bc",604],["辈子","SHHHSHHHHZHSZSH+beiqzii","bz",394],["辈分","SHHHSHHHHZHSPNZP+beiqfen","bf",85],["辈数儿","SHHHSHHHHZHSDPHSPNZPHPHPNPZ+beiqshuqerx","bse",3],["辈行","SHHHSHHHHZHSPPSHHS+beiqxingx","bx",3]])

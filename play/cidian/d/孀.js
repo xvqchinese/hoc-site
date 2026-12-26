@@ -1,1 +1,1 @@
-W("孀",[["孀妻弱子","zphhdzsddddhspnszhhhhzhhszphzhzdhzhzdhzsh+shuangqiruoqziv","sqrz",0],["孀妇","zphhdzsddddhspnszhhhzphzhh+shuangfuq","sf",0],["孀居","zphhdzsddddhspnszhhhzhphsszh+shuangju","sj",0]])
+W("孀",[["孀居","ZPHHDZSDDDDHSPNSZHHHZHPHSSZH+shuangju","sj",9],["孀妇","ZPHHDZSDDDDHSPNSZHHHZPHZHH+shuangfuq","sf",7],["孀妻弱子","ZPHHDZSDDDDHSPNSZHHHHZHHSZPHZHZDHZHZDHZSH+shuangqiruoqziv","sqrz",3]])

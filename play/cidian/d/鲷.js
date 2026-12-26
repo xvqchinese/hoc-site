@@ -1,1 +1,1 @@
-W("鲷",[["鲷类","pzszhshhpzhshszhdphspnhpn+diaoleiq","dl",0],["鲷鱼","pzszhshhpzhshszhpzszhshh+diaoyux","dy",0]])
+W("鲷",[["鲷鱼","PZSZHSHHPZHSHSZHPZSZHSHH+diaoyux","dy",12],["鲷类","PZSZHSHHPZHSHSZHDPHSPNHPN+diaoleiq","dl",3]])

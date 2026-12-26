@@ -1,1 +1,1 @@
-W("妈",[["妈妈","zphzzhzphzzh+mama","mm",4525],["妈拉巴子","zphzzhhshdhdphzshzzsh+malabazii","mlbz",0],["妈富隆","zphzzhddzhszhszhshzspznhphhsh+mafuqlongx","mfl",0],["妈阁庙","zphzzhdszpznszhdhpszhsh+magexmiaoq","mgm",0],["妈咪","zphzzhszhdphspn+mami","mm",0],["妈祖","zphzzhdzsdszhhh+mazuv","mz",0]])
+W("妈",[["妈妈","ZPHZZHZPHZZH+mama","mm",4525],["妈祖","ZPHZZHDZSDSZHHH+mazuv","mz",36],["妈拉巴子","ZPHZZHHSHDHDPHZSHZZSH+malabazii","mlbz",5],["妈咪","ZPHZZHSZHDPHSPN+mami","mm",5],["妈富隆","ZPHZZHDDZHSZHSZHSHZSPZNHPHHSH+mafuqlongx","mfl",3],["妈阁庙","ZPHZZHDSZPZNSZHDHPSZHSH+magexmiaoq","mgm",2]])

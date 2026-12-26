@@ -1,1 +1,1 @@
-W("惦",[["惦心","ddsdhpshszhdzdd+dianqxin","dx",0],["惦念","ddsdhpshszhpndzdzdd+dianqnianq","dn",0],["惦怀","ddsdhpshszhddshpsn+dianqhuaix","dh",0],["惦挂","ddsdhpshszhhshhshhsh+dianqguaq","dg",0],["惦记","ddsdhpshszhdzzhz+dianqjiq","dj",0]])
+W("惦",[["惦记","DDSDHPSHSZHDZZHZ+dianqjiq","dj",271],["惦念","DDSDHPSHSZHPNDZDZDD+dianqnianq","dn",55],["惦心","DDSDHPSHSZHDZDD+dianqxin","dx",3],["惦怀","DDSDHPSHSZHDDSHPSN+dianqhuaix","dh",3],["惦挂","DDSDHPSHSZHHSHHSHHSH+dianqguaq","dg",3]])

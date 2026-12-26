@@ -1,1 +1,1 @@
-W("淳",[["淳于","ddhdhszhzshhhs+chunxyux","cy",0],["淳厚","ddhdhszhzshhpszhhzsh+chunxhouq","ch",0],["淳朴","ddhdhszhzshhspnsd+chunxpuv","cp",0],["淳美","ddhdhszhzshdphhshhpn+chunxmeiv","cm",0]])
+W("淳",[["淳朴","DDHDHSZHZSHHSPNSD+chunxpuv","cp",129],["淳于","DDHDHSZHZSHHHS+chunxyux","cy",39],["淳厚","DDHDHSZHZSHHPSZHHZSH+chunxhouq","ch",35],["淳美","DDHDHSZHZSHDPHHSHHPN+chunxmeiv","cm",3]])

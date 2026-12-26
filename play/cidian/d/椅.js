@@ -1,1 +1,1 @@
-W("椅",[["椅子","hspnhpnhszhszsh+yivzii","yz",1509],["椅凳","hspnhpnhszhszdppnhszhdphpz+yivdengq","yd",0],["椅套","hspnhpnhszhshpnhshhhzd+yivtaoq","yt",0],["椅披","hspnhpnhszhshshzpszn+yivpi","yp",0],["椅背","hspnhpnhszhsshhpzszhh+yivbeiq","yb",0]])
+W("椅",[["椅子","HSPNHPNHSZHSZSH+yivzii","yz",1509],["椅背","HSPNHPNHSZHSSHHPZSZHH+yivbeiq","yb",137],["椅披","HSPNHPNHSZHSHSHZPSZN+yivpi","yp",8],["椅套","HSPNHPNHSZHSHPNHSHHHZD+yivtaoq","yt",4],["椅凳","HSPNHPNHSZHSZDPPNHSZHDPHPZ+yivdengq","yd",2]])

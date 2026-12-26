@@ -1,1 +1,1 @@
-W("呃",[["呃逆","szhhpzzdphzspdzn+eqniq","en",0]])
+W("呃",[["呃逆","SZHHPZZDPHZSPDZN+eqniq","en",22]])

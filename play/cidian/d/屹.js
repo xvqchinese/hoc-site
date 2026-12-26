@@ -1,1 +1,1 @@
-W("屹",[["屹然","szsphzpzddhpnddddd+yiqranx","yr",0],["屹立","szsphzdhdph+yiqliq","yl",0]])
+W("屹",[["屹立","SZSPHZDHDPH+yiqliq","yl",154],["屹然","SZSPHZPZDDHPNDDDDD+yiqranx","yr",10]])

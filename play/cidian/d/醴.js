@@ -1,1 +1,1 @@
-W("醴",[["醴酒不设","hszpzhhszhsshhszhdphddhhszpzhhhpsndzpzzn+livjiuvbuqsheq","ljbs",0],["醴陵市","hszpzhhszhsshhszhdphzshshpnpzndhszs+livlingxshiq","lls",0],["醴泉","hszpzhhszhsshhszhdphpszhhszpn+livquanx","lq",0],["醴陵","hszpzhhszhsshhszhdphzshshpnpzn+livlingx","ll",0]])
+W("醴",[["醴陵","HSZPZHHSZHSSHHSZHDPHZSHSHPNPZN+livlingx","ll",308],["醴泉","HSZPZHHSZHSSHHSZHDPHPSZHHSZPN+livquanx","lq",12],["醴陵市","HSZPZHHSZHSSHHSZHDPHZSHSHPNPZNDHSZS+livlingxshiq","lls",6],["醴酒不设","HSZPZHHSZHSSHHSZHDPHDDHHSZPZHHHPSNDZPZZN+livjiuvbuqsheq","ljbs",3]])

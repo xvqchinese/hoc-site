@@ -1,1 +1,1 @@
-W("煅",[["煅烧炉","dppnpshhhpzzndppnhzphpzdppndzhp+duanqshaolux","dsl",0],["煅石灰","dppnpshhhpzznhpszhhpdppn+duanqshixhui","dsh",0],["煅烧","dppnpshhhpzzndppnhzphpz+duanqshao","ds",0]])
+W("煅",[["煅烧","DPPNPSHHHPZZNDPPNHZPHPZ+duanqshao","ds",28],["煅烧炉","DPPNPSHHHPZZNDPPNHZPHPZDPPNDZHP+duanqshaolux","dsl",3],["煅石灰","DPPNPSHHHPZZNHPSZHHPDPPN+duanqshixhui","dsh",3]])

@@ -1,1 +1,1 @@
-W("蜾",[["蜾蝇","szhshdszhhhspnszhshdszhszhhz+guovyingx","gy",0],["蜾蠃","szhshdszhhhspndhzszhpzhhszhshdpzd+guovluov","gl",0]])
+W("蜾",[["蜾蠃","SZHSHDSZHHHSPNDHZSZHPZHHSZHSHDPZD+guovluov","gl",6],["蜾蝇","SZHSHDSZHHHSPNSZHSHDSZHSZHHZ+guovyingx","gy",3]])

@@ -1,1 +1,1 @@
-W("潟",[["潟肚子","ddhpshzhhpzddddpzhhhshzsh+xiqduvzii","xdz",0],["潟湖","ddhpshzhhpzddddddhhsszhpzhh+xiqhux","xh",0]])
+W("潟",[["潟肚子","DDHPSHZHHPZDDDDPZHHHSHZSH+xiqduvzii","xdz",3],["潟湖","DDHPSHZHHPZDDDDDDHHSSZHPZHH+xiqhux","xh",3]])

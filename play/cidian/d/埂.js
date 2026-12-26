@@ -1,1 +1,1 @@
-W("埂",[["埂堰","hshhszhhpnhshhszhhzphz+gengvyanq","gy",0],["埂子","hshhszhhpnzsh+gengvzii","gz",0]])
+W("埂",[["埂堰","HSHHSZHHPNHSHHSZHHZPHZ+gengvyanq","gy",3],["埂子","HSHHSZHHPNZSH+gengvzii","gz",3]])

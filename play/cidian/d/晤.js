@@ -1,1 +1,1 @@
-W("晤",[["晤谈甚欢","szhhhszhszhdzdppndppnhsshhhpnzznpzpn+wuqtanxshenqhuan","wtsh",0],["晤商","szhhhszhszhdhdpszpnszh+wuqshang","ws",0],["晤对","szhhhszhszhznhsd+wuqduiq","wd",0],["晤谈","szhhhszhszhdzdppndppn+wuqtanx","wt",0],["晤面","szhhhszhszhhpszsshhh+wuqmianq","wm",0]])
+W("晤",[["晤谈","SZHHHSZHSZHDZDPPNDPPN+wuqtanx","wt",9],["晤面","SZHHHSZHSZHHPSZSSHHH+wuqmianq","wm",7],["晤谈甚欢","SZHHHSZHSZHDZDPPNDPPNHSSHHHPNZZNPZPN+wuqtanxshenqhuan","wtsh",3],["晤商","SZHHHSZHSZHDHDPSZPNSZH+wuqshang","ws",3],["晤对","SZHHHSZHSZHZNHSD+wuqduiq","wd",3]])

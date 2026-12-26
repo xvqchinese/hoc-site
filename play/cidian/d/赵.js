@@ -1,1 +1,1 @@
-W("赵",[["赵公元帅","hshshpnpnpnzdhhpzspszs+zhaoqgongyuanxshuaiq","zgys",0],["赵体","hshshpnpnpshspnh+zhaoqtiv","zt",0]])
+W("赵",[["赵公元帅","HSHSHPNPNPNZDHHPZSPSZS+zhaoqgongyuanxshuaiq","zgys",4],["赵体","HSHSHPNPNPSHSPNH+zhaoqtiv","zt",1]])

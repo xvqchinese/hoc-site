@@ -1,1 +1,1 @@
-W("趟",[["趟马","hshshpnsdpszszhzzh+tangqmav","tm",0]])
+W("趟",[["趟马","HSHSHPNSDPSZSZHZZH+tangqmav","tm",4]])

@@ -1,1 +1,1 @@
-W("牯",[["牯岭","phshhsszhszspndzd+guvlingv","gl",0],["牯牛","phshhsszhphhs+guvniux","gn",0]])
+W("牯",[["牯牛","PHSHHSSZHPHHS+guvniux","gn",101],["牯岭","PHSHHSSZHSZSPNDZD+guvlingv","gl",3]])

@@ -1,1 +1,1 @@
-W("濯",[["濯濯","ddhzdhzdhpsdhhhshddhzdhzdhpsdhhhsh+zhuoxzhuox","zz",0],["濯污扬清","ddhzdhzdhpsdhhhshddhhhzhshzppddhhhshszhh+zhuoxwuyangxqing","zwyq",0],["濯足濯缨","ddhzdhzdhpsdhhhshszhshpnddhzdhzdhpsdhhhshzzhszpnszpnzph+zhuoxzuxzhuoxying","zzzy",0]])
+W("濯",[["濯濯","DDHZDHZDHPSDHHHSHDDHZDHZDHPSDHHHSH+zhuoxzhuox","zz",3],["濯污扬清","DDHZDHZDHPSDHHHSHDDHHHZHSHZPPDDHHHSHSZHH+zhuoxwuyangxqing","zwyq",3],["濯足濯缨","DDHZDHZDHPSDHHHSHSZHSHPNDDHZDHZDHPSDHHHSHZZHSZPNSZPNZPH+zhuoxzuxzhuoxying","zzzy",3]])

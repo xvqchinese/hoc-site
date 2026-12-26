@@ -1,1 +1,1 @@
-W("嗤",[["嗤之以鼻","szhzsshszhshddznzdpnpszhhhszhshhps+chizhiyivbix","czyb",0],["嗤笑","szhzsshszhshdphdphdphpn+chixiaoq","cx",0]])
+W("嗤",[["嗤之以鼻","SZHZSSHSZHSHDDZNZDPNPSZHHHSZHSHHPS+chizhiyivbix","czyb",55],["嗤笑","SZHZSSHSZHSHDPHDPHDPHPN+chixiaoq","cx",10]])

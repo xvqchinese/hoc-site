@@ -1,1 +1,1 @@
-W("烩",[["烩面","dppnpnhhzdhpszsshhh+huiqmianq","hm",0],["烩饭","dppnpnhhzdpzzppzn+huiqfanq","hf",0]])
+W("烩",[["烩面","DPPNPNHHZDHPSZSSHHH+huiqmianq","hm",35],["烩饭","DPPNPNHHZDPZZPPZN+huiqfanq","hf",3]])

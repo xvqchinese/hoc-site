@@ -1,1 +1,1 @@
-W("摒",[["摒出","hshzhpnphhpszsszs+bingvchu","bc",0],["摒弃","hshzhpnphhpsdhzdhps+bingvqiq","bq",0],["摒挡","hshzhpnphhpshshsdpzhh+bingvdangv","bd",0],["摒绝","hshzhpnphhpszzhpzzshz+bingvjuex","bj",0],["摒除","hshzhpnphhpszspnhhspn+bingvchux","bc",0]])
+W("摒",[["摒弃","HSHZHPNPHHPSDHZDHPS+bingvqiq","bq",177],["摒除","HSHZHPNPHHPSZSPNHHSPN+bingvchux","bc",15],["摒出","HSHZHPNPHHPSZSSZS+bingvchu","bc",3],["摒挡","HSHZHPNPHHPSHSHSDPZHH+bingvdangv","bd",3],["摒绝","HSHZHPNPHHPSZZHPZZSHZ+bingvjuex","bj",3]])

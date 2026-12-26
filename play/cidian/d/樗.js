@@ -1,1 +1,1 @@
-W("樗",[["樗栎庸材","hspnhdzsddddhhzhspnpzspndhpzhhszhhshspnhsp+chuliqyongcaix","clyc",0],["樗蒲","hspnhdzsddddhhzhssddhhszhhsd+chupux","cp",0],["樗蚕","hspnhdzsddddhhzhhpnszhshd+chucanx","cc",0]])
+W("樗",[["樗栎庸材","HSPNHDZSDDDDHHZHSPNPZSPNDHPZHHSZHHSHSPNHSP+chuliqyongcaix","clyc",3],["樗蒲","HSPNHDZSDDDDHHZHSSDDHHSZHHSD+chupux","cp",2],["樗蚕","HSPNHDZSDDDDHHZHHPNSZHSHD+chucanx","cc",1]])

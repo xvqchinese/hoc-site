@@ -1,1 +1,1 @@
-W("獯",[["獯鬻","pzpphszdphshhddddzhzdphspnzhzhszhszdphs+xunyuq","xy",0]])
+W("獯",[["獯鬻","PZPPHSZDPHSHHDDDDZHZDPHSPNZHZHSZHSZDPHS+xunyuq","xy",1]])

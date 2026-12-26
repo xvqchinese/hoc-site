@@ -1,1 +1,1 @@
-W("莼",[["莼羹鲈脍","hsszzhhzszdphhshdddddphhshhpnpzszhshhshzhppzhhpnhhzd+chunxgengluxkuaiq","cglk",0],["莼鲈之思","hsszzhhzszpzszhshhshzhpdznszhshdzdd+chunxluxzhisi","clzs",0],["莼菜","hsszzhhzszhsspddphspn+chunxcaiq","cc",0]])
+W("莼",[["莼菜","HSSZZHHZSZHSSPDDPHSPN+chunxcaiq","cc",272],["莼鲈之思","HSSZZHHZSZPZSZHSHHSHZHPDZNSZHSHDZDD+chunxluxzhisi","clzs",3],["莼羹鲈脍","HSSZZHHZSZDPHHSHDDDDDPHHSHHPNPZSZHSHHSHZHPPZHHPNHHZD+chunxgengluxkuaiq","cglk",1]])

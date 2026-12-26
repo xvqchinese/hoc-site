@@ -1,1 +1,1 @@
-W("盎",[["盎盂相击","szhpnszsshhhsszsshhspnszhhhhhszs+angqyuxxiangji","ayxj",0],["盎盂相敲","szhpnszsshhhsszsshhspnszhhhdhszhszszhshzn+angqyuxxiangqiao","ayxq",0],["盎司","szhpnszsshzhszh+angqsi","as",0],["盎斯","szhpnszsshhsshhhpnpphs+angqsi","as",0],["盎然","szhpnszsshpzddhpnddddd+angqranx","ar",0]])
+W("盎",[["盎然","SZHPNSZSSHPZDDHPNDDDDD+angqranx","ar",136],["盎司","SZHPNSZSSHZHSZH+angqsi","as",113],["盎盂相击","SZHPNSZSSHHHSSZSSHHSPNSZHHHHHSZS+angqyuxxiangji","ayxj",3],["盎盂相敲","SZHPNSZSSHHHSSZSSHHSPNSZHHHDHSZHSZSZHSHZN+angqyuxxiangqiao","ayxq",3],["盎斯","SZHPNSZSSHHSSHHHPNPPHS+angqsi","as",3]])

@@ -1,1 +1,1 @@
-W("眈",[["眈眈逐逐","szhhhdzpzszhhhdzpzhpzpppndznhpzpppndzn+dandanzhuxzhux","ddzz",0],["眈眈","szhhhdzpzszhhhdzpz+dandan","dd",0]])
+W("眈",[["眈眈","SZHHHDZPZSZHHHDZPZ+dandan","dd",3],["眈眈逐逐","SZHHHDZPZSZHHHDZPZHPZPPPNDZNHPZPPPNDZN+dandanzhuxzhux","ddzz",1]])

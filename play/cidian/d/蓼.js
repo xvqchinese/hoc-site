@@ -1,1 +1,1 @@
-W("蓼",[["蓼虫忘辛","hsszdhzdhpnpppszhshddhzdzdddhdphhs+liaovchongxwangqxin","lcwx",0],["蓼科","hsszdhzdhpnpppphspnddhs+liaovke","lk",0],["蓼蓝","hsszdhzdhpnppphssssphdszssh+liaovlanx","ll",0]])
+W("蓼",[["蓼虫忘辛","HSSZDHZDHPNPPPSZHSHDDHZDZDDDHDPHHS+liaovchongxwangqxin","lcwx",3],["蓼蓝","HSSZDHZDHPNPPPHSSSSPHDSZSSH+liaovlanx","ll",2],["蓼科","HSSZDHZDHPNPPPPHSPNDDHS+liaovke","lk",1]])

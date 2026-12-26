@@ -1,1 +1,1 @@
-W("蕾",[["蕾状牙","hsshdzsddddszhshdhshpndhzsp+leivzhuangqyax","lzy",0],["蕾丝","hsshdzsddddszhshzzzzh+leivsi","ls",0],["蕾铃","hsshdzsddddszhshphhhzpndzd+leivlingx","ll",0]])
+W("蕾",[["蕾状牙","HSSHDZSDDDDSZHSHDHSHPNDHZSP+leivzhuangqyax","lzy",3],["蕾丝","HSSHDZSDDDDSZHSHZZZZH+leivsi","ls",3],["蕾铃","HSSHDZSDDDDSZHSHPHHHZPNDZD+leivlingx","ll",3]])

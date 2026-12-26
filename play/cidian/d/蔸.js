@@ -1,1 +1,1 @@
-W("蔸",[["蔸距","hsspszhhpzzhpzszhshshhzhz+doujuq","dj",0]])
+W("蔸",[["蔸距","HSSPSZHHPZZHPZSZHSHSHHZHZ+doujuq","dj",1]])

@@ -1,1 +1,1 @@
-W("枸",[["枸橼酸","hspnpzszhhspnzzhzzhpzpppnhszpzhhzdpnpzn+juvyuanxsuan","jys",0],["枸杞","hspnpzszhhspnzhz+gouvqiv","gq",0],["枸橘","hspnpzszhhspnzdzspszpnszh+goujux","gj",0],["枸橼","hspnpzszhhspnzzhzzhpzpppn+juvyuanx","jy",0]])
+W("枸",[["枸杞","HSPNPZSZHHSPNZHZ+gouvqiv","gq",226],["枸橼酸","HSPNPZSZHHSPNZZHZZHPZPPPNHSZPZHHZDPNPZN+juvyuanxsuan","jys",7],["枸橼","HSPNPZSZHHSPNZZHZZHPZPPPN+juvyuanx","jy",5],["枸橘","HSPNPZSZHHSPNZDZSPSZPNSZH+goujux","gj",3]])

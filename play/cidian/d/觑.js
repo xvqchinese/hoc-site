@@ -1,1 +1,1 @@
-W("觑",[["觑觑眼","shzphzssdphszpzshzphzssdphszpzszhhhzhhzpn+quqquqyanv","qqy",0]])
+W("觑",[["觑觑眼","SHZPHZSSDPHSZPZSHZPHZSSDPHSZPZSZHHHZHHZPN+quqquqyanv","qqy",1]])

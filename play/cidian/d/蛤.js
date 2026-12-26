@@ -1,1 +1,1 @@
-W("蛤",[["蛤巴狗","szhshdpnhszhzshzpzppzszh+haxbagouv","hbg",0],["蛤蟆镜","szhshdpnhszhszhshdhssszhhhpnphhhzdhdphszhhpz+haxmaajingq","hmj",0],["蛤蚧","szhshdpnhszhszhshdpnps+gexjieq","gj",0],["蛤蜊","szhshdpnhszhszhshdphspnss+gexlix","gl",0],["蛤蟆","szhshdpnhszhszhshdhssszhhhpn+haxmaa","hm",0]])
+W("蛤",[["蛤蟆","SZHSHDPNHSZHSZHSHDHSSSZHHHPN+haxmaa","hm",231],["蛤蚧","SZHSHDPNHSZHSZHSHDPNPS+gexjieq","gj",18],["蛤蜊","SZHSHDPNHSZHSZHSHDPHSPNSS+gexlix","gl",18],["蛤蟆镜","SZHSHDPNHSZHSZHSHDHSSSZHHHPNPHHHZDHDPHSZHHPZ+haxmaajingq","hmj",7],["蛤巴狗","SZHSHDPNHSZHZSHZPZPPZSZH+haxbagouv","hbg",1]])

@@ -1,1 +1,1 @@
-W("荤",[["荤口","hssdzhzhsszh+hunkouv","hk",0],["荤油","hssdzhzhsddhszhsh+hunyoux","hy",0],["荤粥","hssdzhzhszhzdphspnzhz+xunzhou","xz",0],["荤腥","hssdzhzhspzhhszhhphhsh+hunxing","hx",0],["荤菜","hssdzhzhshsspddphspn+huncaiq","hc",0],["荤话","hssdzhzhsdzphsszh+hunhuaq","hh",0]])
+W("荤",[["荤腥","HSSDZHZHSPZHHSZHHPHHSH+hunxing","hx",52],["荤菜","HSSDZHZHSHSSPDDPHSPN+huncaiq","hc",25],["荤粥","HSSDZHZHSZHZDPHSPNZHZ+xunzhou","xz",8],["荤油","HSSDZHZHSDDHSZHSH+hunyoux","hy",2],["荤口","HSSDZHZHSSZH+hunkouv","hk",1],["荤话","HSSDZHZHSDZPHSSZH+hunhuaq","hh",1]])

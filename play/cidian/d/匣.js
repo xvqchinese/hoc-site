@@ -1,1 +1,1 @@
-W("匣",[["匣剑帷灯","hszhhszpnhddphssszspsdhhhshdppnhs+xiaxjianqweixdeng","xjwd",0],["匣里龙吟","hszhhszszhhshhhpzpdszhpndz+xiaxlivlongxyinx","xlly",0],["匣子枪","hszhhszzshhspnpnzz+xiaxziiqiang","xzq",0],["匣子","hszhhszzsh+xiaxzii","xz",0]])
+W("匣",[["匣子","HSZHHSZZSH+xiaxzii","xz",266],["匣子枪","HSZHHSZZSHHSPNPNZZ+xiaxziiqiang","xzq",14],["匣剑帷灯","HSZHHSZPNHDDPHSSSZSPSDHHHSHDPPNHS+xiaxjianqweixdeng","xjwd",3],["匣里龙吟","HSZHHSZSZHHSHHHPZPDSZHPNDZ+xiaxlivlongxyinx","xlly",3]])

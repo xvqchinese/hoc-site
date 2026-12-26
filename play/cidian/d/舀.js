@@ -1,1 +1,1 @@
-W("舀",[["舀出","pddppshzhhzsszs+yaovchu","yc",0],["舀取","pddppshzhhhsshhhzn+yaovquv","yq",0],["舀子","pddppshzhhzsh+yaovzii","yz",0],["舀水","pddppshzhhszpn+yaovshuiv","ys",0],["舀油","pddppshzhhddhszhsh+yaovyoux","yy",0],["舀酒","pddppshzhhddhhszpzhh+yaovjiuv","yj",0]])
+W("舀",[["舀出","PDDPPSHZHHZSSZS+yaovchu","yc",3],["舀取","PDDPPSHZHHHSSHHHZN+yaovquv","yq",3],["舀子","PDDPPSHZHHZSH+yaovzii","yz",3],["舀水","PDDPPSHZHHSZPN+yaovshuiv","ys",3],["舀油","PDDPPSHZHHDDHSZHSH+yaovyoux","yy",3],["舀酒","PDDPPSHZHHDDHHSZPZHH+yaovjiuv","yj",3]])

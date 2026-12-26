@@ -1,1 +1,1 @@
-W("棠",[["棠梨","sdpdzszhhspnphspnsshspn+tangxlix","tl",0],["棠棣","sdpdzszhhspnhspnzhhsdhpn+tangxdiq","td",0],["棠湖","sdpdzszhhspnddhhsszhpzhh+tangxhux","th",0]])
+W("棠",[["棠湖","SDPDZSZHHSPNDDHHSSZHPZHH+tangxhux","th",14],["棠棣","SDPDZSZHHSPNHSPNZHHSDHPN+tangxdiq","td",7],["棠梨","SDPDZSZHHSPNPHSPNSSHSPN+tangxlix","tl",3]])

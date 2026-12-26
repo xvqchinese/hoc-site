@@ -1,1 +1,1 @@
-W("锂",[["锂辉石","phhhzszhhshhsdphpzdzhzhshpszh+livhuishix","lhs",0],["锂电","phhhzszhhshhszhhz+livdianq","ld",0]])
+W("锂",[["锂辉石","PHHHZSZHHSHHSDPHPZDZHZHSHPSZH+livhuishix","lhs",13],["锂电","PHHHZSZHHSHHSZHHZ+livdianq","ld",3]])

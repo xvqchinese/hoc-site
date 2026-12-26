@@ -1,1 +1,1 @@
-W("匍",[["匍匐之救","pzhszhhsdpzhszhszhshdznhsdhpndphpn+puxfuxzhijiuq","pfzj",0],["匍匐运动","pzhszhhsdpzhszhszhshhhzddznhhzdzp+puxfuxyunqdongq","pfyd",0],["匍匐茎","pzhszhhsdpzhszhszhshhsszdhsh+puxfuxjing","pfj",0],["匍伏","pzhszhhsdpshpnd+puxfux","pf",0],["匍匐","pzhszhhsdpzhszhszhsh+puxfux","pf",0]])
+W("匍",[["匍匐","PZHSZHHSDPZHSZHSZHSH+puxfux","pf",144],["匍匐茎","PZHSZHHSDPZHSZHSZHSHHSSZDHSH+puxfuxjing","pfj",16],["匍匐之救","PZHSZHHSDPZHSZHSZHSHDZNHSDHPNDPHPN+puxfuxzhijiuq","pfzj",3],["匍匐运动","PZHSZHHSDPZHSZHSZHSHHHZDDZNHHZDZP+puxfuxyunqdongq","pfyd",3],["匍伏","PZHSZHHSDPSHPND+puxfux","pf",3]])

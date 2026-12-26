@@ -1,1 +1,1 @@
-W("奄",[["奄奄一息","hpnszhhzhpnszhhzhpszhhhdzdd+yanvyanvyixi","yyyx",0],["奄奄待毙","hpnszhhzhpnszhhzppshshhsdhzpzhpzdpz+yanvyanvdaiqbiq","yydb",0],["奄奄","hpnszhhzhpnszhhz+yanvyanv","yy",0],["奄忽","hpnszhhzpzppdzdd+yanvhu","yh",0],["奄然","hpnszhhzpzddhpnddddd+yanvranx","yr",0]])
+W("奄",[["奄奄一息","HPNSZHHZHPNSZHHZHPSZHHHDZDD+yanvyanvyixi","yyyx",172],["奄奄","HPNSZHHZHPNSZHHZ+yanvyanv","yy",14],["奄奄待毙","HPNSZHHZHPNSZHHZPPSHSHHSDHZPZHPZDPZ+yanvyanvdaiqbiq","yydb",5],["奄忽","HPNSZHHZPZPPDZDD+yanvhu","yh",3],["奄然","HPNSZHHZPZDDHPNDDDDD+yanvranx","yr",3]])

@@ -1,1 +1,1 @@
-W("谚",[["谚语","dzdhdphppppdzhszhszh+yanqyuv","yy",0]])
+W("谚",[["谚语","DZDHDPHPPPPDZHSZHSZH+yanqyuv","yy",229]])

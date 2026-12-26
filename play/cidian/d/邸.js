@@ -1,1 +1,1 @@
-W("邸",[["邸钡囊","pzhzdzsphhhzszpnhszhsdzszhszhhhsshpzpn+divbeiqnangx","dbn",0],["邸宅","pzhzdzsddzphz+divzhaix","dz",0],["邸阁","pzhzdzsdszpznszh+divgex","dg",0]])
+W("邸",[["邸宅","PZHZDZSDDZPHZ+divzhaix","dz",12],["邸阁","PZHZDZSDSZPZNSZH+divgex","dg",3],["邸钡囊","PZHZDZSPHHHZSZPNHSZHSDZSZHSZHHHSSHPZPN+divbeiqnangx","dbn",2]])

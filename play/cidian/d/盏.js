@@ -1,1 +1,1 @@
-W("盏",[["盏灯","hhzpdszsshdppnhs+zhanvdeng","zd",0]])
+W("盏",[["盏灯","HHZPDSZSSHDPPNHS+zhanvdeng","zd",3]])

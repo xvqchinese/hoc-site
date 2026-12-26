@@ -1,1 +1,1 @@
-W("炻",[["炻器","dppnhpszhszhszhhpndszhszh+shixqiq","sq",0]])
+W("炻",[["炻器","DPPNHPSZHSZHSZHHPNDSZHSZH+shixqiq","sq",3]])

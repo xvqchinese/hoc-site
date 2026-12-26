@@ -1,1 +1,1 @@
-W("妞",[["妞妞","zphzshhzphzshh+niuniu","nn",0],["妞子","zphzshhzsh+niuzii","nz",0]])
+W("妞",[["妞妞","ZPHZSHHZPHZSHH+niuniu","nn",3],["妞子","ZPHZSHHZSH+niuzii","nz",3]])

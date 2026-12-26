@@ -1,1 +1,1 @@
-W("镗",[["镗孔","phhhzsdpdzszhhshzshz+tangkongv","tk",0],["镗床","phhhzsdpdzszhhshdhphspn+tangchuangx","tc",0]])
+W("镗",[["镗床","PHHHZSDPDZSZHHSHDHPHSPN+tangchuangx","tc",27],["镗孔","PHHHZSDPDZSZHHSHZSHZ+tangkongv","tk",3]])

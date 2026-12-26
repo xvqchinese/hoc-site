@@ -1,1 +1,1 @@
-W("拯",[["拯弱救焚","hshzszpnhzhzdhzhzdhhsdhpndphpnhspnhspndppn+zhengvruoqjiuqfenx","zrjf",0],["拯救","hshzszpnhhsdhpndphpn+zhengvjiuq","zj",0],["拯溺扶危","hshzszpnhddhzhzdhzhzdhhshhhpnpzhpzz+zhengvniqfuxwei","znfw",0]])
+W("拯",[["拯救","HSHZSZPNHHSDHPNDPHPN+zhengvjiuq","zj",522],["拯弱救焚","HSHZSZPNHZHZDHZHZDHHSDHPNDPHPNHSPNHSPNDPPN+zhengvruoqjiuqfenx","zrjf",3],["拯溺扶危","HSHZSZPNHDDHZHZDHZHZDHHSHHHPNPZHPZZ+zhengvniqfuxwei","znfw",3]])

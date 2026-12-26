@@ -1,1 +1,1 @@
-W("纶",[["纶巾羽扇","zzhpnpzszszdhzdhdzhpzdhzdh+guanjinyuvshanq","gjys",0],["纶音佛语","zzhpnpzdhdphszhhpszhzpsdzhszhszh+lunxyinfoxyuv","lyfy",0],["纶巾","zzhpnpzszs+guanjin","gj",0]])
+W("纶",[["纶巾羽扇","ZZHPNPZSZSZDHZDHDZHPZDHZDH+guanjinyuvshanq","gjys",8],["纶巾","ZZHPNPZSZS+guanjin","gj",7],["纶音佛语","ZZHPNPZDHDPHSZHHPSZHZPSDZHSZHSZH+lunxyinfoxyuv","lyfy",3]])

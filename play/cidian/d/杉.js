@@ -1,1 +1,1 @@
-W("杉",[["杉木","hspnppphspn+shamuq","sm",0],["杉篙","hspnpppphdphddhszhszszh+shangao","sg",0]])
+W("杉",[["杉木","HSPNPPPHSPN+shamuq","sm",651],["杉篙","HSPNPPPPHDPHDDHSZHSZSZH+shangao","sg",3]])

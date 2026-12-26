@@ -1,1 +1,1 @@
-W("陟",[["陟罚臧否","zsshshsppszsshdzsshpzhphszhszzpdhpsnszh+zhiqfaxzangpiv","zfzp",0],["陟岵瞻望","zsshshsppszshsszhszhhhpzhppndhhhszhdhzpzhhhhsh+zhiqhuqzhanwangq","zhzw",0],["陟岵陟屺","zsshshsppszshsszhzsshshsppszszhz+zhiqhuqzhiqqiv","zhzq",0]])
+W("陟",[["陟罚臧否","ZSSHSHSPPSZSSHDZSSHPZHPHSZHSZZPDHPSNSZH+zhiqfaxzangpiv","zfzp",2],["陟岵瞻望","ZSSHSHSPPSZSHSSZHSZHHHPZHPPNDHHHSZHDHZPZHHHHSH+zhiqhuqzhanwangq","zhzw",1],["陟岵陟屺","ZSSHSHSPPSZSHSSZHZSSHSHSPPSZSZHZ+zhiqhuqzhiqqiv","zhzq",1]])

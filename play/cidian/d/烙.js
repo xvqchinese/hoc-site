@@ -1,1 +1,1 @@
-W("烙",[["烙印","dppnpznszhpzhzs+laoqyinq","ly",0],["烙花","dppnpznszhhsspspz+laoqhua","lh",0],["烙铁","dppnpznszhphhhzphhpn+laoqtiev","lt",0],["烙饼","dppnpznszhpzzdphhps+laoqbingv","lb",0]])
+W("烙",[["烙印","DPPNPZNSZHPZHZS+laoqyinq","ly",157],["烙饼","DPPNPZNSZHPZZDPHHPS+laoqbingv","lb",74],["烙铁","DPPNPZNSZHPHHHZPHHPN+laoqtiev","lt",25],["烙花","DPPNPZNSZHHSSPSPZ+laoqhua","lh",5]])

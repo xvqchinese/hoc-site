@@ -1,1 +1,1 @@
-W("啦",[["啦呱儿","szhhshdhdphszhppzdnpz+laaguerx","lge",0],["啦啦队","szhhshdhdphszhhshdhdphzspn+laalaaduiq","lld",0],["啦瘌","szhhshdhdphdhpdhhszhspnss+laalaq","ll",0]])
+W("啦",[["啦啦队","SZHHSHDHDPHSZHHSHDHDPHZSPN+laalaaduiq","lld",9],["啦瘌","SZHHSHDHDPHDHPDHHSZHSPNSS+laalaq","ll",3],["啦呱儿","SZHHSHDHDPHSZHPPZDNPZ+laaguerx","lge",1]])

@@ -1,1 +1,1 @@
-W("鼙",[["鼙鼓","hshszhdphhsznpszhhphshshszhdphhszn+pixguv","pg",0]])
+W("鼙",[["鼙鼓","HSHSZHDPHHSZNPSZHHPHSHSHSZHDPHHSZN+pixguv","pg",1]])

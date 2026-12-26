@@ -1,1 +1,1 @@
-W("菟",[["菟丝子","hsspzszhpzdzzzzhzsh+tuxsizii","tsz",0]])
+W("菟",[["菟丝子","HSSPZSZHPZDZZZZHZSH+tuxsizii","tsz",34]])

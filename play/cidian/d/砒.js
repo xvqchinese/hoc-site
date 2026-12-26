@@ -1,1 +1,1 @@
-W("砒",[["砒石","hpszhhzpzhpszh+pishix","ps",0],["砒酸","hpszhhzpzhszpzhhzdpnpzn+pisuan","ps",0],["砒霜","hpszhhzpzhdzsddddhspnszhhh+pishuang","ps",0]])
+W("砒",[["砒霜","HPSZHHZPZHDZSDDDDHSPNSZHHH+pishuang","ps",111],["砒石","HPSZHHZPZHPSZH+pishix","ps",3],["砒酸","HPSZHHZPZHSZPZHHZDPNPZN+pisuan","ps",3]])

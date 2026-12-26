@@ -1,1 +1,1 @@
-W("琥",[["琥珀抑制","hhshshzphzpzhhshpszhhhshpzzsphhszsss+huvpoqyiqzhiq","hpyz",0],["琥珀突变","hhshshzphzpzhhshpszhhddzpnhpnddhsspnzn+huvpoqtubianq","hptb",0],["琥珀酸","hhshshzphzpzhhshpszhhhszpzhhzdpnpzn+huvpoqsuan","hps",0],["琥珀","hhshshzphzpzhhshpszhh+huvpoq","hp",0]])
+W("琥",[["琥珀","HHSHSHZPHZPZHHSHPSZHH+huvpoq","hp",180],["琥珀酸","HHSHSHZPHZPZHHSHPSZHHHSZPZHHZDPNPZN+huvpoqsuan","hps",11],["琥珀抑制","HHSHSHZPHZPZHHSHPSZHHHSHPZZSPHHSZSSS+huvpoqyiqzhiq","hpyz",3],["琥珀突变","HHSHSHZPHZPZHHSHPSZHHDDZPNHPNDDHSSPNZN+huvpoqtubianq","hptb",3]])

@@ -1,1 +1,1 @@
-W("潭",[["潭府","ddhhszsshszhhhsdhppshsd+tanxfuv","tf",0]])
+W("潭",[["潭府","DDHHSZSSHSZHHHSDHPPSHSD+tanxfuv","tf",1]])

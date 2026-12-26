@@ -1,1 +1,1 @@
-W("脩",[["脩辞立诚","psspznszhhphsszhdhdphhsdhdphdzhpzzpd+xiucixliqchengx","xclc",0]])
+W("脩",[["脩辞立诚","PSSPZNSZHHPHSSZHDHDPHHSDHDPHDZHPZZPD+xiucixliqchengx","xclc",3]])

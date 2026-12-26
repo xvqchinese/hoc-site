@@ -1,1 +1,1 @@
-W("蕈",[["蕈树","hsshszsshszhhhshspnznhsd+xunqshuq","xs",0]])
+W("蕈",[["蕈树","HSSHSZSSHSZHHHSHSPNZNHSD+xunqshuq","xs",1]])

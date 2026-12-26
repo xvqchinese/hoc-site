@@ -1,1 +1,1 @@
-W("讣",[["讣告","dzsdphshszh+fuqgaoq","fg",0],["讣闻","dzsddszhsshhh+fuqwenx","fw",0]])
+W("讣",[["讣告","DZSDPHSHSZH+fuqgaoq","fg",41],["讣闻","DZSDDSZHSSHHH+fuqwenx","fw",6]])

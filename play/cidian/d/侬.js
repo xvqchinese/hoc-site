@@ -1,1 +1,1 @@
-W("侬",[["侬人","psdzpzpnpn+nongxrenx","nr",0]])
+W("侬",[["侬人","PSDZPZPNPN+nongxrenx","nr",1]])

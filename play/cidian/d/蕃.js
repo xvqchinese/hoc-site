@@ -1,1 +1,1 @@
-W("蕃",[["蕃息","hsspdphspnszhshpszhhhdzdd+fanxi","fx",0],["蕃衍","hsspdphspnszhshppsddhhhs+fanyanv","fy",0]])
+W("蕃",[["蕃衍","HSSPDPHSPNSZHSHPPSDDHHHS+fanyanv","fy",6],["蕃息","HSSPDPHSPNSZHSHPSZHHHDZDD+fanxi","fx",3]])

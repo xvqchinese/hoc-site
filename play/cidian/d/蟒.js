@@ -1,1 +1,1 @@
-W("蟒",[["蟒袍玉带","szhshdhsshpndhpsdzspnpzzhzhhshdhsssdzszs+mangvpaoxyuqdaiq","mpyd",0],["蟒蛇","szhshdhsshpndhpsszhshdddzpz+mangvshex","ms",0],["蟒袍","szhshdhsshpndhpsdzspnpzzhz+mangvpaox","mp",0]])
+W("蟒",[["蟒蛇","SZHSHDHSSHPNDHPSSZHSHDDDZPZ+mangvshex","ms",78],["蟒袍","SZHSHDHSSHPNDHPSDZSPNPZZHZ+mangvpaox","mp",27],["蟒袍玉带","SZHSHDHSSHPNDHPSDZSPNPZZHZHHSHDHSSSDZSZS+mangvpaoxyuqdaiq","mpyd",3]])

@@ -1,1 +1,1 @@
-W("杷",[["杷罗剔抉","hspnzshzszsshpzdszhhpzppsshshzhpn+paxluoxtijuex","pltj",0]])
+W("杷",[["杷罗剔抉","HSPNZSHZSZSSHPZDSZHHPZPPSSHSHZHPN+paxluoxtijuex","pltj",1]])

@@ -1,1 +1,1 @@
-W("蜉",[["蜉蝣","szhshdpddpzshszhshddhzpphzsh+fuxyoux","fy",0]])
+W("蜉",[["蜉蝣","SZHSHDPDDPZSHSZHSHDDHZPPHZSH+fuxyoux","fy",30]])

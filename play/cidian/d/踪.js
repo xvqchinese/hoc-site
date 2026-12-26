@@ -1,1 +1,1 @@
-W("踪",[["踪影","szhshshddzhhspnszhhdhszhspnppp+zongyingv","zy",0],["踪迹","szhshshddzhhspndhpspndzn+zongjiq","zj",0]])
+W("踪",[["踪迹","SZHSHSHDDZHHSPNDHPSPNDZN+zongjiq","zj",458],["踪影","SZHSHSHDDZHHSPNSZHHDHSZHSPNPPP+zongyingv","zy",367]])

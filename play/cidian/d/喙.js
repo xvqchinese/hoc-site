@@ -1,1 +1,1 @@
-W("喙",[["喙长三尺","szhzzhpzpppnphznhhhzhpn+huiqchangxsanchiv","hcsc",0]])
+W("喙",[["喙长三尺","SZHZZHPZPPPNPHZNHHHZHPN+huiqchangxsanchiv","hcsc",3]])

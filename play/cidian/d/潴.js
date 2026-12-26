@@ -1,1 +1,1 @@
-W("潴",[["潴泡","ddhpzphshpszhhddhpzzhz+zhupaoq","zp",0],["潴留","ddhpzphshpszhhpzdzpszhsh+zhuliux","zl",0]])
+W("潴",[["潴留","DDHPZPHSHPSZHHPZDZPSZHSH+zhuliux","zl",46],["潴泡","DDHPZPHSHPSZHHDDHPZZHZ+zhupaoq","zp",3]])

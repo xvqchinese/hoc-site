@@ -1,1 +1,1 @@
-W("鸩",[["鸩媒","dzpzpzdzhzphhsshhhspn+zhenqmeix","zm",0],["鸩毒","dzpzpzdzhhhshzzdhd+zhenqdux","zd",0],["鸩酒","dzpzpzdzhddhhszpzhh+zhenqjiuv","zj",0]])
+W("鸩",[["鸩毒","DZPZPZDZHHHSHZZDHD+zhenqdux","zd",28],["鸩媒","DZPZPZDZHZPHHSSHHHSPN+zhenqmeix","zm",3],["鸩酒","DZPZPZDZHDDHHSZPZHH+zhenqjiuv","zj",3]])

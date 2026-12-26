@@ -1,1 +1,1 @@
-W("堵",[["堵嘴","hshhshpszhhszhshshpzpzpzhhs+duvzuiv","dz",0],["堵塞","hshhshpszhhddzhhsshpnhsh+duvseq","ds",0],["堵心","hshhshpszhhdzdd+duvxin","dx",0],["堵截","hshhshpszhhhshpsdhhhshzpd+duvjiex","dj",0],["堵车","hshhshpszhhhzhs+duvche","dc",0]])
+W("堵",[["堵塞","HSHHSHPSZHHDDZHHSSHPNHSH+duvseq","ds",472],["堵截","HSHHSHPSZHHHSHPSDHHHSHZPD+duvjiex","dj",274],["堵车","HSHHSHPSZHHHZHS+duvche","dc",49],["堵嘴","HSHHSHPSZHHSZHSHSHPZPZPZHHS+duvzuiv","dz",3],["堵心","HSHHSHPSZHHDZDD+duvxin","dx",3]])

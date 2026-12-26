@@ -1,1 +1,1 @@
-W("汩",[["汩汩","ddhszhhddhszhh+guvguv","gg",0],["汩没","ddhszhhddhpzzn+guvmoq","gm",0]])
+W("汩",[["汩汩","DDHSZHHDDHSZHH+guvguv","gg",92],["汩没","DDHSZHHDDHPZZN+guvmoq","gm",1]])

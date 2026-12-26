@@ -1,1 +1,1 @@
-W("氦",[["氦氖","phhzdhzppdphhzzp+haiqnaiv","hn",0],["氦灯","phhzdhzppddppnhs+haiqdeng","hd",0]])
+W("氦",[["氦氖","PHHZDHZPPDPHHZZP+haiqnaiv","hn",3],["氦灯","PHHZDHZPPDDPPNHS+haiqdeng","hd",3]])

@@ -1,1 +1,1 @@
-W("秣",[["秣马厉兵","phspnhhspnzzhhphzppshshpn+moqmavliqbing","mmlb",0],["秣料","phspnhhspndphspnddhs+moqliaoq","ml",0],["秣马","phspnhhspnzzh+moqmav","mm",0]])
+W("秣",[["秣马厉兵","PHSPNHHSPNZZHHPHZPPSHSHPN+moqmavliqbing","mmlb",4],["秣料","PHSPNHHSPNDPHSPNDDHS+moqliaoq","ml",3],["秣马","PHSPNHHSPNZZH+moqmav","mm",3]])

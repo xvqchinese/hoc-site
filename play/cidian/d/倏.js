@@ -1,1 +1,1 @@
-W("倏",[["倏忽之间","psspznhpndpzppdzdddzndszszhh+shuhuzhijian","shzj",0],["倏地","psspznhpndhshzsz+shudiq","sd",0],["倏尔","psspznhpndpzspn+shuerv","se",0],["倏忽","psspznhpndpzppdzdd+shuhu","sh",0],["倏然","psspznhpndpzddhpnddddd+shuranx","sr",0]])
+W("倏",[["倏地","PSSPZNHPNDHSHZSZ+shudiq","sd",277],["倏忽","PSSPZNHPNDPZPPDZDD+shuhu","sh",156],["倏然","PSSPZNHPNDPZDDHPNDDDDD+shuranx","sr",105],["倏尔","PSSPZNHPNDPZSPN+shuerv","se",6],["倏忽之间","PSSPZNHPNDPZPPDZDDDZNDSZSZHH+shuhuzhijian","shzj",3]])

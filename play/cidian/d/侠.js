@@ -1,1 +1,1 @@
-W("侠",[["侠肝义胆","pshdphpnpzhhhhsdpnpzhhszhhh+xiaxganyiqdanv","xgyd",0],["侠多侠少","pshdphpnpzdpzdpshdphpnspnp+xiaxduoxiaxshaov","xdxs",0],["侠义","pshdphpndpn+xiaxyiq","xy",0],["侠客","pshdphpnddzpznszh+xiaxkeq","xk",0]])
+W("侠",[["侠义","PSHDPHPNDPN+xiaxyiq","xy",259],["侠客","PSHDPHPNDDZPZNSZH+xiaxkeq","xk",225],["侠肝义胆","PSHDPHPNPZHHHHSDPNPZHHSZHHH+xiaxganyiqdanv","xgyd",9],["侠多侠少","PSHDPHPNPZDPZDPSHDPHPNSPNP+xiaxduoxiaxshaov","xdxs",1]])

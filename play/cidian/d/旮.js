@@ -1,1 +1,1 @@
-W("旮",[["旮旮旯旯","pzszhhpzszhhszhhpzszhhpz+gagalaxlax","ggll",0],["旮旯儿","pzszhhszhhpzpz+galaxerx","gle",0],["旮旯","pzszhhszhhpz+galax","gl",0]])
+W("旮",[["旮旯","PZSZHHSZHHPZ+galax","gl",38],["旮旮旯旯","PZSZHHPZSZHHSZHHPZSZHHPZ+gagalaxlax","ggll",3],["旮旯儿","PZSZHHSZHHPZPZ+galaxerx","gle",3]])

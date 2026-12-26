@@ -1,1 +1,1 @@
-W("瞩",[["瞩托","szhhhzhppszhszshdhshphz+zhuvtuo","zt",0],["瞩望","szhhhzhppszhszshddhzpzhhhhsh+zhuvwangq","zw",0],["瞩目","szhhhzhppszhszshdszhhh+zhuvmuq","zm",0]])
+W("瞩",[["瞩目","SZHHHZHPPSZHSZSHDSZHHH+zhuvmuq","zm",792],["瞩望","SZHHHZHPPSZHSZSHDDHZPZHHHHSH+zhuvwangq","zw",9],["瞩托","SZHHHZHPPSZHSZSHDHSHPHZ+zhuvtuo","zt",3]])

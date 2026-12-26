@@ -1,1 +1,1 @@
-W("嘶",[["嘶叫","szhhsshhhpnpphsszhzs+sijiaoq","sj",0],["嘶吼","szhhsshhhpnpphsszhzshz+sihouv","sh",0],["嘶哑","szhhsshhhpnpphsszhhssdph+siyav","sy",0],["嘶喊","szhhsshhhpnpphsszhhphszhzpd+sihanv","sh",0],["嘶鸣","szhhsshhhpnpphsszhpzdzh+simingx","sm",0]])
+W("嘶",[["嘶哑","SZHHSSHHHPNPPHSSZHHSSDPH+siyav","sy",262],["嘶鸣","SZHHSSHHHPNPPHSSZHPZDZH+simingx","sm",70],["嘶叫","SZHHSSHHHPNPPHSSZHZS+sijiaoq","sj",52],["嘶吼","SZHHSSHHHPNPPHSSZHZSHZ+sihouv","sh",15],["嘶喊","SZHHSSHHHPNPPHSSZHHPHSZHZPD+sihanv","sh",13]])

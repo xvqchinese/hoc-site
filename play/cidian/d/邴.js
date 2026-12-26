@@ -1,1 +1,1 @@
-W("邴",[["邴元真","hszpnzshhpzhsszhhhhpn+bingvyuanxzhen","byz",0]])
+W("邴",[["邴元真","HSZPNZSHHPZHSSZHHHHPN+bingvyuanxzhen","byz",4]])

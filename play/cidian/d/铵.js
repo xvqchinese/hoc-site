@@ -1,1 +1,1 @@
-W("铵",[["铵态氮","phhhzddzzphhpnddzddphhzdppndppn+anvtaiqdanq","atd",0],["铵盐","phhhzddzzphhshsdszssh+anvyanx","ay",0]])
+W("铵",[["铵盐","PHHHZDDZZPHHSHSDSZSSH+anvyanx","ay",24],["铵态氮","PHHHZDDZZPHHPNDDZDDPHHZDPPNDPPN+anvtaiqdanq","atd",3]])

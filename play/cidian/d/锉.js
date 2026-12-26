@@ -1,1 +1,1 @@
-W("锉",[["锉光","phhhzpnpnhshsdphpz+cuoqguang","cg",0],["锉刀","phhhzpnpnhshzp+cuoqdao","cd",0],["锉子","phhhzpnpnhshzsh+cuoqzii","cz",0],["锉尖","phhhzpnpnhshspnhpn+cuoqjian","cj",0],["锉成","phhhzpnpnhshhpzzpd+cuoqchengx","cc",0],["锉磨","phhhzpnpnhshdhphspnhspnhpszh+cuoqmox","cm",0]])
+W("锉",[["锉刀","PHHHZPNPNHSHZP+cuoqdao","cd",15],["锉子","PHHHZPNPNHSHZSH+cuoqzii","cz",5],["锉光","PHHHZPNPNHSHSDPHPZ+cuoqguang","cg",3],["锉尖","PHHHZPNPNHSHSPNHPN+cuoqjian","cj",3],["锉成","PHHHZPNPNHSHHPZZPD+cuoqchengx","cc",3],["锉磨","PHHHZPNPNHSHDHPHSPNHSPNHPSZH+cuoqmox","cm",3]])

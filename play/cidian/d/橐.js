@@ -1,1 +1,1 @@
-W("橐",[["橐甲束兵","hszhsdzhpszhhspnszhhshszhspnpshshpn+tuoxjiavshuqbing","tjsb",0],["橐驼之技","hszhsdzhpszhhspnzzhddzpzdznhshhszn+tuoxtuoxzhijiq","ttzj",0],["橐驼","hszhsdzhpszhhspnzzhddzpz+tuoxtuox","tt",0]])
+W("橐",[["橐驼之技","HSZHSDZHPSZHHSPNZZHDDZPZDZNHSHHSZN+tuoxtuoxzhijiq","ttzj",3],["橐驼","HSZHSDZHPSZHHSPNZZHDDZPZ+tuoxtuox","tt",3],["橐甲束兵","HSZHSDZHPSZHHSPNSZHHSHSZHSPNPSHSHPN+tuoxjiavshuqbing","tjsb",1]])

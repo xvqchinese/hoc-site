@@ -1,1 +1,1 @@
-W("殡",[["殡仪馆","hpzdddzpshshpnpsdpnpzzddzszhzh+binqyixguanv","byg",0],["殡仪","hpzdddzpshshpnpsdpn+binqyix","by",0],["殡殓","hpzdddzpshshpnhpzdpnhddph+binqlianq","bl",0],["殡葬","hpzdddzpshshpnhsshpzdpzhps+binqzangq","bz",0],["殡车","hpzdddzpshshpnhzhs+binqche","bc",0]])
+W("殡",[["殡葬","HPZDDDZPSHSHPNHSSHPZDPZHPS+binqzangq","bz",589],["殡仪馆","HPZDDDZPSHSHPNPSDPNPZZDDZSZHZH+binqyixguanv","byg",47],["殡殓","HPZDDDZPSHSHPNHPZDPNHDDPH+binqlianq","bl",10],["殡仪","HPZDDDZPSHSHPNPSDPN+binqyix","by",4],["殡车","HPZDDDZPSHSHPNHZHS+binqche","bc",3]])

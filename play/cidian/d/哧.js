@@ -1,1 +1,1 @@
-W("哧",[["哧哧","szhhshpspnszhhshpspn+chichi","cc",0],["哧溜","szhhshpspnddhpzdzpszhsh+chiliu","cl",0]])
+W("哧",[["哧溜","SZHHSHPSPNDDHPZDZPSZHSH+chiliu","cl",9],["哧哧","SZHHSHPSPNSZHHSHPSPN+chichi","cc",3]])

@@ -1,1 +1,1 @@
-W("腋",[["腋毛","pzhhdhpspzdnphhz+yeqmaox","ym",0],["腋生","pzhhdhpspzdnphhsh+yeqsheng","ys",0],["腋窝","pzhhdhpspzdnddzpnszhszpn+yeqwo","yw",0],["腋臭","pzhhdhpspzdnpszhhhhpnd+yeqchouq","yc",0],["腋芽","pzhhdhpspzdnhsshzsp+yeqyax","yy",0]])
+W("腋",[["腋窝","PZHHDHPSPZDNDDZPNSZHSZPN+yeqwo","yw",71],["腋芽","PZHHDHPSPZDNHSSHZSP+yeqyax","yy",10],["腋毛","PZHHDHPSPZDNPHHZ+yeqmaox","ym",9],["腋臭","PZHHDHPSPZDNPSZHHHHPND+yeqchouq","yc",5],["腋生","PZHHDHPSPZDNPHHSH+yeqsheng","ys",3]])

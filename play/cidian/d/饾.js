@@ -1,1 +1,1 @@
-W("饾",[["饾版","pzzhszhdphpshzppzn+douqbanv","db",0],["饾饤","pzzhszhdphpzzhs+douqdingq","dd",0]])
+W("饾",[["饾饤","PZZHSZHDPHPZZHS+douqdingq","dd",2],["饾版","PZZHSZHDPHPSHZPPZN+douqbanv","db",1]])

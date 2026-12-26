@@ -1,1 +1,1 @@
-W("鷇",[["鷇音","hshdzhpzhhhzddddpzzndhdphszhh+kouqyin","ky",0]])
+W("鷇",[["鷇音","HSHDZHPZHHHZDDDDPZZNDHDPHSZHH+kouqyin","ky",3]])

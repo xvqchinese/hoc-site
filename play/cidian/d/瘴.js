@@ -1,1 +1,1 @@
-W("瘴",[["瘴气","dhpdhdhdphszhhhsphhz+zhangqqiq","zq",0],["瘴疠","dhpdhdhdphszhhhsdhpdhhzp+zhangqliq","zl",0],["瘴乡恶土","dhpdhdhdphszhhhszzphssdphdzddhsh+zhangqxiangeqtuv","zxet",0],["瘴雨蛮烟","dhpdhdhdphszhhhshszsdddddhsspnszhshddppnszhpnh+zhangqyuvmanxyan","zymy",0]])
+W("瘴",[["瘴气","DHPDHDHDPHSZHHHSPHHZ+zhangqqiq","zq",60],["瘴疠","DHPDHDHDPHSZHHHSDHPDHHZP+zhangqliq","zl",12],["瘴乡恶土","DHPDHDHDPHSZHHHSZZPHSSDPHDZDDHSH+zhangqxiangeqtuv","zxet",3],["瘴雨蛮烟","DHPDHDHDPHSZHHHSHSZSDDDDDHSSPNSZHSHDDPPNSZHPNH+zhangqyuvmanxyan","zymy",3]])

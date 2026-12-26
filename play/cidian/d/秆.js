@@ -1,1 +1,1 @@
-W("秆",[["秆黑粉病","phspnhhsszdphshhdddddphspnpnzpdhpdhhszpn+ganvheifenvbingq","ghfb",0],["秆子","phspnhhszsh+ganvzii","gz",0]])
+W("秆",[["秆子","PHSPNHHSZSH+ganvzii","gz",16],["秆黑粉病","PHSPNHHSSZDPHSHHDDDDDPHSPNPNZPDHPDHHSZPN+ganvheifenvbingq","ghfb",3]])

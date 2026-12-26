@@ -1,1 +1,1 @@
-W("拚",[["拚命","hshzdhpspnhszhzs+panqmingq","pm",0]])
+W("拚",[["拚命","HSHZDHPSPNHSZHZS+panqmingq","pm",589]])

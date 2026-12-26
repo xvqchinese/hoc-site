@@ -1,1 +1,1 @@
-W("尴",[["尴尬","hpzssphdszsshhpzpnps+gangaq","gg",1430]])
+W("尴",[["尴尬","HPZSSPHDSZSSHHPZPNPS+gangaq","gg",1430]])

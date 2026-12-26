@@ -1,1 +1,1 @@
-W("馅",[["馅儿饼","pzzpzpshzhhpzpzzdphhps+xianqerxbingv","xeb",0],["馅心","pzzpzpshzhhdzdd+xianqxin","xx",0],["馅料","pzzpzpshzhhdphspnddhs+xianqliaoq","xl",0],["馅饼","pzzpzpshzhhpzzdphhps+xianqbingv","xb",0]])
+W("馅",[["馅饼","PZZPZPSHZHHPZZDPHHPS+xianqbingv","xb",82],["馅心","PZZPZPSHZHHDZDD+xianqxin","xx",13],["馅儿饼","PZZPZPSHZHHPZPZZDPHHPS+xianqerxbingv","xeb",4],["馅料","PZZPZPSHZHHDPHSPNDDHS+xianqliaoq","xl",3]])

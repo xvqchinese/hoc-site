@@ -1,1 +1,1 @@
-W("珐",[["珐琅质","hhshhshzdhhshdzhhzpnpphsszpn+faqlangxzhiq","flz",0],["珐琅琏","hhshhshzdhhshdzhhzpnhhshhzhsdzn+faqlangxlianv","fll",0],["珐琅","hhshhshzdhhshdzhhzpn+faqlangx","fl",0]])
+W("珐",[["珐琅","HHSHHSHZDHHSHDZHHZPN+faqlangx","fl",65],["珐琅质","HHSHHSHZDHHSHDZHHZPNPPHSSZPN+faqlangxzhiq","flz",20],["珐琅琏","HHSHHSHZDHHSHDZHHZPNHHSHHZHSDZN+faqlangxlianv","fll",1]])

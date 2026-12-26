@@ -1,1 +1,1 @@
-W("苘",[["苘麻","hssszszhdhphspnhspn+qingvmax","qm",0]])
+W("苘",[["苘麻","HSSSZSZHDHPHSPNHSPN+qingvmax","qm",8]])

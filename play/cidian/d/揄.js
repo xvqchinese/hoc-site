@@ -1,1 +1,1 @@
-W("揄",[["揄扬","hshpnhszhhsshshzpp+yuxyangx","yy",0]])
+W("揄",[["揄扬","HSHPNHSZHHSSHSHZPP+yuxyangx","yy",1]])

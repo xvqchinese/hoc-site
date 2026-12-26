@@ -1,1 +1,1 @@
-W("绛",[["绛州","zzhpznhzsdpdsds+jiangqzhou","jz",0],["绛紫","zzhpznhzsshshpzzzdspn+jiangqziv","jz",0]])
+W("绛",[["绛州","ZZHPZNHZSDPDSDS+jiangqzhou","jz",5],["绛紫","ZZHPZNHZSSHSHPZZZDSPN+jiangqziv","jz",3]])

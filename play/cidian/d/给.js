@@ -1,1 +1,1 @@
-W("给",[["给予","zzhpnhszhzdzs+jivyuv","jy",3433],["给面子","zzhpnhszhhpszsshhhzsh+geivmianqzii","gmz",0],["给付","zzhpnhszhpshsd+jivfuq","jf",0],["给以","zzhpnhszhzdpn+geivyiv","gy",0],["给养","zzhpnhszhdphhhpnps+jivyangv","jy",0],["给水","zzhpnhszhszpn+jivshuiv","js",0]])
+W("给",[["给予","ZZHPNHSZHZDZS+jivyuv","jy",3433],["给养","ZZHPNHSZHDPHHHPNPS+jivyangv","jy",163],["给付","ZZHPNHSZHPSHSD+jivfuq","jf",98],["给水","ZZHPNHSZHSZPN+jivshuiv","js",94],["给面子","ZZHPNHSZHHPSZSSHHHZSH+geivmianqzii","gmz",27],["给以","ZZHPNHSZHZDPN+geivyiv","gy",1]])

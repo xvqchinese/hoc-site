@@ -1,1 +1,1 @@
-W("怏",[["怏吓","ddsszhpnszhhsd+yangqxiaq","yx",0],["怏怏","ddsszhpnddsszhpn+yangqyangq","yy",0],["怏然","ddsszhpnpzddhpnddddd+yangqranx","yr",0],["怏怏不乐","ddsszhpnddsszhpnhpsnpzspn+yangqyangqbuqleq","yybl",0],["怏怏不悦","ddsszhpnddsszhpnhpsnddsdpszhpz+yangqyangqbuqyueq","yyby",0]])
+W("怏",[["怏怏","DDSSZHPNDDSSZHPN+yangqyangq","yy",79],["怏怏不乐","DDSSZHPNDDSSZHPNHPSNPZSPN+yangqyangqbuqleq","yybl",12],["怏吓","DDSSZHPNSZHHSD+yangqxiaq","yx",3],["怏然","DDSSZHPNPZDDHPNDDDDD+yangqranx","yr",3],["怏怏不悦","DDSSZHPNDDSSZHPNHPSNDDSDPSZHPZ+yangqyangqbuqyueq","yyby",3]])

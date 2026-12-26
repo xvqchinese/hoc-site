@@ -1,1 +1,1 @@
-W("擗",[["擗踊拊心","hshzhpszhdhdphhsszhshshzdszhhshshpshsddzdd+pivyongvfuvxin","pyfx",0],["擗踊","hshzhpszhdhdphhsszhshshzdszhhs+pivyongv","py",0]])
+W("擗",[["擗踊拊心","HSHZHPSZHDHDPHHSSZHSHSHZDSZHHSHSHPSHSDDZDD+pivyongvfuvxin","pyfx",3],["擗踊","HSHZHPSZHDHDPHHSSZHSHSHZDSZHHS+pivyongv","py",1]])

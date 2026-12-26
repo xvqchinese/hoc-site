@@ -1,1 +1,1 @@
-W("耙",[["耙子","hhhspnzshzzsh+paxzii","pz",0]])
+W("耙",[["耙子","HHHSPNZSHZZSH+paxzii","pz",15]])

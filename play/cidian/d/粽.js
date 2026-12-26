@@ -1,1 +1,1 @@
-W("粽",[["粽子","dphspnddzhhspnzsh+zongqzii","zz",0],["粽粑","dphspnddzhhspndphspnzshz+zongqba","zb",0]])
+W("粽",[["粽子","DPHSPNDDZHHSPNZSH+zongqzii","zz",322],["粽粑","DPHSPNDDZHHSPNDPHSPNZSHZ+zongqba","zb",4]])

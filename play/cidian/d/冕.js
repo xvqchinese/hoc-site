@@ -1,1 +1,1 @@
-W("冕",[["冕牌玻璃","szhhpzszhpzpshzpszhhphshhshzpsznhhshdhpnzsszzd+mianvpaixbolix","mpbl",0],["冕旒","szhhpzszhpzdhzpphdhzdpsz+mianvliux","ml",0]])
+W("冕",[["冕旒","SZHHPZSZHPZDHZPPHDHZDPSZ+mianvliux","ml",5],["冕牌玻璃","SZHHPZSZHPZPSHZPSZHHPHSHHSHZPSZNHHSHDHPNZSSZZD+mianvpaixbolix","mpbl",3]])

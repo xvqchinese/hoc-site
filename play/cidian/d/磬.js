@@ -1,1 +1,1 @@
-W("磬",[["磬石之固","hshzshppzznhpszhhpszhdznszhsszhh+qingqshixzhiguq","qszg",0],["磬竹难书","hshzshppzznhpszhphsphsznpsdhhhshzzsd+qingqzhuxnanxshu","qzns",0],["磬笔难书","hshzshppzznhpszhphdphdphhzznpsdhhhshzzsd+qingqbivnanxshu","qbns",0]])
+W("磬",[["磬石之固","HSHZSHPPZZNHPSZHHPSZHDZNSZHSSZHH+qingqshixzhiguq","qszg",3],["磬竹难书","HSHZSHPPZZNHPSZHPHSPHSZNPSDHHHSHZZSD+qingqzhuxnanxshu","qzns",3],["磬笔难书","HSHZSHPPZZNHPSZHPHDPHDPHHZZNPSDHHHSHZZSD+qingqbivnanxshu","qbns",3]])

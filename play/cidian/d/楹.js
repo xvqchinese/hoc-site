@@ -1,1 +1,1 @@
-W("楹",[["楹联","hspnzpznszsshhsshhhdphhpn+yingxlianx","yl",0]])
+W("楹",[["楹联","HSPNZPZNSZSSHHSSHHHDPHHPN+yingxlianx","yl",30]])

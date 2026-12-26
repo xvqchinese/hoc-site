@@ -1,1 +1,1 @@
-W("髯",[["髯口","hshhhzdpppszshhszh+ranxkouv","rk",0]])
+W("髯",[["髯口","HSHHHZDPPPSZSHHSZH+ranxkouv","rk",15]])

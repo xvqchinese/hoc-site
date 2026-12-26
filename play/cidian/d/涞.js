@@ -1,1 +1,1 @@
-W("涞",[["涞水","ddhhdphspnszpn+laixshuiv","ls",0],["涞源","ddhhdphspnddhhppszhhspn+laixyuanx","ly",0]])
+W("涞",[["涞水","DDHHDPHSPNSZPN+laixshuiv","ls",14],["涞源","DDHHDPHSPNDDHHPPSZHHSPN+laixyuanx","ly",5]])

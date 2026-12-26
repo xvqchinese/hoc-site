@@ -1,1 +1,1 @@
-W("蛭",[["蛭石","szhshdhzdhshhpszh+zhiqshix","zs",0]])
+W("蛭",[["蛭石","SZHSHDHZDHSHHPSZH+zhiqshix","zs",45]])

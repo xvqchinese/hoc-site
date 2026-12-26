@@ -1,1 +1,1 @@
-W("茬",[["茬口","hsshpshshszh+chaxkouv","ck",0],["茬子","hsshpshshzsh+chaxzii","cz",0]])
+W("茬",[["茬口","HSSHPSHSHSZH+chaxkouv","ck",20],["茬子","HSSHPSHSHZSH+chaxzii","cz",3]])

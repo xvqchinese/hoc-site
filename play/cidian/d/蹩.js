@@ -1,1 +1,1 @@
-W("蹩",[["蹩脚","dpszspnphpnszhshpnpzhhhshzdzs+biexjiaov","bj",0]])
+W("蹩",[["蹩脚","DPSZSPNPHPNSZHSHPNPZHHHSHZDZS+biexjiaov","bj",48]])

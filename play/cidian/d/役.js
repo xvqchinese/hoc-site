@@ -1,1 +1,1 @@
-W("役",[["役使","ppspzznpshszhpn+yiqshiv","ys",0],["役所","ppspzznppzhpphs+yiqsuov","ys",0],["役毕","ppspzznhzpzhs+yiqbiq","yb",0],["役男","ppspzznszhshzp+yiqnanx","yn",0],["役畜","ppspzzndhzzdszhsh+yiqchuq","yc",0],["役龄","ppspzznshshpnzspndzd+yiqlingx","yl",0]])
+W("役",[["役使","PPSPZZNPSHSZHPN+yiqshiv","ys",130],["役畜","PPSPZZNDHZZDSZHSH+yiqchuq","yc",48],["役龄","PPSPZZNSHSHPNZSPNDZD+yiqlingx","yl",38],["役所","PPSPZZNPPZHPPHS+yiqsuov","ys",10],["役毕","PPSPZZNHZPZHS+yiqbiq","yb",3],["役男","PPSPZZNSZHSHZP+yiqnanx","yn",3]])

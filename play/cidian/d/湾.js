@@ -1,1 +1,1 @@
-W("湾",[["湾头","ddhdhsspnzhzddhpn+wantoux","wt",0],["湾子","ddhdhsspnzhzzsh+wanzii","wz",0],["湾泊","ddhdhsspnzhzddhpszhh+wanbox","wb",0],["湾流","ddhdhsspnzhzddhdhzdpsz+wanliux","wl",0],["湾畔","ddhdhsspnzhzszhshdphhs+wanpanq","wp",0],["湾里","ddhdhsspnzhzszhhshh+wanliv","wl",0]])
+W("湾",[["湾流","DDHDHSSPNZHZDDHDHZDPSZ+wanliux","wl",36],["湾里","DDHDHSSPNZHZSZHHSHH+wanliv","wl",19],["湾头","DDHDHSSPNZHZDDHPN+wantoux","wt",9],["湾子","DDHDHSSPNZHZZSH+wanzii","wz",9],["湾畔","DDHDHSSPNZHZSZHSHDPHHS+wanpanq","wp",8],["湾泊","DDHDHSSPNZHZDDHPSZHH+wanbox","wb",3]])

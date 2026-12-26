@@ -1,1 +1,1 @@
-W("杈",[["杈子","hspnzndzsh+chaziv","cz",0]])
+W("杈",[["杈子","HSPNZNDZSH+chaziv","cz",1]])

@@ -1,1 +1,1 @@
-W("跛",[["跛行千里","szhshshzpsznppshhsphsszhhshh+bovxingxqianliv","bxql",0],["跛鳖千里","szhshshzpszndpszspnphpnpzszhshhphsszhhshh+bovbieqianliv","bbql",0],["跛子","szhshshzpsznzsh+bovzii","bz",0],["跛脚","szhshshzpsznpzhhhshzdzs+bovjiaov","bj",0]])
+W("跛",[["跛子","SZHSHSHZPSZNZSH+bovzii","bz",63],["跛脚","SZHSHSHZPSZNPZHHHSHZDZS+bovjiaov","bj",23],["跛行千里","SZHSHSHZPSZNPPSHHSPHSSZHHSHH+bovxingxqianliv","bxql",3],["跛鳖千里","SZHSHSHZPSZNDPSZSPNPHPNPZSZHSHHPHSSZHHSHH+bovbieqianliv","bbql",3]])

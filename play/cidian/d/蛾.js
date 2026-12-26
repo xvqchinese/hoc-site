@@ -1,1 +1,1 @@
-W("蛾",[["蛾眉皓齿","szhshdphshzpdzshpszhhhpszhhphshszhshshpnzs+exmeixhaoqchiv","emhc",0],["蛾眉螓首","szhshdphshzpdzshpszhhhszhshdpndhpnzsszzddphpszhhh+exmeixqinxshouv","emqs",0],["蛾子","szhshdphshzpdzsh+exzii","ez",0],["蛾眉","szhshdphshzpdzshpszhhh+exmeix","em",0]])
+W("蛾",[["蛾眉","SZHSHDPHSHZPDZSHPSZHHH+exmeix","em",65],["蛾子","SZHSHDPHSHZPDZSH+exzii","ez",31],["蛾眉皓齿","SZHSHDPHSHZPDZSHPSZHHHPSZHHPHSHSZHSHSHPNZS+exmeixhaoqchiv","emhc",3],["蛾眉螓首","SZHSHDPHSHZPDZSHPSZHHHSZHSHDPNDHPNZSSZZDDPHPSZHHH+exmeixqinxshouv","emqs",3]])

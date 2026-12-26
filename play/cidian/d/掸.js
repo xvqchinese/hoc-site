@@ -1,1 +1,1 @@
-W("掸",[["掸子","hshdpszhhhszsh+danvzii","dz",0]])
+W("掸",[["掸子","HSHDPSZHHHSZSH+danvzii","dz",6]])

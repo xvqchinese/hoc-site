@@ -1,1 +1,1 @@
-W("鳗",[["鳗鱼","pzszhshhszhhszsshznpzszhshh+manxyux","my",0],["鳗鲡","pzszhshhszhhszsshznpzszhshhhszdszd+manxlix","ml",0]])
+W("鳗",[["鳗鲡","PZSZHSHHSZHHSZSSHZNPZSZHSHHHSZDSZD+manxlix","ml",68],["鳗鱼","PZSZHSHHSZHHSZSSHZNPZSZHSHH+manxyux","my",44]])

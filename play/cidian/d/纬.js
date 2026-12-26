@@ -1,1 +1,1 @@
-W("纬",[["纬武经文","zzhhhzshhshshzdzzhzdhshdhpn+weivwuvjingwenx","wwjw",0],["纬书","zzhhhzszzsd+weivshu","ws",0],["纬密","zzhhhzsddzdzdpdszs+weivmiq","wm",0],["纬度","zzhhhzsdhphsshzn+weivduq","wd",0],["纬纱","zzhhhzszzhspnp+weivsha","ws",0],["纬线","zzhhhzszzhhhzpd+weivxianq","wx",0]])
+W("纬",[["纬度","ZZHHHZSDHPHSSHZN+weivduq","wd",403],["纬线","ZZHHHZSZZHHHZPD+weivxianq","wx",74],["纬纱","ZZHHHZSZZHSPNP+weivsha","ws",61],["纬书","ZZHHHZSZZSD+weivshu","ws",12],["纬武经文","ZZHHHZSHHSHSHZDZZHZDHSHDHPN+weivwuvjingwenx","wwjw",3],["纬密","ZZHHHZSDDZDZDPDSZS+weivmiq","wm",3]])

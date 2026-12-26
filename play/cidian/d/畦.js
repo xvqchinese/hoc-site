@@ -1,1 +1,1 @@
-W("畦",[["畦灌","szhshhshhshddhhssszhszhpsdhhhsh+qixguanq","qg",0],["畦田","szhshhshhshszhsh+qixtianx","qt",0]])
+W("畦",[["畦灌","SZHSHHSHHSHDDHHSSSZHSZHPSDHHHSH+qixguanq","qg",3],["畦田","SZHSHHSHHSHSZHSH+qixtianx","qt",3]])

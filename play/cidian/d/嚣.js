@@ -1,1 +1,1 @@
-W("嚣",[["嚣张","szhszhhpszpnszhszhzhzphzn+xiaozhang","xz",0],["嚣杂","szhszhhpszpnszhszhpzhspn+xiaozax","xz",0],["嚣张一时","szhszhhpszpnszhszhzhzphznhszhhhsd+xiaozhangyishix","xzys",0]])
+W("嚣",[["嚣张","SZHSZHHPSZPNSZHSZHZHZPHZN+xiaozhang","xz",165],["嚣杂","SZHSZHHPSZPNSZHSZHPZHSPN+xiaozax","xz",3],["嚣张一时","SZHSZHHPSZPNSZHSZHZHZPHZNHSZHHHSD+xiaozhangyishix","xzys",3]])

@@ -1,1 +1,1 @@
-W("岿",[["岿然不动","szsspzhhpzddhpndddddhpsnhhzdzp+kuiranxbuqdongq","krbd",0],["岿然独存","szsspzhhpzddhpndddddpzpszhshdhpszsh+kuiranxduxcunx","krdc",0],["岿巍","szsspzhhszsphspnzphpszhhpzzd+kuiwei","kw",0],["岿然","szsspzhhpzddhpnddddd+kuiranx","kr",0]])
+W("岿",[["岿然不动","SZSSPZHHPZDDHPNDDDDDHPSNHHZDZP+kuiranxbuqdongq","krbd",27],["岿然独存","SZSSPZHHPZDDHPNDDDDDPZPSZHSHDHPSZSH+kuiranxduxcunx","krdc",3],["岿然","SZSSPZHHPZDDHPNDDDDD+kuiranx","kr",3],["岿巍","SZSSPZHHSZSPHSPNZPHPSZHHPZZD+kuiwei","kw",1]])

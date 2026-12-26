@@ -1,1 +1,1 @@
-W("嫂",[["嫂子","zphpshzhhszdzsh+saovzii","sz",953],["嫂溺叔援","zphpshzhhszdddhzhzdhzhzdhshhspnznhshpddphhpzn+saovniqshuyuanx","snsy",0],["嫂夫人","zphpshzhhszdhhpnpn+saovfurenx","sfr",0],["嫂嫂","zphpshzhhszdzphpshzhhszd+saovsaov","ss",0]])
+W("嫂",[["嫂子","ZPHPSHZHHSZNZSH+saovzii","sz",953],["嫂嫂","ZPHPSHZHHSZNZPHPSHZHHSZN+saovsaov","ss",236],["嫂夫人","ZPHPSHZHHSZNHHPNPN+saovfurenx","sfr",20],["嫂溺叔援","ZPHPSHZHHSZNDDHZHZDHZHZDHSHHSPNZNHSHPDDPHHPZN+saovniqshuyuanx","snsy",3]])

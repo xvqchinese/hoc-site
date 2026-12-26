@@ -1,1 +1,1 @@
-W("丈",[["丈夫","hpnhhpn+zhangqfu","zf",4283],["丈人","hpnpn+zhangqrenx","zr",0],["丈母","hpnzzdhd+zhangqmuv","zm",0],["丈量","hpnszhhhszhhshh+zhangqliangx","zl",0],["丈二和尚","hpnhhphspnszhsdpszszh+zhangqerqhexshangq","zehs",0]])
+W("丈",[["丈夫","HPNHHPN+zhangqfu","zf",4283],["丈量","HPNSZHHHSZHHSHH+zhangqliangx","zl",206],["丈人","HPNPN+zhangqrenx","zr",143],["丈母","HPNZZDHD+zhangqmuv","zm",53],["丈二和尚","HPNHHPHSPNSZHSDPSZSZH+zhangqerqhexshangq","zehs",3]])

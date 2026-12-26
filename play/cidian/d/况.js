@@ -1,1 +1,1 @@
-W("况",[["况图敌","dhszhpzszpznddhphsszhphpn+kuangqtuxdix","ktd",0],["况普天","dhszhpzdphssdphszhhhhpn+kuangqpuvtian","kpt",0],["况臣莽","dhszhpzhszhszhsshpndhps+kuangqchenxmangv","kcm",0],["况且","dhszhpzszhhh+kuangqqiev","kq",0],["况味","dhszhpzszhhhspn+kuangqweiq","kw",0]])
+W("况",[["况且","DHSZHPZSZHHH+kuangqqiev","kq",766],["况味","DHSZHPZSZHHHSPN+kuangqweiq","kw",5],["况图敌","DHSZHPZSZPZNDDHPHSSZHPHPN+kuangqtuxdix","ktd",2],["况普天","DHSZHPZDPHSSDPHSZHHHHPN+kuangqpuvtian","kpt",2],["况臣莽","DHSZHPZHSZHSZHSSHPNDHPS+kuangqchenxmangv","kcm",2]])
